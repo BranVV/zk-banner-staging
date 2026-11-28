@@ -1,0 +1,174 @@
+{
+ "book": "MAGIC",
+ "market": "BG",
+ "date": "2026-11-29",
+ "source_campaign": "T015 Фокуси: бонуси, bump-ове, курс, ползи, за кого е, ревюта (примерни), автор",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "crop",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "offer",
+   "angle": "bonus1-cards",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "prompt": "Create a square bonus graphic for a sales page, FULL BLEED: the coloured background fills the whole square edge to edge, no white margins, no borders, no frame, no empty white space.\nBACKGROUND: deep purple #3B1F5C with a soft glow; title in white with the second line in royal gold #E0B341.\nLAYOUT: text block in the upper half, left-aligned with about 7% margins; a large, attractive 3D-style visual in the lower half: a deck of playing cards fanned out in a perfect arc with one card floating above, gold sparkles.\nTEXT (exactly these lines, nothing else):\n1) Small label at the top, royal gold #E0B341 pill with dark text: \"🎁 БОНУС\"\n2) Title line 1, very big: \"20 ФОКУСА\"\n3) Title line 2, very big: \"С КАРТИ\"\n4) Subtitle, medium: \"от лесни към трудни\"\nText must be BIG: the title lines take about 30% of the image height in total.\nSTYLE: premium, modern, clean professional design like a bestselling publisher would use. Palette: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "offer",
+   "angle": "bonus2-party",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "prompt": "Create a square bonus graphic for a sales page, FULL BLEED: the coloured background fills the whole square edge to edge, no white margins, no borders, no frame, no empty white space.\nBACKGROUND: crimson red #A01E30 with a soft glow; title in white with the second line in royal gold #E0B341.\nLAYOUT: text block in the upper half, left-aligned with about 7% margins; a large, attractive 3D-style visual in the lower half: a children birthday party table with balloons, a small top hat, a magic wand and a cake, festive confetti.\nTEXT (exactly these lines, nothing else):\n1) Small label at the top, royal gold #E0B341 pill with dark text: \"🎁 БОНУС\"\n2) Title line 1, very big: \"ШОУ ЗА\"\n3) Title line 2, very big: \"ДЕТСКИ РОЖДЕН ДЕН\"\n4) Subtitle, medium: \"15 минути магия\"\nText must be BIG: the title lines take about 30% of the image height in total.\nSTYLE: premium, modern, clean professional design like a bestselling publisher would use. Palette: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "offer",
+   "angle": "bonus3-table",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "prompt": "Create a square bonus graphic for a sales page, FULL BLEED: the coloured background fills the whole square edge to edge, no white margins, no borders, no frame, no empty white space.\nBACKGROUND: deep purple #3B1F5C with a soft glow; title in white with the second line in royal gold #E0B341.\nLAYOUT: text block in the upper half, left-aligned with about 7% margins; a large, attractive 3D-style visual in the lower half: a restaurant table with a napkin, a coin, a glass and a toothpick arranged for a trick, warm light.\nTEXT (exactly these lines, nothing else):\n1) Small label at the top, royal gold #E0B341 pill with dark text: \"🎁 БОНУС\"\n2) Title line 1, very big: \"ФОКУСИ\"\n3) Title line 2, very big: \"ЗА МАСА\"\n4) Subtitle, medium: \"без подготовка\"\nText must be BIG: the title lines take about 30% of the image height in total.\nSTYLE: premium, modern, clean professional design like a bestselling publisher would use. Palette: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "bump",
+   "angle": "bump1-rope",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "references": [
+    "covers/MAGIC_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book (style and colours reference).\nCreate a square product image on a pure WHITE background with a soft shadow: a red rope tied in a knot and colourful rubber bands, filling about 70% of the frame. A big deep purple rounded label at the top of the image with white text.\nTEXT (exactly these lines, nothing else):\n1) Label at the top: \"ВЪЖЕ И ЛАСТИЦИ\"\nSTYLE: premium, modern, clean professional product photo like a bestselling publisher would use. Palette of the book: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nThe image will be shown very small (about 82x82 px), so the product and its label must be HUGE and the composition very simple.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "bump",
+   "angle": "bump2-mental",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "references": [
+    "covers/MAGIC_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book (style and colours reference).\nCreate a square product image on a pure WHITE background with a soft shadow: a small notepad, a pen and a crystal ball with a soft glow, filling about 70% of the frame. A big deep purple rounded label at the top of the image with white text.\nTEXT (exactly these lines, nothing else):\n1) Label at the top: \"МЕНТАЛНИ ФОКУСИ\"\nSTYLE: premium, modern, clean professional product photo like a bestselling publisher would use. Palette of the book: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nThe image will be shown very small (about 82x82 px), so the product and its label must be HUGE and the composition very simple.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "bump",
+   "angle": "bump3-kids",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "references": [
+    "covers/MAGIC_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book (style and colours reference).\nCreate a square product image on a pure WHITE background with a soft shadow: a small child-size magic set: a mini top hat, a wand and cards, filling about 70% of the frame. A big deep purple rounded label at the top of the image with white text.\nTEXT (exactly these lines, nothing else):\n1) Label at the top: \"ФОКУСИ ЗА ДЕЦА\"\nSTYLE: premium, modern, clean professional product photo like a bestselling publisher would use. Palette of the book: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nThe image will be shown very small (about 82x82 px), so the product and its label must be HUGE and the composition very simple.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "bump",
+   "angle": "bump4-show",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "references": [
+    "covers/MAGIC_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book (style and colours reference).\nCreate a square product image on a pure WHITE background with a soft shadow: a small stage curtain in red velvet with a spotlight and a top hat in front, filling about 70% of the frame. A big deep purple rounded label at the top of the image with white text.\nTEXT (exactly these lines, nothing else):\n1) Label at the top: \"СЦЕНАРИИ ЗА ШОУ\"\nSTYLE: premium, modern, clean professional product photo like a bestselling publisher would use. Palette of the book: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nThe image will be shown very small (about 82x82 px), so the product and its label must be HUGE and the composition very simple.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "upsell",
+   "angle": "course-banner",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "references": [
+    "covers/MAGIC_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book with its front cover (for style reference).\nCreate a landscape banner for an online video course on a sales page, FULL BLEED, no white margins.\nBACKGROUND: deep purple #3B1F5C with a soft gold glow.\nLAYOUT: on the left half a big text block; on the right half a big modern tablet standing upright, showing a video lesson on screen: close-up of hands performing a card trick on a dark table, with a big round gold play button and a progress bar. On the device corner sits a small black graduation cap with a gold tassel.\nTEXT (exactly these lines, nothing else):\n1) Small label at the top, gold pill with dark text: \"ВИДЕО КУРС\"\n2) Title line 1, white, very big: \"ФОКУСИ\"\n3) Title line 2, gold, very big: \"M.A.G.I.C.\"\n4) Subtitle, white, medium: \"6 модула, 4 часа видео\"\nSTYLE: premium, modern, confident. Palette: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "benefit",
+   "angle": "benefit1-first",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo: a man about 55 at home showing a card trick to his amazed wife across the coffee table, both laughing.\nSTYLE: bright, natural photorealistic lifestyle photo, soft daylight, ordinary cosy Bulgarian home living room (not luxury), colours harmonising with deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles. Screens show only soft blurred shapes, no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "benefit",
+   "angle": "benefit2-grandkids",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo: a grandfather about 65 doing a coin trick for two amazed grandchildren (about 7 and 9) on the sofa at home, kids with wide eyes and big smiles.\nSTYLE: bright, natural photorealistic lifestyle photo, soft daylight, ordinary cosy Bulgarian home living room (not luxury), colours harmonising with deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles. Screens show only soft blurred shapes, no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "benefit",
+   "angle": "benefit3-party",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo: a woman about 45 doing a magic trick with a napkin at a restaurant table with friends laughing and clapping.\nSTYLE: bright, natural photorealistic lifestyle photo, soft daylight, ordinary cosy Bulgarian home living room (not luxury), colours harmonising with deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles. Screens show only soft blurred shapes, no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "whofor",
+   "angle": "whofor-home",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo: a coffee table at home prepared for a small magic show: a deck of cards, coins, three cups and a ball, a rope, a small top hat. NO people and no faces.\nSTYLE: bright, natural photorealistic lifestyle photo, soft daylight, ordinary cosy Bulgarian home living room (not luxury), colours harmonising with deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles. Screens show only soft blurred shapes, no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review1-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 66-year-old man (Todor) with white hair and a white moustache, grey vest over a checked shirt, at home with a grandchild drawing in the background, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review2-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 39-year-old woman (Silvia) with long wavy red hair, black dress, at a restaurant table, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review3-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 41-year-old man (Mitko) with short dark hair and a beard, blue hoodie, on a sofa with his son in the background, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review4-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 61-year-old man (Stoyan) with a grey crew cut and glasses, green polo shirt, in his kitchen, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review5-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 35-year-old woman (Aneliya) with a short blonde pixie haircut, striped t-shirt, in a kids room, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "author",
+   "angle": "author-example",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "prompt": "Create a square portrait photo: a friendly, charismatic 44-year-old Bulgarian man magician with short dark hair and a neat beard, dark purple shirt and a black vest, holding a fan of playing cards, bright studio with a curtain softly blurred behind, natural smile.\nSTYLE: natural photorealistic professional photo, approachable and trustworthy, ordinary Bulgarian person (not a model), colours harmonising with deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles. Screens show no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos, name badges or watermarks. Hands with five fingers.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  }
+ ]
+}

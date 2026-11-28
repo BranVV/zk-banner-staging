@@ -1,0 +1,174 @@
+{
+ "book": "SWEETS",
+ "market": "BG",
+ "date": "2026-11-29",
+ "source_campaign": "T011 Сладкарство: бонуси, bump-ове, курс, ползи, за кого е, ревюта (примерни), автор",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "crop",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "offer",
+   "angle": "bonus1-holiday-cakes",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "prompt": "Create a square bonus graphic for a sales page, FULL BLEED: the coloured background fills the whole square edge to edge, no white margins, no borders, no frame, no empty white space.\nBACKGROUND: chocolate brown #4A2C2A with a soft glow; title in white with the second line in warm gold #D9A441.\nLAYOUT: text block in the upper half, left-aligned with about 7% margins; a large, attractive 3D-style visual in the lower half: three festive homemade cakes on stands: a birthday cake with candles, a Christmas cake and an Easter cake with flowers.\nTEXT (exactly these lines, nothing else):\n1) Small label at the top, warm gold #D9A441 pill with dark text: \"🎁 БОНУС\"\n2) Title line 1, very big: \"30 ТОРТИ\"\n3) Title line 2, very big: \"ЗА ПРАЗНИЦИ\"\n4) Subtitle, medium: \"с идеи за украса\"\nText must be BIG: the title lines take about 30% of the image height in total.\nSTYLE: premium, modern, clean professional design like a bestselling publisher would use. Palette: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "offer",
+   "angle": "bonus2-price-table",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "prompt": "Create a square bonus graphic for a sales page, FULL BLEED: the coloured background fills the whole square edge to edge, no white margins, no borders, no frame, no empty white space.\nBACKGROUND: raspberry pink #B8325A with a soft glow; title in white with the second line in warm gold #D9A441.\nLAYOUT: text block in the upper half, left-aligned with about 7% margins; a large, attractive 3D-style visual in the lower half: a clipboard with a simple neat table grid (no readable text), a calculator, a pencil and a small cake slice next to it.\nTEXT (exactly these lines, nothing else):\n1) Small label at the top, warm gold #D9A441 pill with dark text: \"🎁 БОНУС\"\n2) Title line 1, very big: \"ТАБЛИЦА\"\n3) Title line 2, very big: \"ЗА ЦЕНИ\"\n4) Subtitle, medium: \"на всяка торта\"\nText must be BIG: the title lines take about 30% of the image height in total.\nSTYLE: premium, modern, clean professional design like a bestselling publisher would use. Palette: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "offer",
+   "angle": "bonus3-photos",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "prompt": "Create a square bonus graphic for a sales page, FULL BLEED: the coloured background fills the whole square edge to edge, no white margins, no borders, no frame, no empty white space.\nBACKGROUND: chocolate brown #4A2C2A with a soft glow; title in white with the second line in warm gold #D9A441.\nLAYOUT: text block in the upper half, left-aligned with about 7% margins; a large, attractive 3D-style visual in the lower half: a smartphone on a small tripod photographing a beautiful decorated cake by a window with soft daylight.\nTEXT (exactly these lines, nothing else):\n1) Small label at the top, warm gold #D9A441 pill with dark text: \"🎁 БОНУС\"\n2) Title line 1, very big: \"СНИМКИ\"\n3) Title line 2, very big: \"С ТЕЛЕФОНА\"\n4) Subtitle, medium: \"като от сладкарница\"\nText must be BIG: the title lines take about 30% of the image height in total.\nSTYLE: premium, modern, clean professional design like a bestselling publisher would use. Palette: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "bump",
+   "angle": "bump1-kids",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "references": [
+    "covers/SWEETS_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book (style and colours reference).\nCreate a square product image on a pure WHITE background with a soft shadow: a colourful kids birthday cake shaped like the number 5 with candy decorations, filling about 70% of the frame. A big raspberry rounded label at the top of the image with white text.\nTEXT (exactly these lines, nothing else):\n1) Label at the top: \"ДЕТСКИ ТОРТИ\"\nSTYLE: premium, modern, clean professional product photo like a bestselling publisher would use. Palette of the book: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nThe image will be shown very small (about 82x82 px), so the product and its label must be HUGE and the composition very simple.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "bump",
+   "angle": "bump2-nosugar",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "references": [
+    "covers/SWEETS_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book (style and colours reference).\nCreate a square product image on a pure WHITE background with a soft shadow: a light fruit cake with berries next to a small jar of honey and dates, filling about 70% of the frame. A big raspberry rounded label at the top of the image with white text.\nTEXT (exactly these lines, nothing else):\n1) Label at the top: \"БЕЗ ЗАХАР\"\nSTYLE: premium, modern, clean professional product photo like a bestselling publisher would use. Palette of the book: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nThe image will be shown very small (about 82x82 px), so the product and its label must be HUGE and the composition very simple.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "bump",
+   "angle": "bump3-bonbons",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "references": [
+    "covers/SWEETS_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book (style and colours reference).\nCreate a square product image on a pure WHITE background with a soft shadow: an open gift box with shiny homemade chocolate bonbons and truffles, filling about 70% of the frame. A big raspberry rounded label at the top of the image with white text.\nTEXT (exactly these lines, nothing else):\n1) Label at the top: \"БОНБОНИ\"\nSTYLE: premium, modern, clean professional product photo like a bestselling publisher would use. Palette of the book: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nThe image will be shown very small (about 82x82 px), so the product and its label must be HUGE and the composition very simple.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "bump",
+   "angle": "bump4-holiday",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "references": [
+    "covers/SWEETS_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book (style and colours reference).\nCreate a square product image on a pure WHITE background with a soft shadow: festive Christmas cookies, a small kozunak sweet bread and honey gingerbread on a plate, filling about 70% of the frame. A big raspberry rounded label at the top of the image with white text.\nTEXT (exactly these lines, nothing else):\n1) Label at the top: \"ПРАЗНИЧНИ СЛАДКИ\"\nSTYLE: premium, modern, clean professional product photo like a bestselling publisher would use. Palette of the book: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nThe image will be shown very small (about 82x82 px), so the product and its label must be HUGE and the composition very simple.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text.\nNO people, no faces."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "upsell",
+   "angle": "course-banner",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "references": [
+    "covers/SWEETS_BG_cover.png"
+   ],
+   "prompt": "The FIRST input image is only a blank canvas. The SECOND input image shows the printed book with its front cover (for style reference).\nCreate a landscape banner for an online video course on a sales page, FULL BLEED, no white margins.\nBACKGROUND: chocolate brown #4A2C2A with a soft pink glow.\nLAYOUT: on the left half a big text block; on the right half a big modern tablet standing upright, showing a video lesson on screen: close-up of hands piping cream roses on a cake in a bright kitchen, with a big round gold play button and a progress bar. On the device corner sits a small black graduation cap with a gold tassel.\nTEXT (exactly these lines, nothing else):\n1) Small label at the top, gold pill with dark text: \"ВИДЕО КУРС\"\n2) Title line 1, white, very big: \"СЛАДКАРСТВО\"\n3) Title line 2, gold, very big: \"B.A.K.E.\"\n4) Subtitle, white, medium: \"6 модула, 4 часа видео\"\nSTYLE: premium, modern, confident. Palette: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nTYPOGRAPHY RULES (critical):\n- Render every text line EXACTLY as given, character by character. Do not translate, correct, shorten or add any words.\n- Heavy, clean sans-serif with full Cyrillic (Montserrat ExtraBold / Black style).\n- No other text, logos, watermarks, prices or website addresses anywhere; screens show no readable text."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "benefit",
+   "angle": "benefit1-cake",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo: a woman about 48 in an apron proudly holding a beautiful homemade layered cake with berries in her kitchen, happy smile.\nSTYLE: bright, natural photorealistic lifestyle photo, soft daylight, ordinary bright Bulgarian home kitchen (not luxury), colours harmonising with cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white. Screens show only soft blurred shapes, no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "benefit",
+   "angle": "benefit2-decor",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo: a close-up of hands piping cream rosettes onto a cake on a turntable in a home kitchen, piping bag, berries nearby.\nSTYLE: bright, natural photorealistic lifestyle photo, soft daylight, ordinary bright Bulgarian home kitchen (not luxury), colours harmonising with cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white. Screens show only soft blurred shapes, no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "benefit",
+   "angle": "benefit3-orders",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo: a woman about 45 at her kitchen table packing a cake into a pastry box with a ribbon, phone with messages next to her, warm smile.\nSTYLE: bright, natural photorealistic lifestyle photo, soft daylight, ordinary bright Bulgarian home kitchen (not luxury), colours harmonising with cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white. Screens show only soft blurred shapes, no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "whofor",
+   "angle": "whofor-home",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo: a bright home kitchen counter with baking tools: a mixer, cake tins, piping bags, flour, eggs and a cooling sponge cake. NO people and no faces.\nSTYLE: bright, natural photorealistic lifestyle photo, soft daylight, ordinary bright Bulgarian home kitchen (not luxury), colours harmonising with cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white. Screens show only soft blurred shapes, no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review1-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 52-year-old woman (Daniela) with short chestnut hair and glasses, in a blue blouse, at her kitchen table next to a birthday cake, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review2-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 38-year-old woman (Mirela) with long dark straight hair in a ponytail, black t-shirt and apron, in her kitchen with pastry boxes, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review3-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 34-year-old woman (Petya) with curly light brown hair, green sweater, at a kids birthday party table at home, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review4-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 46-year-old woman (Tanya) with a blonde bob haircut, red cardigan, sitting on her sofa, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/DOGS/blank_1536x1024.png",
+   "format": "review",
+   "angle": "review5-phone",
+   "fit": "crop",
+   "api_size": "1536x1024",
+   "prompt": "Create a landscape photo, example customer photo for a review: a 66-year-old grandmother (Rumyana) with short white curly hair and round glasses, beige knitted vest, in her living room, smiling at the camera. Distinctive look, clearly a different person from any other review photo.\nThis must look like a REAL amateur snapshot taken by a family member or friend with an ordinary mid-range Android phone, NOT a stock photo, NOT an advertisement, NOT cinematic. No filters, no retouching, no beauty mode, no portrait-mode background blur. Ordinary indoor lamp light or window light, slightly flat colours, a bit of phone sensor noise, real skin texture, ordinary everyday clothes, an ordinary Bulgarian home or workplace with small everyday clutter, slightly imperfect casual framing. An ordinary Bulgarian person (not a model, not glamorous), natural relaxed smile, five fingers on hands. Screens show no readable text.\nCOMPOSITION: the person's face is in the EXACT CENTRE of the frame, fully visible, so the face stays fully visible when the photo is cropped to a centred circle; nothing important near the edges.\nABSOLUTELY NO TEXT, letters, numbers, logos or watermarks anywhere.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1024.png",
+   "format": "author",
+   "angle": "author-example",
+   "fit": "crop",
+   "api_size": "1024x1024",
+   "prompt": "Create a square portrait photo: a warm, friendly 47-year-old woman pastry chef with dark hair in a bun, white chef jacket, standing in a bright home kitchen next to a beautiful cake, natural smile.\nSTYLE: natural photorealistic professional photo, approachable and trustworthy, ordinary Bulgarian person (not a model), colours harmonising with cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white. Screens show no readable text.\nABSOLUTELY NO TEXT, letters, numbers, logos, name badges or watermarks. Hands with five fingers.\nThe input image is only a blank canvas: fill the whole frame, no borders."
+  }
+ ]
+}
