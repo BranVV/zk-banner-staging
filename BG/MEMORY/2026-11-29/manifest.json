@@ -2,32 +2,152 @@
   "book": "MEMORY",
   "market": "BG",
   "date": "2026-11-29",
-  "source_campaign": "T014 Памет и концентрация: 3 корици",
-  "generated_at": "2026-11-28T22:46:58+00:00",
+  "source_campaign": "T014 Памет и концентрация: бонуси, bump-ове, курс, ползи, за кого е, ревюта (примерни), автор",
+  "generated_at": "2026-11-28T23:22:05+00:00",
   "banners": [
     {
-      "name": "MEMORY_BG_cover_t014-v1-puzzle-mind",
-      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v1-puzzle-mind.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "MEMORY_BG_offer_bonus1-games",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_offer_bonus1-games.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v1-puzzle-mind.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_offer_bonus1-games.png"
     },
     {
-      "name": "MEMORY_BG_cover_t014-v2-notebook",
-      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v2-notebook.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "MEMORY_BG_offer_bonus2-plan",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_offer_bonus2-plan.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v2-notebook.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_offer_bonus2-plan.png"
     },
     {
-      "name": "MEMORY_BG_cover_t014-v3-bulb",
-      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v3-bulb.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "MEMORY_BG_offer_bonus3-food",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_offer_bonus3-food.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v3-bulb.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_offer_bonus3-food.png"
+    },
+    {
+      "name": "MEMORY_BG_bump_bump1-sudoku",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_bump_bump1-sudoku.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_bump_bump1-sudoku.png"
+    },
+    {
+      "name": "MEMORY_BG_bump_bump2-learn",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_bump_bump2-learn.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_bump_bump2-learn.png"
+    },
+    {
+      "name": "MEMORY_BG_bump_bump3-kids",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_bump_bump3-kids.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_bump_bump3-kids.png"
+    },
+    {
+      "name": "MEMORY_BG_bump_bump4-audio",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_bump_bump4-audio.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_bump_bump4-audio.png"
+    },
+    {
+      "name": "MEMORY_BG_upsell_course-banner",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_upsell_course-banner.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_upsell_course-banner.png"
+    },
+    {
+      "name": "MEMORY_BG_benefit_benefit1-names",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_benefit_benefit1-names.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_benefit_benefit1-names.png"
+    },
+    {
+      "name": "MEMORY_BG_benefit_benefit2-list",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_benefit_benefit2-list.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_benefit_benefit2-list.png"
+    },
+    {
+      "name": "MEMORY_BG_benefit_benefit3-focus",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_benefit_benefit3-focus.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_benefit_benefit3-focus.png"
+    },
+    {
+      "name": "MEMORY_BG_whofor_whofor-home",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_whofor_whofor-home.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_whofor_whofor-home.png"
+    },
+    {
+      "name": "MEMORY_BG_review_review1-phone",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_review_review1-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_review_review1-phone.png"
+    },
+    {
+      "name": "MEMORY_BG_review_review2-phone",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_review_review2-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_review_review2-phone.png"
+    },
+    {
+      "name": "MEMORY_BG_review_review3-phone",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_review_review3-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_review_review3-phone.png"
+    },
+    {
+      "name": "MEMORY_BG_review_review4-phone",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_review_review4-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_review_review4-phone.png"
+    },
+    {
+      "name": "MEMORY_BG_review_review5-phone",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_review_review5-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_review_review5-phone.png"
+    },
+    {
+      "name": "MEMORY_BG_author_author-example",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_author_author-example.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_author_author-example.png"
     }
   ]
 }

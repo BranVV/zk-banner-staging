@@ -2,32 +2,152 @@
   "book": "GARDEN",
   "market": "BG",
   "date": "2026-11-29",
-  "source_campaign": "T013 Зеленчукова градина: 3 корици",
-  "generated_at": "2026-11-28T22:44:23+00:00",
+  "source_campaign": "T013 Зеленчукова градина: бонуси, bump-ове, курс, ползи, за кого е, ревюта (примерни), автор",
+  "generated_at": "2026-11-28T23:03:29+00:00",
   "banners": [
     {
-      "name": "GARDEN_BG_cover_t013-v1-harvest",
-      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v1-harvest.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "GARDEN_BG_offer_bonus1-calendar",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_offer_bonus1-calendar.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v1-harvest.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_offer_bonus1-calendar.png"
     },
     {
-      "name": "GARDEN_BG_cover_t013-v2-seedlings",
-      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v2-seedlings.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "GARDEN_BG_offer_bonus2-natural",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_offer_bonus2-natural.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v2-seedlings.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_offer_bonus2-natural.png"
     },
     {
-      "name": "GARDEN_BG_cover_t013-v3-hands-soil",
-      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v3-hands-soil.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "GARDEN_BG_offer_bonus3-balcony",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_offer_bonus3-balcony.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v3-hands-soil.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_offer_bonus3-balcony.png"
+    },
+    {
+      "name": "GARDEN_BG_bump_bump1-tomatoes",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_bump_bump1-tomatoes.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_bump_bump1-tomatoes.png"
+    },
+    {
+      "name": "GARDEN_BG_bump_bump2-jars",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_bump_bump2-jars.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_bump_bump2-jars.png"
+    },
+    {
+      "name": "GARDEN_BG_bump_bump3-greenhouse",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_bump_bump3-greenhouse.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_bump_bump3-greenhouse.png"
+    },
+    {
+      "name": "GARDEN_BG_bump_bump4-herbs",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_bump_bump4-herbs.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_bump_bump4-herbs.png"
+    },
+    {
+      "name": "GARDEN_BG_upsell_course-banner",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_upsell_course-banner.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_upsell_course-banner.png"
+    },
+    {
+      "name": "GARDEN_BG_benefit_benefit1-seedlings",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_benefit_benefit1-seedlings.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_benefit_benefit1-seedlings.png"
+    },
+    {
+      "name": "GARDEN_BG_benefit_benefit2-harvest",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_benefit_benefit2-harvest.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_benefit_benefit2-harvest.png"
+    },
+    {
+      "name": "GARDEN_BG_benefit_benefit3-natural",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_benefit_benefit3-natural.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_benefit_benefit3-natural.png"
+    },
+    {
+      "name": "GARDEN_BG_whofor_whofor-home",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_whofor_whofor-home.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_whofor_whofor-home.png"
+    },
+    {
+      "name": "GARDEN_BG_review_review1-phone",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_review_review1-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_review_review1-phone.png"
+    },
+    {
+      "name": "GARDEN_BG_review_review2-phone",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_review_review2-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_review_review2-phone.png"
+    },
+    {
+      "name": "GARDEN_BG_review_review3-phone",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_review_review3-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_review_review3-phone.png"
+    },
+    {
+      "name": "GARDEN_BG_review_review4-phone",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_review_review4-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_review_review4-phone.png"
+    },
+    {
+      "name": "GARDEN_BG_review_review5-phone",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_review_review5-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_review_review5-phone.png"
+    },
+    {
+      "name": "GARDEN_BG_author_author-example",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_author_author-example.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_author_author-example.png"
     }
   ]
 }

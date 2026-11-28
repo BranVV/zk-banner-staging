@@ -2,32 +2,152 @@
   "book": "MAGIC",
   "market": "BG",
   "date": "2026-11-29",
-  "source_campaign": "T015 Фокуси: 3 корици",
-  "generated_at": "2026-11-28T22:45:40+00:00",
+  "source_campaign": "T015 Фокуси: бонуси, bump-ове, курс, ползи, за кого е, ревюта (примерни), автор",
+  "generated_at": "2026-11-28T23:12:42+00:00",
   "banners": [
     {
-      "name": "MAGIC_BG_cover_t015-v1-hat-cards",
-      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v1-hat-cards.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "MAGIC_BG_offer_bonus1-cards",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_offer_bonus1-cards.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v1-hat-cards.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_offer_bonus1-cards.png"
     },
     {
-      "name": "MAGIC_BG_cover_t015-v2-hands-coin",
-      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v2-hands-coin.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "MAGIC_BG_offer_bonus2-party",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_offer_bonus2-party.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v2-hands-coin.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_offer_bonus2-party.png"
     },
     {
-      "name": "MAGIC_BG_cover_t015-v3-table",
-      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v3-table.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "MAGIC_BG_offer_bonus3-table",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_offer_bonus3-table.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v3-table.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_offer_bonus3-table.png"
+    },
+    {
+      "name": "MAGIC_BG_bump_bump1-rope",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_bump_bump1-rope.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_bump_bump1-rope.png"
+    },
+    {
+      "name": "MAGIC_BG_bump_bump2-mental",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_bump_bump2-mental.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_bump_bump2-mental.png"
+    },
+    {
+      "name": "MAGIC_BG_bump_bump3-kids",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_bump_bump3-kids.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_bump_bump3-kids.png"
+    },
+    {
+      "name": "MAGIC_BG_bump_bump4-show",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_bump_bump4-show.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_bump_bump4-show.png"
+    },
+    {
+      "name": "MAGIC_BG_upsell_course-banner",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_upsell_course-banner.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_upsell_course-banner.png"
+    },
+    {
+      "name": "MAGIC_BG_benefit_benefit1-first",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_benefit_benefit1-first.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_benefit_benefit1-first.png"
+    },
+    {
+      "name": "MAGIC_BG_benefit_benefit2-grandkids",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_benefit_benefit2-grandkids.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_benefit_benefit2-grandkids.png"
+    },
+    {
+      "name": "MAGIC_BG_benefit_benefit3-party",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_benefit_benefit3-party.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_benefit_benefit3-party.png"
+    },
+    {
+      "name": "MAGIC_BG_whofor_whofor-home",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_whofor_whofor-home.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_whofor_whofor-home.png"
+    },
+    {
+      "name": "MAGIC_BG_review_review1-phone",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_review_review1-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_review_review1-phone.png"
+    },
+    {
+      "name": "MAGIC_BG_review_review2-phone",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_review_review2-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_review_review2-phone.png"
+    },
+    {
+      "name": "MAGIC_BG_review_review3-phone",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_review_review3-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_review_review3-phone.png"
+    },
+    {
+      "name": "MAGIC_BG_review_review4-phone",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_review_review4-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_review_review4-phone.png"
+    },
+    {
+      "name": "MAGIC_BG_review_review5-phone",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_review_review5-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_review_review5-phone.png"
+    },
+    {
+      "name": "MAGIC_BG_author_author-example",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_author_author-example.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_author_author-example.png"
     }
   ]
 }

@@ -2,32 +2,152 @@
   "book": "SWEETS",
   "market": "BG",
   "date": "2026-11-29",
-  "source_campaign": "T011 Сладкарство: 3 корици",
-  "generated_at": "2026-11-28T22:49:44+00:00",
+  "source_campaign": "T011 Сладкарство: бонуси, bump-ове, курс, ползи, за кого е, ревюта (примерни), автор",
+  "generated_at": "2026-11-28T23:41:27+00:00",
   "banners": [
     {
-      "name": "SWEETS_BG_cover_t011-v1-cake",
-      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v1-cake.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "SWEETS_BG_offer_bonus1-holiday-cakes",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_offer_bonus1-holiday-cakes.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v1-cake.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_offer_bonus1-holiday-cakes.png"
     },
     {
-      "name": "SWEETS_BG_cover_t011-v2-flatlay",
-      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v2-flatlay.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "SWEETS_BG_offer_bonus2-price-table",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_offer_bonus2-price-table.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v2-flatlay.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_offer_bonus2-price-table.png"
     },
     {
-      "name": "SWEETS_BG_cover_t011-v3-boxes",
-      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v3-boxes.png",
-      "source": "source/COMPUTER/blank_1024x1536.png",
+      "name": "SWEETS_BG_offer_bonus3-photos",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_offer_bonus3-photos.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v3-boxes.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_offer_bonus3-photos.png"
+    },
+    {
+      "name": "SWEETS_BG_bump_bump1-kids",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_bump_bump1-kids.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_bump_bump1-kids.png"
+    },
+    {
+      "name": "SWEETS_BG_bump_bump2-nosugar",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_bump_bump2-nosugar.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_bump_bump2-nosugar.png"
+    },
+    {
+      "name": "SWEETS_BG_bump_bump3-bonbons",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_bump_bump3-bonbons.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_bump_bump3-bonbons.png"
+    },
+    {
+      "name": "SWEETS_BG_bump_bump4-holiday",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_bump_bump4-holiday.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_bump_bump4-holiday.png"
+    },
+    {
+      "name": "SWEETS_BG_upsell_course-banner",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_upsell_course-banner.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_upsell_course-banner.png"
+    },
+    {
+      "name": "SWEETS_BG_benefit_benefit1-cake",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_benefit_benefit1-cake.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_benefit_benefit1-cake.png"
+    },
+    {
+      "name": "SWEETS_BG_benefit_benefit2-decor",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_benefit_benefit2-decor.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_benefit_benefit2-decor.png"
+    },
+    {
+      "name": "SWEETS_BG_benefit_benefit3-orders",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_benefit_benefit3-orders.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_benefit_benefit3-orders.png"
+    },
+    {
+      "name": "SWEETS_BG_whofor_whofor-home",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_whofor_whofor-home.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_whofor_whofor-home.png"
+    },
+    {
+      "name": "SWEETS_BG_review_review1-phone",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_review_review1-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_review_review1-phone.png"
+    },
+    {
+      "name": "SWEETS_BG_review_review2-phone",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_review_review2-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_review_review2-phone.png"
+    },
+    {
+      "name": "SWEETS_BG_review_review3-phone",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_review_review3-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_review_review3-phone.png"
+    },
+    {
+      "name": "SWEETS_BG_review_review4-phone",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_review_review4-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_review_review4-phone.png"
+    },
+    {
+      "name": "SWEETS_BG_review_review5-phone",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_review_review5-phone.png",
+      "source": "source/DOGS/blank_1536x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_review_review5-phone.png"
+    },
+    {
+      "name": "SWEETS_BG_author_author-example",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_author_author-example.png",
+      "source": "source/COMPUTER/blank_1024x1024.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_author_author-example.png"
     }
   ]
 }
