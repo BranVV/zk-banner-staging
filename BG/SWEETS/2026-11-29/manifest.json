@@ -1,0 +1,33 @@
+{
+  "book": "SWEETS",
+  "market": "BG",
+  "date": "2026-11-29",
+  "source_campaign": "T011 Сладкарство: 3 корици",
+  "generated_at": "2026-11-28T22:49:44+00:00",
+  "banners": [
+    {
+      "name": "SWEETS_BG_cover_t011-v1-cake",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v1-cake.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v1-cake.png"
+    },
+    {
+      "name": "SWEETS_BG_cover_t011-v2-flatlay",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v2-flatlay.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v2-flatlay.png"
+    },
+    {
+      "name": "SWEETS_BG_cover_t011-v3-boxes",
+      "path": "BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v3-boxes.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SWEETS/2026-11-29/SWEETS_BG_cover_t011-v3-boxes.png"
+    }
+  ]
+}

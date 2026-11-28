@@ -1,0 +1,33 @@
+{
+  "book": "MAGIC",
+  "market": "BG",
+  "date": "2026-11-29",
+  "source_campaign": "T015 Фокуси: 3 корици",
+  "generated_at": "2026-11-28T22:45:40+00:00",
+  "banners": [
+    {
+      "name": "MAGIC_BG_cover_t015-v1-hat-cards",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v1-hat-cards.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v1-hat-cards.png"
+    },
+    {
+      "name": "MAGIC_BG_cover_t015-v2-hands-coin",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v2-hands-coin.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v2-hands-coin.png"
+    },
+    {
+      "name": "MAGIC_BG_cover_t015-v3-table",
+      "path": "BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v3-table.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MAGIC/2026-11-29/MAGIC_BG_cover_t015-v3-table.png"
+    }
+  ]
+}

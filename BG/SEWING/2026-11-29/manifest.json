@@ -1,0 +1,33 @@
+{
+  "book": "SEWING",
+  "market": "BG",
+  "date": "2026-11-29",
+  "source_campaign": "T012 Шиене и бродерия: 3 корици",
+  "generated_at": "2026-11-28T22:48:22+00:00",
+  "banners": [
+    {
+      "name": "SEWING_BG_cover_t012-v1-hands-embroidery",
+      "path": "BG/SEWING/2026-11-29/SEWING_BG_cover_t012-v1-hands-embroidery.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SEWING/2026-11-29/SEWING_BG_cover_t012-v1-hands-embroidery.png"
+    },
+    {
+      "name": "SEWING_BG_cover_t012-v2-flatlay",
+      "path": "BG/SEWING/2026-11-29/SEWING_BG_cover_t012-v2-flatlay.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SEWING/2026-11-29/SEWING_BG_cover_t012-v2-flatlay.png"
+    },
+    {
+      "name": "SEWING_BG_cover_t012-v3-dress",
+      "path": "BG/SEWING/2026-11-29/SEWING_BG_cover_t012-v3-dress.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SEWING/2026-11-29/SEWING_BG_cover_t012-v3-dress.png"
+    }
+  ]
+}

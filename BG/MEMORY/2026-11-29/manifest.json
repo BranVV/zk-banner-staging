@@ -1,0 +1,33 @@
+{
+  "book": "MEMORY",
+  "market": "BG",
+  "date": "2026-11-29",
+  "source_campaign": "T014 Памет и концентрация: 3 корици",
+  "generated_at": "2026-11-28T22:46:58+00:00",
+  "banners": [
+    {
+      "name": "MEMORY_BG_cover_t014-v1-puzzle-mind",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v1-puzzle-mind.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v1-puzzle-mind.png"
+    },
+    {
+      "name": "MEMORY_BG_cover_t014-v2-notebook",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v2-notebook.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v2-notebook.png"
+    },
+    {
+      "name": "MEMORY_BG_cover_t014-v3-bulb",
+      "path": "BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v3-bulb.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEMORY/2026-11-29/MEMORY_BG_cover_t014-v3-bulb.png"
+    }
+  ]
+}

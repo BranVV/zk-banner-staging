@@ -1,0 +1,33 @@
+{
+  "book": "GARDEN",
+  "market": "BG",
+  "date": "2026-11-29",
+  "source_campaign": "T013 Зеленчукова градина: 3 корици",
+  "generated_at": "2026-11-28T22:44:23+00:00",
+  "banners": [
+    {
+      "name": "GARDEN_BG_cover_t013-v1-harvest",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v1-harvest.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v1-harvest.png"
+    },
+    {
+      "name": "GARDEN_BG_cover_t013-v2-seedlings",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v2-seedlings.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v2-seedlings.png"
+    },
+    {
+      "name": "GARDEN_BG_cover_t013-v3-hands-soil",
+      "path": "BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v3-hands-soil.png",
+      "source": "source/COMPUTER/blank_1024x1536.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GARDEN/2026-11-29/GARDEN_BG_cover_t013-v3-hands-soil.png"
+    }
+  ]
+}
