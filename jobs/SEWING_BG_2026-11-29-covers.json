@@ -1,0 +1,39 @@
+{
+ "book": "SEWING",
+ "market": "BG",
+ "date": "2026-11-29",
+ "source_campaign": "T012 Шиене и бродерия: 3 корици",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "crop",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t012-v1-hands-embroidery",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"hands and hoop\": linen cream background with a thin red Bulgarian shevitsa border. A photorealistic close-up of two hands (gender not obvious) embroidering a red and black Bulgarian shevitsa pattern on white linen in a wooden hoop, needle and thread, scissors and spools nearby. No faces. Title in deep red, \"ЗА НАЧИНАЕЩИ\" in black.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ШИЕНЕ И БРОДЕРИЯ ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да шиеш, бродираш гоблени и български шевици от първия бод до първата ушита дреха, стъпка по стъпка.\"\n3) Author name at the bottom of the cover, medium: \"РОСИЦА АНГЕЛОВА\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic. Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: warm, handmade, premium modern craft book design with a light Bulgarian embroidery accent, NOT kitschy, NOT childish, no clip-art. Palette: linen cream #F6EFE4, deep red #B3202A, black #1A1A1A, warm gold #D9A441 and soft sage #8FB9A8.\nNo faces; hands with five fingers."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t012-v2-flatlay",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"sewing table flat lay\": soft sage background. A top-down photorealistic flat lay: a small sewing machine corner, fabric pieces, a measuring tape, pins, a finished gobelin (tapestry) flower piece and an embroidered shevitsa napkin. No people. Title in deep red on a cream panel.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ШИЕНЕ И БРОДЕРИЯ ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да шиеш, бродираш гоблени и български шевици от първия бод до първата ушита дреха, стъпка по стъпка.\"\n3) Author name at the bottom of the cover, medium: \"РОСИЦА АНГЕЛОВА\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic. Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: warm, handmade, premium modern craft book design with a light Bulgarian embroidery accent, NOT kitschy, NOT childish, no clip-art. Palette: linen cream #F6EFE4, deep red #B3202A, black #1A1A1A, warm gold #D9A441 and soft sage #8FB9A8.\nNo people and no faces on this cover."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t012-v3-dress",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"first sewn garment\": deep red background with a white folk embroidery ornament. A photorealistic image of a simple homemade linen blouse with red shevitsa embroidery on a hanger, beside a basket with threads and a tapestry in progress. No people. Title in white, \"ЗА НАЧИНАЕЩИ\" in gold.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ШИЕНЕ И БРОДЕРИЯ ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да шиеш, бродираш гоблени и български шевици от първия бод до първата ушита дреха, стъпка по стъпка.\"\n3) Author name at the bottom of the cover, medium: \"РОСИЦА АНГЕЛОВА\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic. Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: warm, handmade, premium modern craft book design with a light Bulgarian embroidery accent, NOT kitschy, NOT childish, no clip-art. Palette: linen cream #F6EFE4, deep red #B3202A, black #1A1A1A, warm gold #D9A441 and soft sage #8FB9A8.\nNo people and no faces on this cover."
+  }
+ ]
+}

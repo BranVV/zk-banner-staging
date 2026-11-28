@@ -1,0 +1,39 @@
+{
+ "book": "SWEETS",
+ "market": "BG",
+ "date": "2026-11-29",
+ "source_campaign": "T011 Сладкарство: 3 корици",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "crop",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t011-v1-cake",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"birthday cake\": cream background. A photorealistic beautiful homemade two-tier cake with raspberries and white cream on a cake stand, a few cupcakes and macarons around, soft daylight in a home kitchen. No people. Title in chocolate brown, \"ЗА НАЧИНАЕЩИ\" in raspberry.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ДОМАШНО СЛАДКАРСТВО ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да правиш торти, сладкиши и бонбони като от сладкарница със системата B.A.K.E. - и превърни хобито в допълнителен доход от поръчки за празници.\"\n3) Author name at the bottom of the cover, medium: \"ГАЛИНА ДИМИТРОВА\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"B.A.K.E.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: warm, appetising, premium modern baking book design, bright and joyful, NOT childish, no clip-art, no cartoon. Palette: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nNo people and no faces on this cover."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t011-v2-flatlay",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"baking flat lay\": raspberry pink background. A top-down photorealistic flat lay: a decorated cake, chocolate bonbons, cookies, a piping bag, a whisk and berries on a marble board. No people. Title in white on a chocolate panel, \"ЗА НАЧИНАЕЩИ\" in gold.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ДОМАШНО СЛАДКАРСТВО ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да правиш торти, сладкиши и бонбони като от сладкарница със системата B.A.K.E. - и превърни хобито в допълнителен доход от поръчки за празници.\"\n3) Author name at the bottom of the cover, medium: \"ГАЛИНА ДИМИТРОВА\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"B.A.K.E.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: warm, appetising, premium modern baking book design, bright and joyful, NOT childish, no clip-art, no cartoon. Palette: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nNo people and no faces on this cover."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t011-v3-boxes",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"from hobby to orders\": chocolate brown background with warm light. A photorealistic still life: an elegant homemade cake next to two pastry boxes tied with ribbon, ready for delivery, and a small notebook with orders. No people. Title in cream, \"ЗА НАЧИНАЕЩИ\" in gold.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ДОМАШНО СЛАДКАРСТВО ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да правиш торти, сладкиши и бонбони като от сладкарница със системата B.A.K.E. - и превърни хобито в допълнителен доход от поръчки за празници.\"\n3) Author name at the bottom of the cover, medium: \"ГАЛИНА ДИМИТРОВА\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"B.A.K.E.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: warm, appetising, premium modern baking book design, bright and joyful, NOT childish, no clip-art, no cartoon. Palette: cream #FFF5EC, raspberry pink #D6456B, chocolate brown #4A2C2A, warm gold #D9A441 and white.\nNo people and no faces on this cover."
+  }
+ ]
+}

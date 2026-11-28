@@ -1,0 +1,39 @@
+{
+ "book": "MEMORY",
+ "market": "BG",
+ "date": "2026-11-29",
+ "source_campaign": "T014 Памет и концентрация: 3 корици",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "crop",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t014-v1-puzzle-mind",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"puzzle and light\": deep navy background. A premium 3D illustration of a stylised human head profile made of glowing turquoise puzzle pieces, one orange piece clicking into place, soft light. No real people. Title in white, \"НА ВСЯКА ВЪЗРАСТ\" in warm orange.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ОСТЪР УМ НА ВСЯКА ВЪЗРАСТ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да запомняш имена, числа и списъци и да пазиш ума си свеж със системата M.I.N.D. - 15 минути на ден, без сложни техники.\"\n3) Author name at the bottom of the cover, medium: \"ЕЛЕНА МАРИНОВА\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"M.I.N.D.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: clean, bright, optimistic, premium modern self-help / brain-training book design, NOT medical, NOT childish, no clip-art. Palette: deep navy #1E2A4A, bright turquoise #1FB5B0, warm orange #F28C28, light grey #F2F4F7 and white.\nNo real people; only the abstract stylised head shape."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t014-v2-notebook",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"daily practice\": light grey background with a turquoise band. A photorealistic still life on a table: an open notebook with simple memory exercises (no readable text), a cup of coffee, reading glasses, a small potted plant and a timer showing 15. No people. Title in deep navy, \"НА ВСЯКА ВЪЗРАСТ\" in orange.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ОСТЪР УМ НА ВСЯКА ВЪЗРАСТ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да запомняш имена, числа и списъци и да пазиш ума си свеж със системата M.I.N.D. - 15 минути на ден, без сложни техники.\"\n3) Author name at the bottom of the cover, medium: \"ЕЛЕНА МАРИНОВА\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"M.I.N.D.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: clean, bright, optimistic, premium modern self-help / brain-training book design, NOT medical, NOT childish, no clip-art. Palette: deep navy #1E2A4A, bright turquoise #1FB5B0, warm orange #F28C28, light grey #F2F4F7 and white.\nNo people and no faces on this cover."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t014-v3-bulb",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"bright mind\": turquoise background. A premium 3D illustration of a glowing light bulb with a brain-shaped filament and small icons around it (key, calendar, phone, shopping list) suggesting things to remember. No people. Title in white, \"НА ВСЯКА ВЪЗРАСТ\" in deep navy.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ОСТЪР УМ НА ВСЯКА ВЪЗРАСТ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да запомняш имена, числа и списъци и да пазиш ума си свеж със системата M.I.N.D. - 15 минути на ден, без сложни техники.\"\n3) Author name at the bottom of the cover, medium: \"ЕЛЕНА МАРИНОВА\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"M.I.N.D.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: clean, bright, optimistic, premium modern self-help / brain-training book design, NOT medical, NOT childish, no clip-art. Palette: deep navy #1E2A4A, bright turquoise #1FB5B0, warm orange #F28C28, light grey #F2F4F7 and white.\nNo people and no faces on this cover."
+  }
+ ]
+}

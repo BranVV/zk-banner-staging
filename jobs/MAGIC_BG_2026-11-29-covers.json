@@ -1,0 +1,39 @@
+{
+ "book": "MAGIC",
+ "market": "BG",
+ "date": "2026-11-29",
+ "source_campaign": "T015 Фокуси: 3 корици",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "crop",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t015-v1-hat-cards",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"magic props\": deep purple background with soft gold sparkles. A photorealistic black top hat with a deck of playing cards fanning out of it, a magic wand, a few gold coins and a red silk scarf, theatrical spotlight. No people. Title in gold, \"ЗА НАЧИНАЕЩИ\" in white.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ФОКУСИ ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да правиш 50 фокуса с карти, монети и предмети от дома със системата M.A.G.I.C. и виж как децата и внуците ахват още от първия път.\"\n3) Author name at the bottom of the cover, medium: \"ИЛИЯ КОВАЧЕВ\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"M.A.G.I.C.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: magical, playful but premium modern book design for adults and families, NOT childish, no clip-art, no cartoon. Palette: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nNo people and no faces on this cover."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t015-v2-hands-coin",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"coin trick\": black background with a purple glow. A photorealistic close-up of two hands (gender not obvious, dark sleeves) doing a coin trick, a gold coin seemingly floating between the fingers, sparkles. No faces. Title in gold, \"ЗА НАЧИНАЕЩИ\" in crimson.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ФОКУСИ ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да правиш 50 фокуса с карти, монети и предмети от дома със системата M.A.G.I.C. и виж как децата и внуците ахват още от първия път.\"\n3) Author name at the bottom of the cover, medium: \"ИЛИЯ КОВАЧЕВ\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"M.A.G.I.C.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: magical, playful but premium modern book design for adults and families, NOT childish, no clip-art, no cartoon. Palette: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nNo faces; hands with five fingers."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t015-v3-table",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"home magic show\": crimson red background. A photorealistic table top with everyday objects used for magic tricks: cups and a ball, cards, a coin, a rubber band, a rope and a glass, warm home light. No people. Title in white, \"ЗА НАЧИНАЕЩИ\" in gold.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ФОКУСИ ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да правиш 50 фокуса с карти, монети и предмети от дома със системата M.A.G.I.C. и виж как децата и внуците ахват още от първия път.\"\n3) Author name at the bottom of the cover, medium: \"ИЛИЯ КОВАЧЕВ\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"M.A.G.I.C.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: magical, playful but premium modern book design for adults and families, NOT childish, no clip-art, no cartoon. Palette: deep purple #3B1F5C, royal gold #E0B341, crimson red #C0263A, black and white sparkles.\nNo people and no faces on this cover."
+  }
+ ]
+}

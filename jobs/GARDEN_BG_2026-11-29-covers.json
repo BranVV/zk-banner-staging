@@ -1,0 +1,39 @@
+{
+ "book": "GARDEN",
+ "market": "BG",
+ "date": "2026-11-29",
+ "source_campaign": "T013 Зеленчукова градина: 3 корици",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "crop",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t013-v1-harvest",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"harvest basket\": cream background with a fresh green band at the top. A photorealistic wicker basket full of ripe red tomatoes, peppers, cucumbers and herbs standing in a sunny vegetable garden with tomato plants behind. No people. Title in leaf green, \"ЗА НАЧИНАЕЩИ\" in tomato red.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ЗЕЛЕНЧУКОВА ГРАДИНА ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да отглеждаш здрав разсад и богата реколта от домати, пипер и краставици със системата G.R.O.W., стъпка по стъпка, дори на малко място.\"\n3) Author name at the bottom of the cover, medium: \"ИВАН ТОДОРОВ\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"G.R.O.W.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: fresh, natural, abundant, premium modern gardening book design, bright, NOT childish, no clip-art. Palette: fresh leaf green #4E9A3A, tomato red #D83A2E, sunny yellow #F2C230, soil brown #5A3E2B and cream.\nNo people and no faces on this cover."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t013-v2-seedlings",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"from seedling to harvest\": leaf green background. A photorealistic row showing growth: seed packets and small seedlings in pots on the left, a young plant in the middle, a tomato plant with ripe fruit on the right, garden tools. No people. Title in white, \"ЗА НАЧИНАЕЩИ\" in sunny yellow.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ЗЕЛЕНЧУКОВА ГРАДИНА ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да отглеждаш здрав разсад и богата реколта от домати, пипер и краставици със системата G.R.O.W., стъпка по стъпка, дори на малко място.\"\n3) Author name at the bottom of the cover, medium: \"ИВАН ТОДОРОВ\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"G.R.O.W.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: fresh, natural, abundant, premium modern gardening book design, bright, NOT childish, no clip-art. Palette: fresh leaf green #4E9A3A, tomato red #D83A2E, sunny yellow #F2C230, soil brown #5A3E2B and cream.\nNo people and no faces on this cover."
+  },
+  {
+   "source": "source/COMPUTER/blank_1024x1536.png",
+   "format": "cover",
+   "angle": "t013-v3-hands-soil",
+   "fit": "crop",
+   "api_size": "1024x1536",
+   "prompt": "Create a photorealistic product mockup of a printed paperback book standing slightly angled, turned a little to the LEFT so that we see the front cover and the white page edges on the RIGHT side of the book. The spine is NOT visible: no spine, no back cover and no text anywhere except the front cover. Physically correct perspective like a real product photo on a pure white background, soft natural shadow under it. The book fills about 75% of the frame height and is fully visible, nothing cropped.\nFRONT COVER DESIGN - \"hands in the soil\": soil brown background with warm light. A photorealistic close-up of two hands (gender not obvious, garden gloves) planting a young tomato seedling into rich soil, raised garden bed with peppers behind. No faces. Title in cream, \"ЗА НАЧИНАЕЩИ\" in sunny yellow.\nTEXT ON THE COVER (exactly these lines, nothing else):\n1) Title, huge, 2-4 lines: \"ЗЕЛЕНЧУКОВА ГРАДИНА ЗА НАЧИНАЕЩИ\"\n2) Subtitle, smaller, 4-5 lines: \"Научи се да отглеждаш здрав разсад и богата реколта от домати, пипер и краставици със системата G.R.O.W., стъпка по стъпка, дори на малко място.\"\n3) Author name at the bottom of the cover, medium: \"ИВАН ТОДОРОВ\"\n4) Publisher mark at the very bottom centre, small: a simple golden key icon followed by the words \"ЗЛАТЕН КЛЮЧ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic except \"G.R.O.W.\". Render every text line EXACTLY as given, character by character, including punctuation. Do not translate, correct, shorten, re-order or add any words.\n- Heavy, clean modern sans-serif with full Cyrillic (Montserrat ExtraBold / Black style) for titles; clean regular sans-serif for the subtitle. Large and clearly legible on a phone.\n- No other text, other logos, watermarks, prices or website addresses anywhere.\nSTYLE: fresh, natural, abundant, premium modern gardening book design, bright, NOT childish, no clip-art. Palette: fresh leaf green #4E9A3A, tomato red #D83A2E, sunny yellow #F2C230, soil brown #5A3E2B and cream.\nNo faces; hands with five fingers."
+  }
+ ]
+}
