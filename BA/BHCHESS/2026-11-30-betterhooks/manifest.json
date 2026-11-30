@@ -1,0 +1,17 @@
+{
+  "book": "BHCHESS",
+  "market": "BA",
+  "date": "2026-11-30-betterhooks",
+  "source_campaign": "CBO | CHESS | INT | MAN TO STUCY BETTER HOOKS (BG, ZK1, 120239552995600027)",
+  "generated_at": "2026-11-30T20:46:25+00:00",
+  "banners": [
+    {
+      "name": "BHCHESS_BA_banner_betterhooks-losser",
+      "path": "BA/BHCHESS/2026-11-30-betterhooks/BHCHESS_BA_banner_betterhooks-losser.png",
+      "source": "source/BHCHESS/BGCHESS_BG_betterhooks_losser.jpg",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHCHESS/2026-11-30-betterhooks/BHCHESS_BA_banner_betterhooks-losser.png"
+    }
+  ]
+}
