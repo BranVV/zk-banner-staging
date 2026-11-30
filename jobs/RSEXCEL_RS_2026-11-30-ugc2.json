@@ -1,0 +1,25 @@
+{
+ "book": "RSEXCEL",
+ "market": "RS",
+ "date": "2026-11-30-ugc2",
+ "source_campaign": "ABO | EXCEL | AUTHOR LONG UGC - 16102026 (BG)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high",
+  "cover": "covers/RSEXCEL_RS_cover.png"
+ },
+ "banners": [
+  {
+   "source": "source/RSEXCEL/BG_09_social_proof.png",
+   "format": "avatar",
+   "angle": "S09-social-proof",
+   "prompt": "The SECOND input image is the Serbian book cover (a 3D mockup on white). The first image is a photo. Edit the first image so that the physical book visible in it carries this Serbian cover design on its front face: reproduce the cover artwork and text EXACTLY (MS / Excel / EKSPERT, and the small line NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU), flat front view of the cover only, without the white background or the 3D shadow of the mockup, with correct perspective, lighting and the same position, size and angle of the book as in the photo. Keep EVERYTHING else pixel-identical: the same man, face, expression, hands holding the book, clothes, background, laptop, lighting. Do not add any other text. CRITICAL: the big green word under \"Excel\" must be spelled E-K-S-P-E-R-T (with K, Serbian), NOT EXPERT. Copy the cover text letter by letter from the second image.",
+   "cover": "covers/RSEXCEL_RS_cover.png"
+  }
+ ]
+}
