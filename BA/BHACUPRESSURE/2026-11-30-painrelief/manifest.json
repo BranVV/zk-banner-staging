@@ -12,6 +12,14 @@
       "mode": "model",
       "status": "ok",
       "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-headache.png"
+    },
+    {
+      "name": "BHACUPRESSURE_BA_banner_painrelief-body",
+      "path": "BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-body.png",
+      "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_body.png",
+      "mode": "overlay (Pillow; model blocked by moderation)",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-body.png"
     }
   ]
 }
