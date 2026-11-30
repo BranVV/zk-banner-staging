@@ -248,7 +248,7 @@ th {{ background: #e6e6e6; }} thead {{ display: table-header-group; }} tr {{ bre
 .val {{ font: 600 8.4pt/1.25 Inter; hyphens: manual; }} .sm {{ font: 400 6.6pt Inter; color: #333; }}
 .notes {{ margin-top: 4mm; break-inside: avoid; }} .notes .t {{ font: 700 7.2pt Inter; letter-spacing: .12em; height: {LINE_MM}mm; border-bottom: .5pt solid #777; box-sizing: border-box; }}
 .notes .ln {{ border-bottom: .5pt solid #777; height: {LINE_MM}mm; box-sizing: border-box; }}
-.nend {{ height: 0; }} table.trk {{ font-size: .78em; }} table.trk td {{ height: 4.1mm; padding: .6pt 3pt; }} table.trk td:nth-child(3), table.trk td:nth-child(4) {{ width: 18mm; }}
+.nend {{ height: 0; }} table.trk {{ font-size: .78em; }} table.trk td {{ height: 4.1mm; padding: .6pt 3pt; }} table.trk.big td {{ height: 9mm; }} table.trk td:nth-child(3), table.trk td:nth-child(4) {{ width: 18mm; }}
 .qrb {{ margin-top: 10mm; text-align: center; break-inside: avoid; }} .qrbox {{ display: inline-block; padding: 4mm; border: .6pt solid #000; border-radius: 2mm; }}
 .qrt {{ font: 600 9pt/1.35 Inter; margin-top: 4mm; }} .qru {{ font: 400 6.5pt Inter; margin-top: 2mm; color: #333; word-break: break-all; }}
 .h3 .hi {{ width: 4.4mm; height: 4.4mm; vertical-align: -1mm; margin-right: 1.6mm; }}
@@ -278,9 +278,17 @@ front = f"""<section class="front title"><div class="t">{TITLE}</div><div class=
 <div class="p">{ISBN}<br>София, 2026</div><div class="p">Всички права запазени © Издателство Златен Ключ, 2026<br>Моля, не възпроизвеждай, не копирай и не разпространявай
 съдържанието на тази книга по какъвто и да е начин без изричното съгласие на издателството!</div></section>
 <section class="toc"><div class="cname">Съдържание</div><ul>{toc_html}</ul></section>"""
-tracker = ('<section class="bonus"><div class="cnum">Моят дневник</div><div class="cname">Моите проекти</div>'
-           '<table class="trk"><thead><tr><th>№</th><th>Проект</th><th>Започнат</th><th>Готов ✓</th></tr></thead><tbody>'
-           + ''.join(f'<tr><td>{NEWNUM[n]:02d}</td><td>{html.escape(t)}</td><td></td><td></td></tr>' for (lv, t, h), n in pr) + '</tbody></table></section>')
+def _trk(rows, cont=False):
+    head = '' if cont else '<div class="cnum">Моят дневник</div><div class="cname">Моите проекти</div>'
+    return (f'<section class="bonus">{head}<table class="trk{" big" if TRACK2 else ""}"><thead><tr><th>№</th><th>Проект</th><th>Започнат</th><th>Готов ✓</th></tr></thead><tbody>'
+            + ''.join(f'<tr><td>{NEWNUM[n]:02d}</td><td>{html.escape(t)}</td><td></td><td></td></tr>' for (lv, t, h), n in rows) + '</tbody></table></section>')
+# TRACK2=1: дневникът на 2 страници (с по-високи редове) - с това се донагласява броят страници (т. 3 на процеса)
+TRACK2 = os.environ.get('TRACK2') == '1'
+if TRACK2:
+    half = (len(pr) + 1) // 2
+    tracker = _trk(pr[:half]) + _trk(pr[half:], cont=True)
+else:
+    tracker = _trk(pr)
 back = tracker + bonus + f"""<section class="ad">СТРАНИЦА 161 - РЕКЛАМА НА КУРСА<br>(от стария печатен файл)</section>
 <section class="last"><div class="t">{TITLE}</div><div>{SUB}</div><br><div>Първо издание</div><div>{ISBN}</div><div>София, 2026</div><br><div>Всички права запазени © Издателство Златен Ключ, 2026</div></section>"""
 PAGE = f'<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>{css}</style></head><body>{front}<main>{body}</main>{back}</body></html>'

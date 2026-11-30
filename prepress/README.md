@@ -49,13 +49,13 @@ python3 seg.py                               # out/v3.html -> out/segs.json (с�
 python3 run_all.py                           # превод на текста в картинките -> out/img2_<език> (imgtr.py + img_dict.py)
 python3 resid.py out/img2_rs                 # OCR проверка за останала кирилица
 python3 tokcrops.py && python3 toksheet.py   # листове с всички редове с мерки за визуален преглед
-./fit.sh rs 10.3 1.35                        # 3 паса на build4l.py (LANG_BOOK, SUF за паралелни проби) -> out/v3_rs_<шрифт>_<междуредие>.pdf
+TRACK2=1 ./fit.sh rs 10.13 1.35             # 3 паса на build4l.py (LANG_BOOK, SUF за паралелни проби) -> out/v3_rs_<шрифт>_<междуредие>.pdf
 python3 build_bonus_l.py rs                  # стр. 160 на езика (QR към бонус папката на пазара)
 python3 build161.py rs                       # стр. 161: старата реклама от old/<печатен файл> + нов векторен QR с UTM
 python3 assemble.py rs v01                   # вмъква 160/161 -> deliver/<BOOK>_<ЕЗИК>_162_PROBEN_NABOR_v01.pdf
 ```
 - fix_*.py и plan_footer.py са еднократни поправки на конкретни картинки на Мебели V2 (пример как се прерисува ред).
-- Шрифтът се донагласява, докато излязат точно 162 стр. (Мебели: RS 10.3, RO 10.17 при 1.35).
+- Брой страници: BG/RO/HR 162 (Мултипринт), RS 160 (Eurodream). Нагласява се с шрифта и с TRACK2=1 (дневникът на 2 страници). Мебели: RO 10.17; RS 10.13 + TRACK2=1. assemble.py слага бонуса и рекламата на 3-та и 2-ра страница отзад.
 - build4l.py има пренасяне с поне 3 букви на новия ред (hyphenate-limit-chars: 6 3 3) и титулна страница с ръчни нови редове.
 
 ## Схеми „Конструкция и размери“ - tools/schem
