@@ -1,172 +1,172 @@
 {
- "book": "BHACUPRESSURE",
- "market": "BA",
- "date": "2026-11-30-painrelief",
- "source_campaign": "CBO | ACUPRESSURE | INT | PAIN RELIEF BANNERS - 02042026 (BG, ZK1, 120240860404620027)",
- "source_account": "Zlaten Kluch 1",
- "defaults": {
-  "mode": "model",
-  "output_format": "png",
-  "quality": "high",
-  "fit": "pad",
-  "model": "gpt-image-2.5-sunburst",
-  "extra_rules": [
-   "Bosnian (ijekavian) in LATIN script only (no Cyrillic at all). Use ijekavian forms (osjećaš, tijelo, mjesto). Render č ć š ž đ exactly.",
-   "Keep the layout, colours, photos, faces, hands, props and the white button shape identical; change only the text.",
-   "There is NO book cover in this banner. Do not add a book or a cover anywhere.",
-   "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
-   "No Bulgarian/Cyrillic letters may remain anywhere in the image.",
-   "Prices are in convertible marks: write the number followed by 'KM' exactly as given. The Bulgarian 'лв.' must not remain anywhere."
+  "book": "BHACUPRESSURE",
+  "market": "BA",
+  "date": "2026-11-30-painrelief",
+  "source_campaign": "CBO | ACUPRESSURE | INT | PAIN RELIEF BANNERS - 02042026 (BG, ZK1, 120240860404620027)",
+  "source_account": "Zlaten Kluch 1",
+  "defaults": {
+    "mode": "model",
+    "output_format": "png",
+    "quality": "high",
+    "fit": "pad",
+    "model": "gpt-image-2.5-sunburst",
+    "extra_rules": [
+      "Bosnian (ijekavian) in LATIN script only (no Cyrillic at all). Use ijekavian forms (osjećaš, tijelo, mjesto). Render č ć š ž đ exactly.",
+      "Keep the layout, colours, photos, faces, hands, props and the white button shape identical; change only the text.",
+      "There is NO book cover in this banner. Do not add a book or a cover anywhere.",
+      "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+      "No Bulgarian/Cyrillic letters may remain anywhere in the image.",
+      "Prices are in convertible marks: write the number followed by 'KM' exactly as given. The Bulgarian 'лв.' must not remain anywhere."
+    ]
+  },
+  "banners": [
+    {
+      "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_back.png",
+      "format": "banner",
+      "angle": "painrelief-back",
+      "translations": [
+        {
+          "source": "5 минути. Две точки на гърба. И усещаш как болката отпуска.",
+          "target": "5 minuta. Dvije tačke na leđima. I osjećaš kako bol popušta."
+        },
+        {
+          "source": "Без масажисти. Без уреди. Само с ръцете ти.",
+          "target": "Bez masera. Bez uređaja. Samo tvoje ruke."
+        },
+        {
+          "source": "Посочи ми как →",
+          "target": "Pokaži mi kako →"
+        }
+      ]
+    },
+    {
+      "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_body.png",
+      "format": "banner",
+      "angle": "painrelief-body",
+      "translations": [
+        {
+          "source": "Тялото ти знае как да се лекува. Трябва ти само да знаеш правилното място.",
+          "target": "Tvoje tijelo zna kako se liječiti. Treba ti samo pravo mjesto."
+        },
+        {
+          "source": "50+ акупресурни точки. Всичко в една книга.",
+          "target": "50+ akupresurnih tačaka. Sve u jednoj knjizi."
+        },
+        {
+          "source": "Главоболие",
+          "target": "Glavobolja"
+        },
+        {
+          "source": "Стрес",
+          "target": "Stres"
+        },
+        {
+          "source": "Напрежение",
+          "target": "Napetost"
+        },
+        {
+          "source": "Гръбначна болка (двете)",
+          "target": "Bol u leđima"
+        },
+        {
+          "source": "Умора",
+          "target": "Umor"
+        },
+        {
+          "source": "Безсъние (двете)",
+          "target": "Nesanica"
+        },
+        {
+          "source": "Научи точките →",
+          "target": "Nauči tačke →"
+        }
+      ]
+    },
+    {
+      "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_invoice.png",
+      "format": "banner",
+      "angle": "painrelief-invoice",
+      "translations": [
+        {
+          "source": "Фактура",
+          "target": "Račun"
+        },
+        {
+          "source": "Дате:",
+          "target": "Datum:"
+        },
+        {
+          "source": "МАСАЖ",
+          "target": "MASAŽA"
+        },
+        {
+          "source": "110 лв.",
+          "target": "110 KM",
+          "note": "BGN и KM имат един и същ курс към еврото, цифрата остава"
+        },
+        {
+          "source": "Клиника масаж массажа",
+          "target": "Klinika za masažu"
+        },
+        {
+          "source": "Помага 2 дни",
+          "target": "Pomaže 2 dana"
+        },
+        {
+          "source": "Помага когато имаш нужда",
+          "target": "Pomaže kad god ti treba"
+        },
+        {
+          "source": "Научи как сам да си помагаш — по всяко време, без скъпи процедури",
+          "target": "Nauči kako sam sebi pomoći - u svako doba, bez skupih procedura"
+        },
+        {
+          "source": "Покажи ми →",
+          "target": "Pokaži mi →"
+        }
+      ],
+      "keep_as_is": [
+        "11.07.2021",
+        "8.03.2023"
+      ]
+    },
+    {
+      "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_neck.png",
+      "format": "banner",
+      "angle": "painrelief-neck",
+      "translations": [
+        {
+          "source": "Вратът те боли след работа? Има специална точка за това.",
+          "target": "Boli te vrat nakon posla? Postoji posebna tačka za to."
+        },
+        {
+          "source": "Акупресура за офисни хора — облекчение за 3 минути на бюрото.",
+          "target": "Akupresura za kancelarijske radnike - olakšanje za 3 minute za stolom."
+        },
+        {
+          "source": "Покажи ми →",
+          "target": "Pokaži mi →"
+        }
+      ]
+    },
+    {
+      "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_headache.png",
+      "format": "banner",
+      "angle": "painrelief-headache",
+      "translations": [
+        {
+          "source": "Главоболието ти може да спре за 5 минути. Без хапче.",
+          "target": "Tvoja glavobolja može stati za 5 minuta. Bez tableta."
+        },
+        {
+          "source": "С лечебния допир на акупресурата",
+          "target": "Uz ljekoviti dodir akupresure"
+        },
+        {
+          "source": "Виж как тук →",
+          "target": "Vidi kako ovdje →"
+        }
+      ]
+    }
   ]
- },
- "banners": [
-  {
-   "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_back.png",
-   "format": "banner",
-   "angle": "painrelief-back",
-   "translations": [
-    {
-     "source": "5 минути. Две точки на гърба. И усещаш как болката отпуска.",
-     "target": "5 minuta. Dvije tačke na leđima. I osjećaš kako bol popušta."
-    },
-    {
-     "source": "Без масажисти. Без уреди. Само с ръцете ти.",
-     "target": "Bez masera. Bez uređaja. Samo uz tvoje ruke."
-    },
-    {
-     "source": "Посочи ми как →",
-     "target": "Pokaži mi kako →"
-    }
-   ]
-  },
-  {
-   "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_body.png",
-   "format": "banner",
-   "angle": "painrelief-body",
-   "translations": [
-    {
-     "source": "Тялото ти знае как да се лекува. Трябва ти само да знаеш правилното място.",
-     "target": "Tvoje tijelo zna kako da se liječi. Treba ti samo da znaš pravo mjesto."
-    },
-    {
-     "source": "50+ акупресурни точки. Всичко в една книга.",
-     "target": "50+ akupresurnih tačaka. Sve u jednoj knjizi."
-    },
-    {
-     "source": "Главоболие",
-     "target": "Glavobolja"
-    },
-    {
-     "source": "Стрес",
-     "target": "Stres"
-    },
-    {
-     "source": "Напрежение",
-     "target": "Napetost"
-    },
-    {
-     "source": "Гръбначна болка (двете)",
-     "target": "Bol u leđima"
-    },
-    {
-     "source": "Умора",
-     "target": "Umor"
-    },
-    {
-     "source": "Безсъние (двете)",
-     "target": "Nesanica"
-    },
-    {
-     "source": "Научи точките →",
-     "target": "Nauči tačke →"
-    }
-   ]
-  },
-  {
-   "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_invoice.png",
-   "format": "banner",
-   "angle": "painrelief-invoice",
-   "translations": [
-    {
-     "source": "Фактура",
-     "target": "Račun"
-    },
-    {
-     "source": "Дате:",
-     "target": "Datum:"
-    },
-    {
-     "source": "МАСАЖ",
-     "target": "MASAŽA"
-    },
-    {
-     "source": "110 лв.",
-     "target": "110 KM",
-     "note": "BGN и KM имат един и същ курс към еврото, цифрата остава"
-    },
-    {
-     "source": "Клиника масаж массажа",
-     "target": "Klinika za masažu"
-    },
-    {
-     "source": "Помага 2 дни",
-     "target": "Pomaže 2 dana"
-    },
-    {
-     "source": "Помага когато имаш нужда",
-     "target": "Pomaže kad god ti treba"
-    },
-    {
-     "source": "Научи как сам да си помагаш — по всяко време, без скъпи процедури",
-     "target": "Nauči kako sam da sebi pomogneš - u svako doba, bez skupih procedura"
-    },
-    {
-     "source": "Покажи ми →",
-     "target": "Pokaži mi →"
-    }
-   ],
-   "keep_as_is": [
-    "11.07.2021",
-    "8.03.2023"
-   ]
-  },
-  {
-   "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_neck.png",
-   "format": "banner",
-   "angle": "painrelief-neck",
-   "translations": [
-    {
-     "source": "Вратът те боли след работа? Има специална точка за това.",
-     "target": "Boli te vrat nakon posla? Postoji posebna tačka za to."
-    },
-    {
-     "source": "Акупресура за офисни хора — облекчение за 3 минути на бюрото.",
-     "target": "Akupresura za kancelarijske radnike - olakšanje za 3 minute za stolom."
-    },
-    {
-     "source": "Покажи ми →",
-     "target": "Pokaži mi →"
-    }
-   ]
-  },
-  {
-   "source": "source/BHACUPRESSURE/BGACUPRESSURE_BG_painrelief_headache.png",
-   "format": "banner",
-   "angle": "painrelief-headache",
-   "translations": [
-    {
-     "source": "Главоболието ти може да спре за 5 минути. Без хапче.",
-     "target": "Tvoja glavobolja može stati za 5 minuta. Bez tableta."
-    },
-    {
-     "source": "С лечебния допир на акупресурата",
-     "target": "Uz ljekoviti dodir akupresure"
-    },
-    {
-     "source": "Виж как тук →",
-     "target": "Vidi kako ovdje →"
-    }
-   ]
-  }
- ]
 }
