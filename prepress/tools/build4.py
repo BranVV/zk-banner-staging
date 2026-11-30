@@ -217,7 +217,7 @@ css = f"""
 @page {{ size: 148mm 210mm; bleed: 5mm; margin: 15mm 14mm 16mm 14mm; @bottom-center {{ content: counter(page); font: 8.5pt Inter; }} }}
 @page :left {{ margin-left: 14mm; margin-right: 19mm; }} @page :right {{ margin-left: 19mm; margin-right: 14mm; }}
 @page nonum {{ @bottom-center {{ content: none; }} }} @page full {{ margin: 0; @bottom-center {{ content: none; }} }}
-html {{ font-family: Lora; font-size: {FONT}pt; line-height: {LEAD}; color: #000; hyphens: auto; }} body {{ margin: 0; }}
+html {{ font-family: Lora; font-size: {FONT}pt; line-height: {LEAD}; color: #000; hyphens: auto; hyphenate-limit-chars: 6 3 3; }} body {{ margin: 0; }}
 .p {{ margin: 0 0 .4em; text-align: justify; orphans: 2; widows: 2; }}
 .small {{ font-size: .9em; margin: 0 0 .35em; }} .tiny {{ font-size: .82em; margin: 0 0 .25em; }}
 .bullet {{ margin: 0 0 .2em; padding-left: 1.1em; text-indent: -.8em; }} .bullet::before {{ content: '•'; display: inline-block; width: .8em; text-indent: 0; }}
