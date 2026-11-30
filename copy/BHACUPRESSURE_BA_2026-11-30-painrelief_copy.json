@@ -1,78 +1,78 @@
 {
- "book": "BHACUPRESSURE",
- "market": "BA",
- "date": "2026-11-30",
- "campaign": "CBO | BHACUPRESSURE | INT | PAIN RELIEF BANNERS - 30112026",
- "ads": [
-  {
-   "name": "BACK-01/11-30",
-   "angle": "back",
-   "hook": "5 minuta. Dvije tačke na leđima. I osjećaš kako bol popušta.",
-   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-back.png",
-   "headline": "Tačke za smirenje 👉",
-   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
-   "link": "https://bhacupressure.zlatenkluch.eu",
-   "verbatim_winner_bg": true,
-   "texts": [
-    "Jedno nježno pritiskanje.\nI osjećaš kako bol popušta.\nNije magija.\nNije slučajnost.\nTo je akupresura - metoda koja se koristi hiljadama godina.\nTvoje tijelo ima konkretne tačke.\nSvaka od njih povezana je s određenim organom, osjećajem, bolom.\nKad znaš koje su - ti si svoj vlastiti terapeut.\nBez izlaska iz kuće.\nBez uređaja.\nBez troškova.\nSamo uz tvoje ruke.\n„Ljekoviti dodir“ je knjiga koja pokazuje tačno kako.\n✔️ 50+ akupresurnih tačaka s ilustracijama korak po korak\n✔️ Olakšanje kod glavobolje, bolova u leđima, stresa\n✔️ Brzi rezultati - osjetiš razliku već pri prvoj primjeni\n✔️ Bez lijekova, bez terapeuta, bez posebne opreme\nTrenutno je po sniženoj cijeni + 3 besplatna bonusa.\nPogledaj knjigu ovdje: https://bhacupressure.zlatenkluch.eu",
-    "5 minuta. Dvije tačke. I bol popušta.\n\nAkupresura bez uređaja i bez masera, samo uz tvoje ruke.\n\nPogledaj kako: https://bhacupressure.zlatenkluch.eu"
-   ]
-  },
-  {
-   "name": "BODY-02/11-30",
-   "angle": "body",
-   "hook": "Tvoje tijelo zna kako da se liječi. Treba ti samo da znaš pravo mjesto.",
-   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-body.png",
-   "headline": "Tačke za smirenje 👉",
-   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
-   "link": "https://bhacupressure.zlatenkluch.eu",
-   "verbatim_winner_bg": true,
-   "texts": [
-    "Jedno nježno pritiskanje.\nI osjećaš kako bol popušta.\nNije magija.\nNije slučajnost.\nTo je akupresura - metoda koja se koristi hiljadama godina.\nTvoje tijelo ima konkretne tačke.\nSvaka od njih povezana je s određenim organom, osjećajem, bolom.\nKad znaš koje su - ti si svoj vlastiti terapeut.\nBez izlaska iz kuće.\nBez uređaja.\nBez troškova.\nSamo uz tvoje ruke.\n„Ljekoviti dodir“ je knjiga koja pokazuje tačno kako.\n✔️ 50+ akupresurnih tačaka s ilustracijama korak po korak\n✔️ Olakšanje kod glavobolje, bolova u leđima, stresa\n✔️ Brzi rezultati - osjetiš razliku već pri prvoj primjeni\n✔️ Bez lijekova, bez terapeuta, bez posebne opreme\nTrenutno je po sniženoj cijeni + 3 besplatna bonusa.\nPogledaj knjigu ovdje: https://bhacupressure.zlatenkluch.eu",
-    "Tvoje tijelo zna kako da se liječi. Treba ti samo da znaš pravo mjesto.\n\n50+ akupresurnih tačaka u jednoj knjizi.\n\nPogledaj ovdje: https://bhacupressure.zlatenkluch.eu"
-   ]
-  },
-  {
-   "name": "INVOICE-03/11-30",
-   "angle": "invoice",
-   "hook": "Račun za masažu: pomaže 2 dana. Nauči kako sam da sebi pomogneš.",
-   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-invoice.png",
-   "headline": "Nauči da pomogneš sebi 👉",
-   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
-   "link": "https://bhacupressure.zlatenkluch.eu",
-   "verbatim_winner_bg": false,
-   "texts": [
-    "Koliko je para otišlo na masaže čije olakšanje traje samo dva dana?\n\nAkupresura te uči da sebi pomogneš u bilo koje doba, bez zakazivanja i bez skupih procedura.\n\nU knjizi „Ljekoviti dodir“ nalaziš:\n✔️ 50+ akupresurnih tačaka s ilustracijama korak po korak\n✔️ Jasne upute koje možeš odmah primijeniti\n✔️ Sve što ti treba su tvoje ruke\n\nPogledaj knjigu ovdje: https://bhacupressure.zlatenkluch.eu",
-    "Masaža košta, a olakšanje traje dva dana. Nauči da sebi pomogneš kad god ti zatreba.\n\nPogledaj kako: https://bhacupressure.zlatenkluch.eu"
-   ]
-  },
-  {
-   "name": "NECK-04/11-30",
-   "angle": "neck",
-   "hook": "Boli te vrat nakon posla? Postoji posebna tačka za to.",
-   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-neck.png",
-   "headline": "Tačke za vrat i ramena 👉",
-   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
-   "link": "https://bhacupressure.zlatenkluch.eu",
-   "verbatim_winner_bg": false,
-   "texts": [
-    "Cijeli dan za stolom, a vrat i ramena kao od kamena?\n\nNe moraš čekati termin kod maserke. U kancelariji ili kod kuće, za svega 3 minute možeš pritisnuti tačke koje opuštaju vrat i ramena.\n\n„Ljekoviti dodir“ ti pokazuje gdje se nalaze, korak po korak, s ilustracijama.\n\n✔️ Bez uređaja i bez posebne opreme\n✔️ Samo tvoje ruke\n\nPogledaj kako: https://bhacupressure.zlatenkluch.eu",
-    "Vrat ukočen nakon posla? Tačke za opuštanje, 3 minute za stolom.\n\nPogledaj: https://bhacupressure.zlatenkluch.eu"
-   ]
-  },
-  {
-   "name": "HEADACHE-05/11-30",
-   "angle": "headache",
-   "hook": "Tvoja glavobolja može stati za 5 minuta. Bez tableta.",
-   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-headache.png",
-   "headline": "Tačke za opuštanje 👉",
-   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
-   "link": "https://bhacupressure.zlatenkluch.eu",
-   "verbatim_winner_bg": false,
-   "texts": [
-    "Glavobolja te opet steže?\n\nPrije nego što posegneš za tabletom, probaj nešto drugo: nekoliko minuta nježnog pritiska na pravu tačku.\n\nAkupresura je metoda stara hiljadama godina, a „Ljekoviti dodir“ ti korak po korak pokazuje gdje tačno pritisnuti.\n\n✔️ 50+ tačaka s ilustracijama\n✔️ Bez uređaja i bez posebne opreme\n✔️ Samo tvoje ruke\n\nPogledaj kako: https://bhacupressure.zlatenkluch.eu",
-    "Glavobolja? Pogledaj tačku za opuštanje. Samo tvoje ruke i par minuta.\n\nhttps://bhacupressure.zlatenkluch.eu"
-   ]
-  }
- ]
+  "book": "BHACUPRESSURE",
+  "market": "BA",
+  "date": "2026-11-30",
+  "campaign": "CBO | BHACUPRESSURE | INT | PAIN RELIEF BANNERS - 30112026",
+  "ads": [
+    {
+      "name": "BACK-01/11-30",
+      "angle": "back",
+      "hook": "5 minuta. Dvije tačke na leđima. I osjećaš kako bol popušta.",
+      "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-back.png",
+      "headline": "Tačke za smirenje 👉",
+      "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+      "link": "https://bhacupressure.zlatenkluch.eu",
+      "verbatim_winner_bg": true,
+      "texts": [
+        "Jedan nježan pritisak.\nI osjećaš kako bol popušta.\nNije magija.\nNije slučajnost.\nTo je akupresura - metoda koja se koristi hiljadama godina.\nTvoje tijelo ima konkretne tačke.\nSvaka od njih povezana je s određenim organom, osjećajem, bolom.\nKad znaš koje su - postaješ sam sebi terapeut.\nBez izlaska iz kuće.\nBez uređaja.\nBez troškova.\nSamo tvoje ruke.\n„Ljekoviti dodir“ je knjiga koja pokazuje tačno kako.\n✔️ 50+ akupresurnih tačaka s ilustracijama korak po korak\n✔️ Olakšanje kod glavobolje, bolova u leđima, stresa\n✔️ Brzi rezultati - osjetit ćeš razliku već pri prvoj primjeni\n✔️ Bez lijekova, bez terapeuta, bez posebne opreme\nTrenutno je po sniženoj cijeni + 3 besplatna bonusa.\nPogledaj knjigu ovdje: https://bhacupressure.zlatenkluch.eu",
+        "5 minuta. Dvije tačke. I bol popušta.\n\nAkupresura bez uređaja i bez masera, samo tvoje ruke.\n\nPogledaj kako: https://bhacupressure.zlatenkluch.eu"
+      ]
+    },
+    {
+      "name": "BODY-02/11-30",
+      "angle": "body",
+      "hook": "Tvoje tijelo zna kako se liječiti. Treba ti samo pravo mjesto.",
+      "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-body.png",
+      "headline": "Tačke za smirenje 👉",
+      "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+      "link": "https://bhacupressure.zlatenkluch.eu",
+      "verbatim_winner_bg": true,
+      "texts": [
+        "Jedan nježan pritisak.\nI osjećaš kako bol popušta.\nNije magija.\nNije slučajnost.\nTo je akupresura - metoda koja se koristi hiljadama godina.\nTvoje tijelo ima konkretne tačke.\nSvaka od njih povezana je s određenim organom, osjećajem, bolom.\nKad znaš koje su - postaješ sam sebi terapeut.\nBez izlaska iz kuće.\nBez uređaja.\nBez troškova.\nSamo tvoje ruke.\n„Ljekoviti dodir“ je knjiga koja pokazuje tačno kako.\n✔️ 50+ akupresurnih tačaka s ilustracijama korak po korak\n✔️ Olakšanje kod glavobolje, bolova u leđima, stresa\n✔️ Brzi rezultati - osjetit ćeš razliku već pri prvoj primjeni\n✔️ Bez lijekova, bez terapeuta, bez posebne opreme\nTrenutno je po sniženoj cijeni + 3 besplatna bonusa.\nPogledaj knjigu ovdje: https://bhacupressure.zlatenkluch.eu",
+        "Tvoje tijelo zna kako se liječiti. Treba ti samo pravo mjesto.\n\n50+ akupresurnih tačaka u jednoj knjizi.\n\nPogledaj ovdje: https://bhacupressure.zlatenkluch.eu"
+      ]
+    },
+    {
+      "name": "INVOICE-03/11-30",
+      "angle": "invoice",
+      "hook": "Račun za masažu: pomaže 2 dana. Nauči kako sam sebi pomoći.",
+      "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-invoice.png",
+      "headline": "Nauči kako pomoći sebi 👉",
+      "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+      "link": "https://bhacupressure.zlatenkluch.eu",
+      "verbatim_winner_bg": false,
+      "texts": [
+        "Koliko je para otišlo na masaže čije olakšanje traje samo dva dana?\n\nAkupresura te uči kako sebi pomoći u bilo koje doba, bez zakazivanja i bez skupih procedura.\n\nU knjizi „Ljekoviti dodir“ nalaziš:\n✔️ 50+ akupresurnih tačaka s ilustracijama korak po korak\n✔️ Jasne upute koje možeš odmah primijeniti\n✔️ Sve što ti treba su tvoje ruke\n\nPogledaj knjigu ovdje: https://bhacupressure.zlatenkluch.eu",
+        "Masaža košta, a olakšanje traje dva dana. Nauči kako sebi pomoći kad god ti zatreba.\n\nPogledaj kako: https://bhacupressure.zlatenkluch.eu"
+      ]
+    },
+    {
+      "name": "NECK-04/11-30",
+      "angle": "neck",
+      "hook": "Boli te vrat nakon posla? Postoji posebna tačka za to.",
+      "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-neck.png",
+      "headline": "Tačke za vrat i ramena 👉",
+      "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+      "link": "https://bhacupressure.zlatenkluch.eu",
+      "verbatim_winner_bg": false,
+      "texts": [
+        "Cijeli dan za stolom, a vrat i ramena kao od kamena?\n\nNe moraš čekati termin kod masera. U kancelariji ili kod kuće, za svega 3 minute možeš pritisnuti tačke koje opuštaju vrat i ramena.\n\n„Ljekoviti dodir“ ti pokazuje gdje se nalaze, korak po korak, s ilustracijama.\n\n✔️ Bez uređaja i bez posebne opreme\n✔️ Samo tvoje ruke\n\nPogledaj kako: https://bhacupressure.zlatenkluch.eu",
+        "Vrat ukočen nakon posla? Tačke za opuštanje, 3 minute za stolom.\n\nPogledaj: https://bhacupressure.zlatenkluch.eu"
+      ]
+    },
+    {
+      "name": "HEADACHE-05/11-30",
+      "angle": "headache",
+      "hook": "Tvoja glavobolja može stati za 5 minuta. Bez tableta.",
+      "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHACUPRESSURE/2026-11-30-painrelief/BHACUPRESSURE_BA_banner_painrelief-headache.png",
+      "headline": "Tačke za opuštanje 👉",
+      "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+      "link": "https://bhacupressure.zlatenkluch.eu",
+      "verbatim_winner_bg": false,
+      "texts": [
+        "Glavobolja te opet steže?\n\nPrije nego što posegneš za tabletom, probaj nešto drugo: nekoliko minuta nježnog pritiska na pravu tačku.\n\nAkupresura je metoda stara hiljadama godina, a „Ljekoviti dodir“ ti korak po korak pokazuje gdje tačno pritisnuti.\n\n✔️ 50+ tačaka s ilustracijama\n✔️ Bez uređaja i bez posebne opreme\n✔️ Samo tvoje ruke\n\nPogledaj kako: https://bhacupressure.zlatenkluch.eu",
+        "Glavobolja? Pronađi tačku koja opušta. Samo tvoje ruke i par minuta.\n\nhttps://bhacupressure.zlatenkluch.eu"
+      ]
+    }
+  ]
 }
