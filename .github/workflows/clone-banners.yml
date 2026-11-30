@@ -59,9 +59,11 @@ jobs:
         run: |
           for JOB in ${{ steps.pick.outputs.jobs }}; do
             echo "::group::$JOB"
-            python tools/clone_banners.py "$JOB" ${{ inputs.force && '--force' || '' }} || true
-            for TRY in 1 2 3 4 5 6; do
-              python tools/clone_banners.py "$JOB" && break || echo "повторен опит $TRY (напр. moderation_blocked)"
+            ANGLES=$(python -c "import json;print(' '.join(b.get('angle','') for b in json.load(open('$JOB'))['banners']))")
+            for ANGLE in $ANGLES; do
+              for TRY in 1 2 3; do
+                python tools/clone_banners.py "$JOB" --only "$ANGLE" ${{ inputs.force && '--force' || '' }} && break || echo "повторен опит $TRY за $ANGLE"
+              done
             done
             echo "::endgroup::"
           done
