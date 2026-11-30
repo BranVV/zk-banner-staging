@@ -1,0 +1,106 @@
+{
+  "book": "BHCHESS",
+  "market": "BA",
+  "date": "2026-11-30-betterhooks",
+  "source_campaign": "CBO | CHESS | INT | MAN TO STUCY BETTER HOOKS (BG, ZK1, 120239552995600027)",
+  "source_account": "Zlaten Kluch 1",
+  "defaults": {
+    "mode": "model",
+    "output_format": "png",
+    "quality": "high",
+    "fit": "pad",
+    "model": "gpt-image-2.5-sunburst",
+    "cover": "covers/BHCHESS_BA_cover.png",
+    "extra_rules": [
+      "Bosnian (ijekavian) in LATIN script only (no Cyrillic at all). Use ijekavian forms (sljedeći, pobjeđivati, vjerovatno). Render č ć š ž đ exactly.",
+      "Keep the layout, colours, photos, faces, chess pieces, brain illustration, gold highlight colours and the red button shape identical; change only the text.",
+      "Keep the gold/yellow highlight on the same words as in the original (the highlighted phrase stays highlighted).",
+      "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+      "No Bulgarian/Cyrillic letters may remain anywhere in the image.",
+      "CRITICAL: replace the book with the attached Bosnian cover, in exactly the same place, size and angle as the book now; copy the cover text letter for letter from the attached cover image. Title: 'Kako pobjeđivati u ŠAHU' (the word 'pobjeđivati' with đ, never 'pobeđivati' or 'pobijediti'). Subtitle: 'Priručnik za početnike i napredne igrače po sistemu S.T.E.P.S.' Bottom: 'Izdavaštvo Zlatni ključ'. The Bulgarian cover text must not remain."
+    ]
+  },
+  "banners": [
+    {
+      "source": "source/BHCHESS/BGCHESS_BG_betterhooks_brain.jpg",
+      "format": "banner",
+      "angle": "betterhooks-brain",
+      "translations": [
+        {
+          "source": "Повечето играчи мислят само за следващия ход. Добрите няколко хода напред.",
+          "target": "Većina igrača misli samo o sljedećem potezu. Dobri misle nekoliko poteza unaprijed."
+        },
+        {
+          "source": "Стани по-добър!",
+          "target": "Postani bolji!"
+        },
+        {
+          "source": "Как да побеждаваш на ШАХ (заглавие на корицата)",
+          "target": "Kako pobjeđivati u ŠAHU"
+        },
+        {
+          "source": "Наръчник за начинаещи и напреднали по системата S.T.E.P.S.",
+          "target": "Priručnik za početnike i napredne igrače po sistemu S.T.E.P.S."
+        },
+        {
+          "source": "Издатество Златен Ключ",
+          "target": "Izdavaštvo Zlatni ključ"
+        }
+      ]
+    },
+    {
+      "source": "source/BHCHESS/BGCHESS_BG_betterhooks_better.jpg",
+      "format": "banner",
+      "angle": "betterhooks-better",
+      "translations": [
+        {
+          "source": "Искаш ли да се научиш как да побеждаваш на шах?",
+          "target": "Želiš li naučiti kako pobjeđivati u šahu?"
+        },
+        {
+          "source": "Стани по-добър!",
+          "target": "Postani bolji!"
+        },
+        {
+          "source": "Как да побеждаваш на ШАХ (заглавие на корицата)",
+          "target": "Kako pobjeđivati u ŠAHU"
+        },
+        {
+          "source": "Наръчник за начинаещи и напреднали по системата S.T.E.P.S.",
+          "target": "Priručnik za početnike i napredne igrače po sistemu S.T.E.P.S."
+        },
+        {
+          "source": "Издатество Златен Ключ",
+          "target": "Izdavaštvo Zlatni ključ"
+        }
+      ]
+    },
+    {
+      "source": "source/BHCHESS/BGCHESS_BG_betterhooks_losser.jpg",
+      "format": "banner",
+      "angle": "betterhooks-losser",
+      "translations": [
+        {
+          "source": "Ако губиш на шах... вероятно правиш тези 3 грешки.",
+          "target": "Ako gubiš u šahu... vjerovatno praviš ove 3 greške."
+        },
+        {
+          "source": "Стани по-добър!",
+          "target": "Postani bolji!"
+        },
+        {
+          "source": "Как да побеждаваш на ШАХ (заглавие на корицата)",
+          "target": "Kako pobjeđivati u ŠAHU"
+        },
+        {
+          "source": "Наръчник за начинаещи и напреднали по системата S.T.E.P.S.",
+          "target": "Priručnik za početnike i napredne igrače po sistemu S.T.E.P.S."
+        },
+        {
+          "source": "Издатество Златен Ключ",
+          "target": "Izdavaštvo Zlatni ključ"
+        }
+      ]
+    }
+  ]
+}
