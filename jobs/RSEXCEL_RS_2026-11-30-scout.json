@@ -1,0 +1,215 @@
+{
+ "book": "RSEXCEL",
+ "market": "RS",
+ "date": "2026-11-30-scout",
+ "source_campaign": "CBO | EXCEL | INT | SCOUT-LEVELS - 19112026 (BG, ZK1, 120249532751090027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/RSEXCEL_RS_cover.png",
+  "extra_rules": [
+   "Serbian in LATIN script only (no Cyrillic at all), EKAVIAN forms. Render č ć š ž đ exactly.",
+   "Keep the layout, colours, photos, faces, hands, props and the red button shape identical; change only the text.",
+   "Do not duplicate words. Do not add any new text, names or logos. The words Excel and MS stay as they are. Use a short hyphen, never a long dash.",
+   "CRITICAL: every visible book must show the supplied Serbian (Latin) cover. Cover text exactly: line 1 'MS', line 2 'Excel', line 3 'EKSPERT', subtitle 'NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU'. Keep the book's position, size and angle identical.",
+   "No Bulgarian/Cyrillic letters may remain anywhere in the image.",
+   "The level labels on the steps/path are translated exactly as given; keep the numbers, stars, locks, crown, trophy and arrow identical."
+  ]
+ },
+ "banners": [
+  {
+   "source": "BG/EXCEL/2026-11-18/EXCEL_BG_banner_SC05-levels-A.png",
+   "format": "banner",
+   "angle": "levels-stalba",
+   "translations": [
+    {
+     "source": "Минаваш Excel като игра.",
+     "target": "Prolaziš Excel kao igru."
+    },
+    {
+     "source": "Ниво 1: „Какво е клетка?“.",
+     "target": "Nivo 1: „Šta je ćelija?“."
+    },
+    {
+     "source": "Последно ниво: шефът пита теб.",
+     "target": "Poslednji nivo: šef pita tebe."
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "VIDI KAKO →"
+    },
+    {
+     "source": "Клетки",
+     "target": "Ćelije"
+    },
+    {
+     "source": "Формули",
+     "target": "Formule"
+    },
+    {
+     "source": "Таблици",
+     "target": "Tabele"
+    },
+    {
+     "source": "Графики",
+     "target": "Grafikoni"
+    },
+    {
+     "source": "Пивот",
+     "target": "Pivot"
+    },
+    {
+     "source": "Научи се да работиш с Excel като професионалист, чрез уникалната система ЕРР (подзаглавие на корицата)",
+     "target": "NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU"
+    },
+    {
+     "source": "MS Excel ЕКСПЕРТ (заглавие на корицата)",
+     "target": "MS Excel EKSPERT"
+    }
+   ]
+  },
+  {
+   "source": "BG/EXCEL/2026-11-18/EXCEL_BG_banner_SC05-levels-B.png",
+   "format": "banner",
+   "angle": "levels-karta",
+   "translations": [
+    {
+     "source": "Минаваш Excel като игра.",
+     "target": "Prolaziš Excel kao igru."
+    },
+    {
+     "source": "Ниво 1: „Какво е клетка?“.",
+     "target": "Nivo 1: „Šta je ćelija?“."
+    },
+    {
+     "source": "Последно ниво: шефът пита теб.",
+     "target": "Poslednji nivo: šef pita tebe."
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "VIDI KAKO →"
+    },
+    {
+     "source": "Клетки",
+     "target": "Ćelije"
+    },
+    {
+     "source": "Формули",
+     "target": "Formule"
+    },
+    {
+     "source": "Таблици",
+     "target": "Tabele"
+    },
+    {
+     "source": "Графики",
+     "target": "Grafikoni"
+    },
+    {
+     "source": "Пивот",
+     "target": "Pivot"
+    },
+    {
+     "source": "Научи се да работиш с Excel като професионалист, чрез уникалната система ЕРР (подзаглавие на корицата)",
+     "target": "NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU"
+    },
+    {
+     "source": "MS Excel ЕКСПЕРТ (заглавие на корицата)",
+     "target": "MS Excel EKSPERT"
+    }
+   ]
+  },
+  {
+   "source": "BG/EXCEL/2026-11-18/EXCEL_BG_banner_SC05-levels-A-nobook.png",
+   "format": "banner",
+   "angle": "levels-stalba-bez-korica",
+   "translations": [
+    {
+     "source": "Минаваш Excel като игра.",
+     "target": "Prolaziš Excel kao igru."
+    },
+    {
+     "source": "Ниво 1: „Какво е клетка?“.",
+     "target": "Nivo 1: „Šta je ćelija?“."
+    },
+    {
+     "source": "Последно ниво: шефът пита теб.",
+     "target": "Poslednji nivo: šef pita tebe."
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "VIDI KAKO →"
+    },
+    {
+     "source": "Клетки",
+     "target": "Ćelije"
+    },
+    {
+     "source": "Формули",
+     "target": "Formule"
+    },
+    {
+     "source": "Таблици",
+     "target": "Tabele"
+    },
+    {
+     "source": "Графики",
+     "target": "Grafikoni"
+    },
+    {
+     "source": "Пивот",
+     "target": "Pivot"
+    }
+   ],
+   "cover": null
+  },
+  {
+   "source": "BG/EXCEL/2026-11-18/EXCEL_BG_banner_SC05-levels-B-nobook.png",
+   "format": "banner",
+   "angle": "levels-karta-bez-korica",
+   "translations": [
+    {
+     "source": "Минаваш Excel като игра.",
+     "target": "Prolaziš Excel kao igru."
+    },
+    {
+     "source": "Ниво 1: „Какво е клетка?“.",
+     "target": "Nivo 1: „Šta je ćelija?“."
+    },
+    {
+     "source": "Последно ниво: шефът пита теб.",
+     "target": "Poslednji nivo: šef pita tebe."
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "VIDI KAKO →"
+    },
+    {
+     "source": "Клетки",
+     "target": "Ćelije"
+    },
+    {
+     "source": "Формули",
+     "target": "Formule"
+    },
+    {
+     "source": "Таблици",
+     "target": "Tabele"
+    },
+    {
+     "source": "Графики",
+     "target": "Grafikoni"
+    },
+    {
+     "source": "Пивот",
+     "target": "Pivot"
+    }
+   ],
+   "cover": null
+  }
+ ]
+}
