@@ -1,0 +1,17 @@
+{
+  "book": "RSEXCEL",
+  "market": "RS",
+  "date": "2026-11-30-ugc2",
+  "source_campaign": "ABO | EXCEL | AUTHOR LONG UGC - 16102026 (BG)",
+  "generated_at": "2026-11-30T10:43:04+00:00",
+  "banners": [
+    {
+      "name": "RSEXCEL_RS_avatar_S09-social-proof",
+      "path": "RS/RSEXCEL/2026-11-30-ugc2/RSEXCEL_RS_avatar_S09-social-proof.png",
+      "source": "source/RSEXCEL/BG_09_social_proof.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSEXCEL/2026-11-30-ugc2/RSEXCEL_RS_avatar_S09-social-proof.png"
+    }
+  ]
+}
