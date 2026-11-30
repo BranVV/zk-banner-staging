@@ -172,6 +172,7 @@ for i in range(1, N + 1):
 BGV = set()
 if not M['cyr_ok'] and os.path.exists(os.environ.get('PREFLIGHT_BG_HTML', 'out/v3.html')):
     BGV = {w.lower() for w in re.findall(r'[А-Яа-я]{3,}', re.sub(r'<[^>]+>', ' ', open(os.environ.get('PREFLIGHT_BG_HTML', 'out/v3.html'), encoding='utf-8').read()))}
+BGSTEM = re.compile(r'(дълж|шир|деб|проект|плоскост|рафт|страниц|дъно|капак|чекмедж|материал|размер|летв|напречн|детайл|изглед|разкрой|общо|конструкц|крак|врат|гръб)')
 def tsv(f, lang):
     o = subprocess.run(['tesseract', f, '-', '-l', lang, '--psm', '11', 'tsv'], capture_output=True, text=True).stdout
     W = []
@@ -187,7 +188,11 @@ def ocr(f):
         E = tsv(f, 'eng')
         for x, y, w, h, cf, t in R:
             core = re.sub(r'[^А-Яа-я]', '', t).lower()
-            if len(core) < 4 or (BGV and core not in BGV): continue
+            if len(core) < 4: continue
+            if BGV and core not in BGV: continue
+            # без BG речник (няма out/v3.html): броят се само истински български думи от плановете и таблиците,
+            # иначе OCR чете латиницата като кирилица (KONSTRUKCIJA -> КОМ$УТВОКСИА) и дава фалшив НЕ МИНА
+            if not BGV and not BGSTEM.search(core): continue
             # латински текст, прочетен грешно като кирилица: английският модел го чете уверено на същото място
             lat = [e for e in E if e[4] >= 70 and re.search(r'[A-Za-z]{3,}', e[5]) and
                    min(x + w, e[0] + e[2]) - max(x, e[0]) > 0.5 * w and min(y + h, e[1] + e[3]) - max(y, e[1]) > 0.5 * h]
@@ -220,7 +225,8 @@ def qr(i):
     img = cv2.imread(out + '.png', 0)
     ok, vals, _, _ = cv2.QRCodeDetector().detectAndDecodeMulti(img)
     return [v for v in (vals if ok else []) if v]
-for i, name, need in ((N - 2, 'Бонус', M['bonus']), (N - 1, 'Реклама на курса', M['ad'])):
+END = (N - 1, N) if M['pages'] == 160 else (N - 2, N - 1)  # RS: бонус 159, реклама 160 = последна (Bran, 30.11.2026)
+for i, name, need in ((END[0], 'Бонус', M['bonus']), (END[1], 'Реклама на курса', M['ad'])):
     v = qr(i); good = any(all(k in x for k in need) for x in v)
     rep('Последни стр.', f'{name} на стр. {i}: QR се сканира и води вярно', good, (v[0][:90] if v else 'няма прочетен QR'))
 last = TX[N]
@@ -232,6 +238,14 @@ if M['isbn']:
     rep('Последни стр.', f'ISBN = {M["isbn"]} и е валиден', M['isbn'] in isbns and isbn_ok(M['isbn']), ', '.join(isbns) or 'няма ISBN')
 else:
     rep('Последни стр.', 'Без ISBN (за този пазар)', not isbns, ', '.join(isbns))
+
+# ---------- ЗАГЛАВИЕ ----------
+# Заглавието вътре = заглавието в офертата (фунията) на пазара (Bran, 30.11.2026). Подава се с PREFLIGHT_TITLE.
+T = os.environ.get('PREFLIGHT_TITLE')
+if T:
+    rep('Заглавие', f'Стр. 1 = заглавието от офертата („{T}“)', NORM(T) in NORM(TX[1]), TX[1].strip().split('\n')[0][:60])
+else:
+    rep('Заглавие', 'Заглавието от офертата е подадено (PREFLIGHT_TITLE)', False, 'не е подадено - вземи го от офертата на пазара')
 
 # ---------- ОТЧЕТ ----------
 fails = [r for r in res if r[2] == 'НЕ МИНА']
