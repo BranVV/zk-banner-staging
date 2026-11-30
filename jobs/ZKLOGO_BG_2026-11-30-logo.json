@@ -1,0 +1,41 @@
+{
+ "book": "ZKLOGO",
+ "market": "BG",
+ "date": "2026-11-30-logo",
+ "source_campaign": "Лого на издателството - идеи за титулната страница",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1024",
+  "input_fidelity": "low"
+ },
+ "banners": [
+  {
+   "source": "source/ZKLOGO/ZK_logo_sketch.png",
+   "format": "LOGO",
+   "angle": "emblem",
+   "prompt": "The input image is only a rough sketch of the idea (a key). Design a NEW, professional, refined LOGO MARK for a book publishing house called 'Golden Key' (Bulgarian: 'Zlaten Klyuch'). It will be printed small (about 2 cm wide) on the title page of black-and-white books, so: SOLID BLACK on PURE WHITE only, no grey, no gradients, no shadows, no 3D, no texture, clean vector-like flat shapes with confident consistent line weights, perfectly legible when small. ICON ONLY: absolutely no text, no letters, no words, no numbers, no watermark. Centered, generous white margin around it (the mark takes about 55% of the image width). STYLE: a classic, elegant emblem - an antique ornate key with a decorative bow (handle) standing vertically inside a thin circle, timeless and trustworthy like a heritage publisher."
+  },
+  {
+   "source": "source/ZKLOGO/ZK_logo_sketch.png",
+   "format": "LOGO",
+   "angle": "book",
+   "prompt": "The input image is only a rough sketch of the idea (a key). Design a NEW, professional, refined LOGO MARK for a book publishing house called 'Golden Key' (Bulgarian: 'Zlaten Klyuch'). It will be printed small (about 2 cm wide) on the title page of black-and-white books, so: SOLID BLACK on PURE WHITE only, no grey, no gradients, no shadows, no 3D, no texture, clean vector-like flat shapes with confident consistent line weights, perfectly legible when small. ICON ONLY: absolutely no text, no letters, no words, no numbers, no watermark. Centered, generous white margin around it (the mark takes about 55% of the image width). STYLE: an open book seen from the front whose pages subtly form the shape of a key, or a key whose bow is an open book - one clever combined symbol, modern and friendly."
+  },
+  {
+   "source": "source/ZKLOGO/ZK_logo_sketch.png",
+   "format": "LOGO",
+   "angle": "minimal",
+   "prompt": "The input image is only a rough sketch of the idea (a key). Design a NEW, professional, refined LOGO MARK for a book publishing house called 'Golden Key' (Bulgarian: 'Zlaten Klyuch'). It will be printed small (about 2 cm wide) on the title page of black-and-white books, so: SOLID BLACK on PURE WHITE only, no grey, no gradients, no shadows, no 3D, no texture, clean vector-like flat shapes with confident consistent line weights, perfectly legible when small. ICON ONLY: absolutely no text, no letters, no words, no numbers, no watermark. Centered, generous white margin around it (the mark takes about 55% of the image width). STYLE: an ultra-minimal modern geometric key made of a perfect circle bow and a straight shaft with two square teeth, bold uniform stroke, like a contemporary tech-savvy publisher."
+  },
+  {
+   "source": "source/ZKLOGO/ZK_logo_sketch.png",
+   "format": "LOGO",
+   "angle": "vintage",
+   "prompt": "The input image is only a rough sketch of the idea (a key). Design a NEW, professional, refined LOGO MARK for a book publishing house called 'Golden Key' (Bulgarian: 'Zlaten Klyuch'). It will be printed small (about 2 cm wide) on the title page of black-and-white books, so: SOLID BLACK on PURE WHITE only, no grey, no gradients, no shadows, no 3D, no texture, clean vector-like flat shapes with confident consistent line weights, perfectly legible when small. ICON ONLY: absolutely no text, no letters, no words, no numbers, no watermark. Centered, generous white margin around it (the mark takes about 55% of the image width). STYLE: a vintage skeleton key placed horizontally with an ornamental bow shaped like a crown or a flower, elegant serif-era feel, balanced and symmetrical."
+  }
+ ]
+}
