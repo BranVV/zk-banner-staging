@@ -1,0 +1,65 @@
+{
+  "book": "RSEXCEL",
+  "market": "RS",
+  "date": "2026-11-30",
+  "source_campaign": "CBO | EXCEL | INT | 50+ BANNERS - 11112026 (BG, ZK1)",
+  "generated_at": "2026-11-30T10:21:06+00:00",
+  "banners": [
+    {
+      "name": "RSEXCEL_RS_banner_ugly-mladite",
+      "path": "RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_ugly-mladite.png",
+      "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_01-ugly-mladite.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_ugly-mladite.png"
+    },
+    {
+      "name": "RSEXCEL_RS_banner_pain-unuci",
+      "path": "RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_pain-unuci.png",
+      "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_02b-pain-vnucite.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_pain-unuci.png"
+    },
+    {
+      "name": "RSEXCEL_RS_banner_split-5minuta",
+      "path": "RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_split-5minuta.png",
+      "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_03b-split-5minuti.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_split-5minuta.png"
+    },
+    {
+      "name": "RSEXCEL_RS_banner_promise-na55",
+      "path": "RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_promise-na55.png",
+      "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_04-promise-na55.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_promise-na55.png"
+    },
+    {
+      "name": "RSEXCEL_RS_banner_review-kasno",
+      "path": "RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_review-kasno.png",
+      "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_05-review-kasno.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_review-kasno.png"
+    },
+    {
+      "name": "RSEXCEL_RS_banner_hero-na58",
+      "path": "RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_hero-na58.png",
+      "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_06-hero-na58.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_hero-na58.png"
+    },
+    {
+      "name": "RSEXCEL_RS_banner_inuse-racuni",
+      "path": "RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_inuse-racuni.png",
+      "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_07-inuse-smetki.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSEXCEL/2026-11-30/RSEXCEL_RS_banner_inuse-racuni.png"
+    }
+  ]
+}
