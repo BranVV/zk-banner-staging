@@ -1,0 +1,41 @@
+{
+  "book": "ZKLOGO",
+  "market": "BG",
+  "date": "2026-11-30-logo",
+  "source_campaign": "Лого на издателството - идеи за титулната страница",
+  "generated_at": "2026-11-30T11:47:06+00:00",
+  "banners": [
+    {
+      "name": "ZKLOGO_BG_LOGO_emblem",
+      "path": "BG/ZKLOGO/2026-11-30-logo/ZKLOGO_BG_LOGO_emblem.png",
+      "source": "source/ZKLOGO/ZK_logo_sketch.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/ZKLOGO/2026-11-30-logo/ZKLOGO_BG_LOGO_emblem.png"
+    },
+    {
+      "name": "ZKLOGO_BG_LOGO_book",
+      "path": "BG/ZKLOGO/2026-11-30-logo/ZKLOGO_BG_LOGO_book.png",
+      "source": "source/ZKLOGO/ZK_logo_sketch.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/ZKLOGO/2026-11-30-logo/ZKLOGO_BG_LOGO_book.png"
+    },
+    {
+      "name": "ZKLOGO_BG_LOGO_minimal",
+      "path": "BG/ZKLOGO/2026-11-30-logo/ZKLOGO_BG_LOGO_minimal.png",
+      "source": "source/ZKLOGO/ZK_logo_sketch.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/ZKLOGO/2026-11-30-logo/ZKLOGO_BG_LOGO_minimal.png"
+    },
+    {
+      "name": "ZKLOGO_BG_LOGO_vintage",
+      "path": "BG/ZKLOGO/2026-11-30-logo/ZKLOGO_BG_LOGO_vintage.png",
+      "source": "source/ZKLOGO/ZK_logo_sketch.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/ZKLOGO/2026-11-30-logo/ZKLOGO_BG_LOGO_vintage.png"
+    }
+  ]
+}
