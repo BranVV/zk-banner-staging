@@ -1,0 +1,17 @@
+{
+  "book": "RSRUSSIAN",
+  "market": "RS",
+  "date": "2026-11-30-ugc-author-c",
+  "source_campaign": "ABO | RUSSIAN | AUTHOR UGC - 01102026 (BG)",
+  "generated_at": "2026-11-30T11:43:04+00:00",
+  "banners": [
+    {
+      "name": "RSRUSSIAN_RS_avatar_V2-hook",
+      "path": "RS/RSRUSSIAN/2026-11-30-ugc-author-c/RSRUSSIAN_RS_avatar_V2-hook.png",
+      "source": "source/RSRUSSIAN/BG_V2_hook.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSRUSSIAN/2026-11-30-ugc-author-c/RSRUSSIAN_RS_avatar_V2-hook.png"
+    }
+  ]
+}
