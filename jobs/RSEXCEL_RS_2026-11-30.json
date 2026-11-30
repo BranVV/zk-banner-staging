@@ -2,76 +2,245 @@
  "book": "RSEXCEL",
  "market": "RS",
  "date": "2026-11-30",
- "source_campaign": "ABO | EXCEL | AUTHOR LONG UGC - 16102026 (BG)",
+ "source_campaign": "CBO | EXCEL | INT | 50+ BANNERS - 11112026 (BG, ZK1)",
+ "source_account": "Zlaten Kluch 1",
  "defaults": {
   "mode": "model",
   "output_format": "png",
   "quality": "high",
   "fit": "pad",
   "model": "gpt-image-2.5-sunburst",
-  "api_size": "1024x1536",
-  "input_fidelity": "high",
-  "cover": "covers/RSEXCEL_RS_cover.png"
+  "cover": "covers/RSEXCEL_RS_cover.png",
+  "extra_rules": [
+   "Serbian in LATIN script only (no Cyrillic at all), EKAVIAN forms. Render č ć š ž đ exactly.",
+   "Keep the layout, colours, photos, faces, hands, props and the red button shape identical; change only the text.",
+   "Do not duplicate words. Do not add any new text, names or logos. The words Excel and MS stay as they are. Use a short hyphen, never a long dash.",
+   "CRITICAL: every visible book must show the supplied Serbian (Latin) cover. Cover text exactly: line 1 'MS', line 2 'Excel', line 3 'EKSPERT', subtitle 'NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU'. Keep the book's position, size and angle identical.",
+   "No Bulgarian/Cyrillic letters may remain anywhere in the image."
+  ]
  },
  "banners": [
   {
-   "source": "source/RSEXCEL/BG_05_author_book.png",
-   "format": "avatar",
-   "angle": "S05-author-book",
-   "prompt": "The SECOND input image is the Serbian book cover (a 3D mockup on white). The first image is a photo. Edit the first image so that the physical book visible in it carries this Serbian cover design on its front face: reproduce the cover artwork and text EXACTLY (MS / Excel / EKSPERT, and the small line NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU), flat front view of the cover only, without the white background or the 3D shadow of the mockup, with correct perspective, lighting and the same position, size and angle of the book as in the photo. Keep EVERYTHING else pixel-identical: the same man, face, expression, hands holding the book, clothes, background, laptop, lighting. Do not add any other text.",
-   "cover": "covers/RSEXCEL_RS_cover.png"
-  },
-  {
-   "source": "source/RSEXCEL/BG_09_social_proof.png",
-   "format": "avatar",
-   "angle": "S09-social-proof",
-   "prompt": "The SECOND input image is the Serbian book cover (a 3D mockup on white). The first image is a photo. Edit the first image so that the physical book visible in it carries this Serbian cover design on its front face: reproduce the cover artwork and text EXACTLY (MS / Excel / EKSPERT, and the small line NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU), flat front view of the cover only, without the white background or the 3D shadow of the mockup, with correct perspective, lighting and the same position, size and angle of the book as in the photo. Keep EVERYTHING else pixel-identical: the same man, face, expression, hands holding the book, clothes, background, laptop, lighting. Do not add any other text.",
-   "cover": "covers/RSEXCEL_RS_cover.png"
-  },
-  {
-   "source": "source/RSEXCEL/BG_10_final_product_cta.png",
-   "format": "avatar",
-   "angle": "S10-final-cta",
-   "prompt": "The SECOND input image is the Serbian book cover (a 3D mockup on white). The first image is a photo. Edit the first image so that the physical book visible in it carries this Serbian cover design on its front face: reproduce the cover artwork and text EXACTLY (MS / Excel / EKSPERT, and the small line NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU), flat front view of the cover only, without the white background or the 3D shadow of the mockup, with correct perspective, lighting and the same position, size and angle of the book as in the photo. Keep EVERYTHING else pixel-identical: the same man, face, expression, hands holding the book, clothes, background, laptop, lighting. Do not add any other text.",
-   "cover": "covers/RSEXCEL_RS_cover.png"
-  },
-  {
-   "source": "source/RSEXCEL/BG_06_epp_system.png",
-   "format": "avatar",
-   "angle": "S06-epp-system",
-   "prompt": "Edit this photo: the whiteboard shows Bulgarian Cyrillic text. Replace ONLY that text with Serbian Latin text, same handwriting-like bold sans style, same size, colours and positions. Title: \"Sistem EPP\" (replacing \"Системата EPP\"). The four labels above the four coloured circles, left to right: \"Odredi nivo\" (replacing \"Определи нивото\", on two lines like the original), \"Nauči\", \"Primeni\", \"Proveri\". Keep the circles, icons, arrows, underline, the man, his pose, face, clothes, room and lighting pixel-identical. Letters exactly as written, including the č. No other text.",
+   "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_01-ugly-mladite.png",
+   "format": "banner",
+   "angle": "ugly-mladite",
+   "translations": [
+    {
+     "source": "Excel не е само за младите.",
+     "target": "Excel nije samo za mlade."
+    },
+    {
+     "source": "Просто на теб никой не ти го е обяснил.",
+     "target": "Samo tebi niko nije objasnio."
+    },
+    {
+     "source": "не ти трябва да си млад",
+     "target": "ne moraš da budeš mlad"
+    },
+    {
+     "source": "трябва ти някой да ти го обясни просто",
+     "target": "samo ti treba neko da ti ga objasni jednostavno"
+    },
+    {
+     "source": "стъпка по стъпка, без страх",
+     "target": "korak po korak, bez straha"
+    },
+    {
+     "source": "НАУЧИ EXCEL →",
+     "target": "NAUČI EXCEL →"
+    }
+   ],
    "cover": null
   },
   {
-   "source": "source/RSEXCEL/BG_Hook2.png",
-   "format": "avatar",
-   "angle": "S01-hook2",
-   "prompt": "Edit this photo: replace ONLY the Bulgarian Cyrillic text with Serbian Latin text, keeping the same style, size, colours and positions. 1) Handwritten whiteboard text \"Не работи много, работи умно\" becomes \"Ne radi puno, radi pametno\" (same two-line handwritten marker look and underline). 2) The framed poster on the shelf, four lines \"Идеи / План / Действие / Резултати\" becomes \"Ideje / Plan / Akcija / Rezultati\". 3) The spreadsheet on the laptop: header row \"Продукт, Продажби, Разходи, Печалба, Растеж %\" becomes \"Proizvod, Prodaja, Troškovi, Dobit, Rast %\" ; the first column rows \"Продукт А, Б, В, Г, Д\" become \"Proizvod A, Proizvod B, Proizvod C, Proizvod D, Proizvod E\"; numbers use Serbian thousands dots (12.460, 8.510, 15.220, 9.760, 11.340 and the other values as they are, with dots as thousands separators). Keep the man, his pose, face, clothes, room and lighting pixel-identical. Letters exactly as written, including č and š. No other text.",
-   "cover": null
+   "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_02b-pain-vnucite.png",
+   "format": "banner",
+   "angle": "pain-unuci",
+   "translations": [
+    {
+     "source": "Внуците ти показват телефона.",
+     "target": "Unuci ti pokazuju telefon."
+    },
+    {
+     "source": "А кой ще ти покаже Excel?",
+     "target": "A ko će tebi da pokaže Excel?"
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "VIDI KAKO →"
+    },
+    {
+     "source": "Научи се да работиш с Excel като професионалист, чрез уникалната система ЕРР (подзаглавие на корицата)",
+     "target": "NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU"
+    },
+    {
+     "source": "MS Excel ЕКСПЕРТ (заглавие на корицата)",
+     "target": "MS Excel EKSPERT"
+    }
+   ]
   },
   {
-   "source": "source/RSEXCEL/BG_review1.png",
-   "format": "review",
-   "angle": "review1",
-   "api_size": "1536x1024",
-   "prompt": "This is a screenshot of a Facebook comment in Bulgarian. Recreate it with the same layout, fonts, colours, avatar circle, reaction icons and white background, but with Serbian Latin text. Name: \"Ana Savić\". Time label: \"pre 1 h\" (replacing \"· 1 ч.\"/\"· 2 ч.\"). Comment text exactly: \"Najviše mi se sviđa što nije samo teorija. Pročitaš nešto i možeš odmah da primeniš.\" Keep the small round profile photo as it is. Letters exactly as written, including č, ć, š, ž, đ. No other changes.",
-   "cover": null
+   "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_03b-split-5minuti.png",
+   "format": "banner",
+   "angle": "split-5minuta",
+   "translations": [
+    {
+     "source": "Младите колеги го правят за 5 минути.",
+     "target": "Mlađe kolege to urade za 5 minuta."
+    },
+    {
+     "source": "Ти цял ден.",
+     "target": "Ti ceo dan."
+    },
+    {
+     "source": "Колко добре познаваш Excel е разликата.",
+     "target": "Razlika je koliko dobro poznaješ Excel."
+    },
+    {
+     "source": "НАУЧИ EXCEL ЛЕСНО →",
+     "target": "NAUČI EXCEL LAKO →"
+    },
+    {
+     "source": "Научи се да работиш с Excel като професионалист, чрез уникалната система ЕРР (подзаглавие на корицата)",
+     "target": "NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU"
+    },
+    {
+     "source": "MS Excel ЕКСПЕРТ (заглавие на корицата)",
+     "target": "MS Excel EKSPERT"
+    }
+   ]
   },
   {
-   "source": "source/RSEXCEL/BG_review2.png",
-   "format": "review",
-   "angle": "review2",
-   "api_size": "1536x1024",
-   "prompt": "This is a screenshot of a Facebook comment in Bulgarian. Recreate it with the same layout, fonts, colours, avatar circle, reaction icons and white background, but with Serbian Latin text. Name: \"Andrej Stojanović\". Time label: \"pre 1 h\" (replacing \"· 1 ч.\"/\"· 2 ч.\"). Comment text exactly: \"Kupio sam knjigu pre mesec dana i stvarno mi je pomogla. Na kraju sam počeo da razumem logiku formula, a ne da ih samo kopiram sa interneta. 🙂\" The buttons row: \"Sviđa mi se\" is replaced by the like icon only (keep icons), \"Отговор\" becomes \"Odgovori\", \"Виж превода\" becomes \"Pogledaj prevod\". Keep the small round profile photo as it is. Letters exactly as written, including č, ć, š, ž, đ. No other changes.",
-   "cover": null
+   "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_04-promise-na55.png",
+   "format": "banner",
+   "angle": "promise-na55",
+   "translations": [
+    {
+     "source": "На 55 и единствената в офиса,",
+     "target": "Sa 55 godina jedina u kancelariji"
+    },
+    {
+     "source": "която знае всичко в Excel.",
+     "target": "koja zna sve u Excelu."
+    },
+    {
+     "source": "СТАНИ И ТИ ТАКАВА →",
+     "target": "POSTANI I TI TAKVA →"
+    },
+    {
+     "source": "Научи се да работиш с Excel като професионалист, чрез уникалната система ЕРР (подзаглавие на корицата)",
+     "target": "NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU"
+    },
+    {
+     "source": "MS Excel ЕКСПЕРТ (заглавие на корицата)",
+     "target": "MS Excel EKSPERT"
+    }
+   ]
   },
   {
-   "source": "source/RSEXCEL/BG_review3.png",
-   "format": "review",
-   "angle": "review3",
-   "api_size": "1536x1024",
-   "prompt": "This is a screenshot of a Facebook comment in Bulgarian. Recreate it with the same layout, fonts, colours, avatar circle, reaction icons and white background, but with Serbian Latin text. Name: \"Emilija Ivanović\". Time label: \"pre 2 h\" (replacing \"· 1 ч.\"/\"· 2 ч.\"). Comment text exactly: \"Radim u Excelu skoro svaki dan i mislila sam da se dobro snalazim. Ispostavilo se da mnogo toga radim na najsporiji mogući način 😅\" The buttons row: \"Отговор\" becomes \"Odgovori\", \"Виж превода\" becomes \"Pogledaj prevod\". Keep the small round profile photo as it is. Letters exactly as written, including č, ć, š, ž, đ. No other changes.",
-   "cover": null
+   "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_05-review-kasno.png",
+   "format": "banner",
+   "angle": "review-kasno",
+   "translations": [
+    {
+     "source": "„Мислех, че на моите години е късно.",
+     "target": "„Mislila sam da je u mojim godinama kasno."
+    },
+    {
+     "source": "Сега аз обяснявам Excel на колегите.“",
+     "target": "Sada ja objašnjavam Excel kolegama.“"
+    },
+    {
+     "source": "- Мария",
+     "target": "- Marija"
+    },
+    {
+     "source": "НАУЧИ СЕ И ТИ →",
+     "target": "NAUČI I TI →"
+    },
+    {
+     "source": "Научи се да работиш с Excel като професионалист, чрез уникалната система ЕРР (подзаглавие на корицата)",
+     "target": "NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU"
+    },
+    {
+     "source": "MS Excel ЕКСПЕРТ (заглавие на корицата)",
+     "target": "MS Excel EKSPERT"
+    }
+   ]
+  },
+  {
+   "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_06-hero-na58.png",
+   "format": "banner",
+   "angle": "hero-na58",
+   "translations": [
+    {
+     "source": "Научих Excel на 58.",
+     "target": "Naučila sam Excel sa 58."
+    },
+    {
+     "source": "Можеш и ти.",
+     "target": "I ti možeš."
+    },
+    {
+     "source": "Уверен",
+     "target": "Siguran"
+    },
+    {
+     "source": "графики",
+     "target": "grafikoni"
+    },
+    {
+     "source": "формули",
+     "target": "formule"
+    },
+    {
+     "source": "таблици",
+     "target": "tabele"
+    },
+    {
+     "source": "Начинаещ",
+     "target": "Početnik"
+    },
+    {
+     "source": "ЗАПОЧНИ ОЩЕ ДНЕС →",
+     "target": "POČNI ODMAH →"
+    },
+    {
+     "source": "Научи се да работиш с Excel като професионалист, чрез уникалната система ЕРР (подзаглавие на корицата)",
+     "target": "NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU"
+    },
+    {
+     "source": "MS Excel ЕКСПЕРТ (заглавие на корицата)",
+     "target": "MS Excel EKSPERT"
+    }
+   ]
+  },
+  {
+   "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_07-inuse-smetki.png",
+   "format": "banner",
+   "angle": "inuse-racuni",
+   "translations": [
+    {
+     "source": "Искаш ли сам да си водиш сметките в Excel - ток, вода, пенсия, ремонт?",
+     "target": "Želiš li sama da vodiš račune u Excelu - struja, voda, penzija, popravke?"
+    },
+    {
+     "source": "Ток / Вода / Пенсия / Ремонт (клетки в таблицата)",
+     "target": "Struja / Voda / Penzija / Popravke"
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "VIDI KAKO →"
+    },
+    {
+     "source": "Научи се да работиш с Excel като професионалист, чрез уникалната система ЕРР (подзаглавие на корицата)",
+     "target": "NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU"
+    },
+    {
+     "source": "MS Excel ЕКСПЕРТ (заглавие на корицата)",
+     "target": "MS Excel EKSPERT"
+    }
+   ]
   }
  ]
 }
