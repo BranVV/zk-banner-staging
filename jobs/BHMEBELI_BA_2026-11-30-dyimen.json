@@ -1,0 +1,98 @@
+{
+ "book": "BHMEBELI",
+ "market": "BA",
+ "date": "2026-11-30-dyimen",
+ "source_campaign": "CBO | MEBELI | INT | DYI MEN - 22062026 (BG, ZK1, 120245816514800027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/BHMEBELI_BA_cover.png",
+  "extra_rules": [
+   "Bosnian (ijekavian) in LATIN script only (no Cyrillic at all). Use ijekavian forms (namještaj, prije). Render č ć š ž đ exactly.",
+   "Keep the layout, colours, photos, faces, hands, props and the red button shape identical; change only the text.",
+   "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+   "CRITICAL: every visible book must show the supplied (Latin) cover. Cover text exactly: title line 1 'URADI SAM:', line 2 'DRVENI NAMJEŠTAJ', subtitle '101 projekt koji možeš sastaviti tokom vikenda za dom i vrt, čak i bez prethodnog iskustva ili skupih alata', author 'Haris Begović'. Keep the book's position, size and angle identical.",
+   "No Bulgarian/Cyrillic letters may remain anywhere in the image.",
+   "Prices are in convertible marks: write the number followed by 'KM' exactly as given (e.g. '590 KM'). The euro sign must not remain anywhere."
+  ]
+ },
+ "banners": [
+  {
+   "source": "source/BHMEBELI/BGMEBELI_BG_dyimen_garage.jpg",
+   "format": "banner",
+   "angle": "dyimen-garage",
+   "translations": [
+    {
+     "source": "Ако имаш няколко свободни уикенда…",
+     "target": "Ako imaš nekoliko slobodnih vikenda…"
+    },
+    {
+     "source": "можеш да направиш половината мебели у дома.",
+     "target": "možeš napraviti polovinu namještaja u kući."
+    },
+    {
+     "source": "Направи си сам",
+     "target": "Uradi sam"
+    }
+   ]
+  },
+  {
+   "source": "source/BHMEBELI/BGMEBELI_BG_dyimen_collage.jpg",
+   "format": "banner",
+   "angle": "dyimen-collage",
+   "translations": [
+    {
+     "source": "Преди да се охарчиш за нови мебели",
+     "target": "Prije nego što potrošiš na novi namještaj"
+    },
+    {
+     "source": "Виж колко лесно можеш да ги направиш сам",
+     "target": "Vidi koliko lako možeš da ih napraviš sam"
+    },
+    {
+     "source": "Започни още ДНЕС",
+     "target": "Počni još DANAS"
+    }
+   ]
+  },
+  {
+   "source": "source/BHMEBELI/BGMEBELI_BG_dyimen_split.jpg",
+   "format": "banner",
+   "angle": "dyimen-split",
+   "translations": [
+    {
+     "source": "Магазин:",
+     "target": "Prodavnica:"
+    },
+    {
+     "source": "300 € за маса.",
+     "target": "590 KM za sto."
+    },
+    {
+     "source": "У дома:",
+     "target": "Kod kuće:"
+    },
+    {
+     "source": "30 евро",
+     "target": "60 KM"
+    },
+    {
+     "source": "и един уикенд.",
+     "target": "i jedan vikend."
+    },
+    {
+     "source": "300 € (ценови етикет на масата)",
+     "target": "590 KM"
+    },
+    {
+     "source": "Направи си сам",
+     "target": "Uradi sam"
+    }
+   ]
+  }
+ ]
+}
