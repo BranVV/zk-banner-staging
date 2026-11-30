@@ -1,0 +1,55 @@
+{
+ "book": "BHEXCEL",
+ "market": "BA",
+ "date": "2026-11-30",
+ "source_campaign": "CBO | EXCEL | INT | 50+ BANNERS - 11112026 (BG, ZK1) (clone via RS, RS banners reused where text is identical)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/BHEXCEL_BA_cover.png",
+  "extra_rules": [
+   "Bosnian (ijekavian) in LATIN script only (no Cyrillic at all). Use ijekavian forms (cijeli, mlađe). Render č ć š ž đ exactly.",
+   "Keep the layout, colours, photos, faces, hands, props and the red button shape identical; change only the text.",
+   "Do not duplicate words. Do not add any new text, names or logos. The words Excel and MS stay as they are. Use a short hyphen, never a long dash.",
+   "CRITICAL: every visible book must show the supplied supplied (Latin) cover. Cover text exactly: line 1 'MS', line 2 'Excel', line 3 'EKSPERT', subtitle 'NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU'. Keep the book's position, size and angle identical.",
+   "No Bulgarian/Cyrillic letters may remain anywhere in the image."
+  ]
+ },
+ "banners": [
+  {
+   "source": "BG/EXCEL/2026-11-11/EXCEL_BG_banner_03b-split-5minuti.png",
+   "format": "banner",
+   "angle": "split-5minuta",
+   "translations": [
+    {
+     "source": "Младите колеги го правят за 5 минути.",
+     "target": "Mlađe kolege to urade za 5 minuta."
+    },
+    {
+     "source": "Ти цял ден.",
+     "target": "Ti cijeli dan."
+    },
+    {
+     "source": "Колко добре познаваш Excel е разликата.",
+     "target": "Razlika je koliko dobro poznaješ Excel."
+    },
+    {
+     "source": "НАУЧИ EXCEL ЛЕСНО →",
+     "target": "NAUČI EXCEL LAKO →"
+    },
+    {
+     "source": "Научи се да работиш с Excel като професионалист, чрез уникалната система ЕРР (подзаглавие на корицата)",
+     "target": "NAUČITE DA RADITE SA EKSELOM KAO PROFESIONALAC, ZAHVALJUJUĆI JEDINSTVENOM EPP SISTEMU"
+    },
+    {
+     "source": "MS Excel ЕКСПЕРТ (заглавие на корицата)",
+     "target": "MS Excel EKSPERT"
+    }
+   ]
+  }
+ ]
+}
