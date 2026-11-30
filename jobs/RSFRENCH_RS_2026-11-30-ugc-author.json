@@ -1,0 +1,39 @@
+{
+ "book": "RSFRENCH",
+ "market": "RS",
+ "date": "2026-11-30-ugc-author",
+ "source_campaign": "ABO | FRENCH | AUTHOR UGC - 01102026 (BG)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high",
+  "cover": "covers/RSFRENCH_RS_cover.png"
+ },
+ "banners": [
+  {
+   "source": "source/RSFRENCH/BG_V1_hook.png",
+   "format": "avatar",
+   "angle": "V1-hook",
+   "prompt": "Edit this photo: replace ONLY the Bulgarian Cyrillic handwritten whiteboard text 'Научи Френски Лесно' (three lines, red underline, French flag drawing stays) with the Serbian Latin text 'Nauči / francuski / lako' on three lines, same handwritten black marker style, size and positions. Keep the French texts on the mugs, notebook and books exactly as they are. Keep EVERYTHING else pixel-identical: the same woman, face, hand gesture, clothes, room, lighting. Letters exactly as written, including č. Do not add any other text.",
+   "cover": null
+  },
+  {
+   "source": "source/RSFRENCH/BG_V1_book.png",
+   "format": "avatar",
+   "angle": "V1-book",
+   "prompt": "The SECOND input image is the Serbian book cover (a 3D mockup on a cream background). The first image is a photo. Edit the first image so that the physical book the woman holds carries this Serbian cover design on its front face: reproduce the cover artwork and text EXACTLY (blue and red Eiffel tower design, '30 DANA' diamond, FRANCUSKI JEZIK ZA POČETNIKE, the small line 'Nauči kako da govoriš i pišeš na francuskom jeziku sa samopouzdanjem za 30 dana, uz B.E.L. metod.', MONIKA HARIZANOVIĆ), flat front view of the cover only, without the cream background or the 3D shadow of the mockup, with correct perspective, lighting and the same position, size and angle of the book as in the photo. ALSO replace the Bulgarian Cyrillic handwritten whiteboard text 'Научи Френски Лесно' (three lines, red underline, French flag drawing stays) with the Serbian Latin text 'Nauči / francuski / lako' on three lines, same handwritten black marker style, size and positions. Keep the French texts on the mugs, notebook and books unchanged. Keep EVERYTHING else pixel-identical: the same woman, face, expression, hands, clothes, background, lighting. Letters exactly as written, including Č, Ć and the accents. Do not add any other text.",
+   "cover": "covers/RSFRENCH_RS_cover.png"
+  },
+  {
+   "source": "source/RSFRENCH/BG_V2_book.png",
+   "format": "avatar",
+   "angle": "V2-book",
+   "prompt": "The SECOND input image is the Serbian book cover (a 3D mockup on a cream background). The first image is a photo. Edit the first image so that the physical book the woman holds carries this Serbian cover design on its front face: reproduce the cover artwork and text EXACTLY (blue and red Eiffel tower design, '30 DANA' diamond, FRANCUSKI JEZIK ZA POČETNIKE, the small line 'Nauči kako da govoriš i pišeš na francuskom jeziku sa samopouzdanjem za 30 dana, uz B.E.L. metod.', MONIKA HARIZANOVIĆ), flat front view of the cover only, without the cream background or the 3D shadow of the mockup, with correct perspective, lighting and the same position, size and angle of the book as in the photo. Keep EVERYTHING else pixel-identical: the same woman, face, expression, hands, clothes, background, lighting. Letters exactly as written, including Č, Ć and the accents. Do not add any other text.",
+   "cover": "covers/RSFRENCH_RS_cover.png"
+  }
+ ]
+}
