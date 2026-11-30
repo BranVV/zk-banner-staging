@@ -16,7 +16,7 @@ for i, p in enumerate(body.pages):
         p.trimbox = RectangleObject([5 * MM, 5 * MM, 153 * MM, 215 * MM])
     w.add_page(p)
 w.add_metadata({'/Title': body.metadata.get('/Title', '')})
-out = f'deliver/MEBELI_{L.upper()}_{len(body.pages)}_PROBEN_NABOR_{V}.pdf'
-w.write(out); print(out, len(w.pages))
-# CMYK: текст и вектори -> DeviceCMYK, неутралните само на K (правило: печатните файлове са CMYK)
-import subprocess; subprocess.run(['python3', 'to_cmyk.py', out, out], check=True)
+name = f'MEBELI_{L.upper()}_{len(body.pages)}_PROBEN_NABOR_{V}.pdf'
+w.write(f'out/_asm_{name}')
+# Към deliver/ се стига само през deliver.py: CMYK + предпечатна проверка (preflight.py)
+import subprocess; sys.exit(subprocess.run(['python3', 'deliver.py', f'out/_asm_{name}', L, f'out/v3_{L}.html', name]).returncode)

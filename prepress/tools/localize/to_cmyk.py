@@ -31,7 +31,7 @@ def conv(obj, seen):
     return n
 
 src,dst=sys.argv[1],sys.argv[2]
-p=pikepdf.open(src); seen=set(); n=0
+p=pikepdf.open(src, allow_overwriting_input=True); seen=set(); n=0
 for pg in p.pages:
     pg.contents_coalesce(); n+=conv(pg.obj.Contents, seen)
     res=pg.obj.get('/Resources')
