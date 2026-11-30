@@ -24,6 +24,10 @@ ADV_WORDS = ('чекмедже', 'врат', 'гардероб', 'кухнен',
 strip = lambda s: re.sub('<[^>]+>', '', s).strip()
 
 body = open('out/body.html', encoding='utf-8').read().split('\n', 2)[2]
+
+# поправки по Бран 30.11: без ред L×W×T в легендата; D3/D4 = водоустойчивост
+body = re.sub(r'<tr><td>L × W × T</td><td>[^<]*</td></tr>', '', body)
+body = body.replace('Клас на влагостойкост на лепилото', 'Клас на водоустойчивост на лепилото (D3 - вътре, D4 - навън)')
 body = body.replace('<div class="tiny"><b>Пейка</b> <b>за</b> <b>коридор</b><b> с </b><b>ракла</b></div>', '<div class="h1">Пейка за коридор с ракла</div>')
 def sz(m):
     w, h = int(m.group(2)), int(m.group(3)); mw = w / 250 * 25.4; mh = h / 250 * 25.4
@@ -247,7 +251,7 @@ th {{ background: #e6e6e6; }} thead {{ display: table-header-group; }} tr {{ bre
 .h3 .hi {{ width: 4.4mm; height: 4.4mm; vertical-align: -1mm; margin-right: 1.6mm; }}
 .front {{ page: nonum; break-after: page; }}
 .title {{ text-align: center; padding-top: 42mm; height: 150mm; position: relative; }}
-.title .t {{ font: 800 21pt/1.15 Inter; text-transform: uppercase; hyphens: none; }} .title .s {{ font: 400 10.5pt/1.35 Lora; margin-top: 6mm; }}
+.title .t {{ font: 800 21pt/1.15 Inter; text-transform: uppercase; hyphens: none; }} .title .s {{ font: 400 10.5pt/1.35 Lora; margin-top: 6mm; hyphens: none; }}
 .title .pub {{ position: absolute; bottom: 0; width: 100%; font: 400 10pt Inter; }}
 .imprint {{ font-size: 8pt; line-height: 1.4; padding-top: 70mm; }} .imprint .p {{ text-align: left; }}
 .toc {{ page: nonum; }} .toc .cname {{ font-size: 20pt; margin-bottom: 3mm; }}
@@ -266,7 +270,7 @@ body = body.replace('<div class="kw"><div class="h3">Обозначения</div
 TM = ('Търговските марки, уебсайтовете, наименованията на продукти и услуги, както и всяка друга интелектуална собственост, която е включена в изображение, '
       'използвано в тази книга, принадлежи на съответните компании и е защитена от международното авторско право. Изображенията са използвани с цел даване '
       'на конкретни примери от практиката и не следва да се тълкуват като препоръка или одобрение към книгата от страна на съответната компания.')
-front = f"""<section class="front title"><div class="t">{TITLE}</div><div class="s">{SUB}</div><div class="pub">Издателство Златен Ключ<br>София, 2026</div></section>
+front = f"""<section class="front title"><div class="t">{TITLE.replace(": ", ":<br>")}</div><div class="s">{SUB.replace(" - ", " -<br>")}</div><div class="pub">Издателство Златен Ключ<br>София, 2026</div></section>
 <section class="front imprint"><div class="p">{TM}</div><div class="p"><b>{TITLE.upper()}</b><br>{SUB}</div><div class="p">Първо издание</div>
 <div class="p">{ISBN}<br>София, 2026</div><div class="p">Всички права запазени © Издателство Златен Ключ, 2026<br>Моля, не възпроизвеждай, не копирай и не разпространявай
 съдържанието на тази книга по какъвто и да е начин без изричното съгласие на издателството!</div></section>
