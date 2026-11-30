@@ -18,3 +18,5 @@ for i, p in enumerate(body.pages):
 w.add_metadata({'/Title': body.metadata.get('/Title', '')})
 out = f'deliver/MEBELI_{L.upper()}_{len(body.pages)}_PROBEN_NABOR_{V}.pdf'
 w.write(out); print(out, len(w.pages))
+# CMYK: текст и вектори -> DeviceCMYK, неутралните само на K (правило: печатните файлове са CMYK)
+import subprocess; subprocess.run(['python3', 'to_cmyk.py', out, out], check=True)
