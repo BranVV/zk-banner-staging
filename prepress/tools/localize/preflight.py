@@ -19,7 +19,10 @@ MARKETS = {
                proj=r'PROJEKT', toc='SADRŽAJ'),
 }
 PDF, L = sys.argv[1], sys.argv[2]; HTMLF = sys.argv[3] if len(sys.argv) > 3 else None
-M = MARKETS[L]; MM = 72 / 25.4
+M = dict(MARKETS[L]); MM = 72 / 25.4
+if 'PREFLIGHT_ISBN' in os.environ: M['isbn'] = os.environ['PREFLIGHT_ISBN'] or None
+if os.environ.get('PREFLIGHT_BONUS'): M['bonus'] = os.environ['PREFLIGHT_BONUS'].split(',')
+if os.environ.get('PREFLIGHT_AD'): M['ad'] = os.environ['PREFLIGHT_AD'].split(',')
 res = []  # (група, правило, статус, детайл)
 def rep(g, rule, ok, det='', warn=False):
     res.append((g, rule, 'МИНА' if ok else ('ВНИМАНИЕ' if warn else 'НЕ МИНА'), det))
@@ -80,7 +83,7 @@ rep('Печат', 'Картинките не са разкривени (x-ppi = 
 rep('Печат', 'Резолюция на картинките ≥ 150 ppi', not low, ', '.join(sorted(set(low))[:8]), warn=True)
 
 # ---------- НАБОР ----------
-partok = ('ЧАСТ ', 'DEO ', 'PARTEA ', 'DIO ')
+partok = ('ЧАСТ ', 'DEO ', 'PARTEA ', 'DIO ', 'СПРАВОЧНИК')
 orph = []
 imgpages = collections.Counter(int(l.split()[0]) for l in lst if len(l.split()) > 2)
 for i in range(1, N + 1):
@@ -91,7 +94,7 @@ rep('Набор', 'Няма страница с 1-3 самотни реда', no
 heads = set()
 if HTMLF:
     H = open(HTMLF, encoding='utf-8').read()
-    heads = {NORM(re.sub(r'<[^>]+>', '', h)) for h in re.findall(r'<div class="(?:h1|h2|h3|sec|cnum|cname)"[^>]*>(.*?)</div>', H)} - {''}
+    heads = {NORM(re.sub(r'<[^>]+>', '', h)) for h in re.findall(r'<(?:div|span) class="(?:h1|h2|h3|h4|sec|cnum|cname|sk|st|lt)"[^>]*>(.*?)</(?:div|span)>', H)} - {''}
 hb = []
 for i in range(1, N + 1):
     lines = [l.strip() for l in TX[i].split('\n') if l.strip() and not re.fullmatch(r'\d{1,3}', l.strip())]
@@ -156,10 +159,19 @@ if HTMLF:
     ids = [int(x) for x in re.findall(r'<div class="ph" id="P(\d+)"', H)]
     trk = [int(x) for x in re.findall(r'<table class="trk[^"]*">.*?</table>', H, re.S) and
            re.findall(r'<tr><td[^>]*>(\d+)</td>', ''.join(re.findall(r'<table class="trk[^"]*">.*?</table>', H, re.S)))]
-    seq = list(range(1, len(nums) + 1))
-    okp = nums == seq and (not trk or trk == seq) and sorted(proj_start) == seq
-    rep('Номера', 'Проектите са 1..N поред (заглавия, съдържание, дневник)', okp,
-        f'{len(nums)} проекта' + ('' if okp else f'; заглавия {nums[:5]}…, дневник {trk[:5]}…'))
+    if not nums and 'class="lnum"' in H:
+        nums = [int(x) for x in re.findall(r'<span class="lnum">(\d+)</span>', H)]
+        trk = [int(x) for x in re.findall(r'<tr><td>(\d+)</td>', ''.join(re.findall(r'<table class="trk[^"]*">.*?</table>', H, re.S)))]
+        seq = list(range(1, len(nums) + 1))
+        okp = nums == seq and trk == seq and sorted(proj_start) == seq
+        rep('Номера', 'Уроците са 1..N поред (заглавия, съдържание, дневник)', okp,
+            f'{len(nums)} урока' + ('' if okp else f'; заглавия {nums[:5]}…, съдържание {sorted(proj_start)[:5]}…, дневник {trk[:5]}…'))
+        proj_start = {}  # „ПРОЕКТ NN“ в картинките не важи за тази книга
+    else:
+        seq = list(range(1, len(nums) + 1))
+        okp = nums == seq and (not trk or trk == seq) and sorted(proj_start) == seq
+        rep('Номера', 'Проектите са 1..N поред (заглавия, съдържание, дневник)', okp,
+            f'{len(nums)} проекта' + ('' if okp else f'; заглавия {nums[:5]}…, дневник {trk[:5]}…'))
 
 # ---------- КАРТИНКИ (OCR) ----------
 tmp = tempfile.mkdtemp()
@@ -182,7 +194,7 @@ def tsv(f, lang):
     return W
 def ocr(f):
     im = Image.open(f)
-    if im.width < 300 or im.height < 200: return f, '', []
+    if im.width < 300 or im.height < 200: return f, '', [], ''
     R = tsv(f, 'rus+eng'); cw = []
     if not M['cyr_ok']:
         E = tsv(f, 'eng')
@@ -197,19 +209,19 @@ def ocr(f):
             lat = [e for e in E if e[4] >= 70 and re.search(r'[A-Za-z]{3,}', e[5]) and
                    min(x + w, e[0] + e[2]) - max(x, e[0]) > 0.5 * w and min(y + h, e[1] + e[3]) - max(y, e[1]) > 0.5 * h]
             if not lat: cw.append(t)
-    return f, ' '.join(t for *_, t in R), cw
+    return f, ' '.join(t for *_, t in R), cw, ' '.join(t for *_, cf, t in [(r[0], r[1], r[2], r[3], r[4], r[5]) for r in R] if cf >= 60)
 with ThreadPoolExecutor(8) as ex: O = list(ex.map(ocr, sorted(glob.glob(f'{tmp}/i-*.png'))))
 pnum_bad, cyr, eng = [], [], []
 EN = {'the', 'and', 'with', 'side', 'front', 'back', 'shelf', 'board', 'panel', 'top', 'bottom', 'leg', 'legs', 'door',
       'drawer', 'cut', 'length', 'width', 'height', 'thickness', 'screw', 'glue', 'plywood', 'project', 'step'}
-for f, t, cwo in O:
+for f, t, cwo, tconf in O:
     pg = int(os.path.basename(f).split('-')[1])
     for n in re.findall(M['proj'] + r'\s*[·.:]?\s*(\d{1,2})\b', t.upper()):
         if proj_at[pg] and int(n) != proj_at[pg]: pnum_bad.append(f'стр.{pg}: {M["proj"]} {n} (трябва {proj_at[pg]})')
     # само думи с поне 2 букви, които нямат латински двойник (OCR чете латиница като кирилица: CUTIA -> СУПА)
     if cwo: cyr.append(f'стр.{pg}: „{cwo[0]}“')
     if L != 'en':
-        w = [x for x in re.findall(r'[A-Za-z]{3,}', t) if x.lower() in EN]
+        w = [x for x in re.findall(r'[A-Za-z]{3,}', tconf) if x.lower() in EN]
         if w: eng.append(f'стр.{pg}: {",".join(sorted(set(w)))}')
 rep('Картинки', f'„{M["proj"]} NN“ в картинките = номерът на проекта', not pnum_bad, '; '.join(sorted(set(pnum_bad))[:6]))
 rep('Картинки', 'Няма английски думи в картинките', not eng, '; '.join(eng[:6]))
