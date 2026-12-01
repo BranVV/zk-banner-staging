@@ -1,0 +1,17 @@
+{
+  "book": "PC",
+  "market": "BG",
+  "date": "2026-12-01-bonus160",
+  "source_campaign": "Предпечат - Компютърът без страх, бонус стр. 160 (илюстрация)",
+  "generated_at": "2026-12-01T13:06:01+00:00",
+  "banners": [
+    {
+      "name": "PC_BG_BONUS160_illustration",
+      "path": "BG/PC/2026-12-01-bonus160/PC_BG_BONUS160_illustration.png",
+      "source": "BG/PC/2026-12-01-ad161/_raw/PC_BG_AD161_illustration.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/PC/2026-12-01-bonus160/PC_BG_BONUS160_illustration.png"
+    }
+  ]
+}
