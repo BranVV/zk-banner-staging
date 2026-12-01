@@ -1,0 +1,78 @@
+{
+ "book": "FACEYOGA",
+ "market": "BG",
+ "date": "2026-12-01",
+ "suffix": "scout-facemap",
+ "book_title": "Тайните на Фейс Йога",
+ "cover": "covers/FACEYOGA_BG_cover.png",
+ "source_campaign": "SCOUT тест AS-20261126-02 (FACEMAP)",
+ "setting": "Retro illustration on beige paper. Any person is a Bulgarian woman about 47 years old, Eastern European/Slavic appearance.",
+ "banners": [
+  {
+   "angle": "FM-01-chelo-karta",
+   "format": "EDU",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_facemap.jpg",
+   "book": "none",
+   "layout": "0-15% only paper background. 17-36% the headline and the bracket line. 38-75% the face illustration with the hand-written zone labels. 76-80% the small line about the method. 81-87% the CTA button. 88-100% only paper background.",
+   "scene": "Retro vintage print illustration on warm aged beige paper with subtle stains and grain. Thick dark navy (#1B2A3A) hand-drawn outlines, flat terracotta red (#A9442F) fills with halftone dot shading. Same style as the reference image, but a woman, not a man. Front view of the face and shoulders of a woman about 47 years old, Slavic features, hair pulled back so the forehead is free, calm neutral face. The zones of the face are outlined with thin navy lines. ONLY the FOREHEAD (the horizontal forehead lines area) is filled solid terracotta red so it is seen first; the rest of the face is only outlined. Short hand-written navy labels with thin pointer lines point to the zones.",
+   "text": "1) Headline at the top, very big heavy condensed dark navy letters, 1-2 lines: \"Бръчките на челото\"\n2) Directly under it, in the same dark navy, smaller condensed letters, in brackets, 2 lines: \"(започват от мускула, който активираш всеки път, когато се изненадаш)\"\n3) Hand-written navy labels on the illustration, exactly these 4 words with pointer lines: \"чело\", \"около очите\", \"бузи\", \"брадичка\". The label \"чело\" is slightly bigger and underlined.\n4) Small dark navy line above the button: \"Метод от книгата „Тайните на Фейс Йога“\"\n5) CTA button, terracotta red rounded rectangle with cream text: \"ВИЖ УПРАЖНЕНИЯТА →\"",
+   "format_note": "Retro two-colour print illustration (beige, navy outlines, terracotta fills, halftone), like the reference. Not a photo. No medical symbols. No book cover in this version.",
+   "allowed_text": "the zone labels"
+  },
+  {
+   "angle": "FM-02-chelo-muskul-korica",
+   "format": "EDU",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_facemap.jpg",
+   "book": "standing",
+   "layout": "0-15% only paper background. 17-36% the headline and the bracket line. 38-75% the close-up illustration with the muscle and arrows; the book cover in the lower right corner of this area. 76-80% the small line about the method. 81-87% the CTA button. 88-100% only paper background.",
+   "scene": "Retro vintage print illustration on warm aged beige paper with subtle stains and grain. Thick dark navy (#1B2A3A) hand-drawn outlines, flat terracotta red (#A9442F) fills with halftone dot shading. Same style as the reference image, but a woman, not a man. A close-up of only the forehead of a woman about 47 years old, Slavic features, drawn large. Under the outlined skin, the forehead muscle (frontalis), a broad vertical-fibre muscle over the forehead, with arrows showing it pulls the eyebrows up; the muscle is filled terracotta red with fine navy fibre lines, the arrows are thick navy hand-drawn arrows. The real printed book stands in the lower right corner of the illustration area, cover facing the viewer, medium size (about 28% of the width), not covering the muscle.",
+   "text": "1) Headline at the top, very big heavy condensed dark navy letters, 1-2 lines: \"Бръчките на челото\"\n2) Directly under it, in the same dark navy, smaller condensed letters, in brackets, 2 lines: \"(започват от мускула, който активираш всеки път, когато се изненадаш)\"\n3) Small dark navy line above the button: \"Метод от книгата „Тайните на Фейс Йога“\"\n4) CTA button, terracotta red rounded rectangle with cream text: \"ВИЖ УПРАЖНЕНИЯТА →\"",
+   "format_note": "Retro two-colour print illustration (beige, navy outlines, terracotta fills, halftone), like the reference, but a close-up of one zone with the muscle visible. Not a photo, not a medical textbook drawing. The book cover is the only photographic element.",
+   "allowed_text": "none besides the listed text"
+  },
+  {
+   "angle": "FM-03-ochi-karta",
+   "format": "EDU",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_facemap.jpg",
+   "book": "none",
+   "layout": "0-15% only paper background. 17-36% the headline and the bracket line. 38-75% the face illustration with the hand-written zone labels. 76-80% the small line about the method. 81-87% the CTA button. 88-100% only paper background.",
+   "scene": "Retro vintage print illustration on warm aged beige paper with subtle stains and grain. Thick dark navy (#1B2A3A) hand-drawn outlines, flat terracotta red (#A9442F) fills with halftone dot shading. Same style as the reference image, but a woman, not a man. Front view of the face and shoulders of a woman about 47 years old, Slavic features, hair pulled back so the forehead is free, calm neutral face. The zones of the face are outlined with thin navy lines. ONLY the AREA AROUND THE EYES (outer corners, crow's feet) is filled solid terracotta red so it is seen first; the rest of the face is only outlined. Short hand-written navy labels with thin pointer lines point to the zones.",
+   "text": "1) Headline at the top, very big heavy condensed dark navy letters, 1-2 lines: \"Бръчките около очите\"\n2) Directly under it, in the same dark navy, smaller condensed letters, in brackets, 2 lines: \"(започват от мускула, с който присвиваш очи на светло и екран)\"\n3) Hand-written navy labels on the illustration, exactly these 4 words with pointer lines: \"чело\", \"около очите\", \"бузи\", \"брадичка\". The label \"около очите\" is slightly bigger and underlined.\n4) Small dark navy line above the button: \"Метод от книгата „Тайните на Фейс Йога“\"\n5) CTA button, terracotta red rounded rectangle with cream text: \"ВИЖ УПРАЖНЕНИЯТА →\"",
+   "format_note": "Retro two-colour print illustration (beige, navy outlines, terracotta fills, halftone), like the reference. Not a photo. No medical symbols. No book cover in this version.",
+   "allowed_text": "the zone labels"
+  },
+  {
+   "angle": "FM-04-ochi-muskul-korica",
+   "format": "EDU",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_facemap.jpg",
+   "book": "standing",
+   "layout": "0-15% only paper background. 17-36% the headline and the bracket line. 38-75% the close-up illustration with the muscle and arrows; the book cover in the lower right corner of this area. 76-80% the small line about the method. 81-87% the CTA button. 88-100% only paper background.",
+   "scene": "Retro vintage print illustration on warm aged beige paper with subtle stains and grain. Thick dark navy (#1B2A3A) hand-drawn outlines, flat terracotta red (#A9442F) fills with halftone dot shading. Same style as the reference image, but a woman, not a man. A close-up of only the eye area of a woman about 47 years old, Slavic features, drawn large. Under the outlined skin, the ring-shaped muscle around the eye (orbicularis oculi), with arrows showing it squeezes the eye closed; the muscle is filled terracotta red with fine navy fibre lines, the arrows are thick navy hand-drawn arrows. The real printed book stands in the lower right corner of the illustration area, cover facing the viewer, medium size (about 28% of the width), not covering the muscle.",
+   "text": "1) Headline at the top, very big heavy condensed dark navy letters, 1-2 lines: \"Бръчките около очите\"\n2) Directly under it, in the same dark navy, smaller condensed letters, in brackets, 2 lines: \"(започват от мускула, с който присвиваш очи на светло и екран)\"\n3) Small dark navy line above the button: \"Метод от книгата „Тайните на Фейс Йога“\"\n4) CTA button, terracotta red rounded rectangle with cream text: \"ВИЖ УПРАЖНЕНИЯТА →\"",
+   "format_note": "Retro two-colour print illustration (beige, navy outlines, terracotta fills, halftone), like the reference, but a close-up of one zone with the muscle visible. Not a photo, not a medical textbook drawing. The book cover is the only photographic element.",
+   "allowed_text": "none besides the listed text"
+  },
+  {
+   "angle": "FM-05-guni-karta",
+   "format": "EDU",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_facemap.jpg",
+   "book": "none",
+   "layout": "0-15% only paper background. 17-36% the headline and the bracket line. 38-75% the face illustration with the hand-written zone labels. 76-80% the small line about the method. 81-87% the CTA button. 88-100% only paper background.",
+   "scene": "Retro vintage print illustration on warm aged beige paper with subtle stains and grain. Thick dark navy (#1B2A3A) hand-drawn outlines, flat terracotta red (#A9442F) fills with halftone dot shading. Same style as the reference image, but a woman, not a man. Front view of the face and shoulders of a woman about 47 years old, Slavic features, hair pulled back so the forehead is free, calm neutral face. The zones of the face are outlined with thin navy lines. ONLY the CHEEKS, with the fold line from the nose to the corner of the mouth drawn clearly is filled solid terracotta red so it is seen first; the rest of the face is only outlined. Short hand-written navy labels with thin pointer lines point to the zones.",
+   "text": "1) Headline at the top, very big heavy condensed dark navy letters, 1-2 lines: \"Гънките от носа до устата\"\n2) Directly under it, in the same dark navy, smaller condensed letters, in brackets, 2 lines: \"(започват от бузите, а не от устата)\"\n3) Hand-written navy labels on the illustration, exactly these 4 words with pointer lines: \"чело\", \"около очите\", \"бузи\", \"брадичка\". The label \"бузи\" is slightly bigger and underlined.\n4) Small dark navy line above the button: \"Метод от книгата „Тайните на Фейс Йога“\"\n5) CTA button, terracotta red rounded rectangle with cream text: \"ВИЖ УПРАЖНЕНИЯТА →\"",
+   "format_note": "Retro two-colour print illustration (beige, navy outlines, terracotta fills, halftone), like the reference. Not a photo. No medical symbols. No book cover in this version.",
+   "allowed_text": "the zone labels"
+  },
+  {
+   "angle": "FM-06-guni-muskul-korica",
+   "format": "EDU",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_facemap.jpg",
+   "book": "standing",
+   "layout": "0-15% only paper background. 17-36% the headline and the bracket line. 38-75% the close-up illustration with the muscle and arrows; the book cover in the lower right corner of this area. 76-80% the small line about the method. 81-87% the CTA button. 88-100% only paper background.",
+   "scene": "Retro vintage print illustration on warm aged beige paper with subtle stains and grain. Thick dark navy (#1B2A3A) hand-drawn outlines, flat terracotta red (#A9442F) fills with halftone dot shading. Same style as the reference image, but a woman, not a man. A close-up of only the cheek and nose-to-mouth area of a woman about 47 years old, Slavic features, drawn large. Under the outlined skin, the cheek muscles running diagonally from the cheekbone down to the corner of the mouth, with arrows showing the cheek pulled up; the nose-to-mouth fold drawn under them; the muscle is filled terracotta red with fine navy fibre lines, the arrows are thick navy hand-drawn arrows. The real printed book stands in the lower right corner of the illustration area, cover facing the viewer, medium size (about 28% of the width), not covering the muscle.",
+   "text": "1) Headline at the top, very big heavy condensed dark navy letters, 1-2 lines: \"Гънките от носа до устата\"\n2) Directly under it, in the same dark navy, smaller condensed letters, in brackets, 2 lines: \"(започват от бузите, а не от устата)\"\n3) Small dark navy line above the button: \"Метод от книгата „Тайните на Фейс Йога“\"\n4) CTA button, terracotta red rounded rectangle with cream text: \"ВИЖ УПРАЖНЕНИЯТА →\"",
+   "format_note": "Retro two-colour print illustration (beige, navy outlines, terracotta fills, halftone), like the reference, but a close-up of one zone with the muscle visible. Not a photo, not a medical textbook drawing. The book cover is the only photographic element.",
+   "allowed_text": "none besides the listed text"
+  }
+ ]
+}
