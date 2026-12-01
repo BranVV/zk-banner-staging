@@ -1,0 +1,17 @@
+{
+  "book": "PC",
+  "market": "BG",
+  "date": "2026-12-01-ad161",
+  "source_campaign": "Предпечат - Компютърът без страх, рекламна стр. 161 (илюстрация)",
+  "generated_at": "2026-12-01T13:02:38+00:00",
+  "banners": [
+    {
+      "name": "PC_BG_AD161_illustration",
+      "path": "BG/PC/2026-12-01-ad161/PC_BG_AD161_illustration.png",
+      "source": "source/PC/PC_BG_style_ref_word161.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/PC/2026-12-01-ad161/PC_BG_AD161_illustration.png"
+    }
+  ]
+}
