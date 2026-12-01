@@ -1,0 +1,31 @@
+{
+ "book": "ITALIAN",
+ "market": "BG",
+ "date": "2026-12-01",
+ "suffix": "scout-dream-v2",
+ "book_title": "Италиански за начинаещи",
+ "cover": "covers/ITALIAN_BG_cover.png",
+ "source_campaign": "SCOUT тест SC-20261124-01 (етимология)",
+ "setting": "",
+ "banners": [
+  {
+   "angle": "SC24-01-dream-kapuchino-A-v2",
+   "format": "DREAM",
+   "ref": "source/ITALIAN/ref_ITALIAN_dream.png",
+   "book": "lying",
+   "layout": "0-15% only background. 16-44% the four headline lines (big). 45-72% the café table scene with the cappuccino and the book (the book about 30% of the width). 73-78% the bridge line on a soft dark band. 80-87% the CTA button. 88-100% only background.",
+   "scene": "Late afternoon in Venice: a small café table right by a narrow canal, old pastel facades and a gondola softly out of focus behind. On the table a cappuccino with milk foam in a white cup, a small spoon, and the printed paperback book lying at an angle, the cover taking about 40% of the frame width. Warm golden light. No people in focus.",
+   "text": "1) Headline, 4 lines, BIG (each line about 8-9% of the banner height):\nline 1 (white, heavy condensed, subtle dark shadow): \"КАПУЧИНО Е КРЪСТЕНО\"\nline 2 (white, heavy condensed, subtle dark shadow): \"НА МОНАСИ.\"\nline 3 (warm yellow #F5C518, slightly smaller, bold): \"А карантина идва от\"\nline 4 (warm yellow #F5C518, slightly smaller, bold): \"чумата във Венеция.\"\n2) Bridge line just above the CTA (white bold, about 4% height, on a soft semi-transparent dark band across the table for readability): \"Знаеш повече италиански, отколкото мислиш\"\n3) CTA button: \"ВРЕМЕ Е ДА ГО НАУЧИШ →\""
+  },
+  {
+   "angle": "SC24-01-dream-kapuchino-B-v2",
+   "format": "DREAM",
+   "ref": "source/ITALIAN/ref_ITALIAN_dream.png",
+   "book": "none",
+   "layout": "0-15% only background. 16-44% the four headline lines (big). 45-72% the café table scene with the cappuccino. 73-78% the bridge line on a soft dark band. 80-87% the CTA button. 88-100% only background.",
+   "scene": "Late afternoon in Venice: a small café table right by a narrow canal, old pastel facades and a gondola softly out of focus behind. On the table in the foreground a cappuccino with milk foam in a white cup and a small spoon, a folded paper city map next to it (no readable text on it). Warm golden light. No people in focus. No book.",
+   "text": "1) Headline, 4 lines, BIG (each line about 8-9% of the banner height):\nline 1 (white, heavy condensed, subtle dark shadow): \"КАПУЧИНО Е КРЪСТЕНО\"\nline 2 (white, heavy condensed, subtle dark shadow): \"НА МОНАСИ.\"\nline 3 (warm yellow #F5C518, slightly smaller, bold): \"А карантина идва от\"\nline 4 (warm yellow #F5C518, slightly smaller, bold): \"чумата във Венеция.\"\n2) Bridge line just above the CTA (white bold, about 4% height, on a soft semi-transparent dark band across the table for readability): \"Знаеш повече италиански, отколкото мислиш\"\n3) CTA button: \"ВРЕМЕ Е ДА ГО НАУЧИШ →\"",
+   "format_note": "This version has NO book: the dream scene alone carries the banner."
+  }
+ ]
+}
