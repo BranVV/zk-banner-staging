@@ -1,0 +1,69 @@
+{
+ "book": "ITALIAN",
+ "market": "BG",
+ "date": "2026-12-01",
+ "suffix": "scout",
+ "book_title": "Италиански за начинаещи",
+ "cover": "covers/ITALIAN_BG_cover.png",
+ "source_campaign": "SCOUT тест SC-20261124-01 (етимология)",
+ "setting": "",
+ "banners": [
+  {
+   "angle": "SC24-01-edu-chao-A",
+   "format": "EDU",
+   "ref": "source/ITALIAN/ref_ITALIAN_edu.png",
+   "book": "lying",
+   "layout": "0-15% only background. 17-30% the headline. 31-66% the diagram with the word CIAO and its origin labels and arrows. 60-74% the book lying at the lower right of the diagram area. 70-76% the subline. 79-87% the CTA button. 88-100% only background.",
+   "scene": "Clean warm off-white paper background (#F8F5EE) with a subtle old-dictionary feel: a faint vintage dictionary-page texture and a thin hand-drawn line border look. In the centre a big elegant serif word CIAO like an old dictionary entry, below it the Venetian origin with a thin hand-drawn arrow, a tiny sketch of an old Venetian gondola in thin navy line art. Calm, educational, one fact. The printed paperback book lies at an angle at the lower right, small (about 20% of the width).",
+   "text": "1) Headline (2 lines, dark navy #1B2A4A): \"„Чао“ буквално значи „ваш слуга съм“.\"\n2) Diagram labels (small, handwritten-style, with thin arrows): \"CIAO\" (very big, centre), \"s-ciào vostro\" (under it, italic), \"венециански диалект\" (small grey-blue note)\n3) Subline (dark): \"Научи италиански за 90 дни.\"\n4) CTA button: \"ЗАПОЧНИ ДА ГО УЧИШ →\"",
+   "format_note": "Here the book is allowed small (about 20% of the width) at the lower right."
+  },
+  {
+   "angle": "SC24-01-edu-chao-B",
+   "format": "EDU",
+   "ref": "source/ITALIAN/ref_ITALIAN_edu.png",
+   "book": "none",
+   "layout": "0-15% only background. 17-30% the headline. 31-70% the diagram with the word CIAO and its origin labels and arrows. 71-76% the subline. 79-87% the CTA button. 88-100% only background.",
+   "scene": "Clean warm off-white paper background (#F8F5EE) with a subtle old-dictionary feel: a faint vintage dictionary-page texture. In the centre a big elegant serif word CIAO like an old dictionary entry, below it the Venetian origin with a thin hand-drawn arrow, a tiny sketch of an old Venetian gondola in thin navy line art. Calm, educational, one fact. No book.",
+   "text": "1) Headline (2 lines, dark navy #1B2A4A): \"„Чао“ буквално значи „ваш слуга съм“.\"\n2) Diagram labels (small, handwritten-style, with thin arrows): \"CIAO\" (very big, centre), \"s-ciào vostro\" (under it, italic), \"венециански диалект\" (small grey-blue note)\n3) Subline (dark): \"Научи италиански за 90 дни.\"\n4) CTA button: \"ЗАПОЧНИ ДА ГО УЧИШ →\""
+  },
+  {
+   "angle": "SC24-01-dream-kapuchino-A",
+   "format": "DREAM",
+   "ref": "source/ITALIAN/ref_ITALIAN_dream.png",
+   "book": "lying",
+   "layout": "0-15% only background (sky / old Venetian facades). 17-34% the two headline lines. 35-78% the scene: café table by a Venetian canal with the cappuccino and the book. 79-87% the CTA button. 88-100% only background.",
+   "scene": "Late afternoon in Venice: a small café table right by a narrow canal, old pastel facades and a gondola softly out of focus behind. On the table a cappuccino with milk foam in a white cup, a small spoon, and the printed paperback book lying at an angle, the cover taking about 40% of the frame width. Warm golden light. No people in focus.",
+   "text": "1) Headline line 1 (white, heavy, subtle dark shadow): \"Капучино е кръстено на монаси.\"\n2) Headline line 2 (warm yellow #F5C518): \"А карантина идва от чумата във Венеция.\"\n3) CTA button: \"НАУЧИ ИТАЛИАНСКИ →\""
+  },
+  {
+   "angle": "SC24-01-dream-kapuchino-B",
+   "format": "DREAM",
+   "ref": "source/ITALIAN/ref_ITALIAN_dream.png",
+   "book": "none",
+   "layout": "0-15% only background (sky / old Venetian facades). 17-34% the two headline lines. 35-78% the scene: café table by a Venetian canal with the cappuccino. 79-87% the CTA button. 88-100% only background.",
+   "scene": "Late afternoon in Venice: a small café table right by a narrow canal, old pastel facades and a gondola softly out of focus behind. On the table in the foreground a cappuccino with milk foam in a white cup and a small spoon, a folded paper city map next to it (no readable text on it). Warm golden light. No people in focus. No book.",
+   "text": "1) Headline line 1 (white, heavy, subtle dark shadow): \"Капучино е кръстено на монаси.\"\n2) Headline line 2 (warm yellow #F5C518): \"А карантина идва от чумата във Венеция.\"\n3) CTA button: \"НАУЧИ ИТАЛИАНСКИ →\"",
+   "format_note": "This version has NO book: the dream scene alone carries the banner."
+  },
+  {
+   "angle": "SC24-01-ugly-10dumi-A",
+   "format": "UGLY",
+   "ref": "source/ITALIAN/ref_ITALIAN_ugly.jpg",
+   "book": "lying",
+   "layout": "0-15% only paper background. 17-30% the headline. 31-36% the accent line. 38-62% the three bullet points. 58-76% small doodle on the left and the book lying at the lower right. 79-87% the CTA button. 88-100% only paper background.",
+   "scene": "A white lined notebook page photographed flat, hand-written with thick markers (black headline, blue accent and bullets), a red marker circle around the word „чао“ in the first bullet, a small hand-drawn doodle of a coffee cup with steam. The printed paperback book lies at the lower right corner on the page, small (about 25% of the width), partly overlapping the page edge.",
+   "text": "1) Headline (black marker, 2 lines): \"Вече знаеш поне 10 италиански думи.\"\n2) Accent line (blue marker, underlined): \"Просто не знаеш, че са италиански.\"\n3) Three handwritten bullet points:\n\"• чао - „ваш слуга“\"\n\"• банка - от banco, „пейка“\"\n\"• капучино - от монасите капуцини\"\n4) CTA button: \"ЗАПОЧНИ ДА ГО УЧИШ →\"",
+   "format_note": "Here the book is allowed small (about 25% of the width) at the lower right."
+  },
+  {
+   "angle": "SC24-01-ugly-10dumi-B",
+   "format": "UGLY",
+   "ref": "source/ITALIAN/ref_ITALIAN_ugly.jpg",
+   "book": "none",
+   "layout": "0-15% only paper background. 17-30% the headline. 31-36% the accent line. 38-66% the three bullet points. 64-76% small doodle. 79-87% the CTA button. 88-100% only paper background.",
+   "scene": "A white lined notebook page photographed flat, hand-written with thick markers (black headline, blue accent and bullets), a red marker circle around the word „чао“ in the first bullet, a small hand-drawn doodle of a coffee cup with steam and a tiny Italian flag. No book.",
+   "text": "1) Headline (black marker, 2 lines): \"Вече знаеш поне 10 италиански думи.\"\n2) Accent line (blue marker, underlined): \"Просто не знаеш, че са италиански.\"\n3) Three handwritten bullet points:\n\"• чао - „ваш слуга“\"\n\"• банка - от banco, „пейка“\"\n\"• капучино - от монасите капуцини\"\n4) CTA button: \"ЗАПОЧНИ ДА ГО УЧИШ →\""
+  }
+ ]
+}
