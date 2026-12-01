@@ -1,0 +1,17 @@
+{
+  "book": "PIANO",
+  "market": "BG",
+  "date": "2026-12-01",
+  "source_campaign": "SCOUT тест AS-20261126-01 / SC-20261120-03 (NOTE)",
+  "generated_at": "2026-12-01T11:29:55+00:00",
+  "banners": [
+    {
+      "name": "PIANO_BG_banner_SCN-06-promise",
+      "path": "BG/PIANO/2026-12-01/PIANO_BG_banner_SCN-06-promise.png",
+      "source": "source/PIANO/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/PIANO/2026-12-01/PIANO_BG_banner_SCN-06-promise.png"
+    }
+  ]
+}
