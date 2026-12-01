@@ -1,0 +1,17 @@
+{
+  "book": "ITALIAN",
+  "market": "BG",
+  "date": "2026-12-01",
+  "source_campaign": "SCOUT тест SC-20261124-01 (етимология)",
+  "generated_at": "2026-12-01T10:47:32+00:00",
+  "banners": [
+    {
+      "name": "ITALIAN_BG_banner_SC24-01-ugly-10dumi-B",
+      "path": "BG/ITALIAN/2026-12-01/ITALIAN_BG_banner_SC24-01-ugly-10dumi-B.png",
+      "source": "source/ITALIAN/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/ITALIAN/2026-12-01/ITALIAN_BG_banner_SC24-01-ugly-10dumi-B.png"
+    }
+  ]
+}
