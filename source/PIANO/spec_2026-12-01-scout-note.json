@@ -1,0 +1,73 @@
+{
+ "book": "PIANO",
+ "market": "BG",
+ "date": "2026-12-01",
+ "suffix": "scout-note",
+ "book_title": "Пиано за начинаещи",
+ "cover": "covers/PIANO_BG_cover.png",
+ "source_campaign": "SCOUT тест AS-20261126-01 / SC-20261120-03 (NOTE)",
+ "setting": "The setting is an ordinary Bulgarian apartment living room, lived-in and slightly untidy, evening or soft daylight. Any person is a Bulgarian woman about 47 years old, Eastern European/Slavic appearance, natural look.",
+ "banners": [
+  {
+   "angle": "SCN-01-note-korica",
+   "format": "UGLY",
+   "ref": "source/PIANO/ref_PIANO_note.jpg",
+   "book": "lying",
+   "layout": "0-15% only table background. 18-50% the handwritten lines. 50-72% the sketch of the piano keys and the sketch of the book. 74-84% the underlined handwritten CTA line. 86-100% only table background.",
+   "scene": "A sheet of plain white paper photographed from straight above, lying on an ordinary wooden kitchen table, natural daylight, slight paper texture and a soft shadow. Everything on the paper is drawn with one blue ballpoint pen: the handwritten lines, a quick rough sketch of a few piano keys (black and white keys, just outlines) and next to it a quick rough sketch of a book. A blue ballpoint pen lies next to the sheet. It looks like a personal note, not an advertisement. The real printed paperback lies at the lower right edge of the sheet, partly on the paper, small (about 25% of the width).",
+   "text": "1) Handwritten on the paper with a blue ballpoint pen, casual slightly slanted handwriting, 3 lines:\n\"Омръзна ми от реклами.\"\n\"Затова ти пиша лично.\"\n\"Мислиш, че за пиано вече е късно?\"\n2) At the bottom, in the same blue pen, larger, underlined twice, with a hand-drawn arrow pointing to the sketch of the book: \"НАУЧИ СЕ ДА СВИРИШ!\"\nThere is NO button: the underlined handwritten line is the call to action.",
+   "format_note": "Style is a handwritten BLUE BALLPOINT PEN note on plain paper (not markers, not a notebook page). No CTA button.",
+   "allowed_text": "the handwritten note"
+  },
+  {
+   "angle": "SCN-02-note",
+   "format": "UGLY",
+   "ref": "source/PIANO/ref_PIANO_note.jpg",
+   "book": "none",
+   "layout": "0-15% only table background. 18-50% the handwritten lines. 50-72% the sketch of the piano keys and the sketch of the book. 74-84% the underlined handwritten CTA line. 86-100% only table background.",
+   "scene": "A sheet of plain white paper photographed from straight above, lying on an ordinary wooden kitchen table, natural daylight, slight paper texture and a soft shadow. Everything on the paper is drawn with one blue ballpoint pen: the handwritten lines, a quick rough sketch of a few piano keys (black and white keys, just outlines) and next to it a quick rough sketch of a book. A blue ballpoint pen lies next to the sheet. It looks like a personal note, not an advertisement. No real book in the photo - only the sketched book.",
+   "text": "1) Handwritten on the paper with a blue ballpoint pen, casual slightly slanted handwriting, 3 lines:\n\"Омръзна ми от реклами.\"\n\"Затова ти пиша лично.\"\n\"Мислиш, че за пиано вече е късно?\"\n2) At the bottom, in the same blue pen, larger, underlined twice, with a hand-drawn arrow pointing to the sketch of the book: \"НАУЧИ СЕ ДА СВИРИШ!\"\nThere is NO button: the underlined handwritten line is the call to action.",
+   "format_note": "Style is a handwritten BLUE BALLPOINT PEN note on plain paper (not markers, not a notebook page). No CTA button.",
+   "allowed_text": "the handwritten note"
+  },
+  {
+   "angle": "SCN-03-split-korica",
+   "format": "SPLIT-PAIN",
+   "ref": "source/PIANO/ref_PIANO_split.png",
+   "book": "standing",
+   "layout": "0-15% only photo background. 17-32% the hook. 33-38% the smaller line. 40-76% the two photo halves continue. 79-87% the CTA button. 88-100% only photo background.",
+   "scene": "A photo split vertically in two halves like two phone photos side by side, same upright piano in the same living room. LEFT half: the piano is closed, a visible layer of dust on the lid, everyday things piled on top of it (keys, letters/bills, a small potted plant), dull light. RIGHT half: the lid over the keys is open, the book stands open on the music stand, and two hands of a woman about 47 years old are on the keys, no face visible, warm lamp light. Phone-photo look, slightly imperfect framing, not a studio shot. On the right half the book on the music stand shows its front cover (closed, standing on the stand), medium size.",
+   "text": "1) Hook across the top, white bold text with a soft dark shadow, 2 lines: \"На 47 съм и още не мога да изсвиря една песен до края.\"\n2) Under it, smaller white italic text: \"Това си го мислех преди 3 месеца.\"\n3) CTA button: \"ВИЖ КАКВО ГО ПРОМЕНИ →\"",
+   "format_note": "Use a real photo split like two phone photos, not an illustration. The cover is on the right half, not on the border."
+  },
+  {
+   "angle": "SCN-04-split",
+   "format": "SPLIT-PAIN",
+   "ref": "source/PIANO/ref_PIANO_split.png",
+   "book": "none",
+   "layout": "0-15% only photo background. 17-32% the hook. 33-38% the smaller line. 40-76% the two photo halves continue. 79-87% the CTA button. 88-100% only photo background.",
+   "scene": "A photo split vertically in two halves like two phone photos side by side, same upright piano in the same living room. LEFT half: the piano is closed, a visible layer of dust on the lid, everyday things piled on top of it (keys, letters/bills, a small potted plant), dull light. RIGHT half: the lid over the keys is open, the book stands open on the music stand, and two hands of a woman about 47 years old are on the keys, no face visible, warm lamp light. Phone-photo look, slightly imperfect framing, not a studio shot. The book is open on the stand, its pages show simple coloured key diagrams, no cover visible.",
+   "text": "1) Hook across the top, white bold text with a soft dark shadow, 2 lines: \"На 47 съм и още не мога да изсвиря една песен до края.\"\n2) Under it, smaller white italic text: \"Това си го мислех преди 3 месеца.\"\n3) CTA button: \"ВИЖ КАКВО ГО ПРОМЕНИ →\"",
+   "format_note": "Use a real photo split like two phone photos, not an illustration. No book cover visible."
+  },
+  {
+   "angle": "SCN-05-promise-korica",
+   "format": "PROMISE",
+   "ref": "source/PIANO/ref_PIANO_promise.jpg",
+   "book": "standing",
+   "layout": "0-15% only background. 17-32% the headline. 33-38% the subheadline. 40-77% the woman at the piano with the book on the stand. 79-87% the CTA button. 88-100% only background.",
+   "scene": "A woman about 47 years old, Slavic appearance, plays an upright piano at home, smiling with half-closed eyes, both hands on the keys. Ordinary lived-in living room, soft natural light. The book stands on the music stand with the cover visible, medium size (about 30% of the width).",
+   "text": "1) Headline (white, heavy, subtle dark shadow, 2 lines, BIG): \"ПЪРВАТА ТИ МЕЛОДИЯ. ЗА 30 ДНИ.\"\n2) Subheadline (warm yellow #F5C518): \"Без ноти. Без учител.\"\n3) CTA button: \"НАУЧИ СЕ ДА СВИРИШ →\""
+  },
+  {
+   "angle": "SCN-06-promise",
+   "format": "PROMISE",
+   "ref": "source/PIANO/ref_PIANO_promise.jpg",
+   "book": "none",
+   "layout": "0-15% only background. 17-32% the headline. 33-38% the subheadline. 40-77% the woman at the piano. 79-87% the CTA button. 88-100% only background.",
+   "scene": "A woman about 47 years old, Slavic appearance, plays an upright piano at home, smiling with half-closed eyes, both hands on the keys. Ordinary lived-in living room, soft natural light. An open book with simple key diagrams is on the music stand, no cover visible.",
+   "text": "1) Headline (white, heavy, subtle dark shadow, 2 lines, BIG): \"ПЪРВАТА ТИ МЕЛОДИЯ. ЗА 30 ДНИ.\"\n2) Subheadline (warm yellow #F5C518): \"Без ноти. Без учител.\"\n3) CTA button: \"НАУЧИ СЕ ДА СВИРИШ →\"",
+   "format_note": "No book cover in this version."
+  }
+ ]
+}
