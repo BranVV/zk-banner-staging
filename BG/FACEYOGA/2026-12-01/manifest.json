@@ -1,0 +1,17 @@
+{
+  "book": "FACEYOGA",
+  "market": "BG",
+  "date": "2026-12-01",
+  "source_campaign": "SCOUT тест AS-20261126-02 (FACEMAP)",
+  "generated_at": "2026-12-01T11:56:30+00:00",
+  "banners": [
+    {
+      "name": "FACEYOGA_BG_banner_FM-06-guni-muskul-korica",
+      "path": "BG/FACEYOGA/2026-12-01/FACEYOGA_BG_banner_FM-06-guni-muskul-korica.png",
+      "source": "source/FACEYOGA/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/FACEYOGA/2026-12-01/FACEYOGA_BG_banner_FM-06-guni-muskul-korica.png"
+    }
+  ]
+}
