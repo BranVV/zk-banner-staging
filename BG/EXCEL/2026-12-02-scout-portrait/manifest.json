@@ -1,0 +1,17 @@
+{
+  "book": "EXCEL",
+  "market": "BG",
+  "date": "2026-12-02-scout-portrait",
+  "source_campaign": "CBO | EXCEL | INT | SCOUT-LEVELS - 19112026 -> VIDEOS FROM SCOUT-LEVELS BANNERS, портрет на аватара (видео A UGC)",
+  "generated_at": "2026-12-02T11:56:29+00:00",
+  "banners": [
+    {
+      "name": "EXCEL_BG_UGC-A_portret",
+      "path": "BG/EXCEL/2026-12-02-scout-portrait/EXCEL_BG_UGC-A_portret.png",
+      "source": "source/EXCEL/blank_1080x1920.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/EXCEL/2026-12-02-scout-portrait/EXCEL_BG_UGC-A_portret.png"
+    }
+  ]
+}
