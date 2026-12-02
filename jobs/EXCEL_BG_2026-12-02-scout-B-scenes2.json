@@ -1,0 +1,45 @@
+{
+ "book": "EXCEL",
+ "market": "BG",
+ "date": "2026-12-02-scout-B-scenes2",
+ "source_campaign": "CBO | EXCEL | INT | SCOUT-LEVELS - 19112026 -> VIDEOS FROM SCOUT-LEVELS BANNERS, видео B (SCENE) кадри 3-6",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536"
+ },
+ "banners": [
+  {
+   "source": "source/EXCEL/EXCEL_BG_SCOUT_B_S01_ref.png",
+   "cover": "covers/EXCEL_BG_cover.png",
+   "format": "UGC-B",
+   "angle": "S03_kniga",
+   "prompt": "The first input photo shows the two people of a vertical smartphone video (a 52-year-old woman with a short silver-blonde pixie cut, black rectangular glasses, navy blazer, and a 35-year-old man in a light blue shirt) in an office kitchen. Create a NEW still frame of the SAME two people in the SAME kitchen (starting frame for an AI video model; simple poses, hands already in final position).\n\nIDENTITY (critical): identical faces, hair, glasses, clothes, watches; same kitchen, light and mood. Do not beautify or rejuvenate them.\nPHOTO STYLE (critical): a real, unedited smartphone photo, like a still from an Instagram story. Natural light, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no beauty filter, no studio light, no heavy background blur, no HDR.\nFRAMING: vertical 9:16, the phone stands on a shelf to the side as if overhearing them: both in three-quarter view facing each other, not looking at the camera, waist up, both fully in frame.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere, except the book cover.\n\nSCENE: she holds the book up in front of her with both hands and turns it towards him, the front cover facing towards the camera and clearly visible. He leans in slightly to look at it, curious. Her open black handbag is on the counter. Mugs on the counter. The attached second image is the book. Its FRONT cover must be reproduced exactly from that image (dark green cover, 'MS Excel ЕКСПЕРТ', laptop/charts illustration, Bulgarian subtitle at the bottom) on a real paperback book matching the perspective. Reproduce ONLY the printed book itself: the red background with rays around it in the attached image is NOT part of the book - no red border or red edge. Copy every letter exactly. The book is closed unless stated otherwise."
+  },
+  {
+   "source": "source/EXCEL/EXCEL_BG_SCOUT_B_S01_ref.png",
+   "cover": "covers/EXCEL_BG_cover.png",
+   "format": "UGC-B",
+   "angle": "S04_vreme",
+   "prompt": "The first input photo shows the two people of a vertical smartphone video (a 52-year-old woman with a short silver-blonde pixie cut, black rectangular glasses, navy blazer, and a 35-year-old man in a light blue shirt) in an office kitchen. Create a NEW still frame of the SAME two people in the SAME kitchen (starting frame for an AI video model; simple poses, hands already in final position).\n\nIDENTITY (critical): identical faces, hair, glasses, clothes, watches; same kitchen, light and mood. Do not beautify or rejuvenate them.\nPHOTO STYLE (critical): a real, unedited smartphone photo, like a still from an Instagram story. Natural light, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no beauty filter, no studio light, no heavy background blur, no HDR.\nFRAMING: vertical 9:16, the phone stands on a shelf to the side as if overhearing them: both in three-quarter view facing each other, not looking at the camera, waist up, both fully in frame.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere, except the book cover.\n\nSCENE: HE now holds the book open in both hands and leafs through it (open pages with small diagrams, no readable text), interested. She leans casually against the counter holding her mug of coffee, relaxed, looking at him. The attached second image is the book. Its FRONT cover must be reproduced exactly from that image (dark green cover, 'MS Excel ЕКСПЕРТ', laptop/charts illustration, Bulgarian subtitle at the bottom) on a real paperback book matching the perspective. Reproduce ONLY the printed book itself: the red background with rays around it in the attached image is NOT part of the book - no red border or red edge. Copy every letter exactly. The book is closed unless stated otherwise."
+  },
+  {
+   "source": "source/EXCEL/EXCEL_BG_SCOUT_B_S01_ref.png",
+   "cover": "covers/EXCEL_BG_cover.png",
+   "format": "UGC-B",
+   "angle": "S05_smyah",
+   "prompt": "The first input photo shows the two people of a vertical smartphone video (a 52-year-old woman with a short silver-blonde pixie cut, black rectangular glasses, navy blazer, and a 35-year-old man in a light blue shirt) in an office kitchen. Create a NEW still frame of the SAME two people in the SAME kitchen (starting frame for an AI video model; simple poses, hands already in final position).\n\nIDENTITY (critical): identical faces, hair, glasses, clothes, watches; same kitchen, light and mood. Do not beautify or rejuvenate them.\nPHOTO STYLE (critical): a real, unedited smartphone photo, like a still from an Instagram story. Natural light, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no beauty filter, no studio light, no heavy background blur, no HDR.\nFRAMING: vertical 9:16, the phone stands on a shelf to the side as if overhearing them: both in three-quarter view facing each other, not looking at the camera, waist up, both fully in frame.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere, except the book cover.\n\nSCENE: he playfully hugs the CLOSED book to his chest with both arms, the front cover partly visible, grinning; she laughs and reaches out with one hand to take the book back from him. The attached second image is the book. Its FRONT cover must be reproduced exactly from that image (dark green cover, 'MS Excel ЕКСПЕРТ', laptop/charts illustration, Bulgarian subtitle at the bottom) on a real paperback book matching the perspective. Reproduce ONLY the printed book itself: the red background with rays around it in the attached image is NOT part of the book - no red border or red edge. Copy every letter exactly. The book is closed unless stated otherwise."
+  },
+  {
+   "source": "source/EXCEL/EXCEL_BG_SCOUT_B_S01_ref.png",
+   "cover": "covers/EXCEL_BG_cover.png",
+   "format": "UGC-B",
+   "angle": "S06_prizyv",
+   "prompt": "The first input photo shows the two people of a vertical smartphone video (a 52-year-old woman with a short silver-blonde pixie cut, black rectangular glasses, navy blazer, and a 35-year-old man in a light blue shirt) in an office kitchen. Create a NEW still frame of the SAME two people in the SAME kitchen (starting frame for an AI video model; simple poses, hands already in final position).\n\nIDENTITY (critical): identical faces, hair, glasses, clothes, watches; same kitchen, light and mood. Do not beautify or rejuvenate them.\nPHOTO STYLE (critical): a real, unedited smartphone photo, like a still from an Instagram story. Natural light, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no beauty filter, no studio light, no heavy background blur, no HDR.\nFRAMING: vertical 9:16, phone on a small stand at eye level: SHE is now facing the camera and looking straight into the lens, medium close-up, head and upper body, in sharp focus; HE is in the background behind her, soft and out of focus.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere, except the book cover.\n\nSCENE: she holds the closed book next to her face with one hand, front cover facing the camera, and with the index finger of her other hand points STRAIGHT DOWN; warm, encouraging smile into the camera. The attached second image is the book. Its FRONT cover must be reproduced exactly from that image (dark green cover, 'MS Excel ЕКСПЕРТ', laptop/charts illustration, Bulgarian subtitle at the bottom) on a real paperback book matching the perspective. Reproduce ONLY the printed book itself: the red background with rays around it in the attached image is NOT part of the book - no red border or red edge. Copy every letter exactly. The book is closed unless stated otherwise."
+  }
+ ]
+}
