@@ -1,0 +1,57 @@
+{
+ "book": "BHITALIAN",
+ "market": "BA",
+ "date": "2026-12-02",
+ "status": "Odobreno od Brana 02.12.2026 (prevod i kopije); ispravke prirodnosti: smiješiš/nasmiješiš, 'treba ti nekoliko'",
+ "source_campaign": "CBO | ITALIAN | INT | WOMAN LOVE ITALY HOOKS - 04032026 (BG, ZK1, 120239558129280027)",
+ "winners": "book (zastava, 17 por., ROAS 31.8) i rome (kafic, 4 por., ROAS 468)",
+ "link": "https://bhitalian.zlatenkluch.eu",
+ "pixel": "ZK_ITALIAN 1249167976842338",
+ "ads": [
+  {
+   "name": "WOMAN LOVE ITALY HOOKS-01/12-02 | mapa",
+   "adset": "WOMAN LOVE ITALY HOOKS-01 | mapa",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHITALIAN/2026-12-02/BHITALIAN_BA_banner_mapa.png",
+   "source_ad": "map",
+   "verbatim_winner_bg": false,
+   "hook": "DREAM",
+   "structure": "STORY-SCENE",
+   "headline": "Počni govoriti italijanski 👉",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "Italija je još ljepša kad razumiješ jezik.\n👉 https://bhitalian.zlatenkluch.eu\n\nSjediš u malom kafiću. Sunce. Espresso. Žamor razgovora oko tebe. I odjednom shvaćaš o čemu pričaju. Ne samo riječi, nego i osmijeh iza njih.\n\nTo ti daje knjiga „Italijanski za početnike” i metoda A.L.I.: slušaš, čitaš, oponašaš prave izraze iz svakodnevnog života.\n\n✔️ Bez suve gramatike\n✔️ Prave fraze za putovanje i razgovor\n✔️ Učiš svojim tempom\n✔️ Za potpune početnike\n\n⭐ Preko 40.000 zadovoljnih kupaca\n🎁 Knjiga je na popustu, uz 4 BONUSA\nPočni sada 👇\nhttps://bhitalian.zlatenkluch.eu",
+    "Italija je još ljepša kad razumiješ jezik.\n👉 https://bhitalian.zlatenkluch.eu\n\nMetoda A.L.I.: slušaš, čitaš, oponašaš.\n✔️ Bez suve gramatike\n✔️ Prave fraze\n✔️ Za početnike\n\nKnjiga je na popustu, uz 4 BONUSA. Počni sada 👇\nhttps://bhitalian.zlatenkluch.eu"
+   ]
+  },
+  {
+   "name": "WOMAN LOVE ITALY HOOKS-02/12-02 | zastava",
+   "adset": "WOMAN LOVE ITALY HOOKS-02 | zastava",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHITALIAN/2026-12-02/BHITALIAN_BA_banner_zastava.png",
+   "source_ad": "book",
+   "verbatim_winner_bg": true,
+   "hook": "CALLOUT (dosl. prevod pobjednika)",
+   "structure": "STORY-SCENE (original)",
+   "headline": "👉 Govori italijanski",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "Voliš Italiju…\nAli kad ti domaći ljudi govore,\nsamo se smiješiš i klimaš glavom.\n\nSve oko tebe je prekrasno.\n\nKafić.\nUlica.\nGlasovi ljudi.\n\nSamo što… ne razumiješ gotovo ništa.\n\nKonobar te nešto pita.\nTi se nasmiješiš.\nI pokažeš na jelovnik.\n\nU trgovini ti govore brzo.\nTi kažeš samo\n„Grazie.”\n\nU taksiju vozač započne razgovor.\nA ti…\ngledaš kroz prozor.\n\nIstina je jednostavna.\n\nNe treba ti savršena gramatika.\nTreba ti nekoliko pravih fraza\ni hrabrost da ih izgovoriš.\n\nKad počneš čuti, razumijevati i ponavljati prave izraze…\njezik se počne slagati sam od sebe.\n\nTako radi i metoda A.L.I.\nSlušaš.\nČitaš.\nOponašaš.\n\nI riječi počinju ostajati u glavi.\n\nZato smo napravili knjigu\n„Italijanski za početnike”.\n\nPraktičan način da počneš govoriti jezik\nbez komplikovanih lekcija i suve gramatike.\n\nUz nju ćeš moći:\n✔️ da s pouzdanjem naručiš u restoranu\n✔️ da razumiješ šta ti govore domaći\n✔️ da vodiš kratke razgovore\n✔️ da se osjećaš kao dio Italije\n\nTrenutno je knjiga na popustu, a dobijaš i nekoliko korisnih bonusa koji ti pomažu da počneš još brže.\n\nAko voliš Italiju…\nmožda je vrijeme da razumiješ\ni šta ti ljudi tamo govore.\n\nPogledaj knjigu ovdje:\nhttps://bhitalian.zlatenkluch.eu",
+    "Voliš Italiju…\n👉 https://bhitalian.zlatenkluch.eu\n\nAli kad ti domaći govore, samo se smiješiš i klimaš glavom. Ne treba ti savršena gramatika, treba ti nekoliko pravih fraza i hrabrost da ih izgovoriš.\n\n✔️ Naručiš u restoranu bez straha\n✔️ Razumiješ šta ti govore\n✔️ Vodiš kratke razgovore\n\nKnjiga je na popustu, uz bonuse.\nPogledaj knjigu ovdje 👇\nhttps://bhitalian.zlatenkluch.eu"
+   ]
+  },
+  {
+   "name": "WOMAN LOVE ITALY HOOKS-03/12-02 | kafic",
+   "adset": "WOMAN LOVE ITALY HOOKS-03 | kafic",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHITALIAN/2026-12-02/BHITALIAN_BA_banner_kafic.png",
+   "source_ad": "rome",
+   "verbatim_winner_bg": true,
+   "hook": "CALLOUT (dosl. prevod pobjednika)",
+   "structure": "STORY-SCENE (original)",
+   "headline": "👉 Govori italijanski",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "Voliš Italiju…\nAli kad ti domaći ljudi govore,\nsamo se smiješiš i klimaš glavom.\n\nSve oko tebe je prekrasno.\n\nKafić.\nUlica.\nGlasovi ljudi.\n\nSamo što… ne razumiješ gotovo ništa.\n\nKonobar te nešto pita.\nTi se nasmiješiš.\nI pokažeš na jelovnik.\n\nU trgovini ti govore brzo.\nTi kažeš samo\n„Grazie.”\n\nU taksiju vozač započne razgovor.\nA ti…\ngledaš kroz prozor.\n\nIstina je jednostavna.\n\nNe treba ti savršena gramatika.\nTreba ti nekoliko pravih fraza\ni hrabrost da ih izgovoriš.\n\nKad počneš čuti, razumijevati i ponavljati prave izraze…\njezik se počne slagati sam od sebe.\n\nTako radi i metoda A.L.I.\nSlušaš.\nČitaš.\nOponašaš.\n\nI riječi počinju ostajati u glavi.\n\nZato smo napravili knjigu\n„Italijanski za početnike”.\n\nPraktičan način da počneš govoriti jezik\nbez komplikovanih lekcija i suve gramatike.\n\nUz nju ćeš moći:\n✔️ da s pouzdanjem naručiš u restoranu\n✔️ da razumiješ šta ti govore domaći\n✔️ da vodiš kratke razgovore\n✔️ da se osjećaš kao dio Italije\n\nTrenutno je knjiga na popustu, a dobijaš i nekoliko korisnih bonusa koji ti pomažu da počneš još brže.\n\nAko voliš Italiju…\nmožda je vrijeme da razumiješ\ni šta ti ljudi tamo govore.\n\nPogledaj knjigu ovdje:\nhttps://bhitalian.zlatenkluch.eu",
+    "Voliš Italiju…\n👉 https://bhitalian.zlatenkluch.eu\n\nAli kad ti domaći govore, samo se smiješiš i klimaš glavom. Ne treba ti savršena gramatika, treba ti nekoliko pravih fraza i hrabrost da ih izgovoriš.\n\n✔️ Naručiš u restoranu bez straha\n✔️ Razumiješ šta ti govore\n✔️ Vodiš kratke razgovore\n\nKnjiga je na popustu, uz bonuse.\nPogledaj knjigu ovdje 👇\nhttps://bhitalian.zlatenkluch.eu"
+   ]
+  }
+ ]
+}
