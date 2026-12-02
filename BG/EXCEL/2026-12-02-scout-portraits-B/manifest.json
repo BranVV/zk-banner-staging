@@ -1,0 +1,17 @@
+{
+  "book": "EXCEL",
+  "market": "BG",
+  "date": "2026-12-02-scout-portraits-B",
+  "source_campaign": "CBO | EXCEL | INT | SCOUT-LEVELS - 19112026 -> VIDEOS FROM SCOUT-LEVELS BANNERS, портрети видео B (SCENE)",
+  "generated_at": "2026-12-02T12:41:47+00:00",
+  "banners": [
+    {
+      "name": "EXCEL_BG_UGC-B_portret-toy",
+      "path": "BG/EXCEL/2026-12-02-scout-portraits-B/EXCEL_BG_UGC-B_portret-toy.png",
+      "source": "source/EXCEL/blank_1080x1920.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/EXCEL/2026-12-02-scout-portraits-B/EXCEL_BG_UGC-B_portret-toy.png"
+    }
+  ]
+}
