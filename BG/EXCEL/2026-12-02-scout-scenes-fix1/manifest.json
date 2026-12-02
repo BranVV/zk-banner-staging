@@ -1,0 +1,17 @@
+{
+  "book": "EXCEL",
+  "market": "BG",
+  "date": "2026-12-02-scout-scenes-fix1",
+  "source_campaign": "CBO | EXCEL | INT | SCOUT-LEVELS - 19112026 -> VIDEOS FROM SCOUT-LEVELS BANNERS, кадри видео A",
+  "generated_at": "2026-12-02T12:12:17+00:00",
+  "banners": [
+    {
+      "name": "EXCEL_BG_UGC-A_S07_prizyv",
+      "path": "BG/EXCEL/2026-12-02-scout-scenes-fix1/EXCEL_BG_UGC-A_S07_prizyv.png",
+      "source": "source/EXCEL/EXCEL_BG_SCOUT_A_S07_src.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/EXCEL/2026-12-02-scout-scenes-fix1/EXCEL_BG_UGC-A_S07_prizyv.png"
+    }
+  ]
+}
