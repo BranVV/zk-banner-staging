@@ -1,0 +1,23 @@
+{
+ "book": "EXCEL",
+ "market": "BG",
+ "date": "2026-12-02-scout-B-scenes2-fix1",
+ "source_campaign": "CBO | EXCEL | INT | SCOUT-LEVELS - 19112026 -> VIDEOS FROM SCOUT-LEVELS BANNERS, видео B (SCENE) кадри 3-6",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536"
+ },
+ "banners": [
+  {
+   "source": "source/EXCEL/EXCEL_BG_SCOUT_B_S06_src.png",
+   "format": "UGC-B",
+   "angle": "S06_prizyv",
+   "prompt": "Edit this photo. Keep EVERYTHING about the woman in the foreground identical: her face, glasses, hair, smile, blazer, the book in her hand with exactly the same cover and letters, her pointing finger, framing and phone-photo look. Change ONLY the man in the background: he must be clearly OUT OF FOCUS and blurred (shallow depth of field, like a phone portrait shot), slightly further back, so all attention is on her and the book. Same kitchen. The image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders. Do not change any letter on the book cover."
+  }
+ ]
+}
