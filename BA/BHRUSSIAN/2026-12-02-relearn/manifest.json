@@ -1,0 +1,17 @@
+{
+  "book": "BHRUSSIAN",
+  "market": "BA",
+  "date": "2026-12-02-relearn",
+  "source_campaign": "CBO | RUSSIAN | INT | LEARN/RELEARN RUSIIAN HOOKS - 05032026 (BG, ZK1, 120239608160450027)",
+  "generated_at": "2026-12-02T13:12:28+00:00",
+  "banners": [
+    {
+      "name": "BHRUSSIAN_BA_banner_tv",
+      "path": "BA/BHRUSSIAN/2026-12-02-relearn/BHRUSSIAN_BA_banner_tv.png",
+      "source": "source/BHRUSSIAN/RUSSIAN_BG_tv.jpg",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHRUSSIAN/2026-12-02-relearn/BHRUSSIAN_BA_banner_tv.png"
+    }
+  ]
+}
