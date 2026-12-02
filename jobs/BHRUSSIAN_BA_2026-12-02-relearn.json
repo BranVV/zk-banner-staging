@@ -1,0 +1,120 @@
+{
+ "book": "BHRUSSIAN",
+ "market": "BA",
+ "date": "2026-12-02-relearn",
+ "source_campaign": "CBO | RUSSIAN | INT | LEARN/RELEARN RUSIIAN HOOKS - 05032026 (BG, ZK1, 120239608160450027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/BHRUSSIAN_BA_cover.png",
+  "keep_as_is": [
+   "Привет,",
+   "Спасибо,",
+   "Москва",
+   "Дружба,",
+   "Россия",
+   "Здравствуйте",
+   "НОВОСТИ",
+   "СЕГОДНЯ",
+   "Сегодня в Москве проходит",
+   "МОСКВА"
+  ],
+  "extra_rules": [
+   "Bosnian (ijekavian) in LATIN script for all translated texts. Render č ć š ž đ exactly. The Russian words in speech bubbles, on the passport and on the TV screen stay in Russian Cyrillic exactly as they are. No Bulgarian text may remain anywhere.",
+   "Keep the layout, colours, photos, the woman's face, the TV, the map, the flag and the button shapes identical; change only the text.",
+   "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+   "CRITICAL: replace the Bulgarian book in the banner with the attached Bosnian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'RUSKI' / 'ZA DUŠU'; subtitle 'Praktični priručnik za brzo učenje i osvježavanje i sigurno razumijevanje ruskog jezika'. No Bulgarian cover text may remain."
+  ]
+ },
+ "banners": [
+  {
+   "source": "source/BHRUSSIAN/RUSSIAN_BG_map.jpg",
+   "format": "banner",
+   "angle": "mapa",
+   "translations": [
+    {
+     "source": "Русия е още по-близка",
+     "target": "Rusija je još bliža"
+    },
+    {
+     "source": "Когато разбираш езика",
+     "target": "Kad razumiješ jezik"
+    },
+    {
+     "source": "Започни да го учиш СЕГА",
+     "target": "Počni ga učiti SADA"
+    },
+    {
+     "source": "РУСКИ ЗА ДУШАТА (корица)",
+     "target": "RUSKI ZA DUŠU"
+    },
+    {
+     "source": "Практически наръчник за бързо учене и опресняване и уверено разбиране на руски език (корица)",
+     "target": "Praktični priručnik za brzo učenje i osvježavanje i sigurno razumijevanje ruskog jezika"
+    }
+   ]
+  },
+  {
+   "source": "source/BHRUSSIAN/RUSSIAN_BG_flag.jpg",
+   "format": "banner",
+   "angle": "zastava",
+   "translations": [
+    {
+     "source": "Не искаш просто да УЧИШ ЕЗИК...",
+     "target": "Ne želiš samo UČITI JEZIK..."
+    },
+    {
+     "source": "... а да рабереш Русия.",
+     "target": "... već razumjeti Rusiju."
+    },
+    {
+     "source": "Започни още днес",
+     "target": "Počni već danas"
+    },
+    {
+     "source": "ВЗЕМИ С 4 БОНУСА",
+     "target": "UZMI SA 4 BONUSA"
+    },
+    {
+     "source": "РУСКИ ЗА ДУШАТА (корица)",
+     "target": "RUSKI ZA DUŠU"
+    },
+    {
+     "source": "Практически наръчник за бързо учене и опресняване и уверено разбиране на руски език (корица)",
+     "target": "Praktični priručnik za brzo učenje i osvježavanje i sigurno razumijevanje ruskog jezika"
+    }
+   ]
+  },
+  {
+   "source": "source/BHRUSSIAN/RUSSIAN_BG_tv.jpg",
+   "format": "banner",
+   "angle": "tv",
+   "translations": [
+    {
+     "source": "Чуваш нещо на руски...",
+     "target": "Čuješ nešto na ruskom..."
+    },
+    {
+     "source": "...но разбираш само половината?",
+     "target": "...ali razumiješ samo pola?"
+    },
+    {
+     "source": "ОПРЕСНИ СИ РУСКИЯ",
+     "target": "OSVJEŽI SVOJ RUSKI"
+    },
+    {
+     "source": "РУСКИ ЗА ДУШАТА (корица)",
+     "target": "RUSKI ZA DUŠU"
+    },
+    {
+     "source": "Практически наръчник за бързо учене и опресняване и уверено разбиране на руски език (корица)",
+     "target": "Praktični priručnik za brzo učenje i osvježavanje i sigurno razumijevanje ruskog jezika"
+    }
+   ]
+  }
+ ]
+}
