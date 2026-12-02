@@ -1,0 +1,17 @@
+{
+  "book": "BHITALIAN",
+  "market": "BA",
+  "date": "2026-12-02",
+  "source_campaign": "CBO | ITALIAN | INT | WOMAN LOVE ITALY HOOKS - 04032026 (BG, ZK1, 120239558129280027); izvor banera: RO verzija (RO/ROITALIAN/2026-11-05) po nalogu Brana",
+  "generated_at": "2026-12-02T12:25:42+00:00",
+  "banners": [
+    {
+      "name": "BHITALIAN_BA_banner_kafic",
+      "path": "BA/BHITALIAN/2026-12-02/BHITALIAN_BA_banner_kafic.png",
+      "source": "RO/ROITALIAN/2026-11-05/ROITALIAN_RO_banner_cafenea.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHITALIAN/2026-12-02/BHITALIAN_BA_banner_kafic.png"
+    }
+  ]
+}
