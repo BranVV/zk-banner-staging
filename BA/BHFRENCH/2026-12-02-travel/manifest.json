@@ -1,0 +1,17 @@
+{
+  "book": "BHFRENCH",
+  "market": "BA",
+  "date": "2026-12-02-travel",
+  "source_campaign": "CBO | FRENCH | INT | TRAVEL BANNERS - 23042026 (BG, ZK1, 120241857623140027)",
+  "generated_at": "2026-12-02T12:51:10+00:00",
+  "banners": [
+    {
+      "name": "BHFRENCH_BA_banner_ljubav",
+      "path": "BA/BHFRENCH/2026-12-02-travel/BHFRENCH_BA_banner_ljubav.png",
+      "source": "source/BHFRENCH/FRENCH_BG_travel_05.jpg",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHFRENCH/2026-12-02-travel/BHFRENCH_BA_banner_ljubav.png"
+    }
+  ]
+}
