@@ -1,0 +1,108 @@
+{
+ "book": "BHITALIAN",
+ "market": "BA",
+ "date": "2026-12-02",
+ "source_campaign": "CBO | ITALIAN | INT | WOMAN LOVE ITALY HOOKS - 04032026 (BG, ZK1, 120239558129280027); izvor banera: RO verzija (RO/ROITALIAN/2026-11-05) po nalogu Brana",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/BHITALIAN_BA_cover.png",
+  "keep_as_is": [
+   "Ciao",
+   "Buongiorno",
+   "Buongiorno.",
+   "Parlare",
+   "Grazie",
+   "Amore",
+   "Imparare",
+   "PASSPORT",
+   "MENÚ",
+   "A.L.I."
+  ],
+  "extra_rules": [
+   "Bosnian (ijekavian) in LATIN script only. Render č ć š ž đ exactly. No Romanian words or Romanian diacritics (ă â î ș ț) may remain anywhere in the image.",
+   "Keep the layout, colours, photos, people's faces, the map, the flag, the speech bubbles and the button shapes identical; change only the text.",
+   "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+   "CRITICAL: replace the Romanian book in the banner with the attached Bosnian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'ITALIJANSKI' / 'ZA POČETNIKE'; subtitle 'NAUČITE DA GOVORITE, RAZUMIJETE I OSJETITE ITALIJANSKI JEZIK ZA 90 DANA'; label 'po metodi A.L.I.'; bottom 'IZDAVAČKA KUĆA ZLATNI KLJUČ'. Keep the small gold round badge on the book corner, with the text '90' and 'DANA' instead of '90 ZILE'. No Romanian cover text may remain."
+  ]
+ },
+ "banners": [
+  {
+   "source": "RO/ROITALIAN/2026-11-05/ROITALIAN_RO_banner_harta.png",
+   "format": "banner",
+   "angle": "mapa",
+   "translations": [
+    {
+     "source": "Italia e și mai frumoasă",
+     "target": "Italija je još ljepša"
+    },
+    {
+     "source": "Când înțelegi limba",
+     "target": "Kad razumiješ jezik"
+    },
+    {
+     "source": "Începe să o înveți ACUM",
+     "target": "Počni ga učiti SADA"
+    },
+    {
+     "source": "Italiană pentru începători (naslov korice)",
+     "target": "ITALIJANSKI ZA POČETNIKE"
+    }
+   ]
+  },
+  {
+   "source": "RO/ROITALIAN/2026-11-05/ROITALIAN_RO_banner_steag.png",
+   "format": "banner",
+   "angle": "zastava",
+   "translations": [
+    {
+     "source": "Nu vrei doar să ÎNVEȚI O LIMBĂ...",
+     "target": "Ne želiš samo UČITI JEZIK..."
+    },
+    {
+     "source": "... ci să simți Italia.",
+     "target": "... već osjetiti Italiju."
+    },
+    {
+     "source": "Începe chiar de azi",
+     "target": "Počni već danas"
+    },
+    {
+     "source": "PRIMEȘTE 4 BONUSURI",
+     "target": "UZMI SA 4 BONUSA"
+    },
+    {
+     "source": "Italiană pentru începători (naslov korice)",
+     "target": "ITALIJANSKI ZA POČETNIKE"
+    }
+   ]
+  },
+  {
+   "source": "RO/ROITALIAN/2026-11-05/ROITALIAN_RO_banner_cafenea.png",
+   "format": "banner",
+   "angle": "kafic",
+   "translations": [
+    {
+     "source": "Iubești Italia...",
+     "target": "Voliš Italiju..."
+    },
+    {
+     "source": "Dar când localnicii îți vorbesc, doar zâmbești și dai din cap.",
+     "target": "Ali kad ti domaći ljudi govore, samo se smiješiš i klimaš glavom."
+    },
+    {
+     "source": "Învață limba",
+     "target": "Nauči jezik"
+    },
+    {
+     "source": "Italiană pentru începători (naslov korice)",
+     "target": "ITALIJANSKI ZA POČETNIKE"
+    }
+   ]
+  }
+ ]
+}
