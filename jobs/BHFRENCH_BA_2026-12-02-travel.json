@@ -1,0 +1,261 @@
+{
+ "book": "BHFRENCH",
+ "market": "BA",
+ "date": "2026-12-02-travel",
+ "source_campaign": "CBO | FRENCH | INT | TRAVEL BANNERS - 23042026 (BG, ZK1, 120241857623140027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/BHFRENCH_BA_cover.png",
+  "keep_as_is": [
+   "Salut!",
+   "Merci",
+   "Comment ça va?",
+   "Parles-tu français?",
+   "Bonjour!",
+   "Merci beaucoup",
+   "Où est...?",
+   "CDG",
+   "Paris",
+   "CAFE",
+   "B.E.L."
+  ],
+  "extra_rules": [
+   "Bosnian (ijekavian) in LATIN script only. Render č ć š ž đ exactly. No Bulgarian/Cyrillic letters may remain anywhere in the image.",
+   "Keep the layout, colours, photos, people's faces, hands, the plane, the map and the button shapes identical; change only the text.",
+   "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+   "CRITICAL: replace the Bulgarian book in the banner with the attached cover, in exactly the same place, size and angle (also when it is held in hands or lies on a table); copy the cover text letter for letter from the attached cover: 'FRANCUSKI JEZIK ZA POČETNIKE', badge '30 DANA', subtitle 'Nauči kako da govoriš i pišeš na francuskom jeziku sa samopouzdanjem za 30 dana, uz B.E.L. metod.', author 'MONIKA HARIZANOVIĆ'. No Bulgarian/Cyrillic text may remain on the book."
+  ]
+ },
+ "banners": [
+  {
+   "source": "source/BHFRENCH/FRENCH_BG_travel_b1.jpg",
+   "format": "banner",
+   "angle": "b1-baloni",
+   "translations": [
+    {
+     "source": "ИСКАШ ЛИ ДА ГОВОРИШ ФРЕНСКИ СВОБОДНО?",
+     "target": "ŽELIŠ LI TEČNO GOVORITI FRANCUSKI?"
+    },
+    {
+     "source": "Започни още днес!",
+     "target": "Počni još danas!"
+    },
+    {
+     "source": "ВЗЕМИ СЕГА С 4 БОНУСА",
+     "target": "UZMI ODMAH SA 4 BONUSA"
+    },
+    {
+     "source": "ФРЕНСКИ ЕЗИК ЗА НАЧИНАЕЩИ (корица)",
+     "target": "FRANCUSKI JEZIK ZA POČETNIKE"
+    },
+    {
+     "source": "30 ДНИ (значка на корицата)",
+     "target": "30 DANA"
+    },
+    {
+     "source": "МОНИКА ХАРИЗАНОВА (автор на корицата)",
+     "target": "MONIKA HARIZANOVIĆ"
+    }
+   ]
+  },
+  {
+   "source": "source/BHFRENCH/FRENCH_BG_travel_b2.jpg",
+   "format": "banner",
+   "angle": "b2-zena",
+   "translations": [
+    {
+     "source": "Мечтаеш да говориш френски свободно?",
+     "target": "Sanjaš da tečno govoriš francuski?"
+    },
+    {
+     "source": "Започни още ДНЕС",
+     "target": "Počni još DANAS"
+    },
+    {
+     "source": "ВЗЕМИ С 4 БОНУСА",
+     "target": "UZMI SA 4 BONUSA"
+    },
+    {
+     "source": "ФРЕНСКИ ЕЗИК ЗА НАЧИНАЕЩИ (корица)",
+     "target": "FRANCUSKI JEZIK ZA POČETNIKE"
+    },
+    {
+     "source": "30 ДНИ (значка на корицата)",
+     "target": "30 DANA"
+    },
+    {
+     "source": "МОНИКА ХАРИЗАНОВА (автор на корицата)",
+     "target": "MONIKA HARIZANOVIĆ"
+    }
+   ]
+  },
+  {
+   "source": "source/BHFRENCH/FRENCH_BG_travel_01.jpg",
+   "format": "banner",
+   "angle": "recenzija",
+   "translations": [
+    {
+     "source": "Бях в Париж миналия месец и за пръв път се оправих сама! Поръчах кафе, питах за посока — без телефон, без смущение. Тази книга наистина работи! 🥐❤️",
+     "target": "Bila sam u Parizu prošli mjesec i prvi put sam se snašla sama! Naručila sam kafu, pitala za put - bez telefona, bez neugodnosti. Ova knjiga stvarno radi! 🥐❤️"
+    },
+    {
+     "source": "ВЗЕМИ С 4 БОНУСА →",
+     "target": "UZMI SA 4 BONUSA →"
+    },
+    {
+     "source": "ФРЕНСКИ ЕЗИК ЗА НАЧИНАЕЩИ (корица)",
+     "target": "FRANCUSKI JEZIK ZA POČETNIKE"
+    },
+    {
+     "source": "30 ДНИ (значка на корицата)",
+     "target": "30 DANA"
+    },
+    {
+     "source": "МОНИКА ХАРИЗАНОВА (автор на корицата)",
+     "target": "MONIKA HARIZANOVIĆ"
+    }
+   ]
+  },
+  {
+   "source": "source/BHFRENCH/FRENCH_BG_travel_02.jpg",
+   "format": "banner",
+   "angle": "laksi",
+   "translations": [
+    {
+     "source": "Френският е по-лесен,",
+     "target": "Francuski je lakši"
+    },
+    {
+     "source": "отколкото си мислиш.",
+     "target": "nego što misliš."
+    },
+    {
+     "source": "Започни оттук",
+     "target": "Počni odavde"
+    },
+    {
+     "source": "ФРЕНСКИ ЕЗИК ЗА НАЧИНАЕЩИ (корица)",
+     "target": "FRANCUSKI JEZIK ZA POČETNIKE"
+    },
+    {
+     "source": "30 ДНИ (значка на корицата)",
+     "target": "30 DANA"
+    },
+    {
+     "source": "МОНИКА ХАРИЗАНОВА (автор на корицата)",
+     "target": "MONIKA HARIZANOVIĆ"
+    }
+   ]
+  },
+  {
+   "source": "source/BHFRENCH/FRENCH_BG_travel_03.jpg",
+   "format": "banner",
+   "angle": "kafic",
+   "translations": [
+    {
+     "source": "Почувствай Париж",
+     "target": "Osjeti Pariz"
+    },
+    {
+     "source": "като свой дом.",
+     "target": "kao svoj dom."
+    },
+    {
+     "source": "Научи френски за 30 дни.",
+     "target": "Nauči francuski za 30 dana."
+    },
+    {
+     "source": "ВЗЕМИ С 4 БОНУСА →",
+     "target": "UZMI SA 4 BONUSA →"
+    },
+    {
+     "source": "ФРЕНСКИ ЕЗИК ЗА НАЧИНАЕЩИ (корица)",
+     "target": "FRANCUSKI JEZIK ZA POČETNIKE"
+    },
+    {
+     "source": "30 ДНИ (значка на корицата)",
+     "target": "30 DANA"
+    },
+    {
+     "source": "МОНИКА ХАРИЗАНОВА (автор на корицата)",
+     "target": "MONIKA HARIZANOVIĆ"
+    }
+   ]
+  },
+  {
+   "source": "source/BHFRENCH/FRENCH_BG_travel_04.jpg",
+   "format": "banner",
+   "angle": "avion",
+   "translations": [
+    {
+     "source": "Пътувай до Париж —",
+     "target": "Putuj u Pariz -"
+    },
+    {
+     "source": "без езикова бариера.",
+     "target": "bez jezičke barijere."
+    },
+    {
+     "source": "30 дни са достатъчни.",
+     "target": "30 dana je dovoljno."
+    },
+    {
+     "source": "НАУЧИ ФРЕНСКИ →",
+     "target": "NAUČI FRANCUSKI →"
+    },
+    {
+     "source": "ФРЕНСКИ ЕЗИК ЗА НАЧИНАЕЩИ (корица)",
+     "target": "FRANCUSKI JEZIK ZA POČETNIKE"
+    },
+    {
+     "source": "30 ДНИ (значка на корицата)",
+     "target": "30 DANA"
+    },
+    {
+     "source": "МОНИКА ХАРИЗАНОВА (автор на корицата)",
+     "target": "MONIKA HARIZANOVIĆ"
+    }
+   ]
+  },
+  {
+   "source": "source/BHFRENCH/FRENCH_BG_travel_05.jpg",
+   "format": "banner",
+   "angle": "ljubav",
+   "translations": [
+    {
+     "source": "Градът на любовта",
+     "target": "Grad ljubavi"
+    },
+    {
+     "source": "ще ти стане по-близък",
+     "target": "bit će ti bliži"
+    },
+    {
+     "source": "Когато научиш френски!",
+     "target": "Kad naučiš francuski!"
+    },
+    {
+     "source": "НАУЧИ ГО ЗА 30 ДНИ →",
+     "target": "NAUČI GA ZA 30 DANA →"
+    },
+    {
+     "source": "ФРЕНСКИ ЕЗИК ЗА НАЧИНАЕЩИ (корица)",
+     "target": "FRANCUSKI JEZIK ZA POČETNIKE"
+    },
+    {
+     "source": "30 ДНИ (значка на корицата)",
+     "target": "30 DANA"
+    },
+    {
+     "source": "МОНИКА ХАРИЗАНОВА (автор на корицата)",
+     "target": "MONIKA HARIZANOVIĆ"
+    }
+   ]
+  }
+ ]
+}
