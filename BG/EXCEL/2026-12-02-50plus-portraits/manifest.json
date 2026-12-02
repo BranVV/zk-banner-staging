@@ -1,0 +1,33 @@
+{
+  "book": "EXCEL",
+  "market": "BG",
+  "date": "2026-12-02-50plus-portraits",
+  "source_campaign": "CBO | EXCEL | INT | 50+ BANNERS - 11112026 -> VIDEOS FROM 50+ BANNERS, портрети",
+  "generated_at": "2026-12-02T13:42:52+00:00",
+  "banners": [
+    {
+      "name": "EXCEL_BG_UGC-A_portret",
+      "path": "BG/EXCEL/2026-12-02-50plus-portraits/EXCEL_BG_UGC-A_portret.png",
+      "source": "source/EXCEL/blank_1080x1920.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/EXCEL/2026-12-02-50plus-portraits/EXCEL_BG_UGC-A_portret.png"
+    },
+    {
+      "name": "EXCEL_BG_UGC-B_portret-baba",
+      "path": "BG/EXCEL/2026-12-02-50plus-portraits/EXCEL_BG_UGC-B_portret-baba.png",
+      "source": "source/EXCEL/blank_1080x1920.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/EXCEL/2026-12-02-50plus-portraits/EXCEL_BG_UGC-B_portret-baba.png"
+    },
+    {
+      "name": "EXCEL_BG_UGC-B_portret-vnuchka",
+      "path": "BG/EXCEL/2026-12-02-50plus-portraits/EXCEL_BG_UGC-B_portret-vnuchka.png",
+      "source": "source/EXCEL/blank_1080x1920.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/EXCEL/2026-12-02-50plus-portraits/EXCEL_BG_UGC-B_portret-vnuchka.png"
+    }
+  ]
+}
