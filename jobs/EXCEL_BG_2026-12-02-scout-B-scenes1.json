@@ -1,0 +1,30 @@
+{
+ "book": "EXCEL",
+ "market": "BG",
+ "date": "2026-12-02-scout-B-scenes1",
+ "source_campaign": "CBO | EXCEL | INT | SCOUT-LEVELS - 19112026 -> VIDEOS FROM SCOUT-LEVELS BANNERS, видео B (SCENE) кадри 1-2",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536"
+ },
+ "banners": [
+  {
+   "source": "source/EXCEL/EXCEL_BG_SCOUT_UGC-B_tya.png",
+   "cover": "source/EXCEL/EXCEL_BG_SCOUT_UGC-B_toy.png",
+   "format": "UGC-B",
+   "angle": "S01_kuka",
+   "prompt": "Create a NEW still frame for a vertical smartphone video showing TWO people together: the woman from the first input photo (52, short silver-blonde pixie haircut, rectangular black glasses, navy blazer over a grey top, small silver hoops, thin watch with brown leather strap) and the man from the second input photo (35, short dark brown hair, short dark stubble, light blue shirt with rolled-up sleeves, black watch). It is the starting frame that an AI video model will animate; keep poses simple.\n\nIDENTITY (critical): both people must be unmistakably the same as in their reference photos: identical faces, features, age, skin, hair, glasses and clothes. Do not beautify or rejuvenate them.\nSETTING: the same bright office kitchen as in the first input photo in the morning: white counter, coffee machine, sink, mugs, soft daylight from the window. Her black leather handbag stands closed on the counter next to her.\nPHOTO STYLE (critical): a real, unedited smartphone photo, like a still from an Instagram story. Natural light, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no beauty filter, no studio light, no heavy background blur, no HDR.\nFRAMING: vertical 9:16, the phone stands on a shelf to the side, as if it overhears them: both people are in profile / three-quarter view facing EACH OTHER, not looking at the camera, waist up, both fully visible in the frame.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere.\n\nSCENE: they stand by the coffee machine, each holding a white mug of coffee. He looks at her with genuine curiosity, about to ask a question. She is just taking a sip of her coffee. No book visible."
+  },
+  {
+   "source": "source/EXCEL/EXCEL_BG_SCOUT_UGC-B_tya.png",
+   "format": "UGC-B",
+   "angle": "S02_priznanie",
+   "prompt": "This input photo shows the woman who is the main character of a vertical smartphone video. Create a NEW still frame of the SAME woman.\n\nIDENTITY (critical): unmistakably the same woman: identical face, glasses, hair, clothes, accessories. Do not beautify or rejuvenate her.\nSETTING: the same bright office kitchen as in the first input photo in the morning: white counter, coffee machine, sink, mugs, soft daylight from the window. Her black leather handbag stands closed on the counter next to her.\nPHOTO STYLE (critical): a real, unedited smartphone photo, like a still from an Instagram story. Natural light, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no beauty filter, no studio light, no heavy background blur, no HDR.\nFRAMING: vertical 9:16, the phone stands on a shelf to the side: medium close-up of her in three-quarter view, she looks slightly off-camera to the side (towards a colleague standing out of frame), not into the lens. Head and upper body.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere.\n\nSCENE: she has just put her mug down on the counter and smiles a crooked, slightly embarrassed half smile, as if about to admit something. No book visible."
+  }
+ ]
+}
