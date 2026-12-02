@@ -1,0 +1,118 @@
+{
+ "book": "BHFRENCH",
+ "market": "BA",
+ "date": "2026-12-02-travel",
+ "status": "Odobreno od Brana 02.12.2026",
+ "source_campaign": "CBO | FRENCH | INT | TRAVEL BANNERS - 23042026 (BG, ZK1, 120241857623140027)",
+ "winners": "travel banner-02 (laksi, 13 por., ROAS 2.63) i B1 (b1-baloni, 2 por., ROAS 15.3)",
+ "link": "https://bhfrench.zlatenkluch.eu",
+ "pixel": "ZK_FRENCH 1878435562807587",
+ "budget": "CBO $15",
+ "ads": [
+  {
+   "name": "TRAVEL BANNERS-01/12-02 | b1-baloni",
+   "adset": "TRAVEL BANNERS | BANNERS",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHFRENCH/2026-12-02-travel/BHFRENCH_BA_banner_b1-baloni.png",
+   "source_ad": "B1",
+   "verbatim_winner_bg": true,
+   "hook": "CALLOUT (dosl. pobjednik)",
+   "structure": "original",
+   "headline": "Nauči francuski s lakoćom 👉",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "🚫 Misliš da je francuski previše težak? Varaš se!\nZaboravi na komplikovana gramatička pravila i beskrajne tabele!\n\n🌟 Sistem B.E.L. čini francuski toliko jednostavnim da ćeš se pitati zašto nisi počeo ranije:\n🔹 B - Bonjour (Pozdrav) - nauči da komuniciraš\n🔹 E - Écoute (Slušaj) - razvij sluh\n🔹 L - Lis (Čitaj) - razumij sve\n\n💡 Za samo 30 dana govorit ćeš francuski sa samopouzdanjem!\n\n🎯 Naruči sada uz bonuse: https://bhfrench.zlatenkluch.eu",
+    "🚫 Misliš da je francuski previše težak? Varaš se!\n👉 https://bhfrench.zlatenkluch.eu\n\nSistem B.E.L.: pozdravi, slušaj, čitaj.\n✔️ Bez komplikovane gramatike\n✔️ Stvarne fraze za putovanja\n✔️ Za potpune početnike\n\nKnjiga je na popustu, uz bonuse.\nNaruči sada 👇\nhttps://bhfrench.zlatenkluch.eu"
+   ]
+  },
+  {
+   "name": "TRAVEL BANNERS-02/12-02 | b2-zena",
+   "adset": "TRAVEL BANNERS | BANNERS",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHFRENCH/2026-12-02-travel/BHFRENCH_BA_banner_b2-zena.png",
+   "source_ad": "B2",
+   "verbatim_winner_bg": false,
+   "hook": "DREAM",
+   "structure": "IMAGINE",
+   "headline": "Govori francuski tečno 👉",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "Sanjaš da tečno govoriš francuski?\n👉 https://bhfrench.zlatenkluch.eu\n\nZamisli: u pariškom kafiću naručuješ kroasan na francuskom, pitaš za put do Louvrea i razumiješ odgovor, a s konobarom razmijeniš par rečenica bez treme.\n\nKnjiga „Francuski jezik za početnike” te tamo vodi korak po korak, uz sistem B.E.L.: pozdravi, slušaj, čitaj.\n\n✔️ Bez bubanja gramatike\n✔️ Stvarne fraze iz svakodnevice\n✔️ Učiš svojim tempom\n\n⭐ Preko 40.000 zadovoljnih kupaca\n🎁 Knjiga je na popustu, uz bonuse\nPočni još danas 👇\nhttps://bhfrench.zlatenkluch.eu",
+    "Sanjaš da tečno govoriš francuski?\n👉 https://bhfrench.zlatenkluch.eu\n\nSistem B.E.L. te vodi korak po korak.\n✔️ Bez bubanja gramatike\n✔️ Stvarne fraze\n✔️ Za početnike\n\nKnjiga je na popustu, uz bonuse 👇\nhttps://bhfrench.zlatenkluch.eu"
+   ]
+  },
+  {
+   "name": "TRAVEL BANNERS-03/12-02 | recenzija",
+   "adset": "TRAVEL BANNERS | BANNERS",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHFRENCH/2026-12-02-travel/BHFRENCH_BA_banner_recenzija.png",
+   "source_ad": "travel banner-01",
+   "verbatim_winner_bg": false,
+   "hook": "REVIEW",
+   "structure": "REVIEWS",
+   "headline": "Snađi se u Parizu 👉",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "„Bila sam u Parizu prošli mjesec i prvi put sam se snašla sama!”\n👉 https://bhfrench.zlatenkluch.eu\n\nNaručila je kafu, pitala za put i razgovarala bez telefona i bez treme. Bez kursa i bez godina učenja, samo uz knjigu „Francuski jezik za početnike” i sistem B.E.L.\n\n✔️ Fraze koje stvarno trebaš na putovanju\n✔️ Izgovor bez straha\n✔️ Učiš svojim tempom, kod kuće\n\n⭐ Preko 40.000 zadovoljnih kupaca\n🎁 Knjiga je na popustu, uz bonuse\nPogledaj knjigu 👇\nhttps://bhfrench.zlatenkluch.eu",
+    "„Bila sam u Parizu prošli mjesec i prvi put sam se snašla sama!”\n👉 https://bhfrench.zlatenkluch.eu\n\nKafa, pitanje za put, kratak razgovor - bez telefona.\n✔️ Fraze za putovanje\n✔️ Sistem B.E.L.\n✔️ Za početnike\n\nKnjiga je na popustu, uz bonuse 👇\nhttps://bhfrench.zlatenkluch.eu"
+   ]
+  },
+  {
+   "name": "TRAVEL BANNERS-04/12-02 | laksi",
+   "adset": "TRAVEL BANNERS | BANNERS",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHFRENCH/2026-12-02-travel/BHFRENCH_BA_banner_laksi.png",
+   "source_ad": "travel banner-02",
+   "verbatim_winner_bg": true,
+   "hook": "MYTH (dosl. pobjednik)",
+   "structure": "original",
+   "headline": "Nauči francuski s lakoćom 👉",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "🚫 Misliš da je francuski previše težak? Varaš se!\nZaboravi na komplikovana gramatička pravila i beskrajne tabele!\n\n🌟 Sistem B.E.L. čini francuski toliko jednostavnim da ćeš se pitati zašto nisi počeo ranije:\n🔹 B - Bonjour (Pozdrav) - nauči da komuniciraš\n🔹 E - Écoute (Slušaj) - razvij sluh\n🔹 L - Lis (Čitaj) - razumij sve\n\n💡 Za samo 30 dana govorit ćeš francuski sa samopouzdanjem!\n\n🎯 Naruči sada uz bonuse: https://bhfrench.zlatenkluch.eu",
+    "🚫 Misliš da je francuski previše težak? Varaš se!\n👉 https://bhfrench.zlatenkluch.eu\n\nSistem B.E.L.: pozdravi, slušaj, čitaj.\n✔️ Bez komplikovane gramatike\n✔️ Stvarne fraze za putovanja\n✔️ Za potpune početnike\n\nKnjiga je na popustu, uz bonuse.\nNaruči sada 👇\nhttps://bhfrench.zlatenkluch.eu"
+   ]
+  },
+  {
+   "name": "TRAVEL BANNERS-05/12-02 | kafic",
+   "adset": "TRAVEL BANNERS | BANNERS",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHFRENCH/2026-12-02-travel/BHFRENCH_BA_banner_kafic.png",
+   "source_ad": "travel banner-03",
+   "verbatim_winner_bg": false,
+   "hook": "DREAM",
+   "structure": "IMAGINE",
+   "headline": "Pariz kao svoj dom 👉",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "Želiš li da se u Parizu osjećaš kao kod kuće?\n👉 https://bhfrench.zlatenkluch.eu\n\nJutarnja kafa na terasi, šetnja uz Senu, razgovor s prodavcem na pijaci - i sve to na francuskom. Kad razumiješ jezik, Pariz više nije grad za turiste, nego tvoj grad.\n\nKnjiga „Francuski jezik za početnike” i sistem B.E.L. vode te od prvog „Bonjour” do pravih razgovora.\n\n✔️ Stvarne fraze iz svakodnevice\n✔️ Bez bubanja gramatike\n✔️ Za potpune početnike\n\n⭐ Preko 40.000 zadovoljnih kupaca\n🎁 Knjiga je na popustu, uz bonuse\nPočni sada 👇\nhttps://bhfrench.zlatenkluch.eu",
+    "Želiš li da se u Parizu osjećaš kao kod kuće?\n👉 https://bhfrench.zlatenkluch.eu\n\nKad razumiješ jezik, Pariz postaje tvoj grad.\n✔️ Sistem B.E.L.\n✔️ Stvarne fraze\n✔️ Za početnike\n\nKnjiga je na popustu, uz bonuse 👇\nhttps://bhfrench.zlatenkluch.eu"
+   ]
+  },
+  {
+   "name": "TRAVEL BANNERS-06/12-02 | avion",
+   "adset": "TRAVEL BANNERS | BANNERS",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHFRENCH/2026-12-02-travel/BHFRENCH_BA_banner_avion.png",
+   "source_ad": "travel banner-04",
+   "verbatim_winner_bg": false,
+   "hook": "WANT",
+   "structure": "Q-LIST",
+   "headline": "Putuj bez barijere 👉",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "Putuješ u Pariz, a francuski ne znaš?\n👉 https://bhfrench.zlatenkluch.eu\n\nBez jezičke barijere putovanje je sasvim drugo: sam naručuješ, pitaš za put, čitaš jelovnik i razumiješ šta ti govore.\n\nKnjiga „Francuski jezik za početnike” sa sistemom B.E.L. daje ti fraze koje stvarno trebaš - prije nego što sletiš.\n\n✔️ Fraze za putovanja i svakodnevne situacije\n✔️ Izgovor koji Francuzi razumiju\n✔️ Učiš svojim tempom\n\n⭐ Preko 40.000 zadovoljnih kupaca\n🎁 Knjiga je na popustu, uz bonuse\nNauči francuski 👇\nhttps://bhfrench.zlatenkluch.eu",
+    "Putuješ u Pariz, a francuski ne znaš?\n👉 https://bhfrench.zlatenkluch.eu\n\nPutuj u Pariz - bez jezičke barijere.\n✔️ Fraze za putovanja\n✔️ Sistem B.E.L.\n✔️ Za početnike\n\nKnjiga je na popustu, uz bonuse 👇\nhttps://bhfrench.zlatenkluch.eu"
+   ]
+  },
+  {
+   "name": "TRAVEL BANNERS-07/12-02 | ljubav",
+   "adset": "TRAVEL BANNERS | BANNERS",
+   "image_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHFRENCH/2026-12-02-travel/BHFRENCH_BA_banner_ljubav.png",
+   "source_ad": "travel banner-05",
+   "verbatim_winner_bg": false,
+   "hook": "DREAM",
+   "structure": "STORY-SCENE",
+   "headline": "Bliže Parizu 👉",
+   "description": "⭐ Preko 40.000 zadovoljnih kupaca",
+   "texts": [
+    "Grad ljubavi bit će ti bliži kad naučiš francuski.\n👉 https://bhfrench.zlatenkluch.eu\n\nZalazak sunca nad Senom, šetnja s dragom osobom i razgovor s Parižanima na njihovom jeziku. Tek tada Pariz pokaže svoju pravu stranu.\n\nUz knjigu „Francuski jezik za početnike” i sistem B.E.L. počinješ od prvog „Bonjour” i brzo prelaziš na prave rečenice.\n\n✔️ Bez bubanja gramatike\n✔️ Stvarne fraze iz svakodnevice\n✔️ Za potpune početnike\n\n⭐ Preko 40.000 zadovoljnih kupaca\n🎁 Knjiga je na popustu, uz bonuse\nPočni sada 👇\nhttps://bhfrench.zlatenkluch.eu",
+    "Grad ljubavi bit će ti bliži kad naučiš francuski.\n👉 https://bhfrench.zlatenkluch.eu\n\nPariz pokaže svoju pravu stranu kad razumiješ jezik.\n✔️ Sistem B.E.L.\n✔️ Stvarne fraze\n✔️ Za početnike\n\nKnjiga je na popustu, uz bonuse 👇\nhttps://bhfrench.zlatenkluch.eu"
+   ]
+  }
+ ]
+}
