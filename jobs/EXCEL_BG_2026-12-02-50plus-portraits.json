@@ -1,0 +1,35 @@
+{
+ "book": "EXCEL",
+ "market": "BG",
+ "date": "2026-12-02-50plus-portraits",
+ "source_campaign": "CBO | EXCEL | INT | 50+ BANNERS - 11112026 -> VIDEOS FROM 50+ BANNERS, портрети",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536"
+ },
+ "banners": [
+  {
+   "source": "source/EXCEL/blank_1080x1920.png",
+   "format": "UGC-A",
+   "angle": "portret",
+   "prompt": "Create a photo of a 57-year-old Bulgarian woman at home in Bulgaria in the evening. She has shoulder-length dark brown hair with soft natural grey strands, a side parting, hazel eyes, natural wrinkles, light natural make-up. Round tortoiseshell reading glasses hang on a thin beaded chain around her neck. She wears a mustard-yellow knitted cardigan over a cream blouse, small gold stud earrings. She sits at the dining table in her cosy living room: a warm lamp, an open laptop at the edge of the frame (screen turned away), an old paper notebook and a mug of tea on the table, a sideboard and family photos softly in the background. Warm, self-ironic smile, looking straight into the camera.\n\nPHOTO STYLE (critical): it must look like a real, unedited photo taken with an ordinary smartphone camera (like an Instagram story or a selfie video still). Natural light, natural colours, real skin texture with pores and fine lines, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT a stock photo, NOT an advertising photo, no beauty filter, no studio lighting, no heavy background blur, no HDR look.\nFRAMING: vertical 9:16, the phone is on a small stand at eye level, so the person looks straight into the lens. Upper body and face clearly visible, head in the upper third.\nThe input image is only a blank grey canvas used for size: ignore it completely and replace it entirely with the photo. The image has plain bars along two edges purely as padding: fill the whole frame naturally with the photo, no bars, no borders.\nDo not add any text, letters, logos, watermarks or captions anywhere. Do not show any book in this photo. No other people in the photo.\n"
+  },
+  {
+   "source": "source/EXCEL/blank_1080x1920.png",
+   "format": "UGC-B",
+   "angle": "portret-baba",
+   "prompt": "Create a photo of a 62-year-old Bulgarian grandmother at home in Bulgaria on a Sunday afternoon. She has short white-grey hair in a soft bob, kind brown eyes, natural deep laugh lines, no glasses, a little natural make-up. She wears a soft pink knitted sweater and a thin pearl necklace. She stands in her bright living room with a dining table, a bookshelf, green plants and lace curtains, daylight from the window, holding a cup of tea. Confident, warm, slightly mischievous smile, looking straight into the camera.\n\nPHOTO STYLE (critical): it must look like a real, unedited photo taken with an ordinary smartphone camera (like an Instagram story or a selfie video still). Natural light, natural colours, real skin texture with pores and fine lines, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT a stock photo, NOT an advertising photo, no beauty filter, no studio lighting, no heavy background blur, no HDR look.\nFRAMING: vertical 9:16, the phone is on a small stand at eye level, so the person looks straight into the lens. Upper body and face clearly visible, head in the upper third.\nThe input image is only a blank grey canvas used for size: ignore it completely and replace it entirely with the photo. The image has plain bars along two edges purely as padding: fill the whole frame naturally with the photo, no bars, no borders.\nDo not add any text, letters, logos, watermarks or captions anywhere. Do not show any book in this photo. No other people in the photo.\n"
+  },
+  {
+   "source": "source/EXCEL/blank_1080x1920.png",
+   "format": "UGC-B",
+   "angle": "portret-vnuchka",
+   "prompt": "Create a photo of a 25-year-old Bulgarian young woman at her grandmother's home in Bulgaria on a Sunday afternoon. She has long straight dark brown hair in a loose messy bun, dark eyes, natural light make-up. She wears an oversized beige hoodie and small silver earrings. She sits at a dining table in a bright old-fashioned living room (bookshelf, plants, lace curtains, daylight), an open laptop in front of her (screen turned away from the camera). Slightly tired, friendly expression, looking straight into the camera.\n\nPHOTO STYLE (critical): it must look like a real, unedited photo taken with an ordinary smartphone camera (like an Instagram story or a selfie video still). Natural light, natural colours, real skin texture with pores and fine lines, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT a stock photo, NOT an advertising photo, no beauty filter, no studio lighting, no heavy background blur, no HDR look.\nFRAMING: vertical 9:16, the phone is on a small stand at eye level, so the person looks straight into the lens. Upper body and face clearly visible, head in the upper third.\nThe input image is only a blank grey canvas used for size: ignore it completely and replace it entirely with the photo. The image has plain bars along two edges purely as padding: fill the whole frame naturally with the photo, no bars, no borders.\nDo not add any text, letters, logos, watermarks or captions anywhere. Do not show any book in this photo. No other people in the photo.\n"
+  }
+ ]
+}
