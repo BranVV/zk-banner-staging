@@ -1,0 +1,23 @@
+{
+ "book": "MEBELI",
+ "market": "BG",
+ "date": "2026-12-03",
+ "suffix": "scout-neponosim-fix",
+ "book_title": "Направи си сам: Дървени мебели",
+ "cover": "covers/MEBELI_BG_cover.png",
+ "source_campaign": "SCOUT тест AS-20261203-04 (Testograph „НЕКОРЕКТЕН!!“)",
+ "setting": "Bulgaria. The customer is a Bulgarian man about 52 years old, ordinary, slightly stocky, short greying hair, stubble, simple work clothes (flannel shirt or old fleece). The furniture is simple, solid, hand-made from pine and oak boards, real home-made quality (not factory perfect).",
+ "banners": [
+  {
+   "angle": "MEB-01-mreja",
+   "format": "REVIEW",
+   "ref": "source/MEBELI/ref_MEBELI_testograph.png",
+   "book": "held",
+   "layout": "0-14% only white background. 16-25% the headline. 26-31% the subheadline. 32-62% the two photos side by side. 63-78% the body text. 79-83% the last line. 84-86% the tiny disclaimer. 87-100% only white background.",
+   "scene": "Clean WHITE background like a printed notice (structure like IMAGE 2: huge black headline on white, then a person photo on the left and proof on the right, then text). LEFT: a natural phone photo of the man in his small home workshop/garage, sawdust on his sleeve, looking into the camera with a slightly proud, slightly tired expression, holding the real book in one hand next to his face (medium size, cover fully visible). RIGHT: instead of any chat, a neat 3x3 grid of nine square phone photos of furniture he made at home: a wall shelf, a garden bench, a bedside cabinet, a small dining table, a stool, a bookshelf, a shoe rack, a coffee table, a TV stand, each in an ordinary Bulgarian home or yard, real amateur phone photos. NO chat bubbles, NO messages, NO emoji, NO app interface of any kind.",
+   "text": "1) Huge black heavy condensed headline: \"НЕПОНОСИМ!!\"\n2) Subheadline, black, bold, centred: \"За пръв и последен път го казваме публично.\"\n3) Body text, black, regular, centred, with the book title in bold: \"Поръча „Направи си сам: Дървени мебели“ през октомври. От две седмици ни праща снимки на всяка мебел, която е сковал. Вече имаме 14.\"\n4) Last line, black, with „над 40 000 клиенти“ in bold: \"От над 40 000 клиенти той е първият, който ни засипа така.\"\n5) VERY small grey disclaimer at the very bottom (about 1.5% of the banner height, the smallest text on the banner): \"*Персонажът е генериран с изкуствен интелект. Не го приемай навътре!\"",
+   "format_note": "Typography here: black text on white (not white text), like a printed public notice. NO CTA button and no arrow anywhere in this banner (ignore any CTA rule below).",
+   "allowed_text": "the tiny disclaimer line"
+  }
+ ]
+}
