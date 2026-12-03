@@ -1,0 +1,45 @@
+{
+ "book": "DRAWING",
+ "market": "BG",
+ "date": "2026-12-03",
+ "suffix": "scout-prekali",
+ "book_title": "Просто нарисувай!",
+ "cover": "covers/DRAWING_BG_cover.png",
+ "source_campaign": "SCOUT тест AS-20261203-04 (Testograph „НЕКОРЕКТЕН!!“)",
+ "setting": "Bulgaria. The customer is a Bulgarian woman about 50 years old, ordinary, kind face, shoulder-length dark blond hair, simple home cardigan. Her drawings are real amateur drawings done on white paper with pencil, then watercolor and pastels, clearly improving from very simple (a line, a cup) to quite good (a still life with shadows, a small watercolor landscape, a cat in pastel).",
+ "banners": [
+  {
+   "angle": "DRW-01-mreja",
+   "format": "REVIEW",
+   "ref": "source/MEBELI/ref_MEBELI_testograph.png",
+   "book": "held",
+   "layout": "0-14% only white background. 16-25% the headline. 26-31% the subheadline. 32-62% the two photos side by side. 63-78% the body text. 79-83% the last line. 84-86% the tiny disclaimer. 87-100% only white background.",
+   "scene": "Clean WHITE background like a printed public notice (structure like IMAGE 3: huge black headline on white, then a person photo on the left and proof on the right, then text). LEFT: a natural phone photo of the woman at her kitchen table holding a pencil in one hand and the real book in the other next to her face (medium size, cover fully visible), slightly proud smile. RIGHT: instead of any chat, a neat 3x3 grid of nine square phone photos of her drawings on paper, ordered from simplest to best: a few pencil lines, a cup, a cat outline, an apple with shading, a vase with flowers, a small house, a watercolor landscape, a pastel cat, a still life with light and shadow. NO chat bubbles, NO messages, NO emoji, NO app interface.",
+   "text": "1) Huge black heavy condensed headline: \"ПРЕКАЛИ!!\"\n2) Subheadline, black, bold, centred: \"За пръв и последен път го казваме публично.\"\n3) Body text, black, regular, centred, with the book title in bold: \"Поръча „Просто нарисувай!“ преди месец. Оттогава всяка сутрин ни праща по една рисунка. Вече са 30.\"\n4) Last line, black, with „над 40 000 клиенти“ in bold: \"От над 40 000 клиенти тя е първата, която ни засипа така.\"\n5) VERY small grey disclaimer at the very bottom (about 1.5% of the banner height, the smallest text on the banner): \"*Персонажът е генериран с изкуствен интелект. Не го приемай навътре!\"",
+   "format_note": "Typography here: black text on white (not white text), like a printed public notice. NO CTA button and no arrow anywhere in this banner (ignore any CTA rule below).",
+   "allowed_text": "the tiny disclaimer line"
+  },
+  {
+   "angle": "DRW-02-hladilnik",
+   "format": "UGLY",
+   "ref": "source/MEBELI/ref_MEBELI_testograph.png",
+   "book": "lying",
+   "layout": "0-14% only background (the fridge continues). 16-27% the headline sheet. 28-34% the subheadline. 35-66% the drawings on the fridge and the yellow sticky note. 67-80% the body text. 81-86% the last line. 87-100% only background.",
+   "scene": "Close phone photo of a white fridge door in a small warehouse office kitchen, completely covered with about 30 of her drawings held by colourful fridge magnets, slightly overlapping and crooked. In the middle a yellow sticky note handwritten with black marker. At the top a white A4 sheet held by magnets with the headline written by hand in thick red marker. The text blocks below are on white paper strips held by magnets (handwritten-looking black marker, clearly legible). On the counter next to the fridge, near a coffee machine, the real book lies, small to medium size (about 22% of the width), not covering text. No person.",
+   "text": "1) Headline, thick red marker on a white sheet: \"ПРЕКАЛИ!!\"\n2) Subheadline, black marker on a paper strip: \"За пръв и последен път го казваме публично.\"\n3) On the yellow sticky note, handwritten: \"ПАК ТЯ!! (30)\"\n4) Body text, black marker on a paper strip: \"Поръча „Просто нарисувай!“ преди месец. Оттогава всяка сутрин ни праща по една рисунка. Вече са 30.\"\n5) Last line, black marker, „над 40 000 клиенти“ underlined: \"От над 40 000 клиенти тя е първата, която ни засипа така.\"",
+   "format_note": "No disclaimer here (no person). NO CTA button and no arrow anywhere in this banner (ignore any CTA rule below).",
+   "allowed_text": "the yellow sticky note"
+  },
+  {
+   "angle": "DRW-03-30-risunki",
+   "format": "PROMISE",
+   "ref": "source/MEBELI/ref_MEBELI_testograph.png",
+   "book": "held",
+   "layout": "0-14% only background. 16-26% the headline stamp. 27-32% the subheadline. 33-70% the woman with her drawings. 71-80% the body text. 81-84% the last line. 85-86% the tiny disclaimer. 87-100% only background.",
+   "scene": "Natural phone photo in her ordinary Bulgarian living room, warm daylight. She sits at the table, proud, holding the real book at chest height (medium size). Around her, spread on the table and pinned on the wall behind her, her 30 drawings from the simplest to the best watercolor and pastel ones, so it looks like a lot. A dark semi-transparent band behind the lower text for legibility.",
+   "text": "1) Headline as a big red rubber-stamp style text, slightly rotated: \"ПРЕКАЛИ!!\"\n2) Subheadline, white bold with dark shadow: \"Вече имаме 30 рисунки. Пощата ни е пълна.\"\n3) Body text, white, on the dark band: \"Поръча „Просто нарисувай!“ преди месец. Оттогава всяка сутрин ни праща по една рисунка. Вече са 30.\"\n4) Last line, white, „над 40 000 клиенти“ in yellow: \"От над 40 000 клиенти тя е първата, която ни засипа така.\"\n5) VERY small light-grey disclaimer at the very bottom (about 1.5% of the banner height, the smallest text): \"*Персонажът е генериран с изкуствен интелект. Не го приемай навътре!\"",
+   "format_note": "Composition like a home photo, not like IMAGE 3. NO CTA button and no arrow anywhere in this banner (ignore any CTA rule below).",
+   "allowed_text": "the tiny disclaimer line"
+  }
+ ]
+}
