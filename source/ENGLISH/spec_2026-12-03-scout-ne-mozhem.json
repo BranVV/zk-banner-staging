@@ -1,0 +1,45 @@
+{
+ "book": "ENGLISH",
+ "market": "BG",
+ "date": "2026-12-03",
+ "suffix": "scout-ne-mozhem",
+ "book_title": "Английски език за начинаещи",
+ "cover": "covers/ENGLISH_BG_cover.png",
+ "source_campaign": "SCOUT тест AS-20261203-04 (Testograph „НЕКОРЕКТЕН!!“)",
+ "setting": "Bulgaria. The customer is an ordinary Bulgarian man about 50 years old, kind tired face, short greying dark hair, light stubble, simple sweater. His notebook is an ordinary squared school notebook (A5) with English phrases handwritten in blue ballpoint pen, getting longer and more confident page by page (from 'Hello, my name is Georgi.' and 'How are you?' to full sentences like 'Could I have a coffee, please?', 'I would like to book a room for two nights.', 'Where is the nearest station?'). All English words in the notebook must be correctly spelled real English.",
+ "banners": [
+  {
+   "angle": "ENG-01-mreja",
+   "format": "REVIEW",
+   "ref": "source/MEBELI/ref_MEBELI_testograph.png",
+   "book": "held",
+   "layout": "0-12% only white background. 13-24% the headline. 25-30% the subheadline. 31-62% the two photos side by side. 63-78% the body text. 79-83% the last line. 84-86% the tiny disclaimer. 87-100% only white background.",
+   "scene": "Clean WHITE background like a printed public notice (structure like IMAGE 3: huge black headline on white, then a person photo on the left and proof on the right, then text). LEFT: a natural phone photo of the man at his kitchen table holding a blue pen in one hand and the real book in the other next to his face (medium size, cover fully visible), modest proud smile, an open notebook in front of him. RIGHT: instead of any chat, a neat 3x3 grid of nine square phone photos of pages of his squared notebook with handwritten English phrases, ordered from shortest to longest and most confident. NO chat bubbles, NO messages, NO emoji, NO app interface.",
+   "text": "1) Huge black heavy condensed headline: \"НЕ МОЖЕМ ДА ГО СПРЕМ!!\" (exactly TWO exclamation marks at the end: !!)\n2) Subheadline, black, bold, centred: \"За пръв и последен път го казваме публично.\"\n3) Body text, black, regular, centred, with the book title in bold: \"Поръча „Английски език за начинаещи“ преди месец. Оттогава всяка сутрин ни праща нова страница от тетрадката си. Вече са 30.\"\n4) Last line, black, with „над 40 000 клиенти“ in bold: \"От над 40 000 клиенти той е първият, който ни засипа така.\"\n5) VERY small grey disclaimer at the very bottom (about 1.5% of the banner height, the smallest text on the banner): \"*Персонажът е генериран с изкуствен интелект. Не го приемай навътре!\"",
+   "format_note": "Typography here: black text on white (not white text), like a printed public notice. NO CTA button and no arrow anywhere in this banner (ignore any CTA rule below).",
+   "allowed_text": "the handwritten English phrases inside the notebook photos and the tiny disclaimer line"
+  },
+  {
+   "angle": "ENG-02-tablo",
+   "format": "UGLY",
+   "ref": "source/MEBELI/ref_MEBELI_testograph.png",
+   "book": "lying",
+   "layout": "0-12% only background. 13-24% the headline. 25-30% the subheadline. 31-68% the cork board full of notebook pages (no overlay text there). 69-80% the body text. 81-86% the last line. 87-100% only background.",
+   "scene": "Phone photo of a large cork board on the wall of a small book warehouse office (parcels and shelves with books visible at the sides), completely covered with about 30 torn-out squared notebook pages with handwritten English phrases in blue pen, pinned with colourful push pins, slightly overlapping and crooked. ONLY notebook pages on the board: no sticky notes, no printed signs, no Bulgarian writing on the board. On a stack of parcels below the board the real book lies, small to medium size (about 22% of the width), not covering text. No person. ALL BULGARIAN TEXT IS A CLEAN GRAPHIC OVERLAY on top of the photo (like a normal ad layout), NOT physical paper on the board: the headline area and the lower text area have a soft dark gradient / semi-transparent dark band behind the text for legibility.",
+   "text": "1) Headline overlay, huge heavy condensed red #E8232A letters with a thin white outline: \"НЕ МОЖЕМ ДА ГО СПРЕМ!!\" (exactly TWO exclamation marks at the end: !!)\n2) Subheadline overlay, white bold with dark shadow: \"30 страници с английски фрази. От един клиент.\"\n3) Body text overlay, white, on the dark band: \"Поръча „Английски език за начинаещи“ преди месец. Оттогава всяка сутрин ни праща нова страница от тетрадката си.\"\n4) Last line overlay, white, „Good morning“ in yellow #F5C518: \"Колегите вече се поздравяват с „Good morning“.\"",
+   "format_note": "Bulgarian text is overlaid typography, not handwritten notes. No disclaimer here (no person). NO CTA button and no arrow anywhere in this banner (ignore any CTA rule below).",
+   "allowed_text": "the handwritten English phrases on the pinned notebook pages"
+  },
+  {
+   "angle": "ENG-03-recepcia",
+   "format": "PROMISE",
+   "ref": "source/MEBELI/ref_MEBELI_testograph.png",
+   "book": "held",
+   "layout": "0-12% only background. 13-24% the headline stamp. 25-31% the subheadline. 32-70% the man at the reception. 71-81% the body text. 82-84% the tiny disclaimer. 85-100% only background.",
+   "scene": "Natural holiday phone photo at the reception desk of a simple hotel abroad (warm daylight, keys and a small bell on the counter, a friendly receptionist behind the desk seen from the side, her face not the focus). The man stands at the desk relaxed and smiling, talking to her; in one hand he holds his open squared notebook with handwritten English phrases, the real book (medium size, cover visible) lies on the counter next to his hand. Over-the-shoulder / side view, no screens. A dark semi-transparent band behind the lower text for legibility.",
+   "text": "1) Headline as a big red rubber-stamp style text, slightly rotated: \"НЕ МОЖЕМ ДА ГО СПРЕМ!!\" (exactly TWO exclamation marks at the end: !!)\n2) Subheadline, white bold with dark shadow: \"Последната снимка, която ни прати: той, рецепцията и тетрадката.\"\n3) Body text, white, on the dark band: \"Преди месец не можеше да се представи на английски.\"\n4) VERY small light-grey disclaimer at the very bottom (about 1.5% of the banner height, the smallest text): \"*Персонажът е генериран с изкуствен интелект. Не го приемай навътре!\"",
+   "format_note": "Composition like a holiday photo, not like IMAGE 3. NO CTA button and no arrow anywhere in this banner (ignore any CTA rule below).",
+   "allowed_text": "the handwritten English phrases in the notebook, hotel words like 'Reception', and the tiny disclaimer line"
+  }
+ ]
+}
