@@ -1,0 +1,17 @@
+{
+  "book": "MEBELI",
+  "market": "BG",
+  "date": "2026-12-03",
+  "source_campaign": "SCOUT тест AS-20261203-04 (Testograph „НЕКОРЕКТЕН!!“)",
+  "generated_at": "2026-12-03T09:27:07+00:00",
+  "banners": [
+    {
+      "name": "MEBELI_BG_banner_MEB-03-14-mebeli",
+      "path": "BG/MEBELI/2026-12-03/MEBELI_BG_banner_MEB-03-14-mebeli.png",
+      "source": "source/MEBELI/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEBELI/2026-12-03/MEBELI_BG_banner_MEB-03-14-mebeli.png"
+    }
+  ]
+}
