@@ -1,0 +1,74 @@
+{
+ "book": "DRAWING",
+ "market": "BG",
+ "date": "2026-12-03",
+ "suffix": "scout-doodle",
+ "book_title": "Просто нарисувай!",
+ "cover": "covers/DRAWING_BG_cover.png",
+ "source_campaign": "SCOUT тест SC-20261124-03 (DOODLE)",
+ "setting": "The setting is an ordinary Bulgarian apartment, cozy winter evening, warm lamp light, lived-in. Any person is a Bulgarian woman about 45 years old, only her hand is visible.",
+ "banners": [
+  {
+   "angle": "DOO-01-pov-korica",
+   "format": "INUSE",
+   "ref": "source/DRAWING/ref_DRAWING_doodle.jpg",
+   "book": "lying",
+   "layout": "0-15% only table background. 17-34% the headline. 36-78% the sketchbook with the hand drawing. 80-87% the CTA button. 88-100% only table background.",
+   "scene": "Phone photo from above (POV) of a wooden table: an open spiral sketchbook, the page almost completely filled with small cute simple doodles drawn with a black pen and lightly colored with colored pencils: little cats, a cup of tea, a snowflake, small stars, leaves, a tiny house, a smiling cloud. One small empty spot is being filled right now by a woman's hand holding a black pen. A cup of tea stands next to the sketchbook, a corner of a knitted blanket at the edge of the frame. Real, slightly imperfect phone photo, not a studio shot. The real printed book lies on the table next to the sketchbook, cover up, medium size (about 26% of the width), not covering the drawing.",
+   "text": "1) Headline, white bold text with a soft dark shadow (or dark text on a light area), 3-4 lines: \"Ако харесваш идеята да изпълниш цяла страница с малки сладки рисунки, това е хобито ти за зимата.\"\n2) CTA button: \"ЗАПОЧНИ ДА РИСУВАШ →\"",
+   "format_note": "Real phone photo, POV from above. The doodles are simple, cute, Western/European style (no Japanese text, no kanji)."
+  },
+  {
+   "angle": "DOO-02-pov",
+   "format": "INUSE",
+   "ref": "source/DRAWING/ref_DRAWING_doodle.jpg",
+   "book": "none",
+   "layout": "0-15% only table background. 17-34% the headline. 36-78% the sketchbook with the hand drawing. 80-87% the CTA button. 88-100% only table background.",
+   "scene": "Phone photo from above (POV) of a wooden table: an open spiral sketchbook, the page almost completely filled with small cute simple doodles drawn with a black pen and lightly colored with colored pencils: little cats, a cup of tea, a snowflake, small stars, leaves, a tiny house, a smiling cloud. One small empty spot is being filled right now by a woman's hand holding a black pen. A cup of tea stands next to the sketchbook, a corner of a knitted blanket at the edge of the frame. Real, slightly imperfect phone photo, not a studio shot. No book in the photo.",
+   "text": "1) Headline, white bold text with a soft dark shadow (or dark text on a light area), 3-4 lines: \"Ако харесваш идеята да изпълниш цяла страница с малки сладки рисунки, това е хобито ти за зимата.\"\n2) CTA button: \"ЗАПОЧНИ ДА РИСУВАШ →\"",
+   "format_note": "Real phone photo, POV from above. The doodles are simple, cute, Western/European style (no Japanese text, no kanji). No book cover."
+  },
+  {
+   "angle": "DOO-03-spisak-korica",
+   "format": "UGLY",
+   "ref": "source/DRAWING/ref_DRAWING_ugly.jpg",
+   "book": "lying",
+   "layout": "0-15% only table background. 17-30% the headline line. 31-62% the checklist. 64-72% the underlined line. 75-84% the CTA. 86-100% only table background.",
+   "scene": "A white notebook page photographed from above on a table, written by hand with a thick blue marker, casual handwriting, slightly slanted. In the margins a few small cute doodles in the same marker (a little cat, a cup, a star). Marker sketchbook style. The real printed book lies at the lower right edge of the page, partly on the paper, small (about 25% of the width).",
+   "text": "1) Handwritten in blue marker, larger: \"Твоят списък, за да започнеш да рисуваш:\"\n2) Checklist, each line with a hand-drawn tick box with a tick:\n\"химикалка\"\n\"моливи\"\n\"лист хартия\"\n\"тази книга\"\n3) Below, underlined twice in red marker: \"Талант: не е нужен.\"\n4) CTA: a blue marker hand-drawn button or underlined text: \"ВИЖ КАК →\"",
+   "format_note": "UGLY marker sketchbook, handwritten, not a designed graphic.",
+   "allowed_text": "the handwritten note and the doodles"
+  },
+  {
+   "angle": "DOO-04-spisak",
+   "format": "UGLY",
+   "ref": "source/DRAWING/ref_DRAWING_ugly.jpg",
+   "book": "none",
+   "layout": "0-15% only table background. 17-30% the headline line. 31-62% the checklist. 64-72% the underlined line. 75-84% the CTA. 86-100% only table background.",
+   "scene": "A white notebook page photographed from above on a table, written by hand with a thick blue marker, casual handwriting, slightly slanted. In the margins a few small cute doodles in the same marker (a little cat, a cup, a star). Marker sketchbook style. No real book in the photo.",
+   "text": "1) Handwritten in blue marker, larger: \"Твоят списък, за да започнеш да рисуваш:\"\n2) Checklist, each line with a hand-drawn tick box with a tick:\n\"химикалка\"\n\"моливи\"\n\"лист хартия\"\n\"тази книга\"\n3) Below, underlined twice in red marker: \"Талант: не е нужен.\"\n4) CTA: a blue marker hand-drawn button or underlined text: \"ВИЖ КАК →\"",
+   "format_note": "UGLY marker sketchbook, handwritten, not a designed graphic. No book cover.",
+   "allowed_text": "the handwritten note and the doodles"
+  },
+  {
+   "angle": "DOO-05-split-korica",
+   "format": "SPLIT-PAIN",
+   "ref": "source/DRAWING/ref_DRAWING_split.png",
+   "book": "standing",
+   "layout": "0-15% only photo background. 17-30% the hook. 31-36% the smaller line. 38-78% the two photo halves continue. 80-87% the CTA button. 88-100% only photo background.",
+   "scene": "A photo split vertically in two halves like two phone photos side by side, the same open sketchbook on the same wooden table, warm lamp light. LEFT half: the page is completely empty and white, a black pen lies on it. RIGHT half: the same page full of small cute simple doodles drawn with a black pen and lightly colored with colored pencils: little cats, a cup of tea, a snowflake, small stars, leaves, a tiny house, a smiling cloud, a cup of tea next to it. Phone-photo look, not a studio shot. On the right half the real printed book stands leaning next to the sketchbook, cover facing the viewer, medium size.",
+   "text": "1) Hook across the top, white bold text with a soft dark shadow: \"Мислиш, че не можеш да рисуваш?\"\n2) Under it, smaller white italic text: \"Започни с една малка рисунка.\"\n3) CTA button: \"НАУЧИ СЕ КАК\"",
+   "format_note": "Real photo split like two phone photos, not an illustration. The cover is on the right half, not on the border."
+  },
+  {
+   "angle": "DOO-06-split",
+   "format": "SPLIT-PAIN",
+   "ref": "source/DRAWING/ref_DRAWING_split.png",
+   "book": "none",
+   "layout": "0-15% only photo background. 17-30% the hook. 31-36% the smaller line. 38-78% the two photo halves continue. 80-87% the CTA button. 88-100% only photo background.",
+   "scene": "A photo split vertically in two halves like two phone photos side by side, the same open sketchbook on the same wooden table, warm lamp light. LEFT half: the page is completely empty and white, a black pen lies on it. RIGHT half: the same page full of small cute simple doodles drawn with a black pen and lightly colored with colored pencils: little cats, a cup of tea, a snowflake, small stars, leaves, a tiny house, a smiling cloud, a cup of tea next to it. Phone-photo look, not a studio shot. No book cover visible.",
+   "text": "1) Hook across the top, white bold text with a soft dark shadow: \"Мислиш, че не можеш да рисуваш?\"\n2) Under it, smaller white italic text: \"Започни с една малка рисунка.\"\n3) CTA button: \"НАУЧИ СЕ КАК\"",
+   "format_note": "Real photo split like two phone photos, not an illustration. No book cover."
+  }
+ ]
+}
