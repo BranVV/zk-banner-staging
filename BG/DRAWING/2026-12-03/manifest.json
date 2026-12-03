@@ -2,16 +2,16 @@
   "book": "DRAWING",
   "market": "BG",
   "date": "2026-12-03",
-  "source_campaign": "SCOUT тест SC-20261124-03 (DOODLE)",
-  "generated_at": "2026-12-03T07:19:37+00:00",
+  "source_campaign": "SCOUT тест AS-20261203-04 (Testograph „НЕКОРЕКТЕН!!“)",
+  "generated_at": "2026-12-03T10:26:56+00:00",
   "banners": [
     {
-      "name": "DRAWING_BG_banner_DOO-06-split",
-      "path": "BG/DRAWING/2026-12-03/DRAWING_BG_banner_DOO-06-split.png",
+      "name": "DRAWING_BG_banner_DRW-03-30-risunki",
+      "path": "BG/DRAWING/2026-12-03/DRAWING_BG_banner_DRW-03-30-risunki.png",
       "source": "source/DRAWING/blank_1080x1350.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/DRAWING/2026-12-03/DRAWING_BG_banner_DOO-06-split.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/DRAWING/2026-12-03/DRAWING_BG_banner_DRW-03-30-risunki.png"
     }
   ]
 }
