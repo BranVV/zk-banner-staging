@@ -1,0 +1,17 @@
+{
+  "book": "ENGLISH",
+  "market": "BG",
+  "date": "2026-12-03",
+  "source_campaign": "SCOUT тест AS-20261203-04 (Testograph „НЕКОРЕКТЕН!!“)",
+  "generated_at": "2026-12-03T11:56:35+00:00",
+  "banners": [
+    {
+      "name": "ENGLISH_BG_banner_ENG-03-recepcia",
+      "path": "BG/ENGLISH/2026-12-03/ENGLISH_BG_banner_ENG-03-recepcia.png",
+      "source": "source/ENGLISH/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/ENGLISH/2026-12-03/ENGLISH_BG_banner_ENG-03-recepcia.png"
+    }
+  ]
+}
