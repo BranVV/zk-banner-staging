@@ -2,20 +2,20 @@
  "book": "DRAWING",
  "market": "BG",
  "date": "2026-12-03",
- "suffix": "scout-prekali-fix",
+ "suffix": "scout-prekali-fix3",
  "book_title": "Просто нарисувай!",
  "cover": "covers/DRAWING_BG_cover.png",
  "source_campaign": "SCOUT тест AS-20261203-04 (Testograph „НЕКОРЕКТЕН!!“)",
  "setting": "Bulgaria. The customer is a Bulgarian woman about 50 years old, ordinary, kind face, shoulder-length dark blond hair, simple home cardigan. Her drawings are real amateur drawings done on white paper with pencil, then watercolor and pastels, clearly improving from very simple (a line, a cup) to quite good (a still life with shadows, a small watercolor landscape, a cat in pastel).",
  "banners": [
   {
-   "angle": "DRW-02v2-hladilnik",
+   "angle": "DRW-02v3-hladilnik",
    "format": "UGLY",
    "ref": "source/MEBELI/ref_MEBELI_testograph.png",
    "book": "lying",
    "layout": "0-14% only background (the fridge continues). 16-26% the headline. 27-32% the subheadline. 33-68% the fridge door full of drawings (no text there). 69-80% the body text. 81-86% the last line. 87-100% only background.",
    "scene": "Phone photo of a white fridge door in a small warehouse office kitchen, completely covered with about 30 of her drawings on paper held by colourful fridge magnets, slightly overlapping and crooked. ONLY drawings on the fridge: no paper notes, no sticky notes, no written sheets, no letters on the fridge. On the counter next to the fridge, near a coffee machine, the real book lies, small to medium size (about 22% of the width), not covering text. No person. ALL TEXT IS A CLEAN GRAPHIC OVERLAY on top of the photo (like a normal ad layout), NOT physical paper on the fridge: the headline area and the lower text area have a soft dark gradient / semi-transparent dark band behind the text for legibility.",
-   "text": "1) Headline overlay, huge heavy condensed red #E8232A letters with a thin white outline: \"ПРЕКАЛИ!!\"\n2) Subheadline overlay, white bold with dark shadow: \"За пръв и последен път го казваме публично.\"\n3) Body text overlay, white, on the dark band: \"Поръча „Просто нарисувай!“ преди месец. Оттогава всяка сутрин ни праща по една рисунка. Вече са 30.\"\n4) Last line overlay, white, „над 40 000 клиенти“ in yellow #F5C518: \"От над 40 000 клиенти тя е първата, която ни засипа така.\"",
+   "text": "1) Headline overlay, huge heavy condensed red #E8232A letters with a thin white outline: \"ПРЕКАЛИ!!\" (the word ПРЕКАЛИ followed by exactly TWO exclamation marks: !!)\n2) Subheadline overlay, white bold with dark shadow: \"За пръв и последен път го казваме публично.\"\n3) Body text overlay, white, on the dark band: \"Поръча „Просто нарисувай!“ преди месец. Оттогава всяка сутрин ни праща по една рисунка. Вече са 30.\"\n4) Last line overlay, white, „над 40 000 клиенти“ in yellow #F5C518: \"От над 40 000 клиенти тя е първата, която ни засипа така.\"",
    "format_note": "Text is overlaid typography, not handwritten notes. No disclaimer here (no person). NO CTA button and no arrow anywhere in this banner (ignore any CTA rule below)."
   }
  ]
