@@ -2,14 +2,14 @@
  "book": "MEBELI",
  "market": "BG",
  "date": "2026-12-03",
- "suffix": "scout-neponosim-fix",
+ "suffix": "scout-neponosim-fix2",
  "book_title": "Направи си сам: Дървени мебели",
  "cover": "covers/MEBELI_BG_cover.png",
  "source_campaign": "SCOUT тест AS-20261203-04 (Testograph „НЕКОРЕКТЕН!!“)",
  "setting": "Bulgaria. The customer is a Bulgarian man about 52 years old, ordinary, slightly stocky, short greying hair, stubble, simple work clothes (flannel shirt or old fleece). The furniture is simple, solid, hand-made from pine and oak boards, real home-made quality (not factory perfect).",
  "banners": [
   {
-   "angle": "MEB-01-mreja",
+   "angle": "MEB-01v2-mreja",
    "format": "REVIEW",
    "ref": "source/MEBELI/ref_MEBELI_testograph.png",
    "book": "held",
