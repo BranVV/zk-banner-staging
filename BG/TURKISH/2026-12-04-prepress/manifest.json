@@ -1,0 +1,17 @@
+{
+  "book": "TURKISH",
+  "market": "BG",
+  "date": "2026-12-04-prepress",
+  "source_campaign": "Предпечат RS/RO - рекламна страница (без текст) и бонус страница",
+  "generated_at": "2026-12-04T11:33:15+00:00",
+  "banners": [
+    {
+      "name": "TURKISH_BG_BONUS160_illustration",
+      "path": "BG/TURKISH/2026-12-04-prepress/TURKISH_BG_BONUS160_illustration.png",
+      "source": "source/TURKISH/TURKISH_BG_style_girl.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/TURKISH/2026-12-04-prepress/TURKISH_BG_BONUS160_illustration.png"
+    }
+  ]
+}
