@@ -1,0 +1,17 @@
+{
+  "book": "EXCEL",
+  "market": "BG",
+  "date": "2026-12-04-bonuses",
+  "source_campaign": "Бонуси за продажбената страница Excel BG, вариант B на A/B теста (04.12.2026)",
+  "generated_at": "2026-12-04T13:07:18+00:00",
+  "banners": [
+    {
+      "name": "EXCEL_BG_BONUS_shortcuts",
+      "path": "BG/EXCEL/2026-12-04-bonuses/EXCEL_BG_BONUS_shortcuts.png",
+      "source": "source/EXCEL/EXCEL_BG_bonus_canvas.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/EXCEL/2026-12-04-bonuses/EXCEL_BG_BONUS_shortcuts.png"
+    }
+  ]
+}
