@@ -51,6 +51,7 @@ TYPO = ("TYPOGRAPHY RULES (critical):\n"
         "- All text is Bulgarian Cyrillic. Render every text line EXACTLY as given, character by character, including punctuation and quotation marks. Do not translate, correct, shorten, re-order or add any words.\n"
         "- Use a heavy, clean, condensed sans-serif for headlines (like Oswald Bold / Bebas-style weight but with full Cyrillic), unless the format below says otherwise.\n"
         "- Text must be large and clearly legible on a phone at 380px width: headline lines at least ~6% of the banner height, subheadline ~3.5%, CTA text ~3.5%. Keep generous side margins (about 6% of the width).\n"
+        "- Text INSIDE the scene that carries the idea (handwritten diary lines, notes, sticky notes, calendar marks, signposts, labels) must ALSO be clearly legible on a phone: each such line at least ~3.5% of the banner height, bold strokes, high contrast; show only a few such lines rather than many small ones (Bran, 04.12.2026).\n"
         "- Strong contrast only: white or near-black text; accent words in warm yellow #F5C518; no grey text on dark backgrounds.\n"
         "- CTA = rounded pill button in vivid red #E8232A with bold white uppercase text and an arrow →, centred near the bottom of the central area.\n"
         "- No other text, logos, watermarks, prices of the book, percentages or website addresses anywhere.\n\n")
