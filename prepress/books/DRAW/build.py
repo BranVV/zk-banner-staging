@@ -115,7 +115,7 @@ css = f'''
 @page front {{ @bottom-right {{ content: none; }} @bottom-left {{ content: none; }} }}
 section.title, section.imp {{ page: front; }}
 html {{ font-family: "Fira Sans"; font-size: {FONT}pt; line-height: {LEAD}; color: #000; hyphens: auto;
-  hyphenate-limit-chars: 6 3 3; }}
+  hyphenate-limit-chars: 6 3 3; hyphenate-character: "-"; }}
 body {{ margin: 0; }}
 p {{ margin: 0 0 {FONT*0.45:.2f}pt 0; text-indent: 5mm; text-align: justify; orphans: 2; widows: 2; }}
 p.num {{ text-indent: 0; padding-left: 5mm; text-align: left; margin-bottom: {FONT*0.2:.2f}pt; }}

@@ -15,7 +15,7 @@ css = f"""@page{{size:315mm 220mm;margin:0}}body{{margin:0}}
 .fs{{left:{P(487):.1f}mm;width:{P(363):.1f}mm;top:{P(553):.1f}mm;font:400 17.5pt/1 'Fira Sans';color:#222;letter-spacing:.01em}}
 .bh{{left:{P(60):.1f}mm;width:{P(327):.1f}mm;top:{P(128):.1f}mm;font:700 14pt/1.18 'Liberation Serif';color:#222}}
 .bh .l1{{font-size:19pt}}
-.bt{{left:{P(87):.1f}mm;width:{P(272):.1f}mm;top:{P(204):.1f}mm;font:400 9.4pt/{P(13.4):.2f}mm 'Fira Sans';color:#222;text-align:justify;hyphens:auto}}
+.bt{{left:{P(87):.1f}mm;width:{P(272):.1f}mm;top:{P(204):.1f}mm;font:400 9.4pt/{P(13.4):.2f}mm 'Fira Sans';color:#222;text-align:justify;hyphens:auto;hyphenate-character:'-'}}
 .bt p{{margin:0}} .bt b{{font-weight:700}}
 .sp{{left:{P(447)-100:.1f}mm;top:{P(397)-5:.1f}mm;width:200mm;height:10mm;transform:rotate(90deg);display:flex;align-items:center;white-space:nowrap}}
 .sp .s1{{position:absolute;left:{P(223)-P(397)+100:.1f}mm;font:700 15.5pt 'Liberation Serif';color:#222}}
