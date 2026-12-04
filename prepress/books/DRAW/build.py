@@ -19,12 +19,13 @@ IMGW = {int(k): v for k, v in FIT.get('imgw', {}).items()}   # смалени к
 
 def inline(x):
     x = x.replace('</b><b>', '').replace('<b></b>', '').replace('</b> <b>', ' ')
+    x = re.sub(r'(?<=[|/\\\-()~•]) (?=[|/\\\-()~•])', '\u00a0', x)   # редиците от знаци (- | / \\) не се чупят
     x = x.replace('→', '<span class="ar">→</span>')
     return x.strip()
 
 TITLE1, TITLE2 = 'CRTAJ', 'SA LAKOĆOM!'
 SUB = 'PRAKTIČNI PRIRUČNIK ZA CRTANJE'
-AUTHOR = 'ALEKSANDAR JOVANOVIĆ'
+# без автор в книгата и на корицата - решено от Bran 04.12.2026
 
 out = []; toc = []; lst = None; n_id = 0
 def close():
@@ -45,7 +46,10 @@ for i, b in enumerate(B):
     x = inline(x)
     if t == 'bul':
         if lst is None: lst = []
-        lst.append(f'<li>{x}</li>'); continue
+        head, *rest = x.split('@@p@@')            # в BG грешно слепен абзац след точка (1798, 1997)
+        lst.append(f'<li>{head}</li>')
+        if rest: close(); out.extend(f'<p>{r}</p>' for r in rest)
+        continue
     close(); n_id += 1; aid = f'a{n_id}'
     if t == 'part':
         out.append(f'<div class="part" id="{aid}"><div class="pt">{x}</div></div>')
@@ -88,7 +92,7 @@ for kind, txt, aid in toc:
 
 notes = ''.join('<section class="notes"><div class="nh">BELEŠKE</div>' + '<div class="nl"></div>' * 24 + '</section>' for _ in range(NOTES))
 front = f'''
-<section class="title"><div class="au">{AUTHOR}</div>
+<section class="title">
 <div class="tb"><div class="t1">{TITLE1}</div><div class="t2">{TITLE2}</div><div class="t3">{SUB}</div></div>
 <div class="city">Sofija 2026</div></section>
 <section class="imp">
