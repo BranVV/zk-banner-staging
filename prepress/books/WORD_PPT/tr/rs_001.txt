@@ -1,0 +1,326 @@
+0|UVOD
+1|ZAŠTO WORD I POWERPOINT IZGLEDAJU SLOŽENIJE NEGO ŠTO JESU
+2|Kada prvi put otvoriš Word ili PowerPoint, ekran može da deluje pretrpano. U gornjem delu ima na desetine dugmadi, kartica, menija i komandi. Neke su poznate, druge zvuče tehnički, a treće kao da nemaju nikakvog smisla dok ne shvatiš čemu služe.
+3|Istina je da Word i PowerPoint nisu teški. Oni jednostavno imaju mnogo više funkcija nego što ih početnik koristi u svakodnevnom radu.
+4|<b>WORD SE, NA PRIMER, MOŽE KORISTITI ZA:</b>
+5|kratke beleške;
+6|pisma;
+7|izveštaje;
+8|ponude;
+9|biografije;
+10|materijale za učenje;
+11|duge dokumente;
+12|knjige.
+13|<b>POWERPOINT SE MOŽE KORISTITI ZA:</b>
+14|kratke prezentacije;
+15|predstavljanje projekta;
+16|obuku;
+17|izveštaj pred kolegama;
+18|predstavljanje proizvoda;
+19|vizuelno objašnjenje ideje.
+20|To znači da programi moraju da nude alatke za mnogo različitih situacija. Ali to ne znači da ti moraš da koristiš sve.
+21|Da bi napravio dobro uređen Word dokument, često ti je dovoljno nekoliko osnovnih veština: da uneseš tekst, da ga podeliš na pasuse, da napraviš naslove, da koristiš liste, da dodaš tabelu ili sliku i na kraju da pravilno sačuvaš dokument.
+22|Isto važi i za PowerPoint. Za jasnu prezentaciju ne moraš da poznaješ svaku animaciju, efekat ili podešavanje. Mnogo je važnije da znaš kako da podeliš informacije po slajdovima, kako da rasporediš tekst i slike i kako da ne pretrpaš ekran.
+23|NE MORAŠ DA POZNAJEŠ SVAKO DUGME
+24|Jedna od najčešćih zabluda kod početnika je da prvo moraju da nauče sve funkcije programa, pa tek onda da počnu da rade. To gotovo nikada nije potrebno.
+25|Seti se automobila. Ne moraš da znaš kako radi svaki mehanizam ispod haube da bi mogao da voziš. Dovoljno je da znaš koje su osnovne komande i kako da ih bezbedno koristiš.
+26|<b>Sa Wordom i PowerPointom je isto.</b>
+27|Ne trudi se da zapamtiš program. Trudi se da razumeš proces. Kada znaš kakav rezultat želiš da postigneš, mnogo lakše ćeš pronaći alatku koja ti je potrebna.
+28|NAJČEŠĆA GREŠKA: KLIKTANJE NASUMICE
+29|Kada radiš tako što stalno eksperimentišeš, gubiš vreme i nikada nisi potpuno siguran kako si došao do krajnjeg rezultata. Ako za nedelju dana moraš ponovo da uradiš isto, opet počinješ ispočetka.
+30|Zato u ovoj knjizi nećemo raditi nasumičnim kliktanjem. Koristićemo sistem.
+31|Pre nego što počnemo, postavljaćemo sebi nekoliko jednostavnih pitanja:
+32|Šta treba da napravim?
+33|Kako to treba da bude uređeno?
+34|Koji sadržaj treba da ima?
+35|Koji dodatni elementi su potrebni?
+36|Kako ću proveriti da li je sve gotovo?
+37|To je osnovna ideja sistema C.L.E.A.R., koji ćemo koristiti kroz celu knjigu.
+38|Umesto:
+39|„Pritisnuću ovo dugme pa da vidim šta će se desiti.“
+40|počećeš da razmišljaš:
+41|„Znam kakav rezultat želim. Sada mi treba prava alatka.“
+42|Ova mala promena u načinu razmišljanja štedi ogromnu količinu vremena. A najvažnije - stvara sigurnost. Ako nešto pođe naopako, ne moraš da paničiš. Skoro uvek možeš da poništiš poslednju radnju, proveriš podešavanje i pokušaš ponovo na pravi način.
+43|Cilj ove knjige nije da nikada ne pogrešiš. Cilj je da znaš šta radiš, zašto to radiš i kako da popraviš stvari kada ne uspeju iz prvog pokušaja. Kada usvojiš ovaj pristup, prazan Word dokument više neće biti strašan. Ni prazan PowerPoint slajd više neće biti problem.
+45|DEO I. POČETAK
+46|POGLAVLJE 1. WORD I POWERPOINT BEZ STRAHA
+47|U ovom poglavlju videćeš šta su Word i PowerPoint, kako izgleda njihov radni ekran, gde se nalaze najvažnije alatke i kako da praviš, otvaraš i čuvaš fajlove.
+48|Ne pokušavaj da zapamtiš sve već iz prvog čitanja. Cilj je da prvo počneš da prepoznaješ osnovne delove programa.
+49|1.1 ŠTA JE WORD I ZA ŠTA SE KORISTI
+50|Microsoft Word je program za pravljenje i uređivanje tekstualnih dokumenata.
+51|Kada želiš da napišeš pismo, izveštaj, ponudu, biografiju, zahtev, materijal za učenje ili neki drugi dokument, Word je jedan od najčešće korišćenih programa.
+52|U njemu ne možeš samo da pišeš tekst, već i da ga urediš.
+53|Možeš da praviš:
+54|naslove;
+55|podnaslove;
+56|pasuse;
+57|liste;
+58|tabele;
+59|slike;
+60|brojeve stranica;
+61|zaglavlja i podnožja;
+62|sadržaj;
+63|dokumente od jedne ili od stotine stranica.
+64|Word se može koristiti i za vrlo jednostavne zadatke i za složene dokumente.
+65|Na primer, možeš da napraviš:
+66|<b>Kratku belešku</b>
+67|„Sastanak će se održati u ponedeljak u 10:00 časova.“
+68|Ali možeš da napraviš i:
+69|detaljan izveštaj;
+70|priručnik;
+71|diplomski rad;
+72|ponudu za proizvod;
+73|ugovor;
+74|knjigu.
+75|Početnik, međutim, ne mora da počne od složenih mogućnosti.
+76|Na početku je dovoljno da sigurno umeš da:
+77|napraviš dokument;
+78|uneseš tekst;
+79|urediš tekst;
+80|rasporediš naslove i pasuse;
+81|dodaš potrebne elemente;
+82|sačuvaš dokument;
+83|pošalješ ili odštampaš gotov fajl.
+84|To su osnovne veštine na kojima ćemo graditi sve ostalo.
+86|1.2 ŠTA JE POWERPOINT I ZA ŠTA SE KORISTI
+87|Microsoft PowerPoint je program za pravljenje prezentacija. Umesto da radiš sa stranicama koje idu jedna za drugom kao u Wordu, ovde radiš sa slajdovima.
+88|Svaki slajd je poseban ekran na koji možeš da postaviš:
+89|naslov;
+90|kratak tekst;
+91|sliku;
+92|tabelu;
+93|grafikon;
+94|ikonu;
+95|oblik;
+96|video;
+97|različite vizuelne elemente.
+98|PowerPoint se koristi kada treba da predstaviš informacije drugim ljudima.
+99|Na primer:
+100|predstavljanje projekta;
+101|poslovni izveštaj;
+102|čas;
+103|obuka;
+104|prezentacija proizvoda;
+105|predstavljanje ideje;
+106|poslovni predlog;
+107|kratko predavanje;
+108|izveštaj o rezultatima.
+109|PowerPoint nije napravljen da na slajdove staviš sav svoj tekst. Prezentacija treba da <b>podrži ono što govoriš</b>, a ne da to zameni dugim pasusima.
+111|1.3 DOKUMENT NASUPROT PREZENTACIJI
+112|Word i PowerPoint se često koriste za slične teme, ali imaju različitu svrhu.
+113|Zamisli da treba da predstaviš rezultate nekog projekta. Ako treba da pošalješ detaljan izveštaj svom rukovodiocu, verovatno ćeš koristiti Word.
+114|U njega možeš da uključiš:
+115|detaljan opis;
+116|podatke;
+117|tabele;
+118|zaključke;
+119|preporuke.
+120|Ako isti projekat treba da predstaviš timu za deset minuta, verovatno ćeš koristiti PowerPoint.
+121|Tamo ćeš pokazati samo ono najvažnije:
+122|koji je cilj;
+123|šta je urađeno;
+124|kakvi su rezultati;
+125|šta sledi.
+126|Razlika se može jednostavno sažeti:
+127|<b>Word odgovara na pitanje: „Šta čovek treba da pročita?“</b><br><b>PowerPoint odgovara na pitanje: „Šta čovek treba da vidi i razume dok sluša izlaganje?“</b>
+128|1.4 KAKO IZGLEDA RADNI EKRAN
+129|Kada otvoriš Word ili PowerPoint, videćeš nekoliko osnovnih oblasti.
+130|U gornjem delu prozora obično se nalaze:
+131|naziv fajla;
+132|osnovna dugmad;
+133|kartice;
+134|traka sa alatkama.
+135|Ispod njih je glavna radna oblast. U Wordu je to stranica na kojoj pišeš. U PowerPointu je to trenutni slajd.
+136|U donjem delu prozora možeš da vidiš informacije kao što su:
+137|broj stranice;
+138|broj reči;
+139|trenutni slajd;
+140|nivo uvećanja.
+141|U zavisnosti od verzije programa i podešavanja, neki od ovih elemenata mogu izgledati malo drugačije. To nije problem. Osnovni princip ostaje isti.
+142|<b>U WORDU</b>
+143|Najveća bela oblast je stranica dokumenta. Kada klikneš na nju, pojaviće se trepćući kursor. On pokazuje mesto na kom će se pojaviti sledeći znak koji ukucaš.
+144|<b>U POWERPOINTU</b>
+145|U sredini vidiš trenutni slajd. Levo se obično vide sličice svih slajdova. Tako možeš brzo da prelaziš sa jednog na drugi.
+146|1.5 TRAKA SA ALATKAMA
+147|U gornjem delu Worda i PowerPointa nalazi se jedan od najvažnijih delova programa - traka sa alatkama. U njoj je skupljena većina komandi koje ćeš koristiti.
+148|Na prvi pogled deluje kao da ima ogroman broj dugmadi. Ali ona nisu postavljena nasumično. Alatke su raspoređene prema zadatku za koji se koriste.
+149|Na primer, alatke za rad sa tekstom su na jednom mestu. Alatke za dodavanje slika i tabela su na drugom. Podešavanja stranice ili dizajna su na posebnim karticama. To znatno olakšava rad kada shvatiš logiku.
+150|1.6 KARTICE, GRUPE I KOMANDE
+151|Traka sa alatkama je podeljena na nekoliko nivoa.
+152|<b>KARTICE</b>
+153|Na samom vrhu nalaze se kartice.
+154|File;
+155|Home;
+156|Insert;
+157|Design;
+158|Layout;
+159|Review;
+160|View.
+162|PowerPoint ima i dodatne kartice vezane za prezentacije, na primer:
+163|Transitions;
+164|Animations;
+165|Slide Show.
+166|Kada klikneš na neku karticu, ispod nje se prikazuju odgovarajuće alatke.
+167|<b>GRUPE</b>
+168|Na svakoj kartici alatke su organizovane u manje grupe.
+169|Na primer, na kartici Home mogu da postoje grupe za:
+170|font;
+171|pasus;
+172|stilove;
+173|kopiranje i lepljenje.
+174|Tako povezane alatke stoje blizu jedna drugoj.
+175|<b>KOMANDE</b>
+176|Komanda je konkretna radnja koju program izvršava.
+177|Na primer:
+178|Bold;
+179|Copy;
+180|Paste;
+181|Insert Picture;
+182|Save.
+183|To su pojedinačne komande.
+184|1.7 GDE SE NALAZE NAJVAŽNIJE ALATKE
+185|Ne moraš da koristiš sve kartice od samog početka. U svakodnevnom radu najčešće ćeš se vraćati na nekoliko njih.
+186|<b>FILE</b>
+187|Ovde se obično nalaze komande za:
+188|pravljenje novog fajla;
+189|otvaranje;
+190|čuvanje;
+191|čuvanje pod drugim imenom;
+192|štampanje;
+193|izvoz;
+194|zatvaranje.
+195|<b>HOME</b>
+196|Ovo je jedna od najčešće korišćenih kartica. Ovde ćeš naći alatke za:
+197|kopiranje;
+198|lepljenje;
+199|izbor fonta;
+200|veličinu teksta;
+201|Bold/Italic;
+202|poravnanje;
+203|liste;
+204|stilove.
+205|<b>INSERT</b>
+206|Koristi se kada želiš da dodaš nešto u dokument ili prezentaciju. Na primer:
+207|tabelu;
+208|sliku;
+209|oblik;
+210|ikonu;
+211|tekstualno polje;
+212|broj stranice.
+213|<b>LAYOUT</b>
+214|U Wordu se ovde nalaze važna podešavanja stranice:
+215|margine;
+216|orijentacija;
+217|veličina;
+218|razmaci.
+219|<b>DESIGN</b>
+220|Koristi se za vizuelni izgled dokumenta ili prezentacije. U PowerPointu je ovo posebno važna kartica, jer preko nje možeš da biraš teme i varijante dizajna.
+221|<b>REVIEW</b>
+222|Ovde možeš da nađeš alatke za proveru i uređivanje. Na primer:
+223|pravopis;
+224|komentare;
+225|praćenje izmena.
+226|<b>VIEW</b>
+227|Ova kartica menja način na koji vidiš dokument ili prezentaciju.
+228|1.8 KAKO DA PONIŠTIŠ POSLEDNJU RADNJU POMOĆU UNDO
+229|Jedna od najvažnijih alatki za početnika je <b>Undo</b>. Undo znači da poništiš poslednju radnju koju si uradio. Na primer:
+230|greškom si obrisao tekst;
+231|pomerio si sliku;
+232|promenio si veličinu;
+233|obojio si tekst pogrešnom bojom;
+234|obrisao si slajd;
+235|nešto si ispremeštao.
+236|U mnogim slučajevima ne moraš da tražiš komplikovan način da ispraviš grešku. Samo iskoristi Undo. Obično to možeš da uradiš dugmetom sa strelicom okrenutom unazad, u gornjem delu programa.
+237|Možeš da koristiš i prečicu na tastaturi: <b>Ctrl + Z</b>.
+238|Ako pritisneš Ctrl + Z nekoliko puta, možeš da poništiš nekoliko uzastopnih radnji unazad.
+239|<b>REDO</b>
+240|Ako si nešto greškom poništio, možeš da koristiš Redo. Prečica na tastaturi je: <b>Ctrl + Y.</b>
+241|1.9 KAKO DA NAPRAVIŠ NOV FAJL
+242|Kada otvoriš Word ili PowerPoint, možeš da počneš sa novim praznim fajlom. Postupak je obično ovakav:
+243|1. Otvori Word ili PowerPoint.
+244|2. Izaberi <b>New.</b>
+245|3. Izaberi <b>Blank document</b> u Wordu ili <b>Blank Presentation</b> u PowerPointu. Otvoriće se prazan fajl.
+247|1.10 KAKO DA OTVORIŠ POSTOJEĆI FAJL
+248|Ne počinješ uvek od nule. Često ćeš morati da nastaviš rad na fajlu koji si već napravio. Možeš da ga otvoriš na nekoliko načina.
+249|<b>NAČIN 1: IZ SAMOG PROGRAMA</b>
+250|Otvori Word ili PowerPoint. Izaberi: <b>File → Open</b>.
+251|Zatim pronađi fajl na svom računaru.
+252|<b>NAČIN 2: DIREKTNO IZ FASCIKLE</b>
+253|Otvori fasciklu u kojoj se nalazi fajl. Klikni dvaput na njega. Ako je program instaliran i ako je format fajla pravilno povezan, fajl će se automatski otvoriti.
+254|<b>NEDAVNO KORIŠĆENI FAJLOVI</b>
+255|Word i PowerPoint obično prikazuju listu fajlova koje si nedavno otvarao. To je zgodno kada želiš da nastaviš rad na nečemu od prethodnog dana.
+256|1.11 KAKO DA SAČUVAŠ FAJL
+257|Ako ne sačuvaš fajl, rizikuješ da izgubiš urađeni posao. Zato je dobro da stekneš naviku da redovno čuvaš. Jedan od najbržih načina je prečica na tastaturi: <b>Ctrl + S</b>.
+258|Kada nov fajl čuvaš prvi put, program će te obično pitati:
+259|gde da ga sačuva;
+260|kako da se zove;
+261|u kom formatu da ga zapiše.
+262|Izaberi fasciklu. Napiši jasno ime. Pritisni <b>Save</b>.
+263|Posle toga, svaki sledeći put kada pritisneš Ctrl + S, fajl će se ažurirati na istom mestu.
+264|<span class="emo">☑</span><b> DOBRA NAVIKA</b>
+265|Kada napraviš nov fajl, sačuvaj ga odmah na početku. Ne čekaj da završiš ceo dokument.
+266|Na primer:
+267|1. Napravi nov Word dokument.
+268|2. Odmah izaberi Save.
+269|3. Daj mu ime.
+270|4. Tek onda počni da radiš.
+271|1.12 SAVE I SAVE AS - KOJA JE RAZLIKA
+272|Ove dve komande zvuče skoro isto, ali imaju različitu svrhu.
+273|<b>Save</b> čuva trenutne izmene u postojećem fajlu.
+274|<b>Save As</b> znači da sačuvaš fajl kao nov fajl.
+275|Možeš da:
+276|mu daš novo ime;
+277|ga sačuvaš u drugoj fascikli;
+278|izabereš drugi format fajla.
+279|<b>KADA DA KORISTIŠ SAVE AS</b>
+280|Koristi ga kada:
+281|želiš da sačuvaš original;
+282|praviš novu verziju;
+283|želiš kopiju u drugoj fascikli;
+284|treba da promeniš format fajla.
+285|1.13 KAKO DA PRONAĐEŠ SAČUVAN FAJL
+286|Mnogi početnici umeju da naprave dokument, ali posle toga ne znaju gde je sačuvan. To je potpuno normalno. Razlog je obično to što pri čuvanju nisu obratili pažnju na fasciklu. Kada pritisneš Save As, ne gledaj samo ime fajla. Proveri i <b>gde</b> ga čuvaš.
+287|<b>AKO NE ZNAŠ GDE JE FAJL</b>
+288|Možeš da koristiš pretragu na računaru i da potražiš deo njegovog imena. Zato je i jasno imenovanje veoma važno.
+289|1.14 KAKO DA PRAVILNO IMENUJEŠ SVOJE FAJLOVE
+290|Ime fajla treba da ti pomogne da shvatiš šta je unutra, a da ga ne otvaraš.
+291|Loša imena su:
+292|Document1;
+293|New Document;
+294|Prezentacija;
+295|Nešto;
+296|Konačno;
+297|Poslednje.
+298|Posle nekoliko nedelja ova imena ti ne govore skoro ništa.
+299|<b>Dobra struktura može da sadrži:</b><br><b>Vrsta fajla + tema + datum ili verzija</b>
+300|Na primer:
+301|<b>Izvestaj_Prodaja_2026-09.docx</b>
+302|POGLAVLJE 2. SISTEM C.L.E.A.R. - PET KORAKA UMESTO HAOTIČNOG KLIKTANJA
+303|Umesto da se pitaš: „Koje dugme treba da pritisnem?“, počećeš od važnijeg pitanja: „Šta tačno želim da napravim?“
+304|2.1 ŠTA JE SISTEM C.L.E.A.R.
+305|C.L.E.A.R. je jednostavan sistem od pet uzastopnih koraka. Svako slovo označava određenu fazu rada.
+306|<b>C - Clarify </b>Razjasni šta treba da napraviš.
+307|<b>L - Layout </b>Uredi strukturu.
+308|<b>E - Enter &amp; Edit </b>Unesi i uredi sadržaj.
+309|<b>A - Add &amp; Adjust </b>Dodaj i podesi elemente.
+310|<b>R - Review </b>Proveri i završi.
+311|Ovaj redosled možeš da koristiš i za male i za veće zadatke. Sistem ti ne govori koji font da koristiš ili koliko slajdova da ima prezentacija. On ti pokazuje <b>kojim redom da donosiš odluke.</b>
+312|To je važno, jer se mnoge greške javljaju kada se odluke donose pogrešnim redom.
+313|Na primer:
+314|biraš boje pre nego što znaš kakav će sadržaj biti;
+315|pomeraš slike pre nego što si odlučio kako treba da bude uređena stranica;
+316|formatiraš svaki pasus pre nego što si napisao ceo tekst;
+317|praviš 15 PowerPoint slajdova pre nego što si odredio glavnu ideju.
+318|C.L.E.A.R. stavlja ove radnje na njihovo pravo mesto.
+319|2.2 C - CLARIFY: RAZJASNI ŠTA TREBA DA NAPRAVIŠ
+320|Pre nego što napišeš i jednu reč, prvo treba da znaš šta radiš. To možda zvuči očigledno, ali upravo se ovaj korak često preskače.
+321|Pre nego što počneš, zapitaj se:
+322|<b>1. Šta pravim?</b> Dokument, izveštaj, ponudu, prezentaciju, uputstvo, pismo?
+323|<b>2. Za koga je?</b> Za kolegu, klijenta, nastavnika, rukovodioca, publiku?
+324|<b>3. Koji je cilj?</b> Da informiše, da objasni, da ubedi, da prikaže rezultat, da da uputstva?
+325|<b>4. Koliko detaljno treba da bude?</b> Jedna stranica ili deset? Pet slajdova ili dvadeset?
+326|<b>5. Kakav treba da bude krajnji rezultat?</b> Fajl za slanje? PDF za štampu? Prezentacija za prikazivanje na ekranu?
+327|2.3 L - LAYOUT: UREDI STRUKTURU
+328|Kada si razjasnio zadatak, dolazi struktura. Ovo je trenutak da odlučiš <b>kako će informacije biti raspoređene</b>. Još ne moraš da razmišljaš o lepim bojama, slikama ili ukrasnim elementima.
+329|<b>U WORDU</b>
+330|Na primer, izveštaj može da ima:

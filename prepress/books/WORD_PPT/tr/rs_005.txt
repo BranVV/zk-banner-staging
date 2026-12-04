@@ -1,0 +1,349 @@
+1691|2. Pritisni <b>Delete.</b>
+1692|Ili možeš da klikneš desnim tasterom miša na slajd i da izabereš: <b>Delete Slide.</b>
+1693|<b>Ako obrišeš pogrešan</b>
+1694|Koristi: <b>Ctrl + Z</b>
+1695|<b>! Ne plaši se da brišeš</b>
+1696|Kod prezentacija je kraća verzija često bolja. Ako neki slajd:
+1697|ponavlja prethodni;
+1698|nema jasan cilj;
+1699|je previše detaljan;
+1700|ne pomaže priči,
+1701|možda ti uopšte nije potreban.
+1702|9.6 DUPLIRANJE SLAJDA
+1703|Ponekad želiš da napraviš nov slajd koji izgleda skoro kao prethodni. Tada, umesto da ga praviš ispočetka, možeš da ga dupliraš.
+1704|<b>Kako</b>
+1705|1. Izaberi slajd.
+1706|2. Klikni desnim tasterom miša.
+1707|3. Izaberi: <b>Duplicate Slide</b>
+1708|<b>ZAŠTO JE KORISNO</b>
+1709|Ako imaš slajd sa:
+1710|određenim rasporedom;
+1711|naslovom na jednom mestu;
+1712|slikom desno;
+1713|tekstom levo,
+1714|možeš da ga kopiraš i samo da zameniš sadržaj.
+1715|<b>PREDNOST</b>
+1716|To pomaže da dizajn i poravnanje budu ujednačeni, a rad brži.
+1717|Posle dupliranja proveri da nisi ostavio stari tekst ili staru sliku.
+1718|9.7 PREMEŠTANJE SLAJDOVA
+1719|Redosled slajdova je izuzetno važan. Dobra prezentacija treba da prati logičan redosled.
+1720|<b>KAKO DA PREMESTIŠ SLAJD</b>
+1721|U panelu levo:
+1722|1. klikni na slajd;
+1723|2. drži levi taster miša;
+1724|3. prevuci ga gore ili dole;
+1725|4. pusti ga na novom mestu.
+1726|9.8 ŠTA JE LAYOUT
+1727|Layout znači <b>raspored sadržaja na slajdu</b>. PowerPoint nudi različite unapred napravljene rasporede.
+1728|Na primer:
+1729|Title Slide;
+1730|Title and Content;
+1731|Section Header;
+1732|Two Content;
+1733|Blank.
+1734|<b>ZAŠTO JE LAYOUT KORISTAN</b>
+1735|Umesto da svaki put ručno praviš:
+1736|polje za naslov;
+1737|polje za tekst;
+1738|mesto za sadržaj,
+1739|PowerPoint ti daje gotovu strukturu.
+1740|<b>KAKO DA GA PROMENIŠ</b>
+1741|Izaberi slajd. Idi na: <b>Home → Layout</b>
+1742|Zatim izaberi odgovarajuću varijantu.
+1743|9.9 NASLOVNI SLAJD
+1744|Naslovni slajd je prvi slajd prezentacije. On treba jasno da pokaže:
+1745|o čemu je prezentacija;
+1746|ko je predstavlja;
+1747|po potrebi - datum, organizaciju ili događaj.
+1748|<b>! Ne pretrpavaj ga</b>
+1749|Naslovnom slajdu obično nije potreban:
+1750|dug pasus;
+1751|pet slika;
+1752|tabela;
+1753|lista sa šest tačaka.
+1754|Njegova glavna uloga je da uvede temu.
+1755|<b>KOJI LAYOUT DA KORISTIŠ</b>
+1756|Obično: <b>Title Slide. </b>On ti daje:
+1757|veliko polje za naslov;
+1758|manje polje za podnaslov.
+1759|9.10 SLAJD SA NASLOVOM I SADRŽAJEM
+1760|Ovo je jedna od najčešće korišćenih vrsta slajdova. Obično sadrži:
+1761|naslov u gornjem delu;
+1762|glavni sadržaj ispod njega.
+1763|Ovaj Layout se često zove: <b>Title and Content</b>
+1764|<b>! Ne popunjavaj svako slobodno mesto</b>
+1765|Ako imaš samo tri važne tačke, ne dodaj još pet samo zato što ima mesta. Prazan prostor je koristan.
+1766|9.11 RAD SA TEKSTUALNIM POLJIMA
+1767|Text Box je posebno polje za tekst. Omogućava ti da staviš tekst skoro bilo gde na slajdu.
+1768|<b>Kako da dodaš Text Box</b>
+1769|Idi na: <b>Insert → Text Box</b>
+1770|Zatim:
+1771|1. klikni na slajd;
+1772|2. počni da kucaš.
+1773|Ili nacrtaj polje željene širine.
+1774|<b>ŠTA MOŽEŠ DA RADIŠ SA NJIM</b>
+1775|Možeš da:
+1776|pomeraš polje;
+1777|menjaš veličinu;
+1778|menjaš font;
+1779|poravnavaš tekst;
+1780|dodaješ kratke naglaske.
+1781|<b>KADA JE KORISNO</b>
+1782|Na primer, za:
+1783|kratku napomenu;
+1784|broj;
+1785|pojašnjenje;
+1786|oznaku uz sliku;
+1787|kratak poziv.
+1788|9.12 ČUVANJE PREZENTACIJE
+1789|PowerPoint prezentacije se obično čuvaju u formatu: <b>PPTX</b>
+1790|<b>KAKO DA SAČUVAŠ</b>
+1791|Koristi: <b>Ctrl + S</b>
+1792|Ako je fajl nov, izaberi:
+1793|fasciklu;
+1794|ime;
+1795|format.
+1796|<b>! Čuvaj redovno</b>
+1797|Ne čekaj da prezentacija bude gotova. Posle veće promene pritisni: <b>Ctrl + S</b>
+1798|<b>Save As</b>
+1799|Ako želiš novu verziju: <b>File → Save As</b>
+1800|<b>ZAŠTO SU VERZIJE KORISNE</b>
+1801|Ako napraviš velike promene, a zatim odlučiš da je stara verzija bila bolja, imaćeš na šta da se vratiš.
+1802|9.13 POKRETANJE SLIDE SHOW
+1803|Dok uređuješ, PowerPoint vidiš u radnom režimu. Ali publika će prezentaciju videti u režimu <b>Slide Show. </b>Zato je važno da je redovno pregledaš na taj način.
+1804|<b>POKRETANJE OD POČETKA</b>
+1805|Obično možeš da koristiš: <b>Slide Show → From Beginning</b> ili taster <b>F5</b>
+1806|<b>POKRETANJE OD TRENUTNOG SLAJDA</b>
+1807|Možeš da koristiš: <b>From Current Slide</b> ili <b>Shift + F5</b>
+1808|<b>KAKO SE IDE NAPRED</b>
+1809|Možeš da koristiš:
+1810|miša;
+1811|strelicu udesno;
+1812|Space;
+1813|Page Down.
+1814|<b>NAZAD</b>
+1815|Koristi:
+1816|strelicu ulevo;
+1817|Page Up.
+1818|<b>IZLAZAK IZ SLIDE SHOW</b>
+1819|Obično: <b>Esc</b>
+1820|<b>ZAŠTO TREBA DA PROVERAVAŠ U SLIDE SHOW</b>
+1821|Nešto što izgleda dobro u režimu uređivanja može drugačije da izgleda preko celog ekrana. Proveri:
+1822|da li je tekst čitljiv;
+1823|da li je dovoljno veliki;
+1824|da li je nešto preblizu ivici;
+1825|da li je redosled ispravan;
+1826|da li se vide svi elementi.
+1828|POGLAVLJE 10. KAKO DA ODLUČIŠ ŠTA DA STAVIŠ NA SVAKI SLAJD
+1829|Mnogi početnici prezentaciju započinju na pogrešan način. Otvore PowerPoint, dodaju prvi slajd i počnu da pišu. Zatim naprave drugi. Pa treći. Posle nekog vremena imaju 12 slajdova, ali nisu sigurni:
+1830|šta je najvažnije;
+1831|koji je pravi redosled;
+1832|da li ima ponavljanja;
+1833|šta treba da ostane;
+1834|šta treba da otpadne.
+1835|To se dešava zato što je prezentacija počela od slajdova, a ne od priče. U ovom poglavlju ćemo okrenuti proces. Prvo ćemo odlučiti:
+1836|šta želimo da kažemo;
+1837|šta publika treba da razume;
+1838|kojim redom treba da to čuje;
+1839|šta treba da vidi na ekranu.
+1840|Tek posle toga odlučivaćemo šta da stavimo na pojedinačne slajdove.
+1841|10.1 PRVO PRIČA, PA SLAJDOVI
+1842|Dobra prezentacija ima logiku. Ona vodi publiku od jedne ideje do sledeće. Najjednostavniji model je: <b>Početak → Glavni deo → Kraj.</b> To je kao kratka priča.
+1843|Na početku kažeš: <b>„Evo o čemu ćemo govoriti.“</b>
+1844|U glavnom delu: <b>„Evo najvažnijeg što treba da znate.“</b>
+1845|
+1846|Na kraju: <b>„Evo šta iz svega toga sledi.“</b>
+1847|<b>! Ne počinji od dizajna. </b>Ne razmišljaj prvo: „Koju fotografiju da stavim?“ ili „Koju boju da koristim?“ Prvo pitanje je:
+1848|<b>„Šta publika treba da razume?“</b>
+1849|10.2 JEDNA GLAVNA IDEJA PO SLAJDU
+1850|Jedan od najkorisnijih principa za početnike je: <b>jedan slajd = jedna glavna ideja.</b>
+1851|
+1852|To ne znači da na slajdu treba da bude samo jedna rečenica. Znači da sve na njemu treba da podržava jednu istu ideju.
+1853|10.3 KAKO DA PODELIŠ JEDNU TEMU NA POSEBNE SLAJDOVE
+1854|Ponekad imaš jednu veliku temu i ne znaš kako da je podeliš. Najlakši način je da u njoj potražiš prirodna pitanja.
+1855|<b>DRUGI PRISTUP</b>
+1856|Podeli informacije na:
+1857|problem;
+1858|uzrok;
+1859|rešenje;
+1860|dokaz;
+1861|akciju.
+1862|10.4 KAKO DA NAPRAVIŠ POČETAK
+1863|Prvi slajdovi treba brzo da odgovore na pitanje: <b>„Zašto bi me zanimala ova prezentacija?“</b> Početak ne treba da bude dug.
+1864|On treba da da:
+1865|temu;
+1866|kontekst;
+1867|razlog za pažnju.
+1868|<b>Jednostavan model</b><br><b>Slajd 1 - Naslov</b><br><b>Slajd 2 - Zašto je tema važna</b><br><b>Slajd 3 - Šta ćemo razmotriti</b>
+1869|Nisu uvek potrebna sva tri, ali ova logika je korisna.
+1870|<b>Ne gubi previše vremena na uvod. </b>Ako je prezentacija kratka, ne pravi pet uvodnih slajdova pre nego što stigneš do suštine. Početak treba da otvori temu, a ne da je uspori.
+1871|10.5 KAKO DA UREDIŠ GLAVNI DEO
+1872|Glavni deo sadrži najvažnije informacije. Tu mora da postoji jasan redosled.
+1873|<b>KORISTI LOGIČAN REDOSLED</b>
+1874|<b>Uzrok → Rešenje → Rezultat</b> ili <b>Prošlost → Sadašnjost → Sledeći koraci</b> ili <b>Problem → Podaci → Zaključak.</b>
+1875|<b>Jedan slajd treba da priprema sledeći. </b>Kada završiš jedan slajd, sledeći ne treba da izgleda kao potpuno nova prezentacija. Oni treba da budu povezani.
+1876|10.6 KAKO DA NAPRAVIŠ SNAŽAN KRAJ
+1877|Poslednji slajd ne treba samo da znači: <b>„Nemam više informacija.“</b> On treba da zaokruži prezentaciju.
+1878|<b>Dobar kraj može da:</b>
+1879|sažme ono najvažnije;
+1880|pokaže glavni zaključak;
+1881|da sledeći korak;
+1882|pozove na odluku;
+1883|otvori vreme za pitanja.
+1884|<b>Ako je prezentacija informativna - </b>možeš da završiš slajdom <b>Glavni zaključak</b> i jednom jasnom tezom.
+1885|<b>Ako očekuješ akciju - </b>pokaži <b>Šta sledi</b> i konkretne korake.
+1886|10.7 NASLOVI KOJI NOSE SMISAO
+1887|Mnogi slajdovi imaju naslove kao što su: <b>Rezultati, Prodaja, Problem, Marketing. </b>To su teme, ali ne govore glavnu ideju. Jači naslov može da kaže sam zaključak.
+1888|<b>Umesto: Prodaja</b> napiši: <b>Prodaja je porasla za 18%.</b>
+1889|
+1890|<b>Umesto: Problem</b> napiši: <b>Ručna obrada usporava tim za 6 sati nedeljno.</b>
+1891|
+1892|10.8 KOLIKO JE TEKSTA PREVIŠE
+1893|Ne postoji jedan magičan broj koji je pravi za svaki slajd. Ali postoji jednostavan znak: ako publika mora da prestane da te sluša da bi pročitala ceo slajd, teksta je verovatno previše.
+1894|<b>Znaci da ima previše teksta</b>
+1895|više od jednog dugog pasusa;
+1896|veoma sitan font;
+1897|8-10 dugih tačaka;
+1898|ceo ekran ispunjen rečima;
+1899|utisak „stranice iz Worda“.
+1900|<b>Praktičan princip</b>
+1901|Ostavi samo:
+1902|ključne reči;
+1903|glavne brojeve;
+1904|kratke zaključke;
+1905|najvažnije tačke.
+1906|10.9 ZAŠTO PREZENTACIJA NE SME DA BUDE WORD DOKUMENT NA EKRANU
+1907|Word i PowerPoint imaju različitu ulogu. Word je namenjen detaljnom čitanju. PowerPoint je namenjen vizuelnom predstavljanju. Kada kopiraš cele pasuse iz Worda i staviš ih na slajd, ne dobijaš prezentaciju, već dokument prikazan na ekranu.
+1908|<b>ŠTA SE TADA DEŠAVA</b>
+1909|Publika počinje da čita. Ti počinješ da govoriš. Ljudi moraju da izaberu šta da prate. To otežava razumevanje.
+1910|10.10 LISTE UMESTO DUGIH PASUSA
+1911|Kada imaš nekoliko posebnih ideja, koristi listu.
+1912|<b>PREDNOSTI</b>
+1913|Lista:
+1914|brže se pregleda;
+1915|stvara vizuelni red;
+1916|olakšava posao onome ko govori;
+1917|pomaže publici da prati.
+1918|<b>! Ne pravi predugačku listu</b>
+1919|Ako imaš 12 tačaka, razmisli da li:
+1920|neke mogu da se spoje;
+1921|treba da ih podeliš na dva slajda;
+1922|nisu sve podjednako važne.
+1923|10.11 ŠTA DA POKAŽEŠ, A ŠTA DA KAŽEŠ
+1924|To je ključno pitanje. Ne mora sve što kažeš da bude napisano na slajdu.
+1925|<b>Na slajdu pokaži:</b>
+1926|ključne reči;
+1927|glavne brojeve;
+1928|kratke zaključke;
+1929|slike;
+1930|grafikone;
+1931|primere;
+1932|najvažnije korake.
+1933|<b>Usmeno objasni:</b>
+1934|detalje;
+1935|kontekst;
+1936|primere;
+1937|dodatne argumente;
+1938|prelaze između ideja.
+1939|<b>Ako prezentaciju treba da pošalješ bez izlaganja - </b>tada može da ima malo više teksta. Ali ni tada nije dobra ideja da svaki slajd pretvoriš u stranicu iz Worda.
+1940|POGLAVLJE 11. TEKST NA SLAJDU - MALO, JASNO I ČITLJIVO
+1941|U PowerPointu tekst mora brzo da se čita. Publika ne treba da se napreže da bi razumela šta piše. Tekst treba da bude:
+1942|dovoljno veliki;
+1943|jasno uređen;
+1944|sa dobrim kontrastom;
+1945|kratak;
+1946|ujednačenog stila.
+1947|Jedna od najčešćih grešaka kod početnika je da stave previše informacija na jedan slajd, a zatim smanjuju font dok sve ne stane. Tehnički to rešava problem. Ali vizuelno stvara drugi: slajd više ne može da se čita.
+1948|U ovom poglavlju naučićeš kako da radiš sa tekstom tako da prezentacija izgleda jasno i profesionalno.
+1949|11.1 ODGOVARAJUĆA VELIČINA TEKSTA
+1950|Kada radiš na svom računaru, čak i prilično sitan tekst može da izgleda čitljivo. Ali publika može da gleda prezentaciju:
+1951|sa nekoliko metara;
+1952|na velikom ekranu;
+1953|preko projektora;
+1954|na laptopu;
+1955|na onlajn sastanku.
+1956|Zato tekst treba da bude veći nego što ga obično koristiš u Wordu.
+1957|<b>DOBRA POLAZNA TAČKA</b>
+1958|Za naslove: <b>oko 28-36 pt ili više</b>
+1959|Za osnovni tekst: <b>oko 20-28 pt</b>
+1960|To nisu apsolutna pravila. Važno je da se tekst čita bez napora.
+1961|<b>Ako moraš da koristiš 14 pt</b>
+1962|To je obično znak da imaš previše sadržaja. Umesto da smanjuješ tekst, razmisli da li:
+1963|možeš da skratiš;
+1964|možeš da podeliš na dva slajda;
+1965|deo teksta treba da se kaže usmeno.
+1966|11.2 NASLOV I OSNOVNI TEKST
+1967|Svaki slajd treba da ima jasnu vizuelnu strukturu. Najčešće ona obuhvata:
+1968|naslov;
+1969|glavni sadržaj.
+1970|<b>Naslov</b>
+1971|On treba da se ističe. Obično pomoću:
+1972|veće veličine;
+1973|Bold;
+1974|drugačijeg položaja;
+1975|ponekad drugačije boje.
+1976|<b>Osnovni tekst</b>
+1977|On treba da bude manji od naslova, ali dovoljno čitljiv.
+1978|<b>Ne koristi istu veličinu za sve</b>
+1979|Ako su naslov i osnovni tekst isti, slajd izgleda ravno. Oko ne zna šta prvo da pročita.
+1980|11.3 ODGOVARAJUĆI FONTOVI
+1981|Za prezentacije koristi jasne fontove koji se lako čitaju. Dobri primeri su:
+1982|Aptos;
+1983|Arial;
+1984|Calibri;
+1985|Verdana;
+1986|Segoe UI.
+1987|Možeš da koristiš i druge, samo da su čisti i čitljivi.
+1988|<b>! Izbegavaj previše ukrasne fontove</b>
+1989|Mogu da izgledaju zanimljivo na naslovnoj strani, ali često otežavaju čitanje.
+1990|<b>Jedan ili dva fonta su dovoljna</b>
+1991|Najlakša varijanta je:
+1992|jedan font za celu prezentaciju;
+1993|različite veličine i Bold za hijerarhiju.
+1994|<b>Ako koristiš dva</b>
+1995|Na primer:
+1996|jedan za naslove;
+1997|jedan za osnovni tekst.
+1998|Ali to nije obavezno.
+1999|11.4 KORIŠĆENJE BOLD
+2000|Bold je jedan od najkorisnijih načina da usmeriš pažnju.
+2001|<b>Koristi ga za:</b>
+2002|ključnu reč;
+2003|broj;
+2004|važan rezultat;
+2005|kratak zaključak;
+2006|deo naslova.
+2007|11.5 PORAVNANJE TEKSTA
+2008|Poravnanje mnogo utiče na čitljivost.
+2009|<b>PORAVNANJE ULEVO</b>
+2010|Najlakše se čita. Pogodno je za:
+2011|liste;
+2012|kratke pasuse;
+2013|većinu poslovnih prezentacija.
+2014|<b>CENTRIRANJE</b>
+2015|Pogodno je za:
+2016|kratke naslove;
+2017|velike brojeve;
+2018|kratku poruku;
+2019|završni slajd.
+2020|<b>PORAVNANJE UDESNO</b>
+2021|Koristi se ređe. Može biti korisno kod posebnog dizajna.
+2022|<b>! Ne mešaj nasumično</b>
+2023|Na primer:
+2024|jedan naslov levo;
+2025|drugi centriran;
+2026|treći desno,
+2027|bez jasnog razloga. To stvara neujednačenost.
+2028|11.6 RAZMAK IZMEĐU ELEMENATA
+2029|Prazan prostor je deo dizajna. Ne moraš da popuniš svaku slobodnu zonu.
+2030|<b>Ostavi prostora između:</b>
+2031|naslova i sadržaja;
+2032|pojedinačnih tačaka;
+2033|teksta i slike;
+2034|grupa informacija.
+2035|<b>Ako su elementi preblizu - </b>slajd izgleda pretrpano.
+2036|<b>Ako su predaleko - </b>može da izgleda rascepkano.
+2037|11.7 KONTRAST IZMEĐU TEKSTA I POZADINE
+2038|Tekst treba jasno da se odvaja od pozadine.
+2039|<b>NAJSIGURNIJA VARIJANTA</b>
+2040|Taman tekst na svetloj pozadini. Na primer:

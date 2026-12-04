@@ -1,0 +1,345 @@
+1341|<b>ŠTA SE DEŠAVA</b>
+1342|Svi naslovi koji koriste Heading 1 mogu da se ažuriraju prema novom stilu. To je velika prednost.
+1343|<b>Isto važi i za Heading 2 i Heading 3</b>
+1344|Možeš da napraviš ceo sistem.
+1345|7.7 KAKO DA ZADRŽIŠ UJEDNAČEN IZGLED U CELOM DOKUMENTU
+1346|Doslednost je jedan od najvažnijih znakova profesionalnog dokumenta. Ako isti nivo naslova izgleda različito na različitim stranicama, dokument počinje da deluje neprofesionalno.
+1347|<b>DA BI ZADRŽAO UJEDNAČEN IZGLED</b>
+1348|Koristi:
+1349|Styles;
+1350|isti osnovni font;
+1351|iste margine;
+1352|isti prored;
+1353|isti razmak između pasusa;
+1354|isti princip za naglaske.
+1355|7.8 NAVIGATION PANE
+1356|Kada je dokument dugačak, stalno skrolovanje gore-dole je nezgodno. Zato Word ima <b>Navigation Pane.</b>
+1357|
+1358|To je bočni panel koji može da prikaže strukturu dokumenta.
+1359|<b>KAKO DA GA UKLJUČIŠ</b>
+1360|Obično: <b>View → Navigation Pane</b>
+1361|Zatim se sa strane pojavljuje panel. Ako si koristio Heading 1, Heading 2 i Heading 3, videćeš naslove raspoređene kao strukturu.
+1362|7.9 BRZ PRELAZAK IZMEĐU ODELJAKA
+1363|Navigation Pane nije samo lista. To je navigacija.
+1364|To je posebno zgodno kada:
+1365|porediš dva dela;
+1366|premeštaš sadržaj;
+1367|proveravaš ponavljanja;
+1368|uređuješ dug dokument;
+1369|tražiš određeni odeljak.
+1370|<b>U nekim verzijama</b>
+1371|Navigation Pane može da nudi i:
+1372|pretragu;
+1373|pregled stranica;
+1374|rezultate pretrage.
+1375|Tako ti jedan panel može pomoći i oko strukture i oko pronalaženja određenog teksta.
+1376|7.10 AUTOMATSKI SADRŽAJ
+1377|Kod dužeg dokumenta sadržaj je veoma koristan. On pokazuje:
+1378|glavne odeljke;
+1379|podnaslove;
+1380|stranice na kojima se nalaze.
+1381|Najvažnije je da ne moraš da ga pišeš ručno. Word može automatski da ga napravi.
+1382|<b>KAKO RADI</b>
+1383|Automatski sadržaj koristi stilove Heading. Word uzima te naslove i pravi sadržaj.
+1384|<b>KAKO DA GA DODAŠ</b>
+1385|Postavi kursor na mesto gde želiš sadržaj. Obično je to:
+1386|posle naslovne strane;
+1387|na početku dokumenta.
+1388|Zatim otvori: <b>References → Table of Contents</b>
+1389|Izaberi automatsku varijantu.
+1390|7.11 KAKO DA AŽURIRAŠ SADRŽAJ
+1391|Automatski sadržaj se ne ažurira uvek odmah posle svake promene. Zato treba da znaš kako da ga ažuriraš.
+1392|<b>KAKO TO DA URADIŠ</b>
+1393|Klikni na sadržaj. Potraži <b>Update Table</b> ili sličnu komandu. Word obično nudi dve varijante.
+1394|<b>Update page numbers only</b>
+1395|Ažurira samo brojeve stranica. Korisno je ako su naslovi isti, a stranice su se promenile.
+1396|<b>Update entire table</b>
+1397|Ažurira ceo sadržaj. To je pravi izbor ako si:
+1398|dodao nov naslov;
+1399|obrisao odeljak;
+1400|promenio naziv poglavlja;
+1401|dodao nov Heading.
+1402|POGLAVLJE 8. PROVERA, ZAVRŠNA OBRADA I SLANJE WORD DOKUMENTA
+1403|Da napišeš dokument samo je deo posla. Pre nego što ga pošalješ, odštampaš ili predaš, treba da uradiš poslednju proveru.
+1404|Upravo se tu često prave najneprijatnije greške:
+1405|pogrešno napisano ime;
+1406|stari datum;
+1407|prazna stranica;
+1408|pomerena slika;
+1409|broj stranice koji nedostaje;
+1410|poslata stara verzija;
+1411|pogrešan format fajla.
+1412|Dobra vest je da se većina ovih problema može izbeći jednostavnim i doslednim završnim pregledom. To je poslednji korak sistema C.L.E.A.R.:
+1413|<b>R - Review</b>
+1414|On ne znači samo: „Pročitao sam tekst.“
+1415|Znači: <b>proverio sam sadržaj, izgled, stranice, fajl i način na koji će biti korišćen.</b>
+1416|
+1417|8.1 PROVERA PRAVOPISA
+1418|Word ima alatke za proveru pravopisa i gramatike. One mogu da otkriju:
+1419|pogrešno napisane reči;
+1420|moguće gramatičke probleme;
+1421|propuste;
+1422|neke greške u interpunkciji.
+1423|<b>KAKO DA POKRENEŠ PROVERU</b>
+1424|Obično možeš da koristiš: <b>Review → Editor</b> ili <b>Review → Spelling &amp; Grammar</b>
+1425|<b>KAKO RADI</b>
+1426|Word prikazuje mogući problem i nudi:
+1427|ispravku;
+1428|zanemarivanje;
+1429|dodavanje reči u rečnik;
+1430|dodatno objašnjenje.
+1431|<b>! Ne prihvataj svaki predlog automatski</b>
+1432|Word može da označi:
+1433|prezimena;
+1434|robne marke;
+1435|tehničke izraze;
+1436|strane reči;
+1437|posebne skraćenice.
+1438|Na primer, ispravno napisan naziv firme može da bude označen kao greška. To ne znači da treba da ga promeniš.
+1439|<b>PROVERI JEZIK</b>
+1440|Ako Word podvlači skoro svaku reč, moguće je da je jezik za proveru pogrešno podešen. Na primer, ako je tekst na srpskom, a provera je podešena na engleski, program će skoro sve smatrati pogrešnim.
+1441|8.2 ŠTA WORD MOŽE, A ŠTA NE MOŽE DA PROVERI UMESTO TEBE
+1442|Word može da otkrije mnogo tehničkih grešaka. Ali ne razume u potpunosti smisao dokumenta.
+1443|<b>Word može da pomogne oko:</b>
+1444|pravopisa;
+1445|nekih gramatičkih problema;
+1446|ponavljanja;
+1447|dela interpunkcije;
+1448|određenih stilskih predloga.
+1449|<b>Word ne može pouzdano da proveri da li:</b>
+1450|si napisao pravo ime;
+1451|je datum tačan;
+1452|je iznos ispravan;
+1453|je broj telefona aktuelan;
+1454|je mejl adresa tačna;
+1455|je ime klijenta ispravno;
+1456|je informacija logički tačna;
+1457|nisi ostavio stari tekst iz prethodnog dokumenta.
+1458|8.3 POSLEDNJI VIZUELNI PREGLED
+1459|Posle provere teksta prođi kroz ceo dokument vizuelno. Ovaj put ne čitaj svaku reč. Gledaj kako izgledaju stranice.
+1460|<b>Proveri:</b>
+1461|da li su naslovi isti;
+1462|da li su podnaslovi uređeni;
+1463|da li ima različitih fontova bez razloga;
+1464|da li je veličina teksta ujednačena;
+1465|da li su razmaci između pasusa dosledni;
+1466|da li ima čudnih praznih mesta;
+1467|da li tabele staju;
+1468|da li su slike poravnate;
+1469|da li ima teksta preblizu kraju stranice.
+1470|8.4 PROVERA PRAZNIH STRANICA
+1471|Prazna stranica je jedan od najčešćih problema u Wordu. Ponekad je vidiš već dok uređuješ. Drugi put je primetiš tek u Print Preview ili posle čuvanja kao PDF.
+1472|<b>ZAŠTO SE POJAVLJUJE</b>
+1473|Česti razlozi su:
+1474|mnogo pritisaka na Enter;
+1475|suvišan Page Break;
+1476|dodatni prazni pasusi;
+1477|tabela na kraju stranice;
+1478|različita podešavanja dokumenta.
+1479|<b>KAKO DA PROVERIŠ</b>
+1480|Prvo uključi skrivene znake: ¶
+1481|Zatim pogledaj praznu stranicu. Možda ćeš videti: ¶ ¶ ¶ ¶
+1482|To znači da postoje prazni pasusi. Obriši nepotrebne.
+1483|<b>Ako vidiš Page Break</b>
+1484|Moguće je da upravo on pravi praznu stranicu. Ako nije potreban, možeš da ga obrišeš.
+1485|8.5 PROVERA SLIKA
+1486|Slika može da izgleda dobro dok uređuješ, ali pre završne obrade treba pažljivo da je proveriš.
+1487|<b>Proveri da li:</b>
+1488|je na pravom mestu;
+1489|ne prekriva tekst;
+1490|nije razvučena;
+1491|nije premala;
+1492|nije prevelika;
+1493|ne izlazi van margina;
+1494|nije lošeg kvaliteta;
+1495|tekst oko nje izgleda dobro.
+1496|<b>PROVERI PROPORCIJE</b>
+1497|Ako osoba na fotografiji izgleda neobično široka ili visoka, slika je verovatno izobličena.
+1498|Podesi veličinu iz uglova i zadrži proporcije.
+1499|<b>PROVERI REZOLUCIJU</b>
+1500|Slika koja na ekranu izgleda prihvatljivo može da bude mutna u štampi.
+1501|Ako je slika važna, povećaj Zoom i vidi da li ostaje jasna.
+1502|<b>PROVERI WRAP TEXT</b>
+1503|Ako tekst oko slike izgleda čudno, proveri podešavanje: <b>Wrap Text</b>
+1504|<b>AKO IMA MNOGO SLIKA</b>
+1505|Pregledaj:
+1506|da li su istog stila;
+1507|da li su poravnate;
+1508|da li ima dovoljno prostora između njih i teksta;
+1509|da li su korišćene samo tamo gde su korisne.
+1510|8.6 PRINT PREVIEW
+1511|Print Preview pokazuje kako će dokument izgledati u štampi. To je jedan od najkorisnijih završnih pregleda.
+1512|<b>KAKO DA GA OTVORIŠ</b>
+1513|Obično: <b>File → Print</b> ili <b>Ctrl + P</b>
+1514|Čak i ako ne želiš da štampaš, ovaj ekran možeš da koristiš samo za proveru.
+1515|<b>ŠTA DA GLEDAŠ</b>
+1516|Prođi kroz sve stranice. Proveri:
+1517|broj stranica;
+1518|prazne stranice;
+1519|margine;
+1520|numeraciju;
+1521|naslove;
+1522|Header i Footer;
+1523|tabele;
+1524|slike;
+1525|kraj dokumenta.
+1527|8.7 OSNOVNA PODEŠAVANJA ZA ŠTAMPU
+1528|Ako će dokument biti odštampan, ne pritiskaj Print odmah. Prvo proveri podešavanja.
+1529|<b>Štampač</b>
+1530|Uveri se da je izabran pravi štampač. Ako je dostupno nekoliko uređaja, lako možeš da pošalješ dokument na pogrešan.
+1531|<b>Broj primeraka</b>
+1532|Proveri: <b>Copies</b>. Ako ti treba jedan primerak, vrednost treba da bude: <b>1</b>
+1533|<b>Orijentacija</b>
+1534|Proveri:
+1535|Portrait;
+1536|Landscape.
+1537|Ona treba da odgovara dokumentu.
+1538|<b>Veličina papira</b>
+1539|Obično: <b>A4</b>, ako je to format dokumenta.
+1540|<b>Jednostrana ili dvostrana štampa</b>
+1541|Neki štampači nude:
+1542|Print One Sided;
+1543|Print on Both Sides.
+1544|Ako štampaš duži dokument, dvostrana štampa može da uštedi papir.
+1545|<b>U boji ili crno-belo</b>
+1546|Ako dokument sadrži elemente u boji, razmisli da li treba da budu odštampani u boji. Ponekad tabela u boji može da izgleda nejasno u crno-beloj štampi.
+1547|<b>Pre velikog tiraža</b>
+1548|Ako treba da odštampaš 30 primeraka dokumenta od 20 stranica, prvo odštampaj jedan probni primerak. Proveri ga. Zatim odštampaj ostale. To ti može uštedeti mnogo papira i mastila.
+1549|8.8 ŠTAMPANJE SAMO IZABRANIH STRANICA
+1550|Nije uvek potrebno da štampaš ceo dokument. Možda želiš samo:
+1551|jednu stranicu;
+1552|nekoliko uzastopnih stranica;
+1553|nekoliko pojedinačnih stranica.
+1554|<b>ZAŠTO JE TO KORISNO</b>
+1555|Ako si ispravio samo jednu stranicu već odštampanog dokumenta, ne moraš sve da štampaš ispočetka.
+1556|<b>UVEK PROVERI IZBOR</b>
+1557|Pre nego što pritisneš Print, pogledaj koliko će stranica biti odštampano. Tako ćeš izbeći neprijatna iznenađenja.
+1558|8.9 ČUVANJE KAO PDF
+1559|PDF je jedan od najvažnijih formata fajla za konačan dokument. Njegova glavna prednost je to što mnogo stabilnije čuva izgled. Odnosno, kada pošalješ PDF, primalac obično vidi dokument skoro tačno onako kako ga vidiš ti.
+1561|<b>KAKO DA SAČUVAŠ KAO PDF</b>
+1562|U zavisnosti od verzije, možeš da koristiš <b>File → Save As</b> i da izabereš <b>PDF</b> ili <b>File → Export → Create PDF</b>
+1563|<b>! Daj jasno ime</b><br><b>POSLE PRAVLJENJA</b>
+1564|Nemoj automatski da pretpostaviš da je PDF fajl gotov. Otvori ga. Proveri:
+1565|da li su sve stranice tu;
+1566|da li je numeracija ispravna;
+1567|da li se slike vide;
+1568|da li ima prazna stranica;
+1569|da li je izgled sačuvan.
+1570|<b>ZAŠTO JE PDF KORISTAN</b>
+1571|Pogodan je kada dokument treba da bude:
+1572|pročitan;
+1573|odštampan;
+1574|predat;
+1575|arhiviran;
+1576|poslat bez mogućnosti uređivanja.
+1577|8.10 KADA DA POŠALJEŠ DOCX
+1578|DOCX je standardni format Worda. Pogodan je kada primalac treba da može da uređuje dokument.
+1579|<b>Pošalji DOCX kada:</b>
+1580|kolega treba da doda informacije;
+1581|neko treba da unese ispravke;
+1582|zajedno radite na tekstu;
+1583|klijent treba da popuni deo dokumenta;
+1584|će se fajl koristiti kao šablon.
+1585|<b>NEDOSTATAK</b>
+1586|Kada se otvori na drugom računaru, može biti malih razlika. Na primer:
+1587|font koji nedostaje;
+1588|druga verzija Worda;
+1589|druga podešavanja.
+1590|To može malo da promeni izgled. Zato DOCX nije uvek najbolji format za potpuno konačan dokument.
+1591|8.11 KADA DA POŠALJEŠ PDF
+1592|PDF je pogodniji kada je dokument već završen i ne očekuješ da ga primalac uređuje.
+1593|<b>Pošalji PDF kada:</b>
+1594|je dokument konačan;
+1595|šalješ ponudu;
+1596|šalješ izveštaj;
+1597|predaješ domaći zadatak ili projekat;
+1598|šalješ CV;
+1599|dokument treba da se odštampa;
+1600|želiš da sačuvaš izgled.
+1601|<b>KADA DA POŠALJEŠ OBA FAJLA</b>
+1602|Ponekad je najbolja varijanta: <b>DOCX + PDF</b>
+1603|Na primer:
+1604|DOCX za uređivanje;
+1605|PDF za proveru pravilnog izgleda.
+1607|DEO III. POWERPOINT ZA POČETNIKE
+1608|POGLAVLJE 9. TVOJA PRVA POWERPOINT PREZENTACIJA
+1609|Pošto već umeš da praviš i uređuješ Word dokumente, vreme je da pređemo na PowerPoint.
+1610|PowerPoint radi na drugačiji način. U Wordu se sadržaj razvija stranicu po stranicu. U PowerPointu su informacije podeljene na slajdove. Svaki slajd treba da ima jasnu ulogu.
+1611|On može da:
+1612|predstavi temu;
+1613|objasni ideju;
+1614|pokaže sliku;
+1615|uporedi dve stvari;
+1616|predstavi podatke;
+1617|sažme ono najvažnije.
+1618|U ovom poglavlju naučićeš da:
+1619|praviš prezentaciju;
+1620|dodaješ slajdove;
+1621|premeštaš ih i brišeš;
+1622|koristiš različite varijante Layout;
+1623|unosiš tekst;
+1624|pokrećeš prezentaciju.
+1625|9.1 ŠTA JE PREZENTACIJA
+1626|Prezentacija je način da predstaviš informacije drugim ljudima pomoću slajdova koji idu jedan za drugim. Može da se koristi za:
+1627|poslovni sastanak;
+1628|predstavljanje projekta;
+1629|obuku;
+1630|školski zadatak;
+1631|predstavljanje proizvoda;
+1632|izveštaj;
+1633|predstavljanje ideje;
+1634|kratko predavanje.
+1635|<b>! Prezentacija nije dokument</b>
+1636|To je jedna od najvažnijih stvari koje treba da zapamtiš. U Wordu čovek može mirno da pročita nekoliko pasusa. U PowerPointu dug tekst na slajdu često smeta. Gledalac istovremeno treba:
+1637|da gleda slajd;
+1638|da sluša onoga ko govori;
+1639|da razume glavnu ideju.
+1640|Ako je slajd pun teksta, čovek počinje da čita i prestaje da sluša.
+1641|Dobra prezentacija pomaže publici da:
+1642|razume;
+1643|prati logiku;
+1644|zapamti ono najvažnije.
+1645|9.2 ŠTA JE SLAJD
+1646|Slajd je jedna posebna stranica prezentacije. Ali za razliku od Word stranice, on je obično namenjen da se ceo vidi na ekranu. Na jedan slajd možeš da staviš:
+1647|naslov;
+1648|kratak tekst;
+1649|listu;
+1650|sliku;
+1651|ikonu;
+1652|tabelu;
+1653|grafikon;
+1654|oblik;
+1655|video.
+1656|<b>JEDNA GLAVNA IDEJA PO SLAJDU</b>
+1657|To je veoma koristan princip. Ako jedan slajd pokušava istovremeno da:
+1658|objasni problem;
+1659|pokaže rezultate;
+1660|predstavi budžet;
+1661|nabroji sledeće korake,
+1662|sadržaja je verovatno previše. Bolje ga podeli.
+1663|9.3 PRAVLJENJE NOVE PREZENTACIJE
+1664|Otvori Microsoft PowerPoint. Na početnom ekranu obično ćeš videti:
+1665|gotove šablone;
+1666|nedavno korišćene fajlove;
+1667|mogućnost da napraviš praznu prezentaciju.
+1668|Izaberi: <b>Blank Presentation</b>
+1669|Otvoriće se nov fajl. Obično ćeš videti prvi slajd sa dva polja:
+1670|naslov;
+1671|podnaslov.
+1672|<b>Sačuvaj fajl već na početku. </b>Pritisni: <b>Ctrl + S</b>
+1673|Izaberi fasciklu. Daj jasno ime.
+1675|9.4 DODAVANJE NOVOG SLAJDA
+1676|Prezentacija skoro uvek sadrži više od jednog slajda.
+1677|<b>KAKO DA DODAŠ NOV SLAJD</b>
+1678|Na kartici Home potraži: <b>New Slide</b>. Klikni na to dugme ili koristi prečicu na tastaturi <b>Ctrl + M.</b>
+1679|<b>GDE ĆE SE POJAVITI</b>
+1680|Nov slajd se obično dodaje posle trenutno izabranog. Ako si na slajdu 2, novi će obično postati slajd 3.
+1681|<b>Levi panel</b>
+1682|Levo obično vidiš sličice svih slajdova. Tamo lako možeš da vidiš:
+1683|koliko slajdova imaš;
+1684|koji je izabran;
+1685|kakav je redosled.
+1687|9.5 BRISANJE SLAJDA
+1688|Ponekad napraviš više slajdova nego što ti treba ili odlučiš da neki slajd ništa ne doprinosi. Tada možeš da ga obrišeš.
+1689|<b>Kako</b>
+1690|1. Izaberi slajd u panelu levo.

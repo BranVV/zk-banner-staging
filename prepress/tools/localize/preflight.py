@@ -224,7 +224,8 @@ for f, t, cwo, tconf in O:
         w = [x for x in re.findall(r'[A-Za-z]{3,}', tconf) if x.lower() in EN]
         if w: eng.append(f'стр.{pg}: {",".join(sorted(set(w)))}')
 rep('Картинки', f'„{M["proj"]} NN“ в картинките = номерът на проекта', not pnum_bad, '; '.join(sorted(set(pnum_bad))[:6]))
-rep('Картинки', 'Няма английски думи в картинките', not eng, '; '.join(eng[:6]))
+UI = os.environ.get('PREFLIGHT_UI_SCREENSHOTS') == '1'  # книга за програми: снимки на английския интерфейс (като в BG) -> ВНИМАНИЕ, не НЕ МИНА - 04.12.2026
+rep('Картинки', 'Няма английски думи в картинките', not eng, ('снимки на английския интерфейс на Word/PowerPoint, като в BG: ' if UI and eng else '') + '; '.join(eng[:6]), warn=UI)
 if not M['cyr_ok']:
     rep('Превод', 'Няма кирилица в текста', not re.search(r'[А-Яа-я]', ALL),
         ', '.join(sorted(set(re.findall(r'\S*[А-Яа-я]\S*', ALL)))[:8]))
@@ -238,7 +239,9 @@ def qr(i):
     ok, vals, _, _ = cv2.QRCodeDetector().detectAndDecodeMulti(img)
     return [v for v in (vals if ok else []) if v]
 END = (N - 1, N) if M['pages'] == 160 else (N - 2, N - 1)  # RS: бонус 159, реклама 160 = последна (Bran, 30.11.2026)
-for i, name, need in ((END[0], 'Бонус', M['bonus']), (END[1], 'Реклама на курса', M['ad'])):
+NOBON = os.environ.get('PREFLIGHT_NO_BONUS') == '1'   # книга без бонус страница (Word & PowerPoint: и BG няма) - 04.12.2026
+if NOBON: rep('Последни стр.', 'Бонус страница', True, 'няма бонус страница - и BG изданието няма (PREFLIGHT_NO_BONUS=1)')
+for i, name, need in (((END[1], 'Реклама на курса', M['ad']),) if NOBON else ((END[0], 'Бонус', M['bonus']), (END[1], 'Реклама на курса', M['ad']))):
     v = qr(i); good = any(all(k in x for k in need) for x in v)
     rep('Последни стр.', f'{name} на стр. {i}: QR се сканира и води вярно', good, (v[0][:90] if v else 'няма прочетен QR'))
 last = TX[N]

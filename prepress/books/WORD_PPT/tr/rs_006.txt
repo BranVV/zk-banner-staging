@@ -1,0 +1,349 @@
+2041|crn tekst na beloj pozadini;
+2042|tamnosiv tekst na svetlosivoj pozadini.
+2043|<b>DRUGA DOBRA VARIJANTA</b>
+2044|Svetao tekst na veoma tamnoj pozadini.
+2045|<b>LOŠE KOMBINACIJE</b>
+2046|svetlosiv tekst na beloj pozadini;
+2047|žut tekst na beloj pozadini;
+2048|tamnoplav tekst na crnoj pozadini;
+2049|tekst preko veoma šarene fotografije.
+2050|<b>Ako koristiš fotografiju kao pozadinu</b>
+2051|Proveri da li tekst ostaje čitljiv.
+2052|Možda će biti potrebno:
+2053|da koristiš tamniji deo slike;
+2054|da dodaš poluprovidnu pozadinu iza teksta;
+2055|da premestiš tekst;
+2056|da promeniš sliku.
+2057|11.8 IZBOR BOJA
+2058|Boja može da pomogne za naglasak i doslednost. Ali ne treba je koristiti bez sistema.
+2059|<b>Dobra osnova</b>
+2060|Koristi:
+2061|jednu osnovnu boju;
+2062|jednu boju za naglasak;
+2063|neutralnu pozadinu.
+2064|<b>Za šta da koristiš boju za naglasak</b>
+2065|ključne brojeve;
+2066|važne reči;
+2067|ikone;
+2068|linije;
+2069|naslove.
+2070|<b>Ne koristi drugu boju za svaku tačku.</b>
+2071|<b>DOSLEDNOST</b>
+2072|Ako zelena znači „pozitivan rezultat“, koristi je na isti način svuda. Ne koristi je na sledećem slajdu za nešto negativno.
+2073|11.9 KADA JE CENTRIRAN TEKST POGODAN
+2074|Centriran tekst može da izgleda veoma dobro kada je kratak.
+2075|<b>Pogodan je za:</b>
+2076|naslovni slajd;
+2077|veliki broj;
+2078|kratak citat;
+2079|završnu poruku;
+2080|jednu snažnu rečenicu.
+2081|<b>Nije pogodan za:</b>
+2082|duge liste;
+2083|nekoliko pasusa;
+2084|složene informacije.
+2085|Razlog je to što svaki red počinje sa drugog mesta. To usporava čitanje.
+2086|11.10 KORIŠĆENJE VELIKIH SLOVA
+2087|Velika slova mogu da se koriste za kratak naglasak. Ali dugi tekstovi napisani samo velikim slovima teže se čitaju.
+2088|<b>Koristi velika slova umereno</b>
+2089|Pogodna su za kratku oznaku, kategoriju ili snažan naglasak od jedne reči. Ne za cele pasuse.
+2090|POGLAVLJE 12. SLIKE, OBLICI, IKONE I VIZUELNI ELEMENTI
+2091|Prezentacija ne treba da bude samo tekst. Slike, ikone, oblici i drugi vizuelni elementi mogu da pomognu publici da brže razume informacije i zapamti ono najvažnije. Ali postoji jedan važan uslov: vizuelni elementi moraju da imaju svrhu.
+2092|Fotografija ne treba da bude tu samo zato što na slajdu ima praznog mesta. Ikona ne treba da se dodaje samo kao ukras.
+2093|Strelica ne treba da pokazuje nekud bez razloga. Svaki vizuelni element treba da pomogne slajdu da odgovori na pitanje: <b>„Šta publika ovde treba da razume?“</b>
+2094|
+2095|U ovom poglavlju naučićeš da dodaješ i raspoređuješ vizuelne elemente tako da slajdovi izgledaju jasno, uredno i profesionalno.
+2096|12.1 DODAVANJE SLIKE
+2097|Slika može da bude jedan od najjačih elemenata slajda. Ona može da:
+2098|pokaže proizvod;
+2099|predstavi osobu;
+2100|prikaže proces;
+2101|pokaže mesto;
+2102|ilustruje ideju;
+2103|podrži emotivnu poruku.
+2104|<b>KAKO DA DODAŠ SLIKU</b>
+2105|Obično: <b>Insert → Pictures</b>
+2106|Zatim biraš odakle se dodaje slika. Na primer:
+2107|sa računara;
+2108|iz dostupnih onlajn izvora;
+2109|iz biblioteke slika, ako je tvoja verzija PowerPointa nudi.
+2110|<b>POSLE DODAVANJA</b>
+2111|Slika se pojavljuje na slajdu. Posle toga skoro uvek treba da:
+2112|promeniš veličinu;
+2113|je premestiš;
+2114|je isečeš;
+2115|je poravnaš sa ostalim elementima.
+2116|<b>BIRAJ SLIKE DOVOLJNOG KVALITETA</b>
+2117|Izbegavaj fotografije koje su:
+2118|mutne;
+2119|veoma male;
+2120|jako pikselizovane;
+2121|previše tamne;
+2122|neprikladne za temu.
+2123|Dobra fotografija poboljšava slajd. Loša fotografija može da učini da izgleda neprofesionalno.
+2125|12.2 PROMENA VELIČINE
+2126|Kada izabereš sliku ili drugi objekat, oko njega se pojavljuju ručice. One ti omogućavaju da menjaš veličinu.
+2127|<b>NAJSIGURNIJI NAČIN</b>
+2128|Prevuci jednu od ručica u uglovima. Tako lakše zadržavaš pravilne proporcije.
+2129|<b>! Ne razvlači sliku nasumično</b>
+2130|Ako povučeš samo bočnu ručicu, možeš da napraviš fotografiju koja je:
+2131|preširoka;
+2132|preuska;
+2133|izobličena.
+2134|<b>Ne mora svaka fotografija da bude velika</b>
+2135|Veličina treba da zavisi od njene uloge. Ako je slika glavni naglasak slajda, može da bude velika. Ako je samo dodatni element, može da bude manja.
+2136|12.3 CROP - ISECANJE SLIKE
+2137|Crop znači da iseceš nepotrebne delove slike. To ne menja originalni fajl. Menja samo način na koji se slika vidi na slajdu.
+2138|<b>ZAŠTO JE CROP KORISTAN</b>
+2139|Zamisli fotografiju na kojoj je važan objekat u sredini, ali oko njega ima mnogo suvišne pozadine. Umesto da prikažeš celu fotografiju, možeš da iseceš ono što nije potrebno.
+2140|<b>KAKO SE KORISTI</b>
+2141|1. Izaberi sliku.
+2142|2. Potraži <b>Crop</b> među alatkama Picture Format.
+2143|3. Pomeri crne ručice.
+2144|4. Ostavi samo potreban deo.
+2145|5. Potvrdi.
+2146|<b>Crop može da pomogne i oko kompozicije</b>
+2147|Sliku možeš da koristiš:
+2148|uspravno;
+2149|položeno;
+2150|kao kvadrat;
+2151|u drugoj proporciji.
+2152|12.4 POSTAVLJANJE SLIKA
+2153|Gde postavljaš sliku skoro je jednako važno kao i sama slika.
+2154|<b>Najjednostavnije varijante su: tekst levo - slika desno</b> ili <b>slika levo - tekst desno</b>. To dobro funkcioniše za mnoge prezentacije.
+2155|<b>DRUGA VARIJANTA</b>
+2156|Velika slika preko skoro celog slajda, sa kratkim naslovom.
+2157|<b>PORAVNAVAJ VIZUELNO</b>
+2158|Ne postavljaj sliku malo nakrivo u odnosu na naslov i tekst. Traži jasne linije. Na primer:
+2159|gornja ivica slike neka počinje u istoj liniji sa tekstom;
+2160|leva ivica neka se poklapa sa drugim elementima;
+2161|razmaci od ivice slajda neka izgledaju ujednačeno.
+2162|<b>! Ne pomeraj samo „odoka“</b>
+2163|Možeš da koristiš pomoćne linije i alatke Align. One su mnogo preciznije.
+2164|12.5 PORAVNANJE OBJEKATA
+2165|Kada imaš nekoliko objekata, male razlike u položaju se primećuju. Na primer, imaš tri slike. Ako je jedna nekoliko piksela više, slajd može da izgleda malo krivo.
+2166|<b>Objekti mogu da budu:</b>
+2167|slike;
+2168|tekstualna polja;
+2169|ikone;
+2170|oblici;
+2171|grafikoni.
+2172|12.6 ALIGN
+2173|Align je jedna od najkorisnijih alatki za uredne PowerPoint slajdove. Omogućava da se nekoliko objekata poravna po zajedničkoj liniji.
+2174|<b>Možeš da vidiš varijante kao što su:</b>
+2175|<b>Align Left</b> - poravnava sve objekte po levoj ivici.
+2176|<b>Align Center</b> - poravnava ih u odnosu na sredinu.
+2177|<b>Align Right</b> - poravnava ih po desnoj ivici.
+2178|<b>Align Top</b> - poravnava njihove gornje ivice.
+2179|<b>Align Middle</b> - poravnava ih vertikalno po sredini.
+2180|<b>Align Bottom</b> - poravnava njihove donje ivice.
+2181|12.7 DISTRIBUTE
+2182|Align raspoređuje objekte po liniji. Distribute čini razmak između njih jednakim.
+2183|<b>Zamisli</b>
+2184|Imaš tri pravougaonika. Prvi i drugi su blizu. Između drugog i trećeg je veliki razmak. Slajd izgleda neujednačeno.
+2185|<b>Koristi:</b>
+2186|<b>Distribute Horizontally</b> za jednak vodoravni razmak ili <b>Distribute Vertically</b> za jednak uspravni razmak.
+2187|<b>Kako se koristi</b>
+2188|1. Izaberi najmanje tri objekta.
+2189|2. Otvori Align.
+2190|3. Izaberi Distribute Horizontally ili Vertically.
+2191|<b>Align + Distribute</b>
+2192|Ove dve alatke se veoma često koriste zajedno.
+2193|Prvo: <b>Align Top</b>
+2194|Zatim: <b>Distribute Horizontally</b>
+2195|Rezultat je mnogo uredniji.
+2196|12.8 RAD SA OBLICIMA
+2197|Shapes su gotovi geometrijski oblici koje možeš da dodaješ na slajd.
+2198|Na primer:
+2199|pravougaonik;
+2200|krug;
+2201|linija;
+2202|strelica;
+2203|trougao;
+2204|različiti simboli.
+2205|<b>Kako da dodaš oblik</b>
+2206|Koristi: <b>Insert → Shapes</b>
+2207|Izaberi oblik. Zatim klikni i prevuci po slajdu.
+2208|<b>Za šta su korisni</b>
+2209|Oblici mogu da:
+2210|naprave pozadinu iza teksta;
+2211|odvoje informacije;
+2212|prikažu proces;
+2213|povežu elemente;
+2214|naprave jednostavne vizuelne mape.
+2215|<b>NE KORISTI OBLIKE SAMO KAO UKRAS</b>
+2216|Svaki oblik treba da ima funkciju. Na primer, pravougaonik iza broja može da napravi naglasak.
+2217|Ali pet različitih ukrasnih oblika bez smisla pretrpaće slajd.
+2218|12.9 KRUGOVI I PRAVOUGAONICI
+2219|To su dva od najkorisnijih oblika.
+2220|<b>PRAVOUGAONICI</b>
+2221|Mogu da se koriste kao:
+2222|kartica;
+2223|okvir za tekst;
+2224|pozadina;
+2225|faza u procesu.
+2226|<b>KRUGOVI</b>
+2227|Pogodni su za:
+2228|brojeve;
+2229|kratke naglaske;
+2230|faze;
+2231|ikone;
+2232|procente.
+2233|<b>KAKO DA NAPRAVIŠ PRAVILAN KRUG</b>
+2234|Kada crtaš ovalni oblik, u mnogim verzijama PowerPointa držanje tastera <b>Shift</b> pomaže da zadržiš jednaku širinu i visinu i dobiješ krug.
+2235|<b>! Ne mešaj previše oblika</b>
+2236|Ako jedan slajd sadrži:
+2237|krug;
+2238|zvezdu;
+2239|trougao;
+2240|šestougao;
+2241|oblak,
+2242|bez jasnog razloga, vizuelni stil postaje haotičan.
+2243|12.10 STRELICE
+2244|Strelice su korisne za prikazivanje:
+2245|pravca;
+2246|veze;
+2247|redosleda;
+2248|kretanja;
+2249|uzročno-posledične veze.
+2250|<b>KADA STRELICA POMAŽE</b>
+2251|Kada publika treba da shvati: <b>„Ovo vodi ka ovome.“</b>
+2252|<b>KADA NIJE POTREBNA</b>
+2253|Ako su dva elementa već jasno raspoređena i veza se razume bez strelice, možda ti ona nije potrebna.
+2254|12.11 DODAVANJE TEKSTA U OBLIK
+2255|Mnogi oblici mogu da sadrže tekst. Na primer, pravougaonik može istovremeno da bude:
+2256|vizuelni element;
+2257|tekstualno polje.
+2258|<b>Kako</b>
+2259|Izaberi oblik i počni da kucaš ili, ako je potrebno, klikni desnim tasterom miša i izaberi komandu za dodavanje teksta.
+2260|<b>Poravnaj tekst unutra</b>
+2261|Proveri:
+2262|vodoravno poravnanje;
+2263|uspravno poravnanje;
+2264|veličinu teksta;
+2265|razmak do ivica.
+2266|12.12 RAD SA IKONAMA
+2267|Ikona je mali vizuelni simbol. Na primer:
+2268|telefon;
+2269|mejl;
+2270|kalendar;
+2271|čovek;
+2272|grafikon;
+2273|sat;
+2274|fascikla.
+2275|<b>ZAŠTO SU KORISNE</b>
+2276|Ikone mogu veoma brzo da predstave ideju.
+2277|<b>KAKO DA DODAŠ IKONU</b>
+2278|U nekim verzijama PowerPointa: <b>Insert → Icons</b>
+2279|Zatim možeš da potražiš odgovarajući simbol.
+2280|<b>KORISTI JEDAN STIL</b>
+2281|Ako imaš tri ikone, dobro je da izgledaju kao deo istog sistema. Ne kombinuj:
+2282|jednu detaljnu 3D ikonu;
+2283|jednu jednostavnu linijsku;
+2284|jednu ilustraciju u boji,
+2285|ako nema konkretnog razloga.
+2286|<b>! Ne koristi ikonu umesto jasnog sadržaja</b>
+2287|Ikona treba da podrži tekst. Ako simbol može da se shvati na različite načine, dodaj kratak naslov.
+2288|12.13 GRUPISANJE OBJEKATA
+2289|Ponekad nekoliko objekata zapravo čini jedan vizuelni element. Na primer:
+2290|ikona;
+2291|broj;
+2292|kratak opis.
+2293|Ako ih pomeraš jedan po jedan, lako ćeš ih ispremeštati. Tada koristi: <b>Group</b>
+2294|<b>Kako</b>
+2295|1. Izaberi sve objekte.
+2296|2. Klikni desnim tasterom miša.
+2297|3. Izaberi:
+2298|<b>Group → Group</b>
+2299|Posle toga se ponašaju kao jedan objekat.
+2300|<b>Ungroup</b>
+2301|Ako ponovo želiš da uređuješ pojedinačne delove:
+2302|<b>Group → Ungroup</b><br><b>KORIST</b>
+2303|Grupisanje pomaže da:
+2304|zadržiš raspored;
+2305|brže pomeraš;
+2306|dupliraš gotove elemente;
+2307|izbegneš slučajno pomeranje.
+2308|12.14 BRING FORWARD I SEND BACKWARD
+2309|U PowerPointu objekti mogu da se postavljaju jedan preko drugog. Zamisli listove papira. Jedan može da bude:
+2310|napred;
+2311|pozadi.
+2312|<b>Bring Forward</b> - pomera izabrani objekat napred.
+2313|<b>Bring to Front</b> - stavlja ga na sam vrh.
+2314|<b>Send Backward</b> - pomera ga jedan nivo nazad.
+2315|<b>Send to Back</b> - stavlja ga skroz pozadi.
+2316|12.15 KADA JE JEDNA FOTOGRAFIJA DOVOLJNA
+2317|Ponekad najbolji slajd može da sadrži:
+2318|jednu veliku fotografiju;
+2319|jedan kratak naslov.
+2320|<b>KADA TO DOBRO FUNKCIONIŠE</b>
+2321|Kada slika:
+2322|sama nosi veliki deo poruke;
+2323|je dovoljno kvalitetna;
+2324|je direktno povezana sa temom.
+2325|<b>Snažnoj fotografiji je potreban prostor</b>
+2326|Ne prekrivaj je mnogo tekstom. Ako treba da daš dodatne detalje, reci ih usmeno ili iskoristi sledeći slajd.
+2327|POGLAVLJE 13. TABELE, GRAFIKONI I PRIKAZIVANJE INFORMACIJA
+2328|Ne treba svaka informacija da bude predstavljena kao tekst. Kada imaš:
+2329|brojeve;
+2330|poređenja;
+2331|rezultate;
+2332|nizove;
+2333|faze;
+2334|strukturu,
+2335|često je bolje da koristiš tabelu, grafikon ili SmartArt.
+2336|Ove alatke mogu da pomognu publici da mnogo brže razume informacije. Ali postoji i rizik.
+2337|Ako tabela ima previše redova i kolona, postaje teška za čitanje. Ako grafikon ima previše linija, boja i oznaka, zbunjuje. Ako SmartArt sadrži previše elemenata, slajd je opet pretrpan. Zato je osnovni princip ovog poglavlja: <b>ne pokazuj sve što imaš - pokaži ono što publika treba da razume.</b>
+2338|
+2339|13.1 KADA DA KORISTIŠ TABELU
+2340|Tabela je pogodna kada publika treba da vidi konkretne vrednosti i da ih poredi.
+2341|<b>Koristi tabelu kada:</b>
+2342|su tačne vrednosti važne;
+2343|porediš nekoliko kategorija;
+2344|imaš malu količinu podataka;
+2345|publika treba da pronađe određenu vrednost.
+2346|13.2 DODAVANJE TABELE
+2347|Tabelu možeš da dodaš direktno u PowerPointu.
+2348|<b>Kako</b>
+2349|Idi na: <b>Insert → Table</b>
+2350|Zatim izaberi:
+2351|broj kolona;
+2352|broj redova.
+2353|<b>Zatim</b>
+2354|U svaku ćeliju možeš da uneseš:
+2355|tekst;
+2356|brojeve;
+2357|procente;
+2358|datume.
+2359|<b>Posle dodavanja</b>
+2360|Proveri:
+2361|da li je tekst dovoljno veliki;
+2362|da li informacije staju;
+2363|da li se vrednosti lako vide;
+2364|da li tabelu treba pojednostaviti.
+2365|13.3 KAKO DA POJEDNOSTAVIŠ TABELU
+2366|Tabela koja izgleda dobro u Excelu ne izgleda uvek dobro na PowerPoint slajdu. Razlog je jednostavan: na slajdu publika mora brzo da shvati informacije.
+2367|<b>UKLONI NEPOTREBNE KOLONE</b>
+2368|Ako imaš:
+2369|ime;
+2370|odeljenje;
+2371|broj;
+2372|interni kod;
+2373|datum;
+2374|kategoriju;
+2375|vrednost,
+2376|a za prezentaciju su važni samo:
+2377|odeljenje;
+2378|vrednost,
+2379|ostavi samo njih.
+2380|<b>ISTAKNI NAJVAŽNIJE</b>
+2381|Možeš da koristiš:
+2382|Bold;
+2383|jednu boju za naglasak;
+2384|blagu pozadinu.
+2385|13.4 ŠTA JE GRAFIKON
+2386|Grafikon pretvara brojeve u vizuelni oblik. On pomaže publici da vidi:
+2387|razlike;
+2388|trendove;
+2389|promene;
+2390|proporcije.

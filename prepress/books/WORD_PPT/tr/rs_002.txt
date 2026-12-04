@@ -1,0 +1,655 @@
+331|Naslov
+332|1. Glavni rezultati
+333|2. Završeni zadaci
+334|3. Problemi
+335|4. Sledeći koraci
+336|<b>U POWERPOINTU</b>
+337|Isti izveštaj može da bude uređen ovako:
+338|Slajd 1 - Naslov
+339|Slajd 2 - Šta je bio cilj
+340|Slajd 3 - Šta smo postigli
+341|Slajd 4 - Glavni rezultati
+342|Slajd 5 - Problemi
+343|Slajd 6 - Sledeći koraci
+344|2.4 E - ENTER &amp; EDIT: UNESI I UREDI SADRŽAJ
+345|Kada je struktura gotova, možeš da počneš sa pravim sadržajem. Ovo je faza <b>Enter &amp; Edit.</b>
+346|Prvo unosiš. Zatim uređuješ. Dobro je da se ove dve radnje ne mešaju previše.
+347|<b>PRVO UNESI</b>
+348|Napiši osnovni sadržaj. Cilj je da popuniš strukturu.
+349|<b>ZATIM UREDI</b>
+350|Kada je sadržaj već na svom mestu, proveri:
+351|da li ima ponavljanja;
+352|da li ima suvišnih reči;
+353|da li se lako razume;
+354|da li su informacije uređene;
+355|da li ima predugačkih rečenica;
+356|da li nešto nedostaje.
+357|2.5 A - ADD &amp; ADJUST: DODAJ I PODESI ELEMENTE
+358|Tek kada je osnovni sadržaj gotov, počinjemo da dodajemo dodatne elemente.
+359|To može da obuhvati:
+360|slike;
+361|tabele;
+362|grafikone;
+363|oblike;
+364|ikone;
+365|boje;
+366|naglaske;
+367|brojeve stranica;
+368|zaglavlja i podnožja;
+369|različite vrste poravnanja.
+370|2.6 R - REVIEW: PROVERI I ZAVRŠI
+371|Poslednji korak je provera. Ona se često preskače, jer je čovek zadovoljan što je konačno završio. Ali upravo se pri završnoj proveri otkrivaju sitne greške koje mogu da ostave loš utisak.
+372|<b>U WORDU PROVERI:</b>
+373|da li ima pravopisnih grešaka;
+374|da li naslovi izgledaju isto;
+375|da li ima praznih stranica;
+376|da li su slike pravilno raspoređene;
+377|da li ima prevelikih razmaka;
+378|da li su sve stranice na svom mestu;
+379|da li je ime fajla ispravno.
+380|<b>U POWERPOINTU PROVERI:</b>
+381|da li ima previše teksta;
+382|da li se svi naslovi čitaju;
+383|da li je stil ujednačen;
+384|da li su objekti poravnati;
+385|da li ima slajdova sa previše informacija;
+386|da li je redosled ispravan;
+387|da li slike i grafikoni rade;
+388|da li prezentacija jasno počinje i završava se.
+389|2.7 ZAŠTO DIZAJN DOLAZI POSLE SADRŽAJA
+390|Dizajn je važan. Ali ne može da spase nejasan sadržaj.
+391|Lepo oblikovan Word dokument sa zbrkanim informacijama i dalje je zbrkan dokument.
+392|Moderna PowerPoint prezentacija sa nejasnim slajdovima i dalje je nejasna prezentacija. Dizajn treba da pomaže. Na primer:
+393|veći naslov pokazuje šta je važno;
+394|pravilan razmak čini tekst lakšim za čitanje;
+395|kontrastna boja privlači pažnju;
+396|slika objašnjava nešto brže od dugog pasusa;
+397|ujednačeni slajdovi stvaraju utisak reda.
+398|DEO II. WORD ZA POČETNIKE
+399|POGLAVLJE 3. TVOJ PRVI UREĐEN WORD DOKUMENT
+400|Već znaš kako da otvoriš Word, kako da napraviš fajl i kako da ga sačuvaš. Sada dolazi pravi posao - da počneš da pišeš i uređuješ tekst mirno i uredno.
+401|3.1 PRAVLJENJE NOVOG DOKUMENTA
+402|Otvori Microsoft Word. Obično ćeš već na početnom ekranu videti mogućnost da napraviš nov prazan dokument.
+403|Izaberi: <b>Blank Document</b>. Otvoriće se bela stranica. To je tvoj radni prostor. U ovoj fazi dokument još nema sadržaj, ali je dobro da ga odmah sačuvaš. Pritisni: <b>Ctrl + S</b>. Izaberi fasciklu u kojoj želiš da ga čuvaš i daj mu jasno ime.
+405|3.2 ŠTA JE TREPĆUĆI KURSOR
+406|Kada otvoriš prazan dokument, videćeš malu uspravnu crtu koja trepće. To je <b>tekstualni kursor</b>. On pokazuje mesto na kom će se pojaviti sledeći znak koji ukucaš.
+407|<b>KAKO DA POMERIŠ KURSOR</b>
+408|<b>Mišem</b> - klikni na mesto u tekstu gde želiš da pišeš. Kursor će se pomeriti tamo.
+409|<b>Tasterima sa strelicama</b> - možeš da koristiš:
+410|<span class="emo">⬅</span> levo <span class="emo">➡</span> desno <span class="emo">⬆</span> gore <span class="emo">⬇</span> dole
+411|3.3 KAKO SE UNOSI TEKST
+412|Kada je kursor na stranici, možeš jednostavno da počneš da kucaš.
+413|<b>Razmak između reči</b>
+414|Da bi odvojio jednu reč od sledeće, koristi taster <b>Space</b> - ali samo jednom.
+415|<b>Velika slova</b>
+416|Za jedno veliko slovo koristi: <b>Shift + slovo</b>
+417|Ako treba da kucaš više teksta velikim slovima, možeš da koristiš: <b>Caps Lock</b>. Ali ne zaboravi da ga posle isključiš.
+418|<b>Interpunkcija</b>
+419|Piši tekst po uobičajenim pravilima. Na primer: posle zareza ide razmak, a pre njega ne.
+420|3.4 NOV RED I NOV PASUS
+421|Jedna od najvažnijih razlika za početnika je razlika između:
+422|automatskog prelaska u nov red;
+423|pravljenja novog pasusa.
+424|<b>AUTOMATSKI NOV RED</b>
+425|Kada tekst stigne do kraja reda, Word automatski nastavlja u sledećem redu. Ne moraš da pritiskaš Enter.
+426|<b>NOV PASUS</b>
+427|Kada želiš da počneš novu misao ili nov pasus, pritisneš: <b>Enter.</b>
+428|<b>KADA DA KORISTIŠ ENTER</b>
+429|Koristi Enter kada:
+430|završavaš pasus;
+431|počinješ novu logičku celinu;
+432|praviš nov element u nekoj vrsti liste;
+433|želiš da počneš sledeći poseban blok teksta.
+434|3.5 ENTER I SPACE NISU ALATKE ZA PORAVNANJE
+435|Ovo je jedna od najvažnijih navika koje treba da stekneš već na početku.
+436|Mnogi početnici koriste <b>Enter</b> i <b>Space</b> da bi pomerali tekst po stranici.
+437|Na primer, žele da naslov bude niže i pet puta pritisnu Enter. Ili žele da reč bude više desno i dvadeset puta pritisnu Space.
+438|Na prvi pogled može izgledati da to radi. Ali dokument postaje nestabilan. Ako posle promeniš tekst ili veličinu fonta, položaj može da se pomeri.
+439|Pravi način je da koristiš alatke za:
+440|poravnanje;
+441|tabulatore;
+442|tabele;
+443|uvlačenje.
+444|Njih ćemo upoznavati postepeno.
+445|3.6 KAKO DA IZABEREŠ TEKST
+446|Pre nego što možeš da kopiraš, obrišeš, premestiš ili formatiraš tekst, moraš da umeš da ga <b>izabereš</b>. Izabrani tekst se obično označi pozadinskom bojom.
+447|<b>BIRANJE MIŠEM</b>
+448|Postavi pokazivač ispred početka teksta. Pritisni levi taster miša i drži ga. Prevuci do kraja teksta. Pusti taster. Tekst je sada izabran.
+449|<b>BIRANJE JEDNE REČI</b>
+450|Možeš da klikneš dvaput na reč. Dvostruki klik će izabrati celu reč.
+451|<b>BIRANJE VEĆEG DELA</b>
+452|Možeš mišem da prevučeš preko:
+453|nekoliko reči;
+454|jedne rečenice;
+455|nekoliko redova;
+456|celog pasusa.
+457|<b>BIRANJE CELOG DOKUMENTA</b>
+458|Koristi: <b>Ctrl + A</b>. Time biraš sve u dokumentu.
+459|<b>BIRANJE TASTATUROM</b>
+460|Postavi kursor na početak teksta. Drži <b>Shift</b> i koristi strelice.
+461|Na primer: <b>Shift + →</b> bira tekst udesno, znak po znak. To je zgodno za vrlo precizno uređivanje.
+462|Ako počneš da kucaš dok je tekst izabran, novi tekst će zameniti izabrani. To može biti korisno, ali može da dovede i do slučajnog brisanja.
+463|Ako se to desi: <b>Ctrl + Z</b> će vratiti prethodni tekst.
+464|3.7 KOPIRANJE TEKSTA
+465|Kopiranjem praviš drugi primerak izabranog teksta. Original ostaje na svom mestu.
+466|<b>KORACI</b>
+467|1. Izaberi tekst.
+468|2. Pritisni: <b>Ctrl + C</b>
+469|3. Postavi kursor na mesto gde želiš da se pojavi kopija.
+470|4. Pritisni: <b>Ctrl + V</b>
+471|<b>Kopirano možeš da nalepiš više puta</b>
+472|Kada jednom nešto kopiraš, možeš da pritisneš Ctrl + V na nekoliko različitih mesta.
+473|<b>KOPIRANJE NASUPROT PONOVNOM KUCANJU</b>
+474|Kopiranje je posebno korisno za:
+475|imena;
+476|adrese;
+477|duge izraze;
+478|uputstva koja se ponavljaju;
+479|gotove pasuse;
+480|iste naslove.
+481|Ono smanjuje rizik od grešaka pri ponovnom unosu.
+483|3.8 ISECANJE TEKSTA
+484|Isecanje liči na kopiranje, ali postoji jedna važna razlika. Kada isečeš tekst, on se uklanja sa prvobitnog mesta, da bi mogao da ga nalepiš na drugo. Komanda je: <b>Ctrl + X.</b>
+485|<b>KADA JE ISECANJE KORISNO</b>
+486|Kada:
+487|je pasus na pogrešnom mestu;
+488|treba da preurediš sadržaj;
+489|želiš da premestiš rečenicu;
+490|želiš da premestiš ceo naslov sa tekstom ispod njega.
+491|3.9 LEPLJENJE TEKSTA
+492|Komanda za lepljenje je: <b>Ctrl + V</b>. Koristi se posle Copy ili Cut.
+493|<b>ŠTA SE DEŠAVA PRI LEPLJENJU</b>
+494|Kopirani ili isečeni sadržaj pojavljuje se na mestu kursora. Zato pre nego što pritisneš Ctrl + V, proveri gde se kursor nalazi.
+495|<b>LEPLJENJE I FORMATIRANJE</b>
+496|Ponekad tekst koji kopiraš iz drugog dokumenta, sa sajta ili iz mejla može sa sobom da donese:
+497|drugačiji font;
+498|drugačiju veličinu;
+499|drugačiju boju;
+500|linkove;
+501|razmake.
+502|Posle lepljenja Word može da prikaže malu ikonu sa opcijama za lepljenje.
+503|U zavisnosti od verzije, možeš da vidiš opcije kao što su:
+504|<b>Keep Source Formatting - </b>zadrži originalno formatiranje.
+505|<b>Merge Formatting - </b>prilagodi ga trenutnom dokumentu.
+506|<b>Keep Text Only - </b>nalepi samo tekst.
+507|3.10 UNDO I REDO
+508|Sa komandom Undo si se upoznao u prethodnom poglavlju, ali sada ćeš je koristiti mnogo češće.
+509|<b>UNDO</b>
+510|Undo poništava poslednju radnju. Prečica na tastaturi: <b>Ctrl + Z.</b>
+511|Može da vrati:
+512|obrisan tekst;
+513|pogrešno lepljenje;
+514|premeštanje;
+515|izmenu teksta;
+516|neželjenu komandu.
+517|<b>NEKOLIKO KORAKA UNAZAD</b>
+518|Ako si uradio nekoliko pogrešnih radnji, možeš da pritisneš <b>Ctrl + Z</b> nekoliko puta. Ali budi pažljiv. Svaki put vraćaš još jedan korak.
+519|<b>REDO</b>
+520|Ako si vratio previše, možeš da ponoviš poništenu radnju. Prečica na tastaturi je <b>Ctrl + Y.</b>
+522|3.11 BRISANJE I ISPRAVLJANJE
+523|Dok kucaš, neizbežno ćeš praviti greške. To je normalan deo posla. Postoje dva osnovna tastera za brisanje.
+524|<b>BACKSPACE</b>
+525|Backspace briše znak <b>ispred kursora.</b>
+526|<b>DELETE</b>
+527|Delete obično briše znak <b>iza kursora</b> ili izabrani tekst.
+528|<b>BRISANJE CELE REČI ILI REČENICE</b>
+529|Izaberi tekst i pritisni: <b>Delete</b> ili <b>Backspace.</b>
+530|3.12 PRETRAGA REČI ILI IZRAZA
+531|Kada je dokument kratak, lako vidiš gde se nalazi neka reč. Ali kada ima 10, 20 ili 50 stranica, ručna pretraga je spora. Tada koristi: <b>Ctrl + F</b>. Time otvaraš funkciju za pretragu.
+532|3.13 ZAMENA TEKSTA
+534|Ponekad ne želiš samo da nađeš reč, već i da je zameniš svuda. Tada možeš da koristiš <b>Find and Replace</b>. Prečica na tastaturi je: <b>Ctrl + H. </b>Zatim možeš da biraš između:
+535|<b>Replace - </b>zameni samo trenutno pojavljivanje.
+536|<b>Replace All - </b>zameni sva pojavljivanja.
+537|3.14 RAD SA VIŠE PASUSA
+538|Pravi dokumenti retko sadrže samo jednu rečenicu. Zato je važno da počneš da razmišljaš o tekstu kao o posebnim blokovima. Svaki pasus treba da sadrži jednu glavnu misao.
+539|<b>KAKO DA PREMESTIŠ PASUS</b>
+540|Izaberi ceo pasus. Pritisni: <b>Ctrl + X</b>. Postavi kursor na novo mesto. Pritisni: <b>Ctrl + V</b>. Tako možeš lako da menjaš redosled informacija.
+541|<b>KAKO DA DUPLIRAŠ PASUS</b>
+542|Izaberi ga. Pritisni: <b>Ctrl + C</b>. Zatim: <b>Ctrl + V</b>.
+543|<b>KAKO DA SPOJIŠ DVA PASUSA</b>
+544|Postavi kursor na početak drugog pasusa i pritisni Backspace da bi uklonio granicu između njih. Ili postavi kursor na kraj prvog pasusa i koristi Delete.
+545|<b>KAKO DA PODELIŠ JEDAN PASUS NA DVA</b>
+546|Postavi kursor na mesto gde želiš da počne nova misao. Pritisni: <b>Enter.</b>
+547|POGLAVLJE 4. KAKO DA TEKST IZGLEDA UREDNO I PROFESIONALNO
+548|Dobro napisan tekst nije dovoljan. Ako dokument ima previše fontova, različite veličine, nasumične boje i neujednačene razmake, može da izgleda haotično, čak i kada je sadržaj odličan.
+549|Uređen dokument treba da pomaže čitaocu. On treba jasno da pokazuje:
+550|šta je naslov;
+551|šta je podnaslov;
+552|gde počinje nova tema;
+553|šta je najvažnije;
+554|gde oko treba da se zaustavi;
+555|kako se prelazi sa jednog dela na sledeći.
+556|U ovom poglavlju naučićeš da oblikuješ tekst tako da izgleda čisto i profesionalno.
+557|4.1 IZBOR FONTA
+558|Font je način na koji izgledaju slova. Različiti fontovi mogu da stvore različit utisak, ali za većinu poslovnih i školskih dokumenata najvažnije je da se tekst lako čita.
+559|Pogodni fontovi za početnike su, na primer:
+560|Arial;
+561|Calibri;
+562|Times New Roman;
+563|Verdana.
+564|Ne moraš da koristiš ukrasni font da bi dokument izgledao profesionalno. Zapravo, često je upravo obrnuto. Previše ukrasan font može da oteža čitanje i da dokument učini manje zvaničnim.
+565|<b>KAKO DA PROMENIŠ FONT</b>
+566|1. Izaberi tekst.
+567|2. Idi na karticu <b>Home.</b>
+568|3. Pronađi polje za font.
+569|4. Izaberi željeni font.
+571|4.2 VELIČINA TEKSTA
+572|Veličina teksta meri se u tačkama. U Wordu ćeš često viđati vrednosti kao što su:<b> 10, 11, 12, 14, 16, 18.</b>
+573|Za osnovni tekst obično se koristi veličina od oko: <b>10-12 pt.</b>
+574|Za podnaslove: <b>13-16 pt.</b>
+575|Za glavne naslove: <b>16-24 pt.</b>
+576|To nisu stroga pravila. Važno je da veličine imaju jasnu logiku.
+577|<b>Primer:</b><br><b>Glavni naslov - 20 pt</b><br><b>Podnaslov - 14 pt</b><br><b>Osnovni tekst - 11 pt</b>
+578|Tako čitalac odmah shvata šta je najvažnije.
+579|4.3 PODEBLJAN TEKST - BOLD
+580|Bold čini tekst podebljanim. Prečica na tastaturi je: <b>Ctrl + B. </b>Podebljan tekst je koristan kada želiš da istakneš:
+581|važnu reč;
+582|ključni pojam;
+583|naslov;
+584|konkretan rezultat;
+585|kratak naglasak.
+586|<b>KAKO DA KORISTIŠ BOLD</b>
+587|1. Izaberi tekst.
+588|2. Pritisni <b>Ctrl + B.</b>
+589|Ili koristi dugme <b>B</b> na kartici Home.
+590|<b>Ne preteruj!</b>
+591|Ako ceo pasus podebljaš, efekat se gubi. Bold je za naglasak, ne za ukras.
+592|4.4 KURZIV - ITALIC
+593|Italic naginje tekst. Prečica na tastaturi je: <b>Ctrl + I.</b> Kurziv može biti koristan za:
+594|citate;
+595|beleške;
+596|strane reči;
+597|naslove dela;
+598|dodatni naglasak.
+599|<b>! Ne koristi kurziv za duge blokove teksta</b>
+600|Dug tekst u kurzivu teže se čita. Zato ga koristi umereno.
+601|4.5 PODVLAČENJE - UNDERLINE
+602|Underline postavlja liniju ispod teksta. Prečica na tastaturi je: <b>Ctrl + U.</b>
+603|Nekada se podvlačenje koristilo mnogo češće. Danas se u mnogim dokumentima koristi ređe, jer podvučen tekst može da izgleda kao internet link.
+604|Možeš da ga koristiš za:
+605|poseban obrazac;
+606|kratak naglasak;
+607|mesto za potpis;
+608|određeni administrativni obrazac.
+610|4.6 BOJA TEKSTA
+611|Word ti omogućava da koristiš različite boje. To je korisno, ali je lako preterati.
+613|<b>ZA OSNOVNI TEKST</b>
+614|Crna ili veoma tamna boja je najsigurniji izbor. Ona je:
+615|laka za čitanje;
+616|pogodna za štampu;
+617|profesionalna;
+618|univerzalna.
+619|<b>ZA NAGLASAK</b>
+620|Možeš da koristiš jednu dodatnu boju za:
+621|naslove;
+622|ključne reči;
+623|važnu napomenu.
+624|<b>KONTRAST</b>
+625|Uvek proveri da li se tekst dobro čita na pozadini. Svetlosiv tekst na beloj pozadini, na primer, može da izgleda elegantno, ali da se teško čita. Čitljivost je uvek važnija od efekta.
+626|4.7 PORAVNANJE ULEVO
+627|Poravnanje ulevo je najčešći način raspoređivanja osnovnog teksta. Pri njemu svi redovi počinju od iste leve linije. Prečica na tastaturi je: <b>Ctrl + L.</b>
+628|4.8 CENTRIRANJE
+629|Pri centriranju tekst se postavlja na sredinu, između leve i desne margine. Prečica na tastaturi je: <b>Ctrl + E.</b>
+630|Centriranje dobro funkcioniše za:
+631|glavni naslov;
+632|naslovnu stranu;
+633|kratak natpis;
+634|pozivnicu;
+635|poseban naglasak.
+636|4.9 PORAVNANJE UDESNO
+637|Pri poravnanju udesno svi redovi se završavaju na istoj desnoj liniji. Prečica na tastaturi je: <b>Ctrl + R.</b> Poravnanje udesno može biti korisno za:
+638|datum;
+639|kratku napomenu;
+640|ime;
+641|određene elemente u zaglavlju.
+642|<b>! Ne koristi poravnanje udesno za osnovni tekst</b>
+643|Takav tekst se teže čita, jer redovi počinju sa različitih mesta.
+644|4.10 OBOSTRANO PORAVNANJE - JUSTIFY
+645|<b>Justify</b> poravnava tekst istovremeno sleva i zdesna. Prečica na tastaturi je: <b>Ctrl + J</b>. To često daje ravniji i zvaničniji izgled.
+647|Koristi se u:
+648|knjigama;
+649|izveštajima;
+650|člancima;
+651|zvaničnim dokumentima.
+652|<b>KAKO RADI</b>
+653|Word povećava ili smanjuje razmake između reči, tako da svaki red stigne do desne margine.
+654|<span class="emo">☑</span><b>Prednost</b>
+655|Stranica izgleda uredno, kao blok.
+656|<span class="emo">⛝ </span><b>Nedostatak</b>
+657|Kod uskih kolona ili malo reči u redu mogu da se pojave preveliki razmaci između reči.
+658|4.11 PRORED
+659|Prored je prostor između redova u jednom pasusu. Ako su redovi preblizu, tekst izgleda nabijeno. Ako su predaleko, pasus se vizuelno raspada.
+660|<b>ČESTO KORIŠĆENE VREDNOSTI</b>
+661|1,0
+662|1,15
+663|1,5
+664|2,0
+665|<b>KAKO DA GA PODESIŠ</b>
+666|1. Izaberi tekst.
+667|2. Idi na podešavanja za Paragraph.
+668|3. Pronađi Line Spacing.
+669|4. Izaberi odgovarajuću vrednost.
+670|4.12 RAZMAK IZMEĐU PASUSA
+671|To nije isto što i prored. Prored je <b>unutar pasusa</b>. Razmak između pasusa je <b>između jednog pasusa i sledećeg.</b>
+672|4.13 UVLAČENJE
+673|Uvlačenje određuje koliko se tekst odmiče od leve ili desne ivice tekstualne oblasti. Možeš da koristiš:
+674|levo uvlačenje;
+675|desno uvlačenje;
+676|uvlačenje prvog reda.
+677|<b>UVLAČENJE PRVOG REDA</b>
+678|U nekim knjigama i dužim tekstovima prvi red pasusa počinje malo uvučeno. To se zove <b>First Line Indent.</b>
+679|
+680|<b>! Ne koristi Space </b>Ne pritiskaj Space nekoliko puta na početku svakog pasusa. To je nestabilno i teško za uređivanje. Koristi pravo podešavanje za uvlačenje.
+681|<b>KADA JE UVLAČENJE KORISNO</b>
+682|citati;
+683|posebne napomene;
+684|duži tekstovi;
+685|određeni zvanični dokumenti.
+686|<b>! Ne preteruj</b>
+687|U standardnom poslovnom dokumentu često uopšte nema potrebe za složenim uvlačenjem.
+688|4.14 NASLOVI I PODNASLOVI
+689|Naslovi pomažu čitaocu da shvati strukturu dokumenta. Oni su kao saobraćajni znakovi. Pokazuju:
+690|gde počinje nova tema;
+691|šta sledi;
+692|šta je glavno;
+693|šta je podređeno nečemu drugom.
+694|<b>GLAVNI NASLOV</b>
+695|On treba da se najviše ističe. Na primer, pomoću:
+696|veće veličine;
+697|Bold;
+698|više prostora oko njega.
+699|<b>PODNASLOV</b>
+700|On treba da bude slabiji od glavnog naslova, ali jači od osnovnog teksta.
+702|4.15 KAKO SE STVARA VIZUELNA HIJERARHIJA
+703|Vizuelna hijerarhija znači da oko odmah shvata šta je:
+704|najvažnije;
+705|sporedno;
+706|osnovni tekst;
+707|dodatna informacija.
+708|To se može postići pomoću:
+709|veličine;
+710|Bold;
+711|razmaka;
+712|boje;
+713|poravnanja.
+714|<b>! Ne koristi sve odjednom</b>
+715|Nije potrebno da naslov istovremeno bude:
+716|ogroman;
+717|crven;
+718|podvučen;
+719|Bold;
+720|Italic;
+721|velikim slovima.
+722|Obično su 1-2 sredstva za naglasak dovoljna.
+723|4.16 KOLIKO FONTOVA DA KORISTIŠ
+724|Jedna od najčešćih grešaka je korišćenje previše fontova. Na primer:
+725|Arial za naslov;
+726|Times New Roman za tekst;
+727|Comic Sans za napomenu;
+728|Calibri za tabelu;
+729|Verdana za potpis.
+730|To izgleda neujednačeno.
+731|Najlakša varijanta je: <b>jedan font za ceo dokument</b> i različite:
+732|veličine;
+733|Bold;
+734|razmaci.
+735|<b>Ako koristiš dva fonta,</b> neka jedan bude za naslove, a drugi za osnovni tekst.
+736|4.17 KAKO DA DOKUMENT IZGLEDA PROFESIONALNO
+737|Profesionalan dokument ne znači složen dokument. Zapravo, najprofesionalniji dokumenti su često vizuelno najjednostavniji.
+738|<b>BUDI DOSLEDAN</b>
+739|Ako je jedan podnaslov 14 pt, Bold i taman, sledeći podnaslovi treba da izgledaju isto.
+740|<b>OSTAVI PROSTORA</b>
+741|Ne zbijaj sve. Razmak između naslova i teksta, pojedinih odeljaka i pasusa čini dokument lakšim za čitanje.
+742|<b>KORISTI MALO BOJA</b>
+743|Crna ili tamnosiva za osnovni tekst. Jedna boja za naglasak, ako je potrebno.
+744|<b>KORISTI RAZUMNE VELIČINE</b>
+745|Ne pravi osnovni tekst premalim. Ne pravi naslove ogromnim bez razloga.
+746|<b>PORAVNAVAJ DOSLEDNO</b>
+747|Ako je osnovni tekst poravnat ulevo, nemoj nasumično da menjaš poravnanje između pasusa.
+748|<b>KORISTI BOLD SAMO ZA VAŽNE STVARI</b>
+749|Ne podebljavaj svaki drugi red.
+750|<b>UKLONI SUVIŠNO</b>
+751|Ako neki vizuelni efekat ne pomaže, ukloni ga.
+752|<b>JEDAN JEDNOSTAVAN MODEL</b>
+753|Za svakodnevne dokumente možeš da koristiš:
+754|<b>Naslov:</b> 18-20 pt, Bold
+755|<b>Podnaslov:</b> 13-14 pt, Bold
+756|<b>Osnovni tekst:</b> 11-12 pt
+757|<b>Poravnanje:</b> levo
+758|<b>Prored:</b> 1,15
+759|<b>Razmak posle pasusa:</b> 6 pt
+760|<b>Boje:</b> crna + jedan naglasak po potrebi
+761|POGLAVLJE 5. STRANICA - VELIČINA, MARGINE I PRAVILAN RASPORED
+762|Kada radiš u Wordu, ne radiš samo sa tekstom. Radiš i sa samom stranicom.
+763|Veličina lista, orijentacija, margine, numeracija i raspoređivanje sadržaja po stranicama veoma utiču na to kako će izgledati gotov dokument. Ova podešavanja su posebno važna kada dokument treba da bude:
+764|odštampan;
+765|poslat kao PDF;
+766|pripremljen za poslovnu upotrebu;
+767|oblikovan kao izveštaj;
+768|korišćen kao materijal za učenje;
+769|sastavljen od više stranica.
+770|U ovom poglavlju naučićeš da koristiš prave alatke za rad sa stranicom.
+771|5.1 VELIČINA STRANICE
+772|Svaki Word dokument ima određenu veličinu stranice. Ta veličina određuje:
+773|širinu;
+774|visinu;
+775|prostor za tekst;
+776|način na koji će dokument izgledati pri štampanju.
+777|Veličina stranice je važna, jer dokument napravljen za jedan format može da izgleda drugačije ako se odštampa na drugom.
+779|<b>GDE SE PODEŠAVA VELIČINA</b>
+780|Obično je možeš naći u: <b>Layout → Size</b>
+781|U nekim verzijama možeš da naiđeš na: <b>Page Layout → Size</b>
+782|Kada otvoriš meni, videćeš različite unapred zadate veličine.
+783|<b>ZAŠTO JE VAŽNO DA JE PROVERIŠ</b>
+784|Ako praviš standardan poslovni dokument, najčešće ćeš koristiti A4.
+785|Ali ako je dokument:
+786|brošura;
+787|etiketa;
+788|pozivnica;
+789|plakat;
+790|poseban obrazac;
+791|možda će ti trebati druga veličina.
+792|5.2 FORMAT A4 I DRUGE VELIČINE
+793|Za većinu dokumenata u Evropi najčešće korišćena veličina je: <b>A4</b>. Veličina A4 je tačno <b>21 × 29,7 cm</b>
+794|To je standardni format za:
+795|pisma;
+796|ponude;
+797|izveštaje;
+798|ugovore;
+799|materijale za učenje;
+800|obrasce;
+801|poslovne dokumente.
+802|<b>DRUGI FORMATI NA KOJE ČESTO NAILAZIŠ</b>
+803|Možeš da naiđeš i na:
+804|<b>A3</b>
+805|Veći od A4. Pogodan za plakate, velike tabele i šeme.
+806|<b>A5</b>
+807|Manji od A4. Pogodan za male knjižice, beležnice i brošure.
+808|<b>Letter</b>
+809|Često se koristi u SAD i nekim drugim zemljama.
+810|<b>KAKO DA IZABEREŠ VELIČINU</b>
+811|1. Otvori karticu <b>Layout.</b>
+812|2. Izaberi <b>Size.</b>
+813|3. Izaberi željeni format.
+814|5.3 PORTRAIT I LANDSCAPE
+815|Osim veličine, stranica ima i orijentaciju. Postoje dve osnovne varijante:
+816|<b>Portrait</b> - uspravna orijentacija
+817|<b>Landscape</b> - položena orijentacija
+818|<b>PORTRAIT</b>
+819|Ovo je standardna varijanta. Stranica je viša nego što je široka. Pogodna je za:
+820|pisma;
+821|izveštaje;
+822|ugovore;
+823|knjige;
+824|materijale za učenje;
+825|većinu tekstualnih dokumenata.
+826|<b>LANDSCAPE</b>
+827|Kod orijentacije Landscape stranica je šira nego što je visoka. Pogodna je za:
+828|široke tabele;
+829|grafikone;
+830|šeme;
+831|kalendarske tabele;
+832|informacije sa mnogo kolona.
+833|<b>KAKO DA PROMENIŠ ORIJENTACIJU</b>
+834|Idi na: <b>Layout → Orientation</b>
+835|Zatim izaberi: <b>Portrait</b> ili <b>Landscape</b>
+836|5.4 MARGINE STRANICE
+837|Margine su prazan prostor između teksta i ivica stranice.
+838|Na engleskom se zovu: <b>Margins</b>
+839|Postoje:
+840|gornja margina;
+841|donja margina;
+842|leva margina;
+843|desna margina.
+844|Margine nisu izgubljen prostor. One čine dokument:
+845|lakšim za čitanje;
+846|urednijim;
+847|pogodnijim za štampu;
+848|profesionalnijim.
+849|Ako tekst počinje preblizu ivicama, dokument izgleda pretrpano. Ako su margine prevelike, može da ostane premalo mesta za sadržaj.
+850|<b>GDE SE PODEŠAVAJU</b>
+851|Obično: <b>Layout → Margins</b>
+852|Word nudi gotove varijante.
+853|Na primer:
+854|Normal;
+855|Narrow;
+856|Moderate;
+857|Wide.
+858|<b>ZA STANDARDAN DOKUMENT</b>
+859|Najčešće slobodno možeš da koristiš:<b> Normal</b>
+860|Neki štampači ne mogu da štampaju do same ivice lista. Zato ne stavljaj važan tekst preblizu ivici.
+861|5.5 ŠTA JE PAGE BREAK
+862|Page Break znači: <b>prelom stranice. </b>To je prava alatka kada želiš da sadržaj posle određenog mesta počne na novoj stranici.
+863|<b>KAKO DA DODAŠ PAGE BREAK</b>
+864|Postavi kursor na mesto od kog treba da počne nova stranica. Zatim koristi: <b>Insert → Page Break</b> ili, u nekim verzijama: <b>Layout → Breaks → Page</b>
+865|Možeš da koristiš i prečicu na tastaturi: <b>Ctrl + Enter</b>
+866|<b>ŠTA SE DEŠAVA</b>
+867|Sve iza kursora prelazi na novu stranicu. I najvažnije: ako dodaš tekst iznad, novi deo će i dalje počinjati na novoj stranici.
+869|5.6 BROJEVI STRANICA
+870|Kada dokument ima više od jedne ili dve stranice, numeracija postaje veoma korisna. Ona pomaže:
+871|pri čitanju;
+872|pri štampanju;
+873|pri razgovoru o dokumentu;
+874|pri vraćanju na određeni deo.
+875|<b>KAKO SE DODAJU BROJEVI STRANICA</b>
+876|Obično: <b>Insert → Page Number</b>
+877|Zatim možeš da izabereš gde će se prikazivati:
+878|gore;
+879|dole;
+880|levo;
+881|desno;
+882|na sredini.
+883|<b>NAJČEŠĆE KORIŠĆENA VARIJANTA</b>
+884|Broj se postavlja na dno stranice.
+885|<b>MOŽE LI PRVA STRANICA DA NEMA BROJ</b>
+886|Može. Kod dokumenata sa naslovnom stranom prva stranica često ne prikazuje broj. U podešavanjima Header &amp; Footer možeš da koristiš opciju kao što je: <b>Different First Page</b>
+887|Tako prva stranica može da ostane bez vidljive numeracije.
+888|5.7 HEADER - ZAGLAVLJE
+889|Header je oblast u gornjem delu stranice. Na srpskom se zove: <b>zaglavlje</b>. Tu možeš da staviš informacije koje se ponavljaju na nekoliko ili na svim stranicama.
+890|Na primer:
+891|naziv dokumenta;
+892|naziv kompanije;
+893|naslov poglavlja;
+894|datum;
+895|logo;
+896|kratku oznaku.
+897|<b>KAKO DA OTVORIŠ HEADER</b>
+898|Obično možeš:
+899|da klikneš dvaput u gornjem delu stranice;
+900|da koristiš <b>Insert → Header.</b>
+901|5.8 FOOTER - PODNOŽJE
+902|Footer je oblast u donjem delu stranice. Na srpskom: <b>podnožje</b>. Tu se često stavljaju:
+903|brojevi stranica;
+904|naziv firme;
+905|kontakt;
+906|kratka napomena;
+907|informacija o poverljivosti;
+908|datum.
+909|<b>KAKO DA GA OTVORIŠ</b>
+910|Možeš:
+911|da klikneš dvaput u donjem delu stranice;
+912|da koristiš <b>Insert → Footer.</b>
+914|5.9 DODAVANJE DATUMA I AUTOMATSKIH INFORMACIJA
+915|Word može automatski da dodaje informacije. Jedan jednostavan primer je datum.
+916|<b>KAKO DA DODAŠ DATUM</b>
+917|Obično možeš da koristiš: <b>Insert → Date &amp; Time</b>
+918|Zatim biraš odgovarajući format.
+920|<b>AUTOMATSKO AŽURIRANJE</b>
+921|Kod nekih varijanti možeš da štikliraš: <b>Update automatically. </b>Tada datum može automatski da se ažurira kada otvoriš dokument ili radiš u njemu.
+922|<b>KADA JE TO KORISNO</b>
+923|Na primer, za:
+924|šablone;
+925|dnevne izveštaje;
+926|poslovna pisma;
+927|dokumente koji se koriste više puta.
+928|<b>KADA DA BUDEŠ OPREZAN</b>
+929|Ako dokument uvek mora da prikazuje određeni datum, na primer datum potpisivanja, nemoj da koristiš automatsko ažuriranje.
+930|<b>AUTOMATSKI ELEMENTI</b>
+931|Osim datuma, Word može da radi i sa drugim automatskim elementima.
+932|Na primer:
+933|broj stranice;
+934|ukupan broj stranica;
+935|ime fajla;
+936|određena polja.
+938|5.10 ŠTA SU SKRIVENI ZNACI
+939|Word sadrži znakove koji se obično ne vide pri normalnom radu. Oni pokazuju kako je tekst strukturiran. Na primer:
+940|razmake;
+941|nove pasuse;
+942|tabulatore;
+943|Page Break;
+944|druge elemente strukture.
+945|Ovi znaci se zovu: <b>znaci koji se ne štampaju</b> ili <b>skriveni znaci</b>. Oni se ne štampaju. Služe samo kao pomoć pri uređivanju.
+946|<b>KAKO DA IH PRIKAŽEŠ</b>
+947|Na kartici Home postoji dugme sa simbolom. Kada ga pritisneš, skriveni znaci se prikazuju. Pritisni ponovo i sakriće se.
+948|<b>ZAŠTO SU KORISNI</b>
+949|Kada dokument izgleda čudno, možeš da vidiš šta se zapravo dešava. Na primer, možeš da otkriješ:
+950|12 pritisaka na Space;
+951|8 praznih pasusa;
+952|skriveni Page Break;
+953|tabulatore;
+954|suvišne prelome.
+955|5.11 ŠTA ZNAČI SIMBOL ¶
+956|Simbol ¶ se zove znak za pasus. On pokazuje gde je pritisnut Enter.
+957|<b>ZAŠTO JE TO VAŽNO</b>
+958|Na prvi pogled vidiš samo prazan prostor. Ali preko znaka ¶ shvataš kako je taj prostor nastao. Tako možeš pravilno da otkloniš problem.
+959|<b>DRUGI ZNACI</b>
+960|Kada su skriveni znaci uključeni, možeš da vidiš i znak · za razmak.
+961|Strelica ili neki drugi znak može da označava Tab.
+962|I Page Break može da se pojavi kao vidljiva tekstualna oznaka.
+963|POGLAVLJE 6. LISTE, TABELE, SLIKE I OBLICI
+964|Dobar Word dokument ne sastoji se samo od pasusa. Ponekad se informacije bolje razumeju kada su raspoređene kao:
+965|lista;
+966|tabela;
+967|slika;
+968|oblik;
+969|tekstualno polje.
+970|Ovi elementi mogu znatno da poboljšaju dokument, ali samo ako se koriste sa jasnim ciljem.
+971|Na primer, dug pasus sa pet zadataka može biti težak za pregled. Istih pet zadataka predstavljenih kao lista shvata se mnogo brže.
+972|Tabela može da uredi brojeve, datume i kategorije.
+973|Slika može da pokaže nešto što bi zahtevalo dugo objašnjenje.
+974|Oblici i tekstualna polja mogu da pomognu za kratak naglasak ili pojašnjenje.
+975|U ovom poglavlju naučićeš kako da dodaješ ove elemente i kako da ih rasporediš tako da pomažu, a ne da stvaraju haos.
+976|6.1 LISTE SA TAČKAMA
+977|Lista sa tačkama, ili Bulleted List, pogodna je kada imaš nekoliko posebnih stavki, a redosled među njima nije obavezno važan.
+978|<b>KAKO DA NAPRAVIŠ LISTU SA TAČKAMA</b>
+979|1. Postavi kursor na mesto gde treba da počne lista.
+980|2. Idi na <b>Home.</b>
+981|3. Izaberi dugme <b>Bullets.</b>
+982|4. Napiši prvu stavku.
+983|5. Pritisni Enter.
+984|6. Word će automatski dodati sledeću tačku.
+985|Kada završiš listu, možeš dvaput da pritisneš Enter ili da isključiš Bullets.
+986|<b>MOŽEŠ DA PRETVORIŠ I GOTOV TEKST</b>
+987|Ako već imaš nekoliko posebnih redova, možeš da ih izabereš, a zatim da pritisneš Bullets. Word će ih pretvoriti u listu.
+988|<b>KADA SU TAČKE POGODNE</b>
+989|Koristi ih za:
+990|karakteristike;
+991|prednosti;
+992|zadatke;
+993|potreban materijal;
+994|zahteve;
+995|ideje;
+996|kratke rezimee.
+997|<b>! Ne preteruj</b>
+998|Lista od 20-30 tačaka može da postane podjednako teška za čitanje kao dug pasus. Ako lista postane predugačka, razmisli da li treba da je podeliš u nekoliko grupa.
+1000|6.2 NUMERISANE LISTE

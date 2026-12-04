@@ -1,0 +1,336 @@
+1001|Numerisana lista je pogodna kada je redosled važan. Tako čitalac odmah vidi koje stavke idu jedna za drugom.
+1002|<b>KAKO DA NAPRAVIŠ NUMERISANU LISTU</b>
+1003|1. Postavi kursor.
+1004|2. Idi na <b>Home.</b>
+1005|3. Izaberi <b>Numbering.</b>
+1006|4. Napiši prvi korak.
+1007|5. Pritisni Enter.
+1008|6. Word će automatski dodati sledeći broj.
+1009|<b>KADA DA KORISTIŠ NUMERACIJU</b>
+1010|Pogodna je za:
+1011|uputstva;
+1012|procedure;
+1013|korake;
+1014|rang-liste;
+1015|prioritete;
+1016|radnje koje idu jedna za drugom.
+1017|<b>TAČKE ILI BROJEVI?</b>
+1018|Zapitaj se: <b>„Da li je važno šta je prvo, drugo i treće?“</b> Ako jeste - koristi numeraciju. Ako nije - koristi tačke.
+1020|6.3 LISTE SA VIŠE NIVOA
+1021|Ponekad jedna lista sadrži podstavke. Tada možeš da koristiš <b>listu sa više nivoa</b>. Ova vrsta liste ne pokazuje samo redosled, već i vezu između glavnih i podređenih stavki.
+1022|<b>KAKO SE PRAVI</b>
+1023|Na kartici <b>Home</b> možeš da koristiš: <b>Multilevel List</b>
+1024|Zatim biraš odgovarajući format.
+1025|<b>PRELAZAK NA PODNIVO</b>
+1026|Kada si u novom redu, možeš da koristiš taster <b>Tab</b> da bi premestio stavku na dublji nivo.
+1027|U nekim situacijama <b>Shift + Tab</b> vraća stavku jedan nivo nazad.
+1028|<b>KADA JE KORISNO</b>
+1029|Lista sa više nivoa dobro funkcioniše kod:
+1030|sadržaja;
+1031|planova;
+1032|zadataka i podzadataka;
+1033|struktura;
+1034|kategorija i potkategorija;
+1035|uputstava sa podkoracima.
+1036|6.4 KADA DA KORISTIŠ LISTU UMESTO PASUSA
+1037|Ne mora svaki tekst da bude lista. Ali postoje situacije u kojima je lista mnogo jasnija.
+1038|<b>Koristi listu kada:</b>
+1039|imaš nekoliko ravnopravnih stavki;
+1040|nabrajaš zadatke;
+1041|opisuješ karakteristike;
+1042|pokazuješ redosled;
+1043|želiš da se informacije brzo pregledaju.
+1044|<b>KADA DA OSTANEŠ PRI PASUSU</b>
+1045|Ako objašnjavaš ideju, razlog ili logičku vezu, pasus je često pogodniji.
+1046|6.5 PRAVLJENJE TABELE
+1047|Tabele su korisne kada treba da rasporediš informacije u redove i kolone. To se shvata mnogo brže od dugog teksta.
+1048|<b>KAKO DA NAPRAVIŠ TABELU</b>
+1049|1. Postavi kursor na mesto gde želiš tabelu.
+1050|2. Izaberi <b>Insert.</b>
+1051|3. Pritisni <b>Table.</b>
+1052|4. Izaberi broj kolona i redova.
+1054|<b>ŠTA JE ĆELIJA</b>
+1055|Svako pojedinačno polje u tabeli zove se ćelija. U ćeliju možeš da uneseš:
+1056|tekst;
+1057|brojeve;
+1058|datume;
+1059|kratke napomene.
+1060|<b>PRELAZAK IZMEĐU ĆELIJA</b>
+1061|Možeš mišem da klikneš u željenu ćeliju. Često taster <b>Tab</b> pomera kursor na sledeću ćeliju.
+1062|6.6 DODAVANJE REDOVA I KOLONA
+1063|Kada napraviš tabelu, ne moraš unapred da pogodiš tačan broj redova i kolona. Možeš da dodaješ nove.
+1064|<b>DODAVANJE REDA</b>
+1065|Izaberi ćeliju u tabeli. Zatim koristi alatke za tabelu i izaberi:
+1066|Insert Above;
+1067|Insert Below.
+1068|Time dodaješ red:
+1069|iznad trenutnog;
+1070|ispod trenutnog.
+1071|<b>DODAVANJE KOLONE</b>
+1072|Možeš da koristiš:
+1073|Insert Left;
+1074|Insert Right.
+1075|6.7 BRISANJE REDOVA I KOLONA
+1076|Ponekad neka informacija više nije potrebna. Tada možeš da obrišeš:
+1077|ćeliju;
+1078|red;
+1079|kolonu;
+1080|celu tabelu.
+1081|<b>! Ne koristi samo Delete</b>
+1082|Ako izabereš tekst u ćelijama i pritisneš Delete, često ćeš obrisati samo sadržaj.
+1083|Sama struktura tabele će ostati.
+1084|<b>DA BI OBRISAO RED ILI KOLONU</b>
+1085|1. Postavi kursor u odgovarajući red ili kolonu.
+1086|2. Otvori alatke za tabelu.
+1087|3. Izaberi <b>Delete.</b>
+1088|4. Izaberi:
+1089|Delete Rows;
+1090|Delete Columns.
+1091|6.8 VELIČINA I PORAVNANJE ĆELIJA
+1092|Ne moraju sve kolone da budu jednako široke. Kolona za opis verovatno treba da bude šira od kolone za rok.
+1093|<b>PROMENA ŠIRINE</b>
+1094|Možeš da postaviš miša na granicu između dve kolone. Kada se pokazivač promeni, prevuci granicu.
+1095|<b>PROMENA VISINE</b>
+1096|Isto možeš da uradiš sa granicom između dva reda.
+1097|<b>PORAVNANJE TEKSTA</b>
+1098|Tekst u ćeliji može da bude:
+1099|levo;
+1100|centriran;
+1101|desno.
+1102|Kod tabela je često korisno:
+1103|da tekst bude levo;
+1104|da brojevi budu dosledno poravnati;
+1105|da kratke vrednosti mogu da budu centrirane.
+1106|<b>! Ne pravi preuske ćelije</b>
+1107|Ako se reči lome u mnogo redova, tabela postaje teška za čitanje.
+1108|Po potrebi:
+1109|proširi kolonu;
+1110|koristi Landscape;
+1111|skrati tekst.
+1112|6.9 OSNOVNO OBLIKOVANJE TABELE
+1113|Word nudi gotove stilove za tabele. Oni mogu brzo da poboljšaju izgled.
+1114|<b>ŠTA MOŽEŠ DA MENJAŠ</b>
+1115|ivice;
+1116|boju reda sa naslovima;
+1117|pozadinu ćelija;
+1118|debljinu linija;
+1119|font;
+1120|poravnanje.
+1121|<b>! Ne koristi tabelu samo kao ukras</b>
+1122|Tabela treba da uređuje informacije. Ako sadržaj nema jasne redove i kolone, možda je lista pogodnija.
+1123|6.10 DODAVANJE SLIKE
+1124|Slike mogu da učine dokument razumljivijim i vizuelno prijatnijim. Možeš da dodaješ:
+1125|fotografije;
+1126|grafikone;
+1127|šeme;
+1128|ilustracije;
+1129|snimke ekrana;
+1130|logo.
+1131|<b>KAKO DA DODAŠ SLIKU</b>
+1132|1. Postavi kursor na željeno mesto.
+1133|2. Izaberi <b>Insert.</b>
+1134|3. Izaberi <b>Pictures.</b>
+1135|4. Odredi odakle se dodaje slika.
+1136|5. Izaberi fajl.
+1137|6. Pritisni Insert.
+1138|Slika će se pojaviti u dokumentu.
+1139|<b>POSLE DODAVANJA</b>
+1140|Skoro uvek ćeš morati da uradiš još nešto:
+1141|da promeniš veličinu;
+1142|da je postaviš na mesto;
+1143|da odrediš kako će tekst biti raspoređen oko nje.
+1145|6.11 PROMENA VELIČINE SLIKE
+1146|Kada izabereš sliku, oko nje se obično pojave male tačke ili ručice. One ti omogućavaju da menjaš veličinu. Koristi ručicu u nekom od uglova. Prevuci unutra da smanjiš. Prevuci napolje da povećaš.
+1147|<b>ZAŠTO SU UGLOVI VAŽNI</b>
+1148|Kada menjaš veličinu iz ugla, lakše zadržavaš pravilne proporcije.
+1149|<b>! Ne povećavaj previše malu sliku</b>
+1150|Ako je originalna slika mala, a ti je mnogo povećaš, može da postane:
+1151|mutna;
+1152|pikselizovana;
+1153|nejasna.
+1154|Bolje koristi sliku dovoljnog kvaliteta.
+1155|<b>! Ne ostavljaj ogromnu sliku bez razloga</b>
+1156|Slika treba da podrži dokument, a ne da zauzme celu stranicu.
+1157|6.12 KAKO DA ZADRŽIŠ PROPORCIJE
+1158|Proporcije određuju odnos između širine i visine slike. Ako ih narušiš, slika se izobliči.
+1159|<b>AKO VELIČINU ZADAJEŠ RUČNO</b>
+1160|Proveri da li je uključeno podešavanje <b>Lock Aspect Ratio</b> ili slična opcija.
+1161|<b>! Nikada ne „ispravljaj“ sliku razvlačenjem</b>
+1162|Ako slika ne odgovara mestu, bolje:
+1163|je iseci;
+1164|promeni položaj;
+1165|koristi drugu sliku.
+1166|Ne izobličavaj je samo da bi stala.
+1167|6.13 POSTAVLJANJE SLIKE NA MESTO
+1168|Kada dodaš sliku, možda ćeš želeti da je premestiš. Ponekad je to lako uraditi mišem. Ponekad izgleda kao da Word ne dozvoljava da slika ode tamo gde želiš. Razlog je često način na koji je slika povezana sa tekstom.
+1169|<b>NAJJEDNOSTAVNIJI SLUČAJ</b>
+1170|Ako je slika postavljena kao deo reda, ponaša se skoro kao veliko slovo. Može da se kreće samo zajedno sa tekstom.
+1171|<b>AKO ŽELIŠ SLOBODNIJE POSTAVLJANJE</b>
+1172|Treba da koristiš podešavanja za: <b>Wrap Text</b>.
+1173|Ona određuju odnos između teksta i slike.
+1174|6.14 WRAP TEXT - KAKO TEKST OBAVIJA SLIKU
+1175|Wrap Text određuje kako je tekst raspoređen oko slike.
+1176|To je jedno od najvažnijih podešavanja pri radu sa fotografijama u Wordu. Kada izabereš sliku, potraži:
+1177|<b>Wrap Text</b>
+1178|Možeš da vidiš različite varijante.
+1179|<b>IN LINE WITH TEXT</b>
+1180|Slika se ponaša kao deo teksta. Stoji u redu i ne može potpuno slobodno da se pomera.
+1181|<b>SQUARE</b>
+1182|Tekst obavija sliku kao pravougaonik. Pogodno je kada fotografija stoji levo ili desno, a tekst prolazi oko nje.
+1183|<b>TIGHT</b>
+1184|Tekst prilazi bliže obrisu slike. Može biti korisno kod određenih slika, ali za većinu standardnih dokumenata nije potrebno.
+1185|<b>TOP AND BOTTOM</b>
+1186|Tekst ostaje samo iznad i ispod slike. To je veoma čista varijanta za izveštaj ili priručnik.
+1187|<b>BEHIND TEXT</b>
+1188|Slika se postavlja iza teksta. Koristi pažljivo. Može da posluži kao vodeni žig ili pozadina, ali lako pogoršava čitljivost.
+1189|<b>IN FRONT OF TEXT</b>
+1190|Slika staje preko teksta. To može da sakrije sadržaj. Koristi samo kada tačno znaš zašto ti je potrebno.
+1191|6.15 ZAŠTO SE SLIKA PONEKAD NE POMERA
+1192|Ovo je jedno od najčešćih pitanja pri radu u Wordu: „Zašto slika neće da ide tamo?“ Obično razlog nije greška u programu. Slika je verovatno podešena kao In Line with Text. Tada se ponaša kao deo reda.
+1193|<b>KAKO DA JE OSLOBODIŠ</b>
+1194|1. Izaberi sliku. Otvori: <b>Wrap Text</b>
+1195|2. Probaj: <b>Square</b> ili <b>Top and Bottom</b>
+1196|3. Zatim ponovo pokušaj da je pomeriš.
+1197|<b>DRUGI RAZLOG</b>
+1198|Slika može da bude vezana za određeni pasus. Kada se pasus pomera, i slika može da se pomeri. To je normalan deo načina na koji Word upravlja plutajućim objektima.
+1199|6.16 DODAVANJE OBLIKA
+1200|Word ti omogućava da dodaješ različite oblike. Na primer:
+1201|pravougaonike;
+1202|krugove;
+1203|strelice;
+1204|linije;
+1205|oblačiće;
+1206|druge geometrijske elemente.
+1207|<b>KAKO DA DODAŠ OBLIK</b>
+1208|1. Izaberi <b>Insert.</b>
+1209|2. Izaberi <b>Shapes.</b>
+1210|3. Izaberi oblik.
+1211|4. Klikni i prevuci po stranici.
+1212|<b>ZA ŠTA SU KORISNI</b>
+1213|Oblik možeš da koristiš za:
+1214|kratak naglasak;
+1215|jednostavnu šemu;
+1216|strelicu između dve ideje;
+1217|okvir oko važne informacije;
+1218|vizuelno uputstvo.
+1219|6.17 DODAVANJE TEKSTUALNOG POLJA
+1220|Text Box, ili <b>tekstualno polje</b>, poseban je okvir u koji možeš da staviš tekst. Može da se pomera slobodnije od običnog teksta.
+1221|<b>KAKO DA GA DODAŠ</b>
+1222|1. Izaberi Insert.
+1223|2. Izaberi Text Box.
+1224|3. Izaberi gotovu varijantu ili nacrtaj svoje polje.
+1225|4. Napiši tekst unutra.
+1226|<b>KADA JE KORISNO</b><br>Tekstualno polje dobro funkcioniše za:
+1227|kratku napomenu;
+1228|upozorenje;
+1229|komentar sa strane;
+1230|naglasak;
+1231|kratko objašnjenje pored slike.
+1232|POGLAVLJE 7. DUŽI WORD DOKUMENTI BEZ HAOSA
+1233|Kada dokument ima jednu ili dve stranice, prilično lako se snalaziš u njemu. Ali kada dostigne:
+1234|10 stranica;
+1235|20 stranica;
+1236|50 stranica;
+1237|ili više,
+1238|rad postaje teži.
+1239|Ako je svaki naslov formatiran ručno, ako nema jasne strukture i ako stalno moraš da skroluješ gore-dole, dokument se veoma brzo pretvara u haos.
+1240|Upravo tu počinje da pomaže nekoliko veoma važnih alatki u Wordu:
+1241|Styles;
+1242|Heading 1, Heading 2 i Heading 3;
+1243|Navigation Pane;
+1244|automatski sadržaj;
+1245|automatska numeracija stranica.
+1246|One nisu samo za knjige ili diplomske radove.
+1247|Korisne su za sve vrste dužih dokumenata:
+1248|izveštaje;
+1249|uputstva;
+1250|priručnike;
+1251|procedure;
+1252|materijale za učenje;
+1253|dokumente firme i drugo.
+1254|U ovom poglavlju naučićeš kako da održiš red čak i kada dokument postane dugačak.
+1255|7.1 ZAŠTO NE TREBA DA FORMATIRAŠ SVAKI NASLOV RUČNO
+1256|Zamisli dokument od 30 stranica. U njemu imaš 20 glavnih naslova. Za svaki od njih ručno podešavaš:
+1257|16 pt;
+1258|Bold;
+1259|tamnoplavu boju;
+1260|razmak iznad;
+1261|razmak ispod.
+1262|Zatim odlučiš: „Želim da svi glavni naslovi budu 18 pt.“
+1263|Ako su formatirani ručno, moraš da prođeš kroz svih 20 naslova i da ih menjaš jedan po jedan. To je sporo. I lako možeš neki da preskočiš.
+1264|<b>DRUGI PROBLEM</b>
+1265|Može se desiti da jedan naslov slučajno bude <b>16 pt</b>, a drugi <b>15 pt. </b>Treći da ima drugačiji razmak. Četvrti da bude druge boje. Na prvi pogled razlike mogu biti male, ali ceo dokument počinje da izgleda neujednačeno.
+1266|<b>PRAVI PRISTUP</b>
+1267|Umesto da kažeš: „Napravi ovaj naslov 16 pt, Bold i plav.“
+1268|<b>kažeš Wordu: „Ovo je Heading 1.“</b>
+1269|Zatim sam stil Heading 1 određuje kako naslov treba da izgleda. Tako su svi naslovi tog nivoa povezani sa jednim istim stilom.
+1270|<b>PREDNOST</b>
+1271|Ako jednom promeniš Heading 1, možeš odjednom da promeniš sve naslove tog nivoa. To je ogromna razlika kod dužih dokumenata.
+1272|7.2 ŠTA SU STYLES
+1273|Styles znači: <b>stilovi</b>. Stil je unapred zadat skup podešavanja za formatiranje. On može da sadrži:
+1274|font;
+1275|veličinu;
+1276|boju;
+1277|Bold;
+1278|Italic;
+1279|poravnanje;
+1280|razmak pre i posle;
+1281|prored;
+1282|druga podešavanja.
+1283|Stil nije samo izgled. On Wordu govori i <b>kakvu ulogu ima taj tekst.</b>
+1284|<b>GDE SE NALAZE STYLES</b>
+1285|Obično: <b>Home → Styles</b>
+1286|Tamo ćeš videti različite gotove stilove.
+1287|<b>Normal</b>
+1288|Normal se obično koristi za osnovni tekst. Odnosno: za pasuse koje čitalac jednostavno treba da pročita.
+1289|<b>ZAŠTO SU STYLES TOLIKO VAŽNI</b>
+1290|Pomažu za:
+1291|ujednačen izgled;
+1292|brzu promenu;
+1293|Navigation Pane;
+1294|automatski sadržaj;
+1295|jasnu strukturu.
+1296|To je jedna od najvažnijih funkcija za duže Word dokumente.
+1298|7.3 HEADING 1
+1299|Heading 1 je najviši nivo naslova u osnovnoj strukturi dokumenta. Možeš da ga koristiš za:
+1300|poglavlja;
+1301|glavne delove;
+1302|velike odeljke.
+1303|<b>KAKO DA PRIMENIŠ HEADING 1</b>
+1304|1. Izaberi tekst naslova.
+1305|2. Idi na <b>Home.</b>
+1306|3. U odeljku Styles izaberi <b>Heading 1.</b>
+1307|Word će odmah primeniti odgovarajući stil.
+1308|7.4 HEADING 2
+1309|Heading 2 je nivo podređen nivou Heading 1. Koristi se za pododeljke.
+1310|<b>KAKO DA GA PRIMENIŠ</b>
+1311|1. Izaberi podnaslov.
+1312|2. Idi na Styles.
+1313|3. Izaberi <b>Heading 2.</b>
+1314|7.5 HEADING 3
+1315|Heading 3 je još jedan nivo niže. Koristi se za pododeljak u okviru nivoa Heading 2.
+1316|<b>KADA JE KORISNO</b>
+1317|Heading 3 je pogodan za:
+1318|duže priručnike;
+1319|tehničke dokumente;
+1320|uputstva;
+1321|materijale za učenje;
+1322|knjige sa detaljnom strukturom.
+1323|7.6 KAKO DA PROMENIŠ STIL
+1324|Gotovi stilovi u Wordu nisu obavezno baš onakvi kakve želiš. Dobra vest je da možeš da ih promeniš. Na primer, želiš da Heading 1 bude:
+1325|18 pt;
+1326|Bold;
+1327|tamnozelen;
+1328|sa više razmaka iznad.
+1329|Umesto da menjaš svaki naslov ručno, menjaš sam stil.
+1330|<b>KAKO SE TO OBIČNO RADI</b>
+1331|1. Pronađi Heading 1 u Styles.
+1332|2. Klikni desnim tasterom miša na njega.
+1333|3. Izaberi <b>Modify.</b>
+1334|4. Promeni:
+1335|font;
+1336|veličinu;
+1337|boju;
+1338|Bold;
+1339|poravnanje.
+1340|5. Potvrdi.

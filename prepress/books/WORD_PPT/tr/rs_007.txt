@@ -1,0 +1,307 @@
+2391|<b>GLAVNA PREDNOST</b>
+2392|Grafikon omogućava da čovek za nekoliko sekundi shvati veliki deo informacija.
+2393|13.5 COLUMN CHART
+2394|Column Chart je grafikon sa uspravnim stubićima. Pogodan je za poređenje kategorija.
+2395|<b>Pogodan je za:</b>
+2396|poređenje proizvoda;
+2397|poređenje meseci;
+2398|poređenje odeljenja;
+2399|poređenje rezultata.
+2400|13.6 BAR CHART
+2401|Bar Chart koristi vodoravne trake. I on je pogodan za poređenje.
+2402|<b>Kada je posebno koristan</b>
+2403|Kada su nazivi kategorija duži. Na primer:
+2404|Korisnička podrška
+2405|Razvoj proizvoda
+2406|Interna administracija
+2407|Marketing i reklama
+2408|Vodoravni raspored daje više mesta za tekst.
+2409|<b>Pogodan je za:</b>
+2410|rang-liste;
+2411|poređenje nekoliko kategorija;
+2412|rezultate po odeljenjima;
+2413|ankete.
+2414|13.7 LINE CHART
+2415|Line Chart koristi liniju da bi pokazao promenu kroz vreme. To je jedna od najpogodnijih vrsta grafikona za trendove.
+2416|<b>Koristi Line Chart za:</b>
+2417|mesece;
+2418|godine;
+2419|nedelje;
+2420|druge vremenske periode.
+2421|13.8 PIE CHART
+2422|Pie Chart, ili kružni grafikon, pokazuje kako je jedna celina podeljena na delove.
+2423|<b>Koristi ga kada:</b>
+2424|su vrednosti delovi jedne celine;
+2425|je zbir 100%;
+2426|imaš malo kategorija.
+2427|13.9 UNOŠENJE I UREĐIVANJE PODATAKA
+2428|Kada dodaš grafikon u PowerPoint, obično se otvara tabela sa podacima. Često liči na mali Excel list.
+2429|<b>ŠTA RADIŠ</b>
+2430|Zamenjuješ primere podataka svojim podacima i grafikon se automatski ažurira.
+2431|<b>PROVERAVAJ PODATKE</b>
+2432|Grafikon može da izgleda savršeno, ali ako su vrednosti pogrešno unete, pokazivaće pogrešan zaključak.
+2433|Zato proveravaj:
+2434|brojeve;
+2435|procente;
+2436|periode;
+2437|kategorije.
+2438|<b>! Ne unosi više podataka nego što je potrebno</b>
+2439|Ako je prezentacija o 6 ključnih meseci, ne moraš da uključiš 10 godina istorije.
+2440|13.10 NASLOVI I OZNAKE
+2441|Grafikon treba brzo da se razume. Zato je naslov važan.
+2442|Po potrebi možeš da koristiš:
+2443|<b>Data Labels</b>
+2444|Prikazuju konkretne vrednosti na grafikonu.
+2445|<b>Legend</b>
+2446|Pokazuje šta šta znači kada imaš više od jedne serije podataka.
+2447|<b>Ne dodaj sve automatski - </b>ako se grafikon razume i bez legende, ona može da se ukloni.
+2448|13.11 ŠTA JE SMARTART
+2449|SmartArt je alatka za pravljenje gotovih vizuelnih struktura. Može da bude korisna za:
+2450|proces;
+2451|redosled;
+2452|hijerarhiju;
+2453|ciklus;
+2454|veze.
+2455|<b>KAKO SE DODAJE</b><br>Obično: <b>Insert → SmartArt</b>. Zatim biraš kategoriju. Na primer:
+2456|Process;
+2457|Cycle;
+2458|Hierarchy;
+2459|Relationship.
+2460|<b>ZAŠTO JE KORISTAN</b><br>Umesto da ručno praviš:
+2461|oblike;
+2462|strelice;
+2463|poravnanje,@@p@@SmartArt ti daje gotovu strukturu.
+2464|POGLAVLJE 14. DIZAJN, PRELAZI, ANIMACIJE I IZLAGANJE
+2465|Dobra prezentacija nije samo zbir pojedinačnih slajdova. Ona treba da izgleda kao celina. To znači:
+2466|iste boje;
+2467|dosledne fontove;
+2468|slične razmake;
+2469|isti stil slika;
+2470|logične prelaze;
+2471|umerene animacije.
+2472|Ali dizajn je samo jedan deo. Na kraju krajeva, prezentaciju treba i izložiti.
+2473|Zato ćemo u ovom poglavlju videti ne samo kako PowerPoint fajl treba da izgleda, već i kako da ga koristiš tokom pravog izlaganja.
+2474|14.1 IZBOR TEME
+2475|PowerPoint nudi gotove teme koje automatski određuju deo dizajna. Tema može da obuhvati:
+2476|boje;
+2477|fontove;
+2478|pozadinu;
+2479|raspored;
+2480|stilove elemenata.
+2481|<b>GDE SE NALAZE</b>
+2482|Obično: <b>Design → Themes</b>
+2483|Tamo možeš da izabereš gotovu varijantu.
+2484|<b>KAKO DA IZABEREŠ</b>
+2485|Izaberi temu koja je:
+2486|čista;
+2487|laka za čitanje;
+2488|pogodna za sadržaj;
+2489|bez suvišnih ukrasnih elemenata.
+2490|<b>! Ne biraj samo po efektu</b>
+2491|Veoma šaren ili dramatičan šablon može na početku da izgleda impresivno, ali da oteža čitanje.
+2492|14.2 IZBOR BOJA
+2493|Boje pomažu za:
+2494|naglasak;
+2495|strukturu;
+2496|prepoznatljivost;
+2497|vizuelni red.
+2498|Ali previše boja stvara haos.
+2499|<b>DOBRA POLAZNA TAČKA</b>
+2500|Koristi:
+2501|jednu osnovnu boju;
+2502|jednu dodatnu boju;
+2503|jednu boju za naglasak;
+2504|neutralnu pozadinu.
+2505|<b>KONTRAST</b>
+2506|Uvek proveri:
+2507|da li se tekst čita;
+2508|da li se grafikoni vide;
+2509|da li postoji dovoljna razlika između elemenata.
+2510|<b>IZBEGAVAJ</b>
+2511|svetao tekst na svetloj pozadini;
+2512|taman tekst na tamnoj pozadini;
+2513|mnogo jarkih boja odjednom;
+2514|drugačiju šemu boja na svakom slajdu.
+2515|14.3 JEDINSTVEN STIL U CELOJ PREZENTACIJI
+2516|Prezentacija treba da izgleda kao da su svi slajdovi deo jednog istog projekta.
+2517|<b>To znači iste:</b>
+2518|fontove;
+2519|veličine;
+2520|boje;
+2521|stilove naslova;
+2522|oblike;
+2523|ikone;
+2524|razmake.
+2525|14.4 VIZUELNI ELEMENTI KOJI SE PONAVLJAJU
+2526|Elementi koji se ponavljaju pomažu da prezentacija izgleda povezano. To može da bude:
+2527|mala linija ispod naslova;
+2528|određena boja za naglasak;
+2529|isti stil ikona;
+2530|isto mesto za naslov;
+2531|mali logo;
+2532|ista vrsta pozadine.
+2533|<b>! Ne preteruj</b>
+2534|Ne mora svaki slajd da bude potpuno isti. Različite vrste sadržaja mogu da imaju različit raspored. Ali mora da postoji dovoljno zajedničkih elemenata da bi se osetila povezanost.
+2535|14.5 KAKO DA PREZENTACIJA IZGLEDA KAO CELINA
+2536|Da bi to postigao, koristi nekoliko jednostavnih pravila.
+2537|<b>Jedan font ili jedan par fontova</b> - ne menjaj fontove na svakom slajdu.
+2538|<b>Jedinstvena paleta boja</b> - ograničen broj boja.
+2539|<b>Isti naslovi</b> - položaj, veličina i stil.
+2540|<b>Isto poravnanje</b> - ako su naslovi levo, nemoj ih nasumično centrirati na pojedinim slajdovima.
+2541|<b>Slični razmaci</b> - održavaj isti osećaj prostora.
+2542|<b>Jedan stil slika</b>
+2543|14.6 ŠTA SU TRANSITIONS
+2544|Transitions su prelazi između slajdova. Odnosno, način na koji jedan slajd nestaje, a sledeći se pojavljuje. Primeri mogu da budu:
+2545|Fade;
+2546|Push;
+2547|Wipe;
+2548|Morph;
+2549|drugi.
+2550|<b>Kako se dodaju</b>
+2551|Obično: <b>Transitions</b>
+2552|Izabereš slajd. Zatim izabereš efekat.
+2553|<b>Prelaz ne menja sadržaj</b>
+2554|On menja samo način na koji se prelazi sa jednog slajda na sledeći.
+2555|14.7 KADA PRELAZI POMAŽU
+2556|Prelaz može da pomogne kada:
+2557|odvaja jedan deo od drugog;
+2558|čini prikaz glatkim;
+2559|podržava logiku;
+2560|održava vizuelnu doslednost.
+2561|<b>Morph</b>
+2562|U nekim slučajevima Morph može da bude koristan kada želiš da pokažeš postepenu promenu između dva slajda.
+2563|Na primer:
+2564|mapu koja se približava;
+2565|proces koji se razvija;
+2566|objekat koji menja svoj položaj.
+2567|14.8 KADA PRELAZI SMETAJU
+2568|Prelazi počinju da smetaju kada publika počne više da primećuje efekat nego sadržaj.
+2569|<b>Izbegavaj:</b>
+2570|drugačiji prelaz na svakom slajdu;
+2571|veoma spore efekte;
+2572|previše dramatične pokrete;
+2573|efekte bez smisla.
+2574|14.9 ŠTA SU ANIMATIONS
+2575|Animations su efekti na elementima unutar samog slajda. Može da se animira:
+2576|tekst;
+2577|slika;
+2578|oblik;
+2579|ikona;
+2580|grafikon.
+2581|<b>Osnovne vrste</b>
+2582|Obično postoje efekti za:
+2583|pojavljivanje;
+2584|isticanje;
+2585|nestajanje;
+2586|kretanje.
+2587|14.10 NAJKORISNIJE ANIMACIJE
+2588|<b>Appear</b>
+2589|Element se jednostavno pojavi. Pogodno za:
+2590|tačke;
+2591|korake;
+2592|kratke naglaske.
+2593|<b>Fade</b>
+2594|Element se pojavljuje postepeno. Pogodno za:
+2595|tekst;
+2596|slike;
+2597|ključne brojeve.
+2598|<b>Wipe</b>
+2599|Može da bude koristan za:
+2600|proces;
+2601|liniju;
+2602|razvoj sleva nadesno.
+2603|Ali koristi ga umereno.
+2604|<b>POJAVLJIVANJE TAČAKA JEDNE PO JEDNE</b>
+2605|To je posebno korisno. Ako imaš:
+2606|Prvi korak
+2607|Drugi korak
+2608|Treći korak
+2609|možeš da ih prikazuješ jedan po jedan. Tako publika gleda samo ono o čemu trenutno govoriš.
+2610|14.11 ZAŠTO VIŠE ANIMACIJA NE ZNAČI BOLJU PREZENTACIJU
+2611|Početnike često privlači da animiraju skoro sve. Na primer:
+2612|naslov leti;
+2613|fotografija se okreće;
+2614|tekst poskakuje;
+2615|ikona se uvećava;
+2616|strelice se kreću.
+2617|Tehnički to izgleda složeno. Ali retko izgleda profesionalno.
+2618|<b>PROBLEM</b>
+2619|Animacije stvaraju dodatno kretanje. Ako ga ima previše, publika počinje da prati kretanje, a ne sadržaj.
+2620|<b>Koristi animaciju samo ako:</b>
+2621|kontroliše redosled;
+2622|pokazuje proces;
+2623|otkriva informacije postepeno;
+2624|usmerava pažnju.
+2625|14.12 PRESENTER VIEW
+2626|Presenter View je režim koji pomaže onome ko izlaže. Publika vidi slajd.
+2627|Ti možeš da vidiš dodatne informacije. U zavisnosti od podešavanja, možeš da vidiš:
+2628|trenutni slajd;
+2629|sledeći slajd;
+2630|beleške;
+2631|vreme;
+2632|alatke za navigaciju.
+2633|<b>ZAŠTO JE KORISNO</b>
+2634|Ne moraš sve da pamtiš. Možeš da vidiš <b>šta sledi</b>, a da publika to ne vidi.
+2635|<b>Kada je posebno korisno</b>
+2636|kod dužih prezentacija;
+2637|kod obuka;
+2638|kod predavanja;
+2639|kada imaš beleške;
+2640|kada želiš da pratiš vreme.
+2641|<b>Proveri unapred</b>
+2642|Ako ćeš koristiti dva ekrana ili projektor, isprobaj Presenter View pre pravog izlaganja. Ne podešavaj ga prvi put pred publikom.
+2643|14.13 BELEŠKE ZA PREDAVAČA
+2644|Ispod svakog slajda PowerPoint može da ima oblast za: <b>Notes</b>
+2645|To su beleške koje ne moraju da se vide na samom slajdu.
+2646|<b>Možeš da zapišeš:</b>
+2647|dodatna objašnjenja;
+2648|primere;
+2649|brojeve;
+2650|podsetnike;
+2651|prelaz na sledeći slajd.
+2652|<b>PREDNOST</b>
+2653|Slajd ostaje čist, a ti ne gubiš važne dodatne informacije.
+2654|14.14 POKRETANJE PREZENTACIJE OD POČETKA
+2655|Kada želiš da izlažeš od prvog slajda, koristi: <b>Slide Show → From Beginning</b> ili <b>F5.</b>
+2656|<b>PRE NEGO ŠTO POČNEŠ</b>
+2657|Proveri:
+2658|da li je otvoren pravi fajl;
+2659|da li je prvi slajd pravi;
+2660|da li zvuk radi, ako imaš video;
+2661|da li se slike vide;
+2662|da li projektor ili ekran radi;
+2663|da kursor miša ne stoji preko važnog teksta.
+2664|14.15 POKRETANJE OD TRENUTNOG SLAJDA
+2665|Dok uređuješ, ne želiš svaki put da počinješ od slajda 1. Tada koristi: <b>Slide Show → From Current Slide</b> ili <b>Shift + F5.</b>
+2666|14.16 PRELAZAK IZMEĐU SLAJDOVA
+2667|Tokom Slide Show možeš da ideš napred i nazad.
+2668|<b>Napred</b>
+2669|Obično:
+2670|klik mišem;
+2671|strelica udesno;
+2672|Space;
+2673|Page Down.
+2674|<b>Nazad</b>
+2675|strelica ulevo;
+2676|Page Up.
+2677|<b>NA ODREĐENI SLAJD</b>
+2678|U zavisnosti od verzije, možeš da koristiš meni za navigaciju ili Slide Navigator.
+2679|<b>! Ne klikći haotično</b>
+2680|Ako nekoliko puta brzo pritisneš, možeš da preskočiš:
+2681|animaciju;
+2682|tačku;
+2683|ceo slajd.
+2684|ZAKLJUČAK
+2685|Word i PowerPoint nisu programi koje moraš da naučiš odjednom. To su alatke koje postaju lakše sa svakim pravim zadatkom koji uradiš. Na početku si možda mislio da moraš da pamtiš desetine menija, dugmadi i komandi. Ali sada znaš da je važnije nešto drugo - da imaš jasan proces.
+2686|Upravo zato smo koristili sistem <b>C.L.E.A.R.:</b>
+2687|<b>C - Clarify</b> - razjasni šta treba da napraviš.
+2688|<b>L - Layout</b> - uredi strukturu.
+2689|<b>E - Enter &amp; Edit</b> - unesi i uredi sadržaj.
+2690|<b>A - Add &amp; Adjust</b> - dodaj i podesi potrebne elemente.
+2691|<b>R - Review</b> - proveri i završi.
+2692|Ovih pet koraka može da ti pomogne bez obzira na to da li pišeš kratko pismo, izveštaj, uputstvo, prezentaciju projekta ili predstavljaš ideju.
+2693|Sa vežbom ćeš početi da radiš brže. Prečice na tastaturi koristićeš skoro automatski. Prepoznavaćeš kada je neki dokument pretrpan. Videćeš kada slajd sadrži previše informacija. Moći ćeš sam da rešavaš male probleme, umesto da svaki put tražiš video ili tuđu pomoć.
+2694|I to je pravi cilj ove knjige. Ne da te pretvori u nekoga ko zna svaku funkciju Worda i PowerPointa.
+2695|Već u nekoga ko može mirno da sedne za računar i kaže sebi: <b>„Znam odakle da počnem.“</b>
+2696|Od sada je najbolji način da nastaviš jednostavan - koristi ono što si naučio. Pripremi nešto što ti je zaista potrebno. Sa svakim sledećim zadatkom sigurnost će rasti.
+2697|I postepeno prazan Word dokument i prazan PowerPoint slajd više neće izgledati kao prepreka. Izgledaće kao početak.
