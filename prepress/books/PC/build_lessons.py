@@ -215,7 +215,7 @@ html {{ font-family: Lora; font-size: {FONT}pt; line-height: {LEAD}; color: #000
 .dl {{ padding: .9mm 0; border-bottom: .4pt solid #888; break-inside: avoid; line-height: 1.25; }} .dl b {{ font-family: Inter; }}
 .chk {{ display: block; position: relative; padding-left: 8mm; margin: 0 0 .5em; break-inside: avoid; }} .chk .cb {{ position: absolute; left: 0; top: .15em; width: 4.2mm; height: 4.2mm; border: 1pt solid #000; }}
 .front {{ page: nonum; break-after: page; }}
-.title {{ text-align: center; padding-top: 42mm; height: 150mm; position: relative; }}
+.title {{ text-align: center; padding-top: 55mm; height: 150mm; position: relative; }}
 .title .au {{ font: 600 12pt Inter; letter-spacing: .08em; margin-bottom: 8mm; }} .title .t {{ font: 800 25pt/1.15 Inter; text-transform: uppercase; hyphens: none; }} .title .s {{ font: 400 12pt/1.4 Lora; margin-top: 7mm; hyphens: none; }}
 .title .pub {{ position: absolute; bottom: 0; width: 100%; font: 400 10pt Inter; }}
 .imprint {{ font-size: 8pt; line-height: 1.4; padding-top: 68mm; }} .imprint .p {{ text-align: left; }}
@@ -233,7 +233,7 @@ table.trk th {{ background: #e6e6e6; }} table.trk.mid {{ font: 400 8.2pt/1.05 In
 TM = ('Търговските марки, уебсайтовете, наименованията на продукти и услуги, както и всяка друга интелектуална собственост, която е включена в изображение, '
       'използвано в тази книга, принадлежи на съответните компании и е защитена от международното авторско право. Изображенията са използвани с цел даване '
       'на конкретни примери от практиката и не следва да се тълкуват като препоръка или одобрение към книгата от страна на съответната компания.')
-front = f"""<section class="front title"><div class="au">{AUTHOR}</div><div class="t">{TITLE.replace(" без ", "<br>без ")}</div><div class="s">{SUB.replace(" чрез ", "<br>чрез ")}</div><div class="pub">Издателство Златен Ключ<br>София, 2026</div></section>
+front = f"""<section class="front title"><div class="t">{TITLE.replace(" без ", "<br>без ")}</div><div class="s">{SUB.replace(" чрез ", "<br>чрез ")}</div><div class="pub">Издателство Златен Ключ<br>София, 2026</div></section>
 <section class="front imprint"><div class="p">{TM}</div><div class="p"><b>{TITLE.upper()}</b><br>{SUB}</div><div class="p">Автор: {AUTHOR}</div><div class="p">Първо издание</div>
 <div class="p">{ISBN}<br>София, 2026</div><div class="p">Всички права запазени © Издателство Златен Ключ, 2026<br>Моля, не възпроизвеждай, не копирай и не разпространявай
 съдържанието на тази книга по какъвто и да е начин без изричното съгласие на издателството!</div></section>
