@@ -1,0 +1,17 @@
+{
+  "book": "TAICHI",
+  "market": "BG",
+  "date": "2026-12-04-schem",
+  "source_campaign": "Предпечат - Тай чи на стол, схемите в стила на инфографиките (забележка 7)",
+  "generated_at": "2026-12-04T15:25:19+00:00",
+  "banners": [
+    {
+      "name": "TAICHI_BG_SCHEM_s46",
+      "path": "BG/TAICHI/2026-12-04-schem/TAICHI_BG_SCHEM_s46.png",
+      "source": "source/TAICHI/prepress/s46.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/TAICHI/2026-12-04-schem/TAICHI_BG_SCHEM_s46.png"
+    }
+  ]
+}

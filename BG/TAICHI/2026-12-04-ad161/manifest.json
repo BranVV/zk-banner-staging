@@ -1,0 +1,17 @@
+{
+  "book": "TAICHI",
+  "market": "BG",
+  "date": "2026-12-04-ad161",
+  "source_campaign": "Предпечат - Тай чи на стол, рекламна стр. 161 (илюстрация)",
+  "generated_at": "2026-12-04T15:16:29+00:00",
+  "banners": [
+    {
+      "name": "TAICHI_BG_AD161_illustration",
+      "path": "BG/TAICHI/2026-12-04-ad161/TAICHI_BG_AD161_illustration.png",
+      "source": "BG/PC/2026-12-01-ad161/_raw/PC_BG_AD161_illustration.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/TAICHI/2026-12-04-ad161/TAICHI_BG_AD161_illustration.png"
+    }
+  ]
+}
