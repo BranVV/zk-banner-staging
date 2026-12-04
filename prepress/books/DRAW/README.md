@@ -18,7 +18,7 @@
    PREFLIGHT_TITLE="Crtaj sa lakoćom!" PREFLIGHT_AD=drawrs.zlatenkluch.eu/course-sales-page,utm_source=book,utm_campaign=DRAW_RS
    PREFLIGHT_BONUS=1iLH1gX9svGiJM5j-sbRrWr6kRbMwyZ3S PREFLIGHT_BG_HTML=out/bg_text.html -> 22/22.
 7. Корица: `cov/strip.py` (маха пътищата с цвета на текста K100, баркода и бялото му поле; фонът, картините и златните рамки остават)
-   -> `cov/cover.py` (Liberation Serif Bold за заглавията като BG, Fira Sans за текста) -> to_cmyk.py. 315x220 мм, гръб като BG, без баркод.
+   -> `cov/cover.py` (Liberation Serif Bold за заглавията като BG, Fira Sans за текста; на гърба вместо автора е издателят GOLDEN KEY PUBLISHING LTD - решено от Bran 04.12.2026) -> to_cmyk.py. 315x220 мм, гръб като BG, без баркод.
 
 Решения: заглавието е като в RS офертата („Crtaj sa lakoćom!“, авторът Aleksandar Jovanović), не „Samo nacrtaj!“ от таблицата;
 последният ред на книгата („ПРОСТО НАРИСУВАЙ!“) е „SAMO CRTAJ!“.

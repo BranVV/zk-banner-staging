@@ -19,13 +19,13 @@ css = f"""@page{{size:315mm 220mm;margin:0}}body{{margin:0}}
 .bt p{{margin:0}} .bt b{{font-weight:700}}
 .sp{{left:{P(447)-100:.1f}mm;top:{P(397)-5:.1f}mm;width:200mm;height:10mm;transform:rotate(90deg);display:flex;align-items:center;white-space:nowrap}}
 .sp .s1{{position:absolute;left:{P(223)-P(397)+100:.1f}mm;font:700 15.5pt 'Liberation Serif';color:#222}}
-.sp .s2{{position:absolute;left:{P(462)-P(397)+100:.1f}mm;font:400 9.6pt 'Fira Sans';color:#222;letter-spacing:.03em}}"""
+.sp .s2{{position:absolute;right:{200-(P(568)-P(397)+100):.1f}mm;font:400 9pt 'Fira Sans';color:#222;letter-spacing:.03em}}"""
 h = f"""<!doctype html><html lang="sr-Latn"><head><meta charset="utf-8"><style>{css}</style></head><body>
 <div class="a c f1">CRTAJ</div><div class="a c f2">SA LAKOĆOM!</div>
 <div class="a c fs">PRAKTIČNI PRIRUČNIK ZA CRTANJE</div>
 <div class="a c bh"><div class="l1">5 RAZLOGA</div>ZBOG KOJIH ĆE TI OVA<br>KNJIGA PROMENITI<br>POGLED NA CRTANJE:</div>
 <div class="a bt">{lis}</div>
-<div class="a sp"><span class="s1">CRTAJ SA LAKOĆOM!</span><span class="s2">ALEKSANDAR JOVANOVIĆ</span></div>
+<div class="a sp"><span class="s1">CRTAJ SA LAKOĆOM!</span><span class="s2">GOLDEN KEY PUBLISHING LTD</span></div>
 </body></html>"""
 open('out/cover.html', 'w').write(h); HTML('out/cover.html', base_url='.').write_pdf('out/cover_text.pdf')
 d = fitz.open('cov/cover_clean.pdf'); t = fitz.open('out/cover_text.pdf')
