@@ -155,11 +155,11 @@ li::before {{ content: "•"; position: absolute; left: 5mm; }}
 .img img {{ max-width: 100%; }}
 .img.big img {{ max-width: 100%; }}
 /* front */
-section.title {{ height: 177mm; position: relative; text-align: center; break-after: page; }}
+section.title {{ text-align: center; break-after: page; }}
 .title .t1 {{ font: 800 40pt/1.05 "Fira Sans"; margin-top: 46mm; }}
 .title .t2 {{ font: 700 21pt/1.2 "Fira Sans"; margin-top: 2mm; }}
 .title .t3 {{ font: 400 10pt/1.35 "Fira Sans"; margin: 3mm 6mm 0 6mm; hyphens: none; }}
-.title .city {{ position: absolute; bottom: 0; left: 0; right: 0; font: 400 9.5pt "Fira Sans"; }}
+.title .city {{ margin-top: 72mm; font: 400 9.5pt "Fira Sans"; }}
 section.imp {{ height: 177mm; position: relative; break-after: page; font-size: 8.3pt; line-height: 1.38; }}
 .imp .tm {{ text-indent: 0; text-align: justify; hyphens: auto; }}
 .imp .ib {{ position: absolute; bottom: 0; left: 0; right: 0; }}

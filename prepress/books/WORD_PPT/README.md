@@ -11,5 +11,5 @@
    `PREFLIGHT_UI_SCREENSHOTS=1 PREFLIGHT_NO_BONUS=1 PREFLIGHT_AD=excelrs.zlatenkluch.eu/word/course-sales-page,utm_source=book,utm_campaign=WORD_RS PREFLIGHT_TITLE="Word i PowerPoint za početnike" python3 preflight.py ФАЙЛ.pdf rs out/body_b.html`
 6. Корица: `patch_mock.py` (превежда надписите в макета на Word в CMYK фона) -> `cover.py` (текст с fonts/OSC-*, Open Sans condensed) -> to_cmyk.py. 315x220 мм, гръб 9 мм, без баркод (RS без ISBN).
 
-Решения: няма бонус страница (и BG няма); снимките на екрана са на английския интерфейс като в BG; гърбът на BG корицата има грешна точка от „Просто нарисувай“ (FLOW) - в RS е заменена с C.L.E.A.R.
-Статус: v01 предаден 04.12.2026, чака одобрение.
+Решения: няма бонус страница (и BG няма) - решено от Bran 04.12.2026; снимките на екрана са на английския интерфейс като в BG; гърбът на BG корицата има грешна точка от „Просто нарисувай“ (FLOW) - в RS е заменена с C.L.E.A.R.
+Статус: v02 (04.12.2026) - v01 + „Sofija 2026“ на титулната страница; preflight 22/22; одобрено за печат без бонус страница.
