@@ -1,0 +1,29 @@
+{
+ "book": "TURKISH",
+ "market": "BG",
+ "date": "2026-12-04-prepress",
+ "source_campaign": "Предпечат RS/RO - рекламна страница (без текст) и бонус страница",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/TURKISH/TURKISH_BG_ad161_src.png",
+   "format": "AD161",
+   "angle": "notext",
+   "prompt": "Edit this black-and-white book illustration. Keep the drawing, the two young people with laptops, the Istanbul view, the window, the books on the table, the evil-eye charm, the tile and all composition EXACTLY as they are, same style, same grayscale tones, same framing.\n\nREMOVE ALL TEXT and lettering: remove the big brush-stroke headline at the top right and its dark brush background, remove the paragraph under it, remove the three round icons and their captions, remove the small dark brush label with handwriting near the bottom right, and remove the QR code. Repaint those areas naturally with the plain light wall / sky background that surrounds them, so the top-right third of the image is a calm, very light, EMPTY area.\nIn place of the QR code leave a clean, empty, pure WHITE square of the same size with nothing inside it (a QR code will be added later), keep the small curved arrow pointing to it.\nThe spines of the books on the table may keep their Turkish words (TÜRKÇE, İSTANBUL, TÜRKİYE) and the notebook on the table may keep its Turkish lines. No other text, letters or numbers anywhere. FULL GRAYSCALE, no colour, good contrast for offset print. Do not add borders."
+  },
+  {
+   "source": "source/TURKISH/TURKISH_BG_style_girl.png",
+   "format": "BONUS160",
+   "angle": "illustration",
+   "prompt": "The input image is a STYLE REFERENCE only: a soft semi-realistic black-and-white grayscale illustration (Istanbul, a young woman with long wavy hair at a table by the Bosphorus) used inside a printed book. Create a NEW, different illustration in exactly the same drawing style, line quality, soft lighting and grayscale tonality, with the same young woman.\n\nSCENE: the same young woman sits at a small café table by the Bosphorus with the Galata Tower and mosques in the background, smiling happily while she looks at a tablet in her hands; on the table next to her lie three thin printed booklets fanned out with plain covers (one with a small drawing of a tea glass, one with a small drawing of a plate of food, one with a small drawing of a speech bubble), a glass of Turkish tea and a small gift box with a ribbon.\n\nCOMPOSITION (critical): portrait 2:3. Top 30% of the image: completely EMPTY, calm, very light plain sky background with nothing in it (a large headline will be added there later). Bottom-right area: an empty, clean, pure WHITE square about 22% of the image width with thin dark corner brackets around it and a small curved arrow pointing to it from the left; keep the square completely empty (a QR code will be placed there).\nFULL GRAYSCALE, no colour at all, good contrast for offset print. No text, no letters, no numbers, no watermark anywhere, the booklet covers have no words. Hands natural, five fingers each. Fill the whole frame naturally, no bars, no borders."
+  }
+ ]
+}
