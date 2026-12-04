@@ -44,7 +44,7 @@ html = f"""<html><head><meta charset="utf-8"><style>
 .spine div {{ position: absolute; left: 0; top: 0; transform: translate(-50%, -50%) rotate(90deg); white-space: nowrap; font: 800 13pt/1 'Fira Sans'; color: #fff; letter-spacing: .03em; }}
 .bt {{ left: 12mm; width: 138mm; top: 12mm; text-align: center; }}
 .bt .t1 {{ font-size: 30pt; }} .bt .t2 {{ font-size: 28pt; margin-top: 1.6mm; }}
-.bb {{ left: 19mm; width: 121mm; top: 40mm; font: 400 10.2pt/1.34 'Fira Sans'; color: {NAVY}; text-align: justify; hyphens: manual; }}
+.bb {{ left: 19mm; width: 113mm; top: 38mm; font: 400 9.9pt/1.33 'Fira Sans'; color: {NAVY}; text-align: left; hyphens: manual; }}
 .bb p {{ margin: 0 0 1.8mm; }} .bb b {{ font-weight: 700; }}
 </style></head><body>
 <div class="a ft"><div class="t1">{T['t1']}</div><div class="t2">{T['t2']}</div><div style="margin-top:3.4mm">{orn}</div><div class="sub">{T['sub']}</div></div>
