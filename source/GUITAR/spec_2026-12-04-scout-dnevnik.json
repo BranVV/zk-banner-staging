@@ -1,0 +1,72 @@
+{
+ "book": "GUITAR",
+ "market": "BG",
+ "date": "2026-12-04",
+ "suffix": "scout-dnevnik",
+ "book_title": "От г-н Никой до душата на компанията - Уроци по китара за начинаещи",
+ "cover": "covers/GUITAR_BG_cover.png",
+ "source_campaign": "SCOUT тест SC-20261204-04 (дневник по дни)",
+ "setting": "Ordinary Bulgarian homes, lived-in, evening light. People are Bulgarian, Eastern European/Slavic appearance, natural look.",
+ "banners": [
+  {
+   "angle": "DN-01-tetradka-korica",
+   "format": "DIARY",
+   "ref": "source/PIANO/ref_PIANO_note.jpg",
+   "book": "lying",
+   "layout": "0-15% only table background. 17-33% the headline on a calm band. 34-39% the yellow line. 41-77% the notebook, guitar and book. 79-87% the CTA button. 88-100% only table background.",
+   "scene": "Top-down phone photo of an ordinary wooden table at home in the evening, warm lamp light. In the centre an open lined school notebook with handwritten diary entries in blue ballpoint pen, casual slightly slanted handwriting, one entry per line, clearly readable. Next to the notebook lies an acoustic guitar (part of its body and neck in frame), a pen and a cup of tea. No people. The physical book lies on the table at the bottom right corner of the notebook, front cover visible, medium size.",
+   "text": "1) Headline (white, heavy, soft dark shadow, 2 lines, BIG, on a dark calm band at the top): \"Баща ми започна китара на 58. Ето дневника му.\"\n2) Subheadline (warm yellow #F5C518): \"Ден 1 - болят ме пръстите. Ден 21 - цяла песен.\"\n3) Handwritten in the notebook, blue ballpoint pen, exactly these 4 lines:\n\"Ден 1 - пръстите ме болят, акордът дрънчи\"\n\"Ден 4 - първият чист акорд!\"\n\"Ден 10 - смених акордите без да гледам\"\n\"Ден 21 - изсвирих цяла песен на внучката\"\n4) CTA button: \"ВИЖ КАК ЗАПОЧНА →\"",
+   "format_note": "Photo of a real handwritten diary notebook; handwriting must be exactly the given lines."
+  },
+  {
+   "angle": "DN-02-tetradka",
+   "format": "DIARY",
+   "ref": "source/PIANO/ref_PIANO_note.jpg",
+   "book": "none",
+   "layout": "0-15% only table background. 17-33% the headline on a calm band. 34-39% the yellow line. 41-77% the notebook, guitar and book. 79-87% the CTA button. 88-100% only table background.",
+   "scene": "Top-down phone photo of an ordinary wooden table at home in the evening, warm lamp light. In the centre an open lined school notebook with handwritten diary entries in blue ballpoint pen, casual slightly slanted handwriting, one entry per line, clearly readable. Next to the notebook lies an acoustic guitar (part of its body and neck in frame), a pen and a cup of tea. No people. No book anywhere.",
+   "text": "1) Headline (white, heavy, soft dark shadow, 2 lines, BIG, on a dark calm band at the top): \"Баща ми започна китара на 58. Ето дневника му.\"\n2) Subheadline (warm yellow #F5C518): \"Ден 1 - болят ме пръстите. Ден 21 - цяла песен.\"\n3) Handwritten in the notebook, blue ballpoint pen, exactly these 4 lines:\n\"Ден 1 - пръстите ме болят, акордът дрънчи\"\n\"Ден 4 - първият чист акорд!\"\n\"Ден 10 - смених акордите без да гледам\"\n\"Ден 21 - изсвирих цяла песен на внучката\"\n4) CTA button: \"ВИЖ КАК ЗАПОЧНА →\"",
+   "format_note": "Photo of a real handwritten diary notebook; handwriting must be exactly the given lines. No book cover."
+  },
+  {
+   "angle": "DN-03-den1-den21-korica",
+   "format": "SPLIT-PAIN",
+   "ref": "source/PIANO/ref_PIANO_split.png",
+   "book": "standing",
+   "layout": "0-15% only photo background. 17-30% the headline. 31-37% the yellow line. 39-77% the two photo halves continue. 79-87% the CTA button. 88-100% only photo background.",
+   "scene": "Two phone photos side by side, split vertically. LEFT half: a Bulgarian man about 55 years old in his living room in the evening, sitting on the sofa, holding an acoustic guitar awkwardly, looking confused at his fingers on the fretboard; a yellow sticky note on the sofa arm reads \"Ден 1\". RIGHT half: the same man, smiling, playing the guitar confidently at a family birthday at home; family members around him sing and smile, a birthday cake with candles on the table; a yellow sticky note on the table reads \"Ден 21\". Each person has exactly two arms and two hands; the man's two hands are on the guitar in both halves. The physical book stands on the birthday table on the right half, front cover visible, medium size.",
+   "text": "1) Headline (white, heavy, soft dark shadow, 2 lines, BIG): \"Ден 1: не можех да хвана нито един акорд.\"\n2) Subheadline (warm yellow #F5C518): \"Ден 21: свирих на рождения ден на дъщеря ми.\"\n3) The two sticky notes: \"Ден 1\" and \"Ден 21\" exactly.\n4) CTA button: \"НАУЧИ СЕ ДА СВИРИШ →\"",
+   "format_note": "Real photo split like two phone photos. Count hands and arms of every person: exactly two each."
+  },
+  {
+   "angle": "DN-04-den1-den21",
+   "format": "SPLIT-PAIN",
+   "ref": "source/PIANO/ref_PIANO_split.png",
+   "book": "none",
+   "layout": "0-15% only photo background. 17-30% the headline. 31-37% the yellow line. 39-77% the two photo halves continue. 79-87% the CTA button. 88-100% only photo background.",
+   "scene": "Two phone photos side by side, split vertically. LEFT half: a Bulgarian man about 55 years old in his living room in the evening, sitting on the sofa, holding an acoustic guitar awkwardly, looking confused at his fingers on the fretboard; a yellow sticky note on the sofa arm reads \"Ден 1\". RIGHT half: the same man, smiling, playing the guitar confidently at a family birthday at home; family members around him sing and smile, a birthday cake with candles on the table; a yellow sticky note on the table reads \"Ден 21\". Each person has exactly two arms and two hands; the man's two hands are on the guitar in both halves. No book anywhere.",
+   "text": "1) Headline (white, heavy, soft dark shadow, 2 lines, BIG): \"Ден 1: не можех да хвана нито един акорд.\"\n2) Subheadline (warm yellow #F5C518): \"Ден 21: свирих на рождения ден на дъщеря ми.\"\n3) The two sticky notes: \"Ден 1\" and \"Ден 21\" exactly.\n4) CTA button: \"НАУЧИ СЕ ДА СВИРИШ →\"",
+   "format_note": "Real photo split like two phone photos. Count hands and arms of every person: exactly two each. No book cover."
+  },
+  {
+   "angle": "DN-05-kalendar-korica",
+   "format": "DIARY",
+   "ref": "source/GUITAR/ref_GUITAR_promise.jpg",
+   "book": "lying",
+   "layout": "0-15% only photo background. 17-33% the headline. 34-39% the yellow line. 41-77% the calendar, guitar and book. 79-87% the CTA button. 88-100% only photo background.",
+   "scene": "A real phone photo of a paper wall calendar page hanging in an ordinary Bulgarian kitchen or living room. The calendar page shows only a grid of numbered days 1 to 31 (no month name, no year). Days 1 to 21 are crossed out with a red marker; next to some days there are tiny handwritten notes in pen. Below the calendar an acoustic guitar leans against a wooden chair. No people. The physical book lies on the chair seat next to the guitar, front cover visible, medium size.",
+   "text": "1) Headline (white, heavy, soft dark shadow, 3 lines, BIG, on a dark calm band): \"Отбелязвах всеки ден, от момента в който хванах китарата.\"\n2) Subheadline (warm yellow #F5C518): \"Ето какво се случи на 21-ия.\"\n3) Tiny handwritten notes on the calendar, exactly these: next to day 4 \"първи акорд\", next to day 10 \"без да гледам\", next to day 21 a circled \"!!!\".\n4) CTA button: \"ВИЖ КАКВО СТАНА →\"",
+   "format_note": "Photo of a real wall calendar with only numbered days, no month and no year."
+  },
+  {
+   "angle": "DN-06-kalendar",
+   "format": "DIARY",
+   "ref": "source/GUITAR/ref_GUITAR_promise.jpg",
+   "book": "none",
+   "layout": "0-15% only photo background. 17-33% the headline. 34-39% the yellow line. 41-77% the calendar, guitar and book. 79-87% the CTA button. 88-100% only photo background.",
+   "scene": "A real phone photo of a paper wall calendar page hanging in an ordinary Bulgarian kitchen or living room. The calendar page shows only a grid of numbered days 1 to 31 (no month name, no year). Days 1 to 21 are crossed out with a red marker; next to some days there are tiny handwritten notes in pen. Below the calendar an acoustic guitar leans against a wooden chair. No people. No book anywhere.",
+   "text": "1) Headline (white, heavy, soft dark shadow, 3 lines, BIG, on a dark calm band): \"Отбелязвах всеки ден, от момента в който хванах китарата.\"\n2) Subheadline (warm yellow #F5C518): \"Ето какво се случи на 21-ия.\"\n3) Tiny handwritten notes on the calendar, exactly these: next to day 4 \"първи акорд\", next to day 10 \"без да гледам\", next to day 21 a circled \"!!!\".\n4) CTA button: \"ВИЖ КАКВО СТАНА →\"",
+   "format_note": "Photo of a real wall calendar with only numbered days, no month and no year. No book cover."
+  }
+ ]
+}
