@@ -1,0 +1,32 @@
+{
+ "book": "ROGREEK",
+ "market": "RO",
+ "date": "2026-12-04",
+ "source_campaign": "Funnel clone BG-GRK -> RO-GRK (greecero.zlatenkluch.eu), RO cover",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "extra_rules": [
+   "Romanian with correct diacritics (ă â î ș ț) rendered exactly; no Bulgarian/Cyrillic letters may remain anywhere in the image.",
+   "This is a 3D book mockup. Keep the book shape, angle, lighting, Greek flag, Santorini church photo, olive branch, all colours and the font style identical; change only the text.",
+   "Front cover title in two lines in the same style and colours: 'Limba greacă' (first line, dark blue) and 'pentru începători' (second line, lighter blue), the subtitle under it in the same small serif.",
+   "Spine text in the same style, translated the same way as the front.",
+   "Do not add any new text, names or logos. Use a short hyphen, never a long dash."
+  ]
+ },
+ "banners": [
+  {
+   "source": "covers/GREEK_BG_cover.png",
+   "format": "cover",
+   "angle": "mockup",
+   "translations": [
+    {"source": "Гръцки език", "target": "Limba greacă"},
+    {"source": "за начинаещи", "target": "pentru începători"},
+    {"source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика.", "target": "Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată."}
+   ]
+  }
+ ]
+}
