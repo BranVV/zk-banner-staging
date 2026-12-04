@@ -143,7 +143,11 @@ flush_box()
 if open_chap: body.append('</div>')
 BODY = '\n'.join(body)
 # главите започват на нова страница; частта и главата са в една секция
+if L == 'ro':  # турските думи с ş (седила) в lang="tr": иначе Lora с lang=ro (locl) ги рисува със запетайка като румънското ș
+    TRW = re.compile(r"[\wçğıöüÇĞİÖÜâ']*[şŞ][\wçğıöüÇĞİÖÜşŞâ']*")
+    BODY = TRW.sub(lambda m: f'<span lang="tr">{m.group(0)}</span>', BODY)
 toc_html = ''.join(f'<li class="t{k}"><a href="#a{a}">{html.escape(t)}</a></li>' for k, a, t in toc)
+if L == 'ro': toc_html = TRW.sub(lambda m: f'<span lang="tr">{m.group(0)}</span>', toc_html)
 
 LINE_MM = 8.2
 notes = ''.join(f'<section class="notes"><div class="nt">{K["notes"]}</div>' + '<div class="ln"></div>' * 19 + '</section>' for _ in range(NOTES))
