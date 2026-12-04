@@ -1,0 +1,410 @@
+{
+ "book": "ROGREEK",
+ "market": "RO",
+ "date": "2026-12-04",
+ "source_campaign": "greece.zlatenkluch.eu funnel images -> RO-GRK (greecero.zlatenkluch.eu)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "input_fidelity": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/ROGREEK/GREEK_BG_a01.jpg",
+   "format": "page",
+   "angle": "guarantee",
+   "translations": [
+    {
+     "source": "ГАРАНЦИЯ ЗА",
+     "target": "GARANȚIE DE"
+    },
+    {
+     "source": "60",
+     "target": "60"
+    },
+    {
+     "source": "ДНЕВНА",
+     "target": "DE ZILE"
+    },
+    {
+     "source": "ВРЪЩАНЕ НА ПАРИТЕ",
+     "target": "RETURNARE A BANILOR"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash.",
+    "Arc text on top reads 'GARANȚIE DE', the center reads '60' with 'DE ZILE' under it, the bottom arc reads 'RETURNARE A BANILOR'."
+   ]
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_a02.png",
+   "format": "page",
+   "angle": "book",
+   "translations": [
+    {
+     "source": "Гръцки език",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи",
+     "target": "pentru începători"
+    },
+    {
+     "source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика.",
+     "target": "Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată."
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash.",
+    "The book shown must look exactly like the reference cover (covers/ROGREEK_RO_cover.png): title 'Limba greacă' / 'pentru începători'.",
+    "This is the 3D book mockup itself: render the cover exactly like the reference, keep the spine and angle."
+   ],
+   "cover": "covers/ROGREEK_RO_cover.png"
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_p16.jpg",
+   "format": "page",
+   "angle": "bookproduct",
+   "translations": [
+    {
+     "source": "Гръцки език",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи",
+     "target": "pentru începători"
+    },
+    {
+     "source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика.",
+     "target": "Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată."
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash.",
+    "The book shown must look exactly like the reference cover (covers/ROGREEK_RO_cover.png): title 'Limba greacă' / 'pentru începători'.",
+    "This is the 3D book mockup itself: render the cover exactly like the reference, keep the spine and angle."
+   ],
+   "cover": "covers/ROGREEK_RO_cover.png"
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_a06.jpg",
+   "format": "page",
+   "angle": "bonus1",
+   "translations": [
+    {
+     "source": "100",
+     "target": "100"
+    },
+    {
+     "source": "гръцки израза",
+     "target": "de expresii grecești"
+    },
+    {
+     "source": "за реални ситуации",
+     "target": "pentru situații reale"
+    },
+    {
+     "source": "Готови думи и изречения за пътуване и ежедневието",
+     "target": "Cuvinte și propoziții gata făcute pentru călătorii și viața de zi cu zi"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash."
+   ]
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_a07.jpg",
+   "format": "page",
+   "angle": "bonus2",
+   "translations": [
+    {
+     "source": "Гръцко меню",
+     "target": "Meniul grecesc"
+    },
+    {
+     "source": "без загадки",
+     "target": "fără mistere"
+    },
+    {
+     "source": "Разбери какво поръчваш в гръцката таверна",
+     "target": "Înțelege ce comanzi în taverna grecească"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash."
+   ]
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_a08.jpg",
+   "format": "page",
+   "angle": "bonus3",
+   "translations": [
+    {
+     "source": "Гръцки без",
+     "target": "Greacă fără"
+    },
+    {
+     "source": "грешно произношение",
+     "target": "greșeli de pronunție"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash."
+   ]
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_a11.jpg",
+   "format": "page",
+   "angle": "couple",
+   "translations": [
+    {
+     "source": "Гръцки език",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи",
+     "target": "pentru începători"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash.",
+    "The book shown must look exactly like the reference cover (covers/ROGREEK_RO_cover.png): title 'Limba greacă' / 'pentru începători'."
+   ],
+   "cover": "covers/ROGREEK_RO_cover.png"
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_u04.jpg",
+   "format": "page",
+   "angle": "man_book",
+   "translations": [
+    {
+     "source": "Гръцки език",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи",
+     "target": "pentru începători"
+    },
+    {
+     "source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика.",
+     "target": "Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată."
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash.",
+    "The book shown must look exactly like the reference cover (covers/ROGREEK_RO_cover.png): title 'Limba greacă' / 'pentru începători'."
+   ],
+   "cover": "covers/ROGREEK_RO_cover.png"
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_g01.jpg",
+   "format": "page",
+   "angle": "course",
+   "translations": [
+    {
+     "source": "Онлайн Курс",
+     "target": "Curs online"
+    },
+    {
+     "source": "Гръцки",
+     "target": "Greacă"
+    },
+    {
+     "source": "за начинаещи",
+     "target": "pentru începători"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash."
+   ]
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_p21.jpg",
+   "format": "page",
+   "angle": "workbook",
+   "translations": [
+    {
+     "source": "Работна",
+     "target": "Caiet de"
+    },
+    {
+     "source": "Тетрадка",
+     "target": "exerciții"
+    },
+    {
+     "source": "Гръцки език",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи",
+     "target": "pentru începători"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash.",
+    "This is a workbook, not the book: keep its own layout, only translate the text in the same style."
+   ]
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_p22.jpg",
+   "format": "page",
+   "angle": "audiobook",
+   "translations": [
+    {
+     "source": "Гръцки език",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи",
+     "target": "pentru începători"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash.",
+    "The book shown must look exactly like the reference cover (covers/ROGREEK_RO_cover.png): title 'Limba greacă' / 'pentru începători'.",
+    "The phone screen shows the book cover; it must match the reference cover."
+   ],
+   "cover": "covers/ROGREEK_RO_cover.png"
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_p24.jpg",
+   "format": "page",
+   "angle": "pdf",
+   "translations": [
+    {
+     "source": "Гръцки език",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи",
+     "target": "pentru începători"
+    },
+    {
+     "source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика.",
+     "target": "Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată."
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash.",
+    "The book shown must look exactly like the reference cover (covers/ROGREEK_RO_cover.png): title 'Limba greacă' / 'pentru începători'.",
+    "Both the tablet and the phone screens show the cover; both must match the reference cover. The PDF icon stays."
+   ],
+   "cover": "covers/ROGREEK_RO_cover.png"
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_p30.png",
+   "format": "page",
+   "angle": "supermemory",
+   "translations": [
+    {
+     "source": "10x",
+     "target": "10x"
+    },
+    {
+     "source": "ПО-БЪРЗО",
+     "target": "ÎNVĂȚARE"
+    },
+    {
+     "source": "УЧЕНЕ",
+     "target": "MAI RAPIDĂ"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash.",
+    "TURBO stays. Layout: '10x' in yellow, then 'ÎNVĂȚARE' / 'MAI RAPIDĂ' in black bold in two lines."
+   ]
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_p31.png",
+   "format": "page",
+   "angle": "speedread",
+   "translations": [
+    {
+     "source": "СКОРОСТНО",
+     "target": "CITIRE"
+    },
+    {
+     "source": "ЧЕТЕНЕ",
+     "target": "RAPIDĂ"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash."
+   ]
+  },
+  {
+   "source": "source/ROGREEK/GREEK_BG_p32.jpg",
+   "format": "page",
+   "angle": "recipes303",
+   "translations": [
+    {
+     "source": "303",
+     "target": "303"
+    },
+    {
+     "source": "изпитани",
+     "target": "rețete"
+    },
+    {
+     "source": "рецепти",
+     "target": "verificate"
+    },
+    {
+     "source": "от Гърция",
+     "target": "din Grecia"
+    }
+   ],
+   "extra_rules": [
+    "Romanian with correct diacritics (ă â î ș ț). No Bulgarian/Cyrillic letters may remain anywhere, including tiny labels, icons, screens and book spines.",
+    "Keep the image, people, colors, layout, font style and composition exactly the same; change only the text.",
+    "Greek words and phrases (e.g. Γεια σας, Ευχαριστώ, Ελληνικά, Αλφάβητο, Λεξιλόγιο, Greek letters Α α Β β) stay exactly as they are.",
+    "Do not add any new text. Use a short hyphen, never a long dash."
+   ]
+  }
+ ]
+}
