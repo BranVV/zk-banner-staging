@@ -1,0 +1,17 @@
+{
+  "book": "DRAW",
+  "market": "BG",
+  "date": "2026-12-04-bonus159",
+  "source_campaign": "Предпечат RS - Просто нарисувай, бонус стр. 159 (илюстрация)",
+  "generated_at": "2026-12-04T15:51:06+00:00",
+  "banners": [
+    {
+      "name": "DRAW_BG_BONUS160_illustration",
+      "path": "BG/DRAW/2026-12-04-bonus159/DRAW_BG_BONUS160_illustration.png",
+      "source": "source/DRAW/DRAW_BG_ad161_art.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/DRAW/2026-12-04-bonus159/DRAW_BG_BONUS160_illustration.png"
+    }
+  ]
+}
