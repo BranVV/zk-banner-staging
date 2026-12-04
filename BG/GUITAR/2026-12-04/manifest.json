@@ -2,16 +2,16 @@
   "book": "GUITAR",
   "market": "BG",
   "date": "2026-12-04",
-  "source_campaign": "SCOUT тест SC-20261204-04 (дневник по дни)",
-  "generated_at": "2026-12-04T13:46:18+00:00",
+  "source_campaign": "SCOUT тест SC-20261204-04 (дневник по дни), v2 - четими текстове",
+  "generated_at": "2026-12-04T14:15:13+00:00",
   "banners": [
     {
-      "name": "GUITAR_BG_banner_DN-05b-kalendar-korica",
-      "path": "BG/GUITAR/2026-12-04/GUITAR_BG_banner_DN-05b-kalendar-korica.png",
+      "name": "GUITAR_BG_banner_DN-16-kalendar",
+      "path": "BG/GUITAR/2026-12-04/GUITAR_BG_banner_DN-16-kalendar.png",
       "source": "source/GUITAR/blank_1080x1350.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GUITAR/2026-12-04/GUITAR_BG_banner_DN-05b-kalendar-korica.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GUITAR/2026-12-04/GUITAR_BG_banner_DN-16-kalendar.png"
     }
   ]
 }
