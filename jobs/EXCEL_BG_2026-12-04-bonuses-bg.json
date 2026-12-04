@@ -1,0 +1,34 @@
+{
+ "book": "EXCEL",
+ "market": "BG",
+ "date": "2026-12-04-bonuses-bg",
+ "source_campaign": "Бонуси Excel BG, вариант B - версия на български (04.12.2026)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "api_size": "1024x1024",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/EXCEL/EXCEL_BG_BONUS_templates_en.png",
+   "format": "BONUS",
+   "angle": "templates",
+   "prompt": "IMAGE 1 is a finished product mockup. Keep EVERYTHING exactly the same - the device, angle, composition, colours, background, layout, charts, icons and the Excel logo - and change ONLY the language of the text shown on the screen, from English to Bulgarian Cyrillic, exactly as listed below. Render every Bulgarian word exactly as written, letter by letter, clean and sharp. Do not add any new text anywhere. Any small UI text that is not listed may become unreadable tiny blur, but must never be English words.\nTEXT CHANGES:\n- 'Household Budget' -> 'Семеен бюджет'\n- 'Total Income' -> 'Приходи', '$4,850' -> '4 850 €'\n- 'Total Expenses' -> 'Разходи', '$3,260' -> '3 260 €'\n- 'Remaining' -> 'Остатък', '$1,590' -> '1 590 €'\n- table header 'Category / Budget / Actual / Difference' -> 'Категория / Бюджет / Реално / Разлика'\n- rows: Housing -> Жилище, Utilities -> Сметки, Food -> Храна, Transportation -> Транспорт, Healthcare -> Здраве, Entertainment -> Развлечения, Savings -> Спестявания, Miscellaneous -> Други\n- every money value: remove the $ sign and write the number followed by ' €' (e.g. '1 500 €', '-20 €')\n- 'Expenses by Category' -> 'Разходи по категории' (axis labels: same Bulgarian category names, axis money values with €)\n- 'Monthly Expenses' -> 'Месечни разходи' (legend: Жилище, Храна, Транспорт, Сметки, Здраве, Други)\n- 'Project Plan' -> 'План на проект', 'Task' -> 'Задача', 'Start' -> 'Начало', rows: Проучване, Планиране, Дизайн, Разработка, Тестване, Старт; dates 'Jan 1' etc -> '01.01', '08.01', '15.01', '22.01', '12.02', '26.02'\n- 'Invoice' -> 'Фактура', header 'Item / Qty / Unit Price' -> 'Артикул / Бр. / Цена', rows: Консултация, Дизайн, Разработка, Тестване, Поддръжка, 'Total' -> 'Общо', '$4,300' -> '4 300 €', prices '$100' -> '100 €' etc.\n- 'Weekly Planner' -> 'Седмичен план', days Mon Tue Wed Thu Fri -> Пон Вт Ср Чет Пет\n- 'To Do List' -> 'Задачи', items: 'Изготви отчет', 'Среща с екипа', 'Обаждане на клиент', 'Обнови сайта', 'Планирай седмицата'\n- Excel ribbon tabs: 'File' -> 'Файл', 'Home' -> 'Начало', 'Insert' -> 'Вмъкване', 'Formulas' -> 'Формули', 'Data' -> 'Данни', 'Review' -> 'Преглед', 'View' -> 'Изглед'; other tiny ribbon labels may be unreadable blur. Sheet tabs at the bottom: 'Обобщение', 'Приходи', 'Разходи', 'Графики'."
+  },
+  {
+   "source": "source/EXCEL/EXCEL_BG_BONUS_functions_en.png",
+   "format": "BONUS",
+   "angle": "functions",
+   "prompt": "IMAGE 1 is a finished product mockup. Keep EVERYTHING exactly the same - the device, angle, composition, colours, background, layout, charts, icons and the Excel logo - and change ONLY the language of the text shown on the screen, from English to Bulgarian Cyrillic, exactly as listed below. Render every Bulgarian word exactly as written, letter by letter, clean and sharp. Do not add any new text anywhere. Any small UI text that is not listed may become unreadable tiny blur, but must never be English words.\nTEXT CHANGES:\n- header 'Function' -> 'Функция', header 'What it does' -> 'Какво прави'\n- The function names (SUM, AVERAGE, IF, VLOOKUP, XLOOKUP, COUNTIF, SUMIF, INDEX, MATCH, CONCAT, TODAY, ROUND) stay EXACTLY as they are in English.\n- Descriptions, in the same order:\nSUM: 'Събира всички числа в диапазон.'\nAVERAGE: 'Изчислява средната стойност.'\nIF: 'Връща една стойност, ако условието е вярно, и друга, ако не е.'\nVLOOKUP: 'Търси стойност в първата колона и връща стойност от друга колона.'\nXLOOKUP: 'Търси стойност и връща съответната (по-новата версия на VLOOKUP).'\nCOUNTIF: 'Брои клетките, които отговарят на условие.'\nSUMIF: 'Събира числата, които отговарят на условие.'\nINDEX: 'Връща стойност по номер на ред и колона.'\nMATCH: 'Връща позицията на стойност в диапазон.'\nCONCAT: 'Съединява текст от няколко клетки.'\nTODAY: 'Връща днешната дата.'\nROUND: 'Закръглява число до зададен брой знаци.'"
+  },
+  {
+   "source": "source/EXCEL/EXCEL_BG_BONUS_shortcuts_en.png",
+   "format": "BONUS",
+   "angle": "shortcuts",
+   "prompt": "IMAGE 1 is a finished product mockup. Keep EVERYTHING exactly the same - the device, angle, composition, colours, background, layout, charts, icons and the Excel logo - and change ONLY the language of the text shown on the screen, from English to Bulgarian Cyrillic, exactly as listed below. Render every Bulgarian word exactly as written, letter by letter, clean and sharp. Do not add any new text anywhere. Any small UI text that is not listed may become unreadable tiny blur, but must never be English words.\nTEXT CHANGES: the key labels (Ctrl, Shift, Alt, letters, F2, F4, F7, F9, F12, arrows, Home, End, symbols) stay EXACTLY as they are. Add a short white bold Bulgarian title inside each of the six green section header bars: top-left 'Основни', top-right 'Форматиране', middle-left 'Файл', middle-right 'Редове и колони', bottom-left 'Функционални клавиши', bottom-right 'Навигация'. The grey placeholder lines next to the keys stay as grey lines. The physical keyboard keys in the corner stay as they are."
+  }
+ ]
+}
