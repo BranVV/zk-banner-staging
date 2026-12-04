@@ -1,0 +1,26 @@
+{
+ "book": "TAICHI",
+ "market": "BG",
+ "date": "2026-12-04-bonus160",
+ "source_campaign": "Предпечат - Тай чи на стол, бонус стр. 160 (илюстрация)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "BG/TAICHI/2026-12-04-ad161/_raw/TAICHI_BG_AD161_illustration.png",
+   "format": "BONUS160",
+   "angle": "illustration",
+   "references": [
+    "BG/PC/2026-12-01-bonus160/_raw/PC_BG_BONUS160_illustration.png"
+   ],
+   "prompt": "The FIRST input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic animated illustration in black-and-white grayscale used as a full-page ad inside a printed book, with a calm woman in her 60s, grey hair in a bun, a light traditional tai chi suit with frog buttons and white sneakers. The SECOND input image is a LAYOUT REFERENCE only (calm empty area top-left for a text card, white QR square bottom-right, gray band bottom-left).\n\nCreate a NEW illustration in exactly the drawing style, soft lighting and grayscale tonality of the FIRST image, with the SAME woman (same face, hair, tai chi suit). SCENE: the woman stands in the same cosy bright living room next to her wooden chair and a fridge, smiling and holding up a tablet towards the viewer with one hand. Around her, three printed sheets float gently in the air with light motion lines: one is a monthly calendar grid with check marks in the boxes, one is a small card with tiny drawings of a person sitting on a chair doing gentle arm movements, and one is a sheet with a simple drawing of a wooden chair and a check mark. Generic drawings only, no readable text, NO real brand logos.\n\nCOMPOSITION (critical): portrait 3:4. Top-left 45% width x 30% height: calm, light, uncluttered wall background with nothing in it (a white text card will be placed there later). Bottom-right area: an empty, clean, pure WHITE square about 24% of the image width with thin dark corner brackets around it; keep the square completely empty (a QR code will be placed there). Bottom-left: a soft darker gray rounded band (a button will be added later).\nFULL GRAYSCALE, no colour at all, good contrast for offset print. No text, no letters, no numbers, no watermark anywhere. Hands natural, five fingers each."
+  }
+ ]
+}
