@@ -1,0 +1,17 @@
+{
+  "book": "TAICHI",
+  "market": "BG",
+  "date": "2026-12-04-bonus160",
+  "source_campaign": "Предпечат - Тай чи на стол, бонус стр. 160 (илюстрация)",
+  "generated_at": "2026-12-04T15:37:35+00:00",
+  "banners": [
+    {
+      "name": "TAICHI_BG_BONUS160_illustration",
+      "path": "BG/TAICHI/2026-12-04-bonus160/TAICHI_BG_BONUS160_illustration.png",
+      "source": "BG/TAICHI/2026-12-04-ad161/_raw/TAICHI_BG_AD161_illustration.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/TAICHI/2026-12-04-bonus160/TAICHI_BG_BONUS160_illustration.png"
+    }
+  ]
+}
