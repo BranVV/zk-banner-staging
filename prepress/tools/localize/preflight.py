@@ -83,7 +83,7 @@ rep('Печат', 'Картинките не са разкривени (x-ppi = 
 rep('Печат', 'Резолюция на картинките ≥ 150 ppi', not low, ', '.join(sorted(set(low))[:8]), warn=True)
 
 # ---------- НАБОР ----------
-partok = ('ЧАСТ ', 'DEO ', 'PARTEA ', 'DIO ', 'СПРАВОЧНИК')
+partok = ('ЧАСТ ', 'DEO ', 'PARTEA ', 'DIO ', 'СПРАВОЧНИК', 'БЕЛЕЖКИ', 'BELEŠKE', 'BILJEŠKE', 'NOTIȚE')  # + страници за бележки (Турски, 04.12.2026)
 orph = []
 imgpages = collections.Counter(int(l.split()[0]) for l in lst if len(l.split()) > 2)
 for i in range(1, N + 1):
@@ -197,7 +197,7 @@ def ocr(f):
     if im.width < 300 or im.height < 200: return f, '', [], ''
     R = tsv(f, 'rus+eng'); cw = []
     if not M['cyr_ok']:
-        E = tsv(f, 'eng')
+        E = tsv(f, os.environ.get('PREFLIGHT_LATIN_LANG', 'eng'))  # за езикови книги: eng+tur и т.н. (латиница с диакритики)
         for x, y, w, h, cf, t in R:
             core = re.sub(r'[^А-Яа-я]', '', t).lower()
             if len(core) < 4: continue
@@ -206,7 +206,7 @@ def ocr(f):
             # иначе OCR чете латиницата като кирилица (KONSTRUKCIJA -> КОМ$УТВОКСИА) и дава фалшив НЕ МИНА
             if not BGV and not BGSTEM.search(core): continue
             # латински текст, прочетен грешно като кирилица: английският модел го чете уверено на същото място
-            lat = [e for e in E if e[4] >= 70 and re.search(r'[A-Za-z]{3,}', e[5]) and
+            lat = [e for e in E if e[4] >= 70 and re.search(r'[A-Za-z\u00C0-\u024F]{3,}', e[5]) and
                    min(x + w, e[0] + e[2]) - max(x, e[0]) > 0.5 * w and min(y + h, e[1] + e[3]) - max(y, e[1]) > 0.5 * h]
             if not lat: cw.append(t)
     return f, ' '.join(t for *_, t in R), cw, ' '.join(t for *_, cf, t in [(r[0], r[1], r[2], r[3], r[4], r[5]) for r in R] if cf >= 60)
