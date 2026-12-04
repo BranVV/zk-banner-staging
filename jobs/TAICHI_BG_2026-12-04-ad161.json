@@ -1,0 +1,26 @@
+{
+ "book": "TAICHI",
+ "market": "BG",
+ "date": "2026-12-04-ad161",
+ "source_campaign": "Предпечат - Тай чи на стол, рекламна стр. 161 (илюстрация)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "BG/PC/2026-12-01-ad161/_raw/PC_BG_AD161_illustration.png",
+   "format": "AD161",
+   "angle": "illustration",
+   "references": [
+    "source/TAICHI/prepress/ref42.png"
+   ],
+   "prompt": "The FIRST input image is a LAYOUT AND STYLE REFERENCE only: a soft semi-realistic animated illustration in black-and-white grayscale used as a full-page ad inside a printed book (empty top band, white QR square bottom-right, gray wave bottom-left). The SECOND input image is the CHARACTER REFERENCE: a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons and white sneakers, sitting on a simple dark wooden chair.\n\nCreate a NEW illustration in exactly the drawing style, soft lighting and grayscale tonality of the FIRST image, with the woman from the SECOND image. SCENE: a cosy, bright home living room. The woman sits upright on a wooden chair, smiling, doing a gentle seated tai chi movement with both forearms raised softly in front of her chest, palms facing each other as if holding a ball. In front of her, slightly to the left, a flat TV screen (or a large laptop) on a low cabinet shows a generic video lesson: a simple video player frame with a play-progress bar and a calm instructor also sitting on a chair doing the same movement. Generic only, NO real brand logos.\n\nCOMPOSITION (critical): portrait 3:4. Top 28% of the image: completely EMPTY, calm, very light plain wall background with nothing in it (a large headline will be added there later). Bottom-right area: an empty, clean, pure WHITE square about 20% of the image width with thin dark corner brackets around it and a small curved arrow pointing to it from the left; keep the square completely empty (a QR code will be placed there). Bottom-left: a soft darker gray wave shape (a button will be added later).\nFULL GRAYSCALE, no colour at all, good contrast for offset print. No text, no letters, no numbers, no watermark anywhere. Hands natural, five fingers each."
+  }
+ ]
+}

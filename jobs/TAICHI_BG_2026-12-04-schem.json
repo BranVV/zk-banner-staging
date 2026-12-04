@@ -1,0 +1,189 @@
+{
+ "book": "TAICHI",
+ "market": "BG",
+ "date": "2026-12-04-schem",
+ "source_campaign": "Предпечат - Тай чи на стол, схемите в стила на инфографиките (забележка 7)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1536x1024",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/TAICHI/prepress/s03.png",
+   "format": "SCHEM",
+   "angle": "s03",
+   "references": [
+    "source/TAICHI/prepress/ref33.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 2 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (2), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: palms rise to chest level and lower back to the thighs, palms facing down. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s04.png",
+   "format": "SCHEM",
+   "angle": "s04",
+   "references": [
+    "source/TAICHI/prepress/ref39.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: holding an imaginary ball in front of the belly and moving it to one side, centre, the other side. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s05.png",
+   "format": "SCHEM",
+   "angle": "s05",
+   "references": [
+    "source/TAICHI/prepress/ref11.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: one palm in front of the chest, the other above the thigh, then one hand rises to the side like a crane wing. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s06.png",
+   "format": "SCHEM",
+   "angle": "s06",
+   "references": [
+    "source/TAICHI/prepress/ref26.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: from holding a ball, the hands separate diagonally, one up and forward, the other down to the thigh. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s07.png",
+   "format": "SCHEM",
+   "angle": "s07",
+   "references": [
+    "source/TAICHI/prepress/ref34.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 2 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (2), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: side view, small slow circles with the shoulders. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s08.png",
+   "format": "SCHEM",
+   "angle": "s08",
+   "references": [
+    "source/TAICHI/prepress/ref28.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 2 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (2), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: forearms rise slightly, then palms lower down and rest on the thighs. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s09.png",
+   "format": "SCHEM",
+   "angle": "s09",
+   "references": [
+    "source/TAICHI/prepress/ref13.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: one low palm brushes past the knee while the other palm pushes gently forward. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s10.png",
+   "format": "SCHEM",
+   "angle": "s10",
+   "references": [
+    "source/TAICHI/prepress/ref12.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: cloud hands: one hand higher, the other lower, moving sideways and swapping levels. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s14.png",
+   "format": "SCHEM",
+   "angle": "s14",
+   "references": [
+    "source/TAICHI/prepress/ref29.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: one forearm makes a soft wave, the other rests. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s15.png",
+   "format": "SCHEM",
+   "angle": "s15",
+   "references": [
+    "source/TAICHI/prepress/ref31.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 2 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (2), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: arms open sideways along a low arc with palms up and come back. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s17.png",
+   "format": "SCHEM",
+   "angle": "s17",
+   "references": [
+    "source/TAICHI/prepress/ref36.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: side view, heels rise while toes stay on the floor, then toes rise while heels stay down. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s18.png",
+   "format": "SCHEM",
+   "angle": "s18",
+   "references": [
+    "source/TAICHI/prepress/ref30.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 2 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (2), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: side view, palms push gently forward with soft elbows. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s19.png",
+   "format": "SCHEM",
+   "angle": "s19",
+   "references": [
+    "source/TAICHI/prepress/ref23.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 2 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (2), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: side view, forearms are drawn back toward the body. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s20.png",
+   "format": "SCHEM",
+   "angle": "s20",
+   "references": [
+    "source/TAICHI/prepress/ref25.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: holding an imaginary ball in front of the belly, top and bottom hands swap. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s21.png",
+   "format": "SCHEM",
+   "angle": "s21",
+   "references": [
+    "source/TAICHI/prepress/ref32.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 2 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (2), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: forearms in front of the chest, palms facing each other, open sideways and close back. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s22.png",
+   "format": "SCHEM",
+   "angle": "s22",
+   "references": [
+    "source/TAICHI/prepress/ref35.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: front view, one foot lifts slightly, then the other. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s24.png",
+   "format": "SCHEM",
+   "angle": "s24",
+   "references": [
+    "source/TAICHI/prepress/ref16.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 3 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (3), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: repulse monkey: one palm pushes forward, the other draws back toward the body. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s27.png",
+   "format": "SCHEM",
+   "angle": "s27",
+   "references": [
+    "source/TAICHI/prepress/ref38.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing (POSE SOURCE): a sequence of 2 frames of a seated chair tai chi movement, left to right, with small arrows between the frames. The SECOND input image is the STYLE AND CHARACTER REFERENCE: a soft semi-realistic grayscale illustration of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, sitting on a simple dark wooden chair.\n\nTASK: redraw the FIRST image as a new illustration with EXACTLY the same number of frames (2), the same order, the same viewing angle (front or side, as in the first image), the same body poses, arm and hand positions, the same left/right sides and the same small arrows between the frames, but drawn in the style of the SECOND image and with the same woman, outfit and chair in every frame. Movement: forearms close to the body, wrists make small slow circles. Add a few thin curved motion arrows only where the first image shows them.\n\nRULES: plain pure white background, no floor shadows beyond a soft hint, no borders, no panels, no circles or zoom insets, NO text, NO letters, NO numbers, no watermark. Each frame shows the whole seated figure from head to shoes with even spacing. FULL GRAYSCALE, no colour, clean contrast for black-and-white offset print. Natural hands with five fingers. Calm, friendly face.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background."
+  },
+  {
+   "source": "source/TAICHI/prepress/s46.png",
+   "format": "SCHEM",
+   "angle": "s46",
+   "references": [
+    "source/TAICHI/prepress/ref48.png"
+   ],
+   "prompt": "The FIRST input image is a simple cartoon (POSE SOURCE): one person sitting upright on a chair, front view, hands resting on the thighs, feet flat on the floor. The SECOND input image is the STYLE AND CHARACTER REFERENCE: soft semi-realistic grayscale illustrations of a calm woman in her 60s with grey hair in a bun, a light traditional tai chi suit with frog buttons, white sneakers, on a simple dark wooden chair.\n\nTASK: draw ONE single figure, front view, the same woman from the SECOND image, sitting upright and relaxed on the same kind of chair, hands resting softly on the thighs, shoulders relaxed, feet flat on the floor hip-width apart, a calm gentle smile, eyes softly open. Starting position and calming down before a morning routine.\n\nRULES: plain pure white background, no borders, no panels, NO text, NO letters, NO numbers, no watermark, nothing from the grid layout of the second image. FULL GRAYSCALE, clean contrast for black-and-white offset print. Natural hands.\nThe input has white bars along two edges purely as padding: fill the whole frame naturally with white background.",
+   "api_size": "1024x1536"
+  }
+ ]
+}
