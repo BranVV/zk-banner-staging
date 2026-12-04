@@ -100,8 +100,8 @@ front = f'''
 <div class="ib"><div class="it">CRTAJ SA LAKOĆOM!</div>
 <div class="is">PRAKTIČNI PRIRUČNIK ZA CRTANJE</div>
 <div class="is">PRVO IZDANJE</div>
-<div class="ic2">Izdavačka kuća Zlatni Ključ<br>Sofija 2026</div>
-<div class="cr">Sva prava zadržana © Izdavačka kuća Zlatni Ključ, 2026<br>Molimo te da ne umnožavaš, ne kopiraš i ne distribuiraš sadržaj ove knjige ni na koji način bez izričite saglasnosti izdavača! Hvala!</div></div>
+<div class="ic2">Golden Key Publishing Ltd.<br>Sofija 2026</div>
+<div class="cr">Sva prava zadržana © Golden Key Publishing Ltd., 2026<br>Molimo te da ne umnožavaš, ne kopiraš i ne distribuiraš sadržaj ove knjige ni na koji način bez izričite saglasnosti izdavača! Hvala!</div></div>
 </section>
 <section class="toc"><div class="th">SADRŽAJ</div>{''.join(T)}</section>
 '''
