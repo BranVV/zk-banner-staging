@@ -20,3 +20,10 @@ PREFLIGHT_ISBN= PREFLIGHT_BONUS=1dYU2Y5vVVdIbQS90OY-kHSpOwtDbnjE9 PREFLIGHT_AD=p
 
 preflight.py (tools/localize) вече поддържа и книги с уроци (`class="lnum"`), справочник като страница на част,
 и пазар/книга през env: PREFLIGHT_ISBN, PREFLIGHT_BONUS, PREFLIGHT_AD. Английските думи в картинките се броят само при OCR увереност ≥ 60.
+
+## 04.12.2026 - v05 (Ани прати нов Word, минал през Google Docs)
+- Ред: conv_lessons.py → fix_images.py → **kbd_fix.py** → **restyle.py** → `SUF=f build_lessons.py 11.8 1.33 0` (дневник на 1 стр.) → build160/161 → `assemble_pc.py f v05`.
+- restyle.py: връща стиловете, когато всичко е „normal“ (иначе 0 урока).
+- kbd_fix.py: фонетичната клавиатура в i022 = ЯВЕРТЪ (Phonetic Traditional), решение на Bran 04.12.
+- build_lessons.py: последните 2 блока на урок заедно (без самотно каре); дневник на 1 стр. с 8 pt редове.
+- Оставени по решение на Bran: стр. 16 („Вие“ в картинката) и „клик“ (стр. 132, мишка, тъчпад).

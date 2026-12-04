@@ -129,6 +129,8 @@ def render_lesson(s):
     items = render_blocks(rest)
     head = (f'<div class="lh" id="{a}"><div class="lk">{s["L"]} · {LETTERS[s["L"]][0].upper()}</div>'
             f'<div class="ln"><span class="lnum">{s["num"]:02d}</span><span class="lt">{html.escape(name)}</span></div></div>')
+    if len(items) >= 3:  # последните два блока на урока заедно - без самотно каре на нова страница (04.12.2026)
+        items = items[:-2] + ['<div class="kw">' + items[-2] + items[-1] + '</div>']
     return f'<section class="lesson{" np" if NEWPAGE else ""}"><div class="kw">{head}{items[0]}</div>' + '\n'.join(items[1:]) + '</section>'
 
 def render_sec(s, name=None):
@@ -223,8 +225,8 @@ html {{ font-family: Lora; font-size: {FONT}pt; line-height: {LEAD}; color: #000
 .toc li.tl {{ margin-left: 3mm; }} .toc a {{ color: #000; text-decoration: none; }}
 .toc a::after {{ content: leader('.') target-counter(attr(href), page); }}
 .back {{ break-before: page; }}
-table.trk {{ border-collapse: collapse; width: 100%; hyphens: none; font: 400 7.4pt/1.05 Inter; }} table.trk td, table.trk th {{ border: .35pt solid #000; padding: .2pt 2.5pt; height: 3.3mm; text-align: left; }}
-table.trk th {{ background: #e6e6e6; }} table.trk.big {{ font: 400 9pt/1.15 Inter; }} table.trk.big td {{ height: 6.4mm; padding: .5pt 3pt; vertical-align: middle; }} table.trk td:nth-child(1) {{ width: 7mm; }} table.trk td:nth-child(3), table.trk td:nth-child(4) {{ width: 14mm; }}
+table.trk {{ border-collapse: collapse; width: 100%; hyphens: none; font: 400 8pt/1.05 Inter; }} table.trk td, table.trk th {{ border: .35pt solid #000; padding: .2pt 2.5pt; height: 3.65mm; text-align: left; }}
+table.trk th {{ background: #e6e6e6; }} table.trk.mid {{ font: 400 8.2pt/1.05 Inter; }} table.trk.mid td {{ height: 3.75mm; vertical-align: middle; }} table.trk.big {{ font: 400 9pt/1.15 Inter; }} table.trk.big td {{ height: 6.4mm; padding: .5pt 3pt; vertical-align: middle; }} table.trk td:nth-child(1) {{ width: 7mm; }} table.trk td:nth-child(3), table.trk td:nth-child(4) {{ width: 14mm; }}
 .slot {{ page: full; break-before: page; height: 210mm; }}
 .last {{ page: nonum; break-before: page; text-align: center; padding-top: 55mm; font: 400 9pt/1.5 Inter; }} .last .t {{ font-weight: 800; font-size: 11.5pt; text-transform: uppercase; }}
 """
