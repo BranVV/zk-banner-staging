@@ -2,16 +2,16 @@
   "book": "ROGREEK",
   "market": "RO",
   "date": "2026-12-04",
-  "source_campaign": "Funnel clone BG-GRK -> RO-GRK (greecero.zlatenkluch.eu), RO cover",
-  "generated_at": "2026-12-04T12:46:03+00:00",
+  "source_campaign": "greece.zlatenkluch.eu funnel images -> RO-GRK (greecero.zlatenkluch.eu)",
+  "generated_at": "2026-12-04T13:01:54+00:00",
   "banners": [
     {
-      "name": "ROGREEK_RO_cover_mockup",
-      "path": "RO/ROGREEK/2026-12-04/ROGREEK_RO_cover_mockup.png",
-      "source": "covers/GREEK_BG_cover.png",
+      "name": "ROGREEK_RO_page_recipes303",
+      "path": "RO/ROGREEK/2026-12-04/ROGREEK_RO_page_recipes303.png",
+      "source": "source/ROGREEK/GREEK_BG_p32.jpg",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RO/ROGREEK/2026-12-04/ROGREEK_RO_cover_mockup.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RO/ROGREEK/2026-12-04/ROGREEK_RO_page_recipes303.png"
     }
   ]
 }
