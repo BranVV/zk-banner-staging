@@ -1,0 +1,17 @@
+{
+  "book": "EXCEL",
+  "market": "BG",
+  "date": "2026-12-04",
+  "source_campaign": "SCOUT тест SC-20261120-02 (илюстриран сплит, Miles Stutz)",
+  "generated_at": "2026-12-04T12:07:45+00:00",
+  "banners": [
+    {
+      "name": "EXCEL_BG_banner_SP-04-piramida",
+      "path": "BG/EXCEL/2026-12-04/EXCEL_BG_banner_SP-04-piramida.png",
+      "source": "source/EXCEL/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/EXCEL/2026-12-04/EXCEL_BG_banner_SP-04-piramida.png"
+    }
+  ]
+}
