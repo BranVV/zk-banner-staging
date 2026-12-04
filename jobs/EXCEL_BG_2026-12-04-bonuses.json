@@ -1,0 +1,37 @@
+{
+ "book": "EXCEL",
+ "market": "BG",
+ "date": "2026-12-04-bonuses",
+ "source_campaign": "Бонуси за продажбената страница Excel BG, вариант B на A/B теста (04.12.2026)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "api_size": "1024x1024",
+  "input_fidelity": "low",
+  "references": [
+   "covers/EXCEL_BG_cover.png"
+  ]
+ },
+ "banners": [
+  {
+   "source": "source/EXCEL/EXCEL_BG_bonus_canvas.png",
+   "format": "BONUS",
+   "angle": "templates",
+   "prompt": "IMAGE 1 is only a blank canvas used for size: ignore it. IMAGE 2 is the cover of the book 'MS Excel Експерт' - use it ONLY as a colour and style reference (its deep green and light accents), do NOT show the book or its cover anywhere. Create a clean, modern, premium PRODUCT MOCKUP image for a sales page, square format. The product is a DIGITAL file (not paper, not a printed book). Background: soft, light, smooth gradient in very light green-grey with a subtle shadow under the device, studio product-shot look, nothing else in the background. The device is shown at a slight 3/4 angle, large, centred, taking about 75% of the frame, with a calm margin around it. Modern thin-bezel device, realistic glass reflections, sharp and high quality. Text rules: NO headlines, NO captions, NO labels, NO badges, NO logos, NO watermark and NO Bulgarian words outside the screen. Any text on the screen is small UI-like content; only real English Excel terms or key names may be readable. Keep the screen content tidy, believable and in a green/white Excel colour scheme. DEVICE AND SCREEN: a modern laptop, open, showing Microsoft-Excel-style spreadsheet templates: in the front a neat budget template with coloured header row, rows of numbers and a small bar chart and pie chart; behind it, slightly fanned out on the same screen as overlapping windows, 3 more template thumbnails (a project plan / Gantt-like table, an invoice table, a weekly planner). The feeling: a huge ready-made collection of templates."
+  },
+  {
+   "source": "source/EXCEL/EXCEL_BG_bonus_canvas.png",
+   "format": "BONUS",
+   "angle": "functions",
+   "prompt": "IMAGE 1 is only a blank canvas used for size: ignore it. IMAGE 2 is the cover of the book 'MS Excel Експерт' - use it ONLY as a colour and style reference (its deep green and light accents), do NOT show the book or its cover anywhere. Create a clean, modern, premium PRODUCT MOCKUP image for a sales page, square format. The product is a DIGITAL file (not paper, not a printed book). Background: soft, light, smooth gradient in very light green-grey with a subtle shadow under the device, studio product-shot look, nothing else in the background. The device is shown at a slight 3/4 angle, large, centred, taking about 75% of the frame, with a calm margin around it. Modern thin-bezel device, realistic glass reflections, sharp and high quality. Text rules: NO headlines, NO captions, NO labels, NO badges, NO logos, NO watermark and NO Bulgarian words outside the screen. Any text on the screen is small UI-like content; only real English Excel terms or key names may be readable. Keep the screen content tidy, believable and in a green/white Excel colour scheme. DEVICE AND SCREEN: a modern tablet standing at a slight angle, showing a clean one-page PDF cheat sheet of Excel functions: a two-column table with a green header, rows with function names written in bold monospace (SUM, AVERAGE, IF, VLOOKUP, XLOOKUP, COUNTIF, SUMIF, INDEX, MATCH, CONCAT, TODAY, ROUND) and short grey lines next to each as descriptions. Organised, professional, easy to scan."
+  },
+  {
+   "source": "source/EXCEL/EXCEL_BG_bonus_canvas.png",
+   "format": "BONUS",
+   "angle": "shortcuts",
+   "prompt": "IMAGE 1 is only a blank canvas used for size: ignore it. IMAGE 2 is the cover of the book 'MS Excel Експерт' - use it ONLY as a colour and style reference (its deep green and light accents), do NOT show the book or its cover anywhere. Create a clean, modern, premium PRODUCT MOCKUP image for a sales page, square format. The product is a DIGITAL file (not paper, not a printed book). Background: soft, light, smooth gradient in very light green-grey with a subtle shadow under the device, studio product-shot look, nothing else in the background. The device is shown at a slight 3/4 angle, large, centred, taking about 75% of the frame, with a calm margin around it. Modern thin-bezel device, realistic glass reflections, sharp and high quality. Text rules: NO headlines, NO captions, NO labels, NO badges, NO logos, NO watermark and NO Bulgarian words outside the screen. Any text on the screen is small UI-like content; only real English Excel terms or key names may be readable. Keep the screen content tidy, believable and in a green/white Excel colour scheme. DEVICE AND SCREEN: a modern tablet lying at a slight angle next to the edge of a light modern keyboard (only the part of the keyboard nearest the tablet is visible, a few keys like Ctrl and Shift highlighted in soft green). The tablet shows a clean one-page PDF cheat sheet of Excel keyboard shortcuts: rows of small rounded key icons such as 'Ctrl + C', 'Ctrl + V', 'Ctrl + Z', 'Ctrl + S', 'Ctrl + Shift + L', 'Alt + =', 'F2', 'F4', 'Ctrl + Arrow' with short grey lines next to each, green section headers as simple coloured bars without words."
+  }
+ ]
+}
