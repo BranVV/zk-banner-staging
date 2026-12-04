@@ -215,7 +215,7 @@ html {{ font-family: Lora; font-size: {FONT}pt; line-height: {LEAD}; color: #000
 .dl {{ padding: .9mm 0; border-bottom: .4pt solid #888; break-inside: avoid; line-height: 1.25; }} .dl b {{ font-family: Inter; }}
 .chk {{ display: block; position: relative; padding-left: 8mm; margin: 0 0 .5em; break-inside: avoid; }} .chk .cb {{ position: absolute; left: 0; top: .15em; width: 4.2mm; height: 4.2mm; border: 1pt solid #000; }}
 .front {{ page: nonum; break-after: page; }}
-.title {{ text-align: center; padding-top: 55mm; height: 150mm; position: relative; }}
+.title {{ text-align: center; padding-top: 55mm; height: 137mm; position: relative; }}
 .title .au {{ font: 600 12pt Inter; letter-spacing: .08em; margin-bottom: 8mm; }} .title .t {{ font: 800 25pt/1.15 Inter; text-transform: uppercase; hyphens: none; }} .title .s {{ font: 400 12pt/1.4 Lora; margin-top: 7mm; hyphens: none; }}
 .title .pub {{ position: absolute; bottom: 0; width: 100%; font: 400 10pt Inter; }}
 .imprint {{ font-size: 8pt; line-height: 1.4; padding-top: 68mm; }} .imprint .p {{ text-align: left; }}
