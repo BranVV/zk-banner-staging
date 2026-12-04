@@ -1,0 +1,379 @@
+1631|KORAK 12. DAJ ZAPREMINU JEDNOJ LATICI
+1632|KORAK 13. NE SENČI SVE LATICE ISTO
+1633|Jedna je okrenuta ka svetlu. Druga se naginje od njega. Treća je delimično ispod susedne. Zato svaka dobija drugačiji ton. To je jedan od načina da cvet dobije zapreminu.
+1634|KORAK 14. ZATAMNI MESTA PREKLAPANJA
+1635|Kada jedna latica leži preko druge, blizu mesta dodira može da postoji mala senka. Iskoristi je. Crna kontura nije potrebna.
+1636|KORAK 15. OSTAVI SVETLE IVICE
+1637|Neki krajevi latica mogu da budu jako osvetljeni. Ne ocrtavaj ih. Pusti belinu papira da radi.
+1639|KORAK 16. DAJ ZAPREMINU CENTRU
+1640|Ako je sredina cveta ispupčena, možeš da je zamisliš kao <b>malu polulopticu</b>.
+1641|KORAK 17. DODAJ TEKSTURU CENTRA
+1642|Sada možeš da dodaš nekoliko:
+1643|tačaka;
+1644|kratkih crtica;
+1645|malih kružića.
+1646|Ne popunjavaj celu sredinu mehanički.
+1647|VEŽBA 39. RUŽA
+1648|KORAK 1. NACRTAJ OPŠTU SILUETU
+1649|Označi:
+1650|najvišu tačku;
+1651|najnižu;
+1652|krajnju levu;
+1653|krajnju desnu.
+1654|Oko njih nacrtaj veoma lagan krug ili oval. To nije konačna kontura. To je samo okvir u kom ćeš graditi oblik.
+1655|KORAK 2. PRONAĐI CENTAR
+1656|Postavi mali orijentir tamo gde se sastaju najdublje unutrašnje latice. Ne podrazumevaj da je to geometrijski centar velikog ovala. Kod nagnute ruže on može da bude malo pomeren.
+1657|KORAK 3. NACRTAJ MALU UNUTRAŠNJU SPIRALU
+1658|Ne pravi pravu ukrasnu spiralu. Iskoristi 2-3 lagane zakrivljene linije koje pokazuju kako se centar uvija.
+1659|KORAK 4. PODELI RUŽU NA TRI ZONE
+1660|U mislima označi:
+1661|1. mali unutrašnji centar;
+1662|2. srednju zonu;
+1663|3. spoljne latice.
+1664|Ne crtaj tri koncentrična kruga. Samo koristi ovo kao logiku.
+1665|KORAK 5. POČNI SA 3-5 UNUTRAŠNJIH OBLIKA
+1666|Pogledaj centar i pronađi nekoliko jasnih ivica. One mogu da liče na:
+1667|male C-linije;
+1668|uske ovale;
+1669|presavijene trake.
+1670|Nacrtaj samo njih. Ne sve.
+1671|KORAK 6. DODAJ SREDNJI SLOJ
+1672|Sada pronađi 4-6 većih latica. Prvo odredi:
+1673|pravac;
+1674|širinu;
+1675|mesto na kom se presavijaju.
+1676|Ne pokušavaj da svaku laticu zatvoriš kao savršen oblik. Jedan njen deo može da bude skriven.
+1677|KORAK 7. IZGRADI SPOLJNE LATICE
+1678|One su obično:
+1679|veće;
+1680|šire;
+1681|slobodnije;
+1682|jače savijene.
+1683|Njihov oblik često određuje opštu siluetu ruže. Prvo postavi najveće.
+1684|KORAK 8. DAJ ZAPREMINU JEDNOJ LATICI
+1685|Izaberi jasno vidljivu spoljnu laticu. Prati:
+1686|gde počinje;
+1687|kako se savija;
+1688|gde se presavija.
+1689|Ton može da pređe <b>svetlo → poluton → tamno</b>, a zatim da se ponovo pojavi mala svetla ivica. To pokazuje savijanje.
+1690|KORAK 9. POKAŽI PRESAVIJENU IVICU
+1691|Mnoge latice ruže imaju blago povijen kraj. Možeš da ga pokažeš pomoću:
+1692|tanke svetle pruge;
+1693|tamnije zone odmah ispod nje.
+1694|KORAK 10. ZATAMNI IZMEĐU SLOJEVA
+1695|Najdublje senke su često:
+1696|u centru;
+1697|između dve latice koje se preklapaju;
+1698|ispod unutrašnje ivice.
+1699|Pažljivo koristi 2B ili 4B. Ne pravi sve procepe jednako crnim.
+1700|KORAK 11. DODAJ ČAŠIČNE LISTIĆE
+1701|Ako vidiš donji zeleni deo, pojednostavi ga. Može da se sastoji od:
+1702|nekoliko zašiljenih listića;
+1703|male osnove u obliku čašice.
+1704|Ne pravi ga složenijim od same ruže.
+1705|KORAK 12. DODAJ STABLJIKU
+1706|Prvo povuci jednu liniju za pravac. Zatim malo debljine. Stabljika može da bude:
+1707|blago savijena;
+1708|neravna;
+1709|sa malim čvorićima.
+1711|VEŽBA 40. KAKTUS
+1712|KORAK 1. ODREDI UKUPNU VISINU
+1713|KORAK 2. ODREDI NAJVEĆU ŠIRINU
+1714|KORAK 3. NACRTAJ SREDIŠNJU OSU
+1715|Ako je glavno telo otprilike uspravno, postavi veoma laganu središnju liniju.
+1716|KORAK 4. POJEDNOSTAVI GLAVNO TELO
+1717|KORAK 5. IZGRADI GRANE
+1718|Ako postoje bočni delovi, ne počinji od njihove konture. Prvo nacrtaj:
+1719|mesto odakle izlaze;
+1720|njihov središnji pravac;
+1721|dužinu.
+1722|Zatim dodaj debljinu. To je isti princip koji smo koristili kod grančice: <b>osa → oblik</b>.
+1723|KORAK 6. IZGRADI SAKSIJU
+1724|Sada dodaj posudu. Počni od:
+1725|središnje ose;
+1726|gornjeg ovala;
+1727|zidova;
+1728|dna.
+1729|Ne dozvoli da saksija postane važnija od kaktusa. Ona je oslonac.
+1730|KORAK 7. POKAŽI ZEMLJU
+1731|Unutar gornjeg ovala dodaj vidljivu zemlju. Ne popunjavaj je odmah kamenčićima. Prvo koristi opšti
+1732|srednji
+1733|ili tamniji ton.
+1734|KORAK 8. POTRAŽI GLAVNA REBRA
+1735|Kod nekih valjkastih kaktusa površina nije savršeno glatka. Imaju uspravna ispupčena rebra. Ne crtaj ih kao paralelne prave linije. Pogledaj kako se savijaju po zapremini.
+1736|KORAK 9. DAJ ZAPREMINU GRANAMA
+1737|Svaki bočni deo takođe ima sopstvenu zapreminu. Ako je valjkast, svetlo treba da se obavije oko njega. Ne senči bočnu granu kao ravan oblik.
+1738|KORAK 10. PRONAĐI MESTA BODLJI
+1739|Pre samih bodlji pogledaj gde su grupisane. Kod mnogih kaktusa one rastu iz malih tačaka ili čvorića. Ta mesta se često nazivaju areole. Na crtežu ih možeš pojednostaviti kao:
+1740|malu tačku;
+1741|mali oval;
+1742|tamnu ili svetlu mrljicu.
+1743|KORAK 11. PRVO POSTAVI NEKOLIKO AREOLA
+1744|Izaberi jedan red ili malu zonu. Zatim postepeno dodaj još.
+1745|KORAK 12. DODAJ BODLJE
+1746|Iz jedne areole može da izlazi nekoliko tankih bodlji. Crtaj ih kratkim, brzim i kontrolisanim pokretom. Smanjuj pritisak ka vrhu. Bodlja treba fino da se završi.
+1747|KORAK 13. DODAJ MALE NERAVNINE
+1748|Neki kaktusi imaju:
+1749|mrljice;
+1750|male ožiljke;
+1751|nove izdanke;
+1752|svetlije zone.
+1753|Izaberi samo nekoliko karakterističnih. Ne pretvaraj površinu u šum.
+1754|KORAK 14. DODAJ TEKSTURU ZEMLJE
+1755|Sada možeš da dodaš:
+1756|nekoliko kamenčića;
+1757|male tamne mrlje;
+1758|zrnast ton.
+1760|VEŽBA 41. DRVO
+1761|KORAK 1. ODREDI UKUPNU VISINU
+1762|Označi:
+1763|najvišu tačku;
+1764|mesto gde stablo ulazi u zemlju.
+1765|To je ukupna visina. Ne počinji od stabla i ne rasti nagore bez unapred određene granice. Inače drvo lako može da postane previsoko ili da ne stane na papir.
+1766|KORAK 2. ODREDI UKUPNU ŠIRINU
+1767|KORAK 3. POJEDNOSTAVI KROŠNJU KAO JEDAN OBLIK
+1768|Ne gledaj pojedinačne grane. Zamisli krošnju kao jednu veliku siluetu.
+1769|KORAK 4. PRONAĐI GLAVNU OSU STABLA
+1770|Povuci veoma laganu liniju od zemlje nagore. Ona pokazuje <b>glavni pokret drveta</b>. Stablo može da bude:
+1771|pravo;
+1772|blago u obliku slova S;
+1773|nagnuto;
+1774|savijeno na jednu stranu.
+1775|KORAK 5. ODREDI DEBLJINU STABLA
+1776|Označi širinu:
+1777|nisko, pri osnovi;
+1778|oko sredine;
+1779|više.
+1780|Ono se obično postepeno sužava nagore. Ne koristi dve potpuno paralelne linije.
+1781|KORAK 6. PRONAĐI MESTO VELIKOG GRANANJA
+1782|Pogledaj gde se stablo deli na
+1783|dve,
+1784|tri
+1785|ili više glavnih grana.
+1786|Označi te tačke. One određuju konstrukciju cele krošnje.
+1787|KORAK 7. NACRTAJ GLAVNE GRANE KAO OSE
+1788|Još ne dodaj debljinu. Koristi lagane linije.
+1789|KORAK 8. DODAJ DEBLJINU VELIKIH GRANA
+1790|Sada pretvori ose u oblike. Grana treba:
+1791|da bude deblja blizu stabla;
+1792|da se postepeno tanji ka kraju.
+1793|Prelaz treba da bude prirodan. Ne pravi je kao cev zalepljenu za stablo.
+1795|KORAK 9. DODAJ DRUGI NIVO GRANA
+1796|Iz glavnih grana dodaj nekoliko srednjih. Opet:
+1797|prvo pravac;
+1798|zatim debljina. Ne moraš da crtaš sve. Izaberi one koje:
+1799|oblikuju siluetu;
+1800|stvaraju velike praznine;
+1801|objašnjavaju konstrukciju.
+1802|KORAK 10. KORISTI JAČU KONTURU PRI OSNOVI
+1803|Donji deo stabla može da bude jasniji.
+1804|Ka malim granama postepeno:
+1805|tanji liniju;
+1806|smanjuj pritisak.
+1807|Tako samo linijom možeš da pokažeš hijerarhiju.
+1808|KORAK 11. NE USITNJAVAJ MALE GRANE PRERANO
+1809|To je glavna zamka. Posle dva-tri grananja stani. Proveri celo drvo. Ako konstrukcija funkcioniše, tek tada možeš da dodaš još. Ne crtaj mrežu od stotina linija.
+1810|KORAK 12. PODELI KROŠNJU NA VELIKE MASE
+1811|KORAK 13. OSTAVI PRAZNINE
+1812|Ne popunjavaj celu krošnju. Između grupa lišća može da se vidi:
+1813|nebo;
+1814|pozadina;
+1815|delovi grana.
+1816|KORAK 14. POJEDINAČNE LISTOVE DODAJ SAMO NA VAŽNIM IVICAMA
+1817|Po spoljnoj silueti možeš da pokažeš nekoliko:
+1818|malih oblika lišća;
+1819|kratkih grančica.
+1820|KORAK 15. DODAJ KORU
+1821|Ne crtaj koru kao beskrajne nasumične ogrebotine. Tekstura može da bude:
+1822|uspravno ispucala;
+1823|glatka;
+1824|pegava;
+1825|u velikim pločicama.
+1826|KORAK 16. DODAJ OSNOVU I ZEMLJU
+1827|Stablo ne treba da se završava kao odsečen valjak. Posmatraj kako ulazi u zemlju. Može da postoji:
+1828|proširenje;
+1829|vidljivo korenje;
+1830|trava;
+1831|mala senka.
+1832|Iskoristi ih da učvrstiš drvo.
+1833|VEŽBA 42. KAMEN
+1834|KORAK 1. ODREDI UKUPNU ŠIRINU I VISINU
+1835|KORAK 2. NACRTAJ POJEDNOSTAVLJENU SILUETU
+1836|Zaboravi male neravnine. Nacrtaj samo:
+1837|velike nagibe;
+1838|glavna ispupčenja;
+1839|velika udubljenja.
+1840|KORAK 3. PRONAĐI VELIKE PROMENE PRAVCA
+1841|Pogledaj konturu. Na nekim mestima ona može:
+1842|meko da se savija;
+1843|naglo da menja pravac;
+1844|da gradi skoro ravnu ivicu.
+1845|Označi te važne tačke. Zatim između njih poveži oblik.
+1847|KORAK 4. ZAMISLI KAMEN KAO NEKOLIKO RAVNI
+1848|Sada ne gledaj samo spoljnu konturu. Potraži mesta na kojima površina menja nagib. Na primer:
+1849|gornja ravan;
+1850|prednja;
+1851|bočna;
+1852|mala kosa ravan između njih.
+1853|KORAK 5. OZNAČI SAMO NAJVAŽNIJE UNUTRAŠNJE IVICE
+1854|KORAK 6. ZATAMNI UDUBLJENJA
+1855|KORAK 7. PUKOTINE TREBA DA PRATE OBLIK
+1856|Ne crtaj ih kao nasumične crne linije. Pukotina ima:
+1857|širinu;
+1858|pravac;
+1859|ponekad senku sa jedne strane.
+1860|KORAK 8. DODAJ MALA OŠTEĆENJA IVICE
+1861|Po spoljnoj konturi može da postoji:
+1862|malo okrnjeno mesto;
+1863|udubljenje;
+1864|oštar ugao.
+1865|Dodaj samo ona koja jasno menjaju siluetu. Ne nazubljuj celu konturu nasumično.
+1866|VEŽBA 43. PERO
+1867|KORAK 1. ODREDI OPŠTI PRAVAC
+1868|Povuci jednu veoma laganu liniju od osnove ka vrhu. Ne koristi lenjir.
+1869|KORAK 2. OZNAČI POČETAK I VRH
+1870|Označi:
+1871|donji kraj;
+1872|vrh pera.
+1873|Tako određuješ ukupnu dužinu. Još ne dodaj bočne delove.
+1875|KORAK 3. PRONAĐI NAJŠIRU ZONU
+1876|Pogledaj gde pero dostiže najveću širinu. To može da bude:
+1877|blizu sredine;
+1878|ispod sredine;
+1879|prilično nisko.
+1880|Napravi malu poprečnu pomoćnu oznaku.
+1881|KORAK 4. OZNAČI JOŠ DVE ILI TRI ŠIRINE
+1882|Na primer:
+1883|blizu osnove;
+1884|oko sredine;
+1885|blizu vrha.
+1886|To će ti pomoći da izgradiš opštu siluetu.
+1887|KORAK 5. NACRTAJ SPOLJNU KONTURU VEOMA LAGANO
+1888|Još ne crtaj svaku pojedinačnu dlačicu. Zamisli da je pero jedan celovit oblik. Poveži velike orijentire mekom linijom.
+1889|Nacrtaj:
+1890|levu stranu;
+1891|desnu.
+1892|KORAK 6. IZGRADI DONJI DEO
+1893|Pri osnovi pero obično postaje:
+1894|uže;
+1895|sa jasnije vidljivom drškom;
+1896|ponekad sa ređim i mekšim dlačicama.
+1897|Ne nastavljaj široki oblik sve do kraja.
+1898|KORAK 7. NACRTAJ SAMO NEKOLIKO ORIJENTACIONIH LINIJA
+1899|Ne počinji celom teksturom. Na svakoj strani nacrtaj po 5-7 laganih linija.
+1900|KORAK 8. PRATI POKRET OD OSNOVE KA IVICI
+1901|Kada crtaš jednu dlačicu, počni blizu središnje ose. Vodi olovku <b>napolje, ka ivici</b>.
+1902|To će stvoriti prirodan pravac. Na kraju smanji pritisak. Linija treba da postaje tanja.
+1903|KORAK 9. OSTAVI MALE PREKIDE
+1904|Ako vidiš delove na kojima su dlačice razdvojene, ne zatvaraj ih. Ti mali procepi su važni.
+1905|KORAK 10. POKAŽI PREKLAPANJE PRAMENOVA
+1906|Ponekad se nekoliko dlačica vizuelno spoji i napravi tamniju traku. Ne moraš svaku da crtaš posebno. Možeš da koristiš:
+1907|malo gušći ton;
+1908|nekoliko bliskih linija.
+1909|KORAK 11. POKAŽI SAVIJANJE POVRŠINE
+1910|Ako se jedna strana pera naginje od svetla, ona može da bude tamnija. Druga može da bude svetlija. Tako ceo oblik dobija blagu zapreminu.
+1911|KORAK 12. DODAJ MALA RAZDVAJANJA PO IVICI
+1912|Na nekoliko mesta možeš da pokažeš dlačice koje:
+1913|se odvajaju;
+1914|štrče;
+1915|menjaju opštu konturu.
+1916|Koristi veoma tanku liniju. To je odličan način da pokažeš lakoću.
+1917|VEŽBA 44. MALI PEJZAŽ
+1918|KORAK 1. NACRTAJ OKVIR
+1919|Odredi veličinu pejzaža na papiru.
+1920|KORAK 2. PRONAĐI LINIJU HORIZONTA
+1921|Horizont je približni nivo na kom se zemlja ili daleka površina susreće sa nebom. U stvarnoj sceni on može da bude:
+1922|skriven iza drveća;
+1923|skriven iza brda;
+1924|delimično vidljiv.
+1925|KORAK 3. ODVOJI TRI PLANA
+1926|U mislima podeli scenu na:
+1927|<b>Prvi plan</b> - najbliža zona.
+1928|<b>Srednji plan</b> - glavna stabla, kamenje, žbunje ili livada.
+1929|<b>Pozadina</b> - brda, daleko drveće, planine ili nebo.
+1930|Ne moraš da crtaš granice između njih. Samo treba da znaš gde su.
+1931|KORAK 4. POSTAVI NAJVEĆE OBLIKE
+1932|Nacrtaj samo siluete glavnih elemenata. Na primer:
+1933|veliki kamen napred;
+1934|drvo u sredini;
+1935|brdo u pozadini.
+1936|KORAK 5. KORISTI PREKLAPANJE
+1937|Ako žbun stoji ispred drveta, on treba da pokriva deo stabla. Ako je drvo ispred brda, njegova silueta prekida liniju brda. Preklapanje jasno kaže: <b>ovo je napred, a ono drugo je iza njega</b>.
+1938|KORAK 6. IZGRADI PRVI PLAN
+1939|Prvi plan može da sadrži:
+1940|kamen;
+1941|travu;
+1942|granu;
+1943|deo staze;
+1944|mali žbun.
+1945|Ne pretrpavaj ga. Izaberi 1-3 glavna elementa.
+1947|KORAK 7. IZGRADI SREDNJI PLAN
+1948|Tu se obično nalazi glavni motiv. Na primer:
+1949|jedno veliko drvo;
+1950|grupa žbunova;
+1951|kratak put;
+1952|livada.
+1953|Ovde možeš da pokažeš više strukture nego u pozadini.
+1954|KORAK 8. IZGRADI POZADINU
+1955|Pozadina treba da bude jednostavnija. Na primer, daleka brda mogu da budu samo:
+1956|jedna meka linija;
+1957|velika tonska masa.
+1958|Ne moraš da crtaš svako daleko drvo.
+1959|KORAK 9. NAPRED KORISTI JASNIJE LINIJE
+1960|U prvom planu možeš da imaš:
+1961|jasnije ivice;
+1962|raznovrsnije linije;
+1963|više malih promena.
+1964|Na primer, kamen napred može da ima:
+1965|jasnu siluetu;
+1966|nekoliko pukotina.
+1967|KORAK 10. POJEDNOSTAVLJUJ KA POZADINI
+1968|U srednjem planu koristi manje detalja. U pozadini još manje. Daleko brdo može da bude samo jedan miran oblik. To stvara osećaj udaljenosti.
+1969|KORAK 11. SMANJI KONTRAST KA DALJINI
+1970|Daleki predmeti često izgledaju:
+1971|svetlije;
+1972|manje kontrastno;
+1973|mekše.
+1974|Razlog je to što između tebe i njih ima više vazduha i izmaglice. Ovaj efekat se zove <b>vazdušna perspektiva</b>.
+1975|KORAK 12. POSTAVI NAJTAMNIJE MASE
+1976|Ne rasipaj ih ravnomerno svuda. Obično je dovoljno nekoliko jačih tamnih zona. Na primer:
+1977|strana velikog drveta u senci;
+1978|osnova kamena napred;
+1979|senka ispod žbuna.
+1980|KORAK 13. NE POPUNJAVAJ NEBO AUTOMATSKI
+1981|Ako je nebo svetlo, možeš da ga ostaviš skoro belim. Ako ima oblaka, prvo ih posmatraj kao velike svetle i srednje mase. Ne ocrtavaj svaki oblak linijom.
+1982|KORAK 14. POKAŽI ZEMLJU KAO POVRŠINU
+1983|Ne popunjavaj zemlju haotičnim linijama. Potraži:
+1984|svetle površine;
+1985|površine u senci;
+1986|velike pravce.
+1987|Ako ima trave, linije treba da prate prostor.
+1988|KORAK 15. DODAJ NEKOLIKO DETALJA U PRVOM PLANU
+1989|Na primer:
+1990|5-10 vlati trave;
+1991|jednu pukotinu na kamenu;
+1992|mali list;
+1993|grančicu.
+1994|KORAK 16. SMANJI DETALJE U SREDNJEM PLANU
+1995|Kod drveta možeš da pokažeš:
+1996|nekoliko grana;
+1997|grupe lišća. Ne crtaj svaki list.
+1998|KORAK 17. SKORO UKLONI DETALJE IZ POZADINE
+1999|Daleki oblici mogu da ostanu:
+2000|meki;
+2001|jednostavni;
+2002|tonski.
+2004|SAMO NASTAVI DA CRTAŠ
+2005|Ako si stigao dovde, vrati se na trenutak na prvu stranicu. Tamo smo počeli od nečeg sasvim jednostavnog: od <b>jedne linije</b>.
+2006|Bez složenih predmeta. Bez portreta. Bez perspektive. Bez pokušaja da stvoriš „umetničko delo“. Samo olovka, papir i jedan pokret ruke.
+2007|A sada već možeš da pogledaš predmet i da u njemu potražiš:
+2008|osnovni oblik;
+2009|proporcije;
+2010|pravac;
+2011|svetlo;
+2012|senku;
+2013|zapreminu;
+2014|prazan prostor oko njega.
+2015|Možeš da pretvoriš krug u loptu. Možeš da izgradiš kocku, valjak i kupu. Možeš da nacrtaš šolju, flašu, knjigu, slušalice, patiku, stolicu ili celu malu kompoziciju na svom stolu. Možeš da pogledaš list, cvet, ružu, kaktus, drvo ili kamen i da umesto da kažeš sebi: <b>„Ovo je previše složeno.“</b> počneš da tražiš: <b>„Koji je veliki oblik?“</b>
+2016|I upravo to je pravi napredak.
+2017|Najvažnije što ti ova knjiga može dati nije određen način da nacrtaš šolju, ružu ili drvo. Važnije je to što počinješ da razumeš <b>kako da pristupiš nečemu što nikada ranije nisi crtao</b>.

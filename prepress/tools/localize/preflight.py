@@ -98,10 +98,17 @@ if HTMLF:
 hb = []
 for i in range(1, N + 1):
     lines = [l.strip() for l in TX[i].split('\n') if l.strip() and not re.fullmatch(r'\d{1,3}', l.strip())]
-    if lines and NORM(lines[-1]) in heads: hb.append(f'стр.{i}: „{lines[-1][:40]}“')
+    if lines and NORM(lines[-1]) in heads:
+        # заглавие, под което на същата страница стои картинката към него, не е „заглавие най-долу“ (Просто нарисувай RS, 04.12.2026)
+        try:
+            import fitz
+            _p = fitz.open(PDF)[i - 1]; _r = _p.search_for(lines[-1][:30])
+            if _r and any(im['bbox'][1] >= _r[-1].y1 - 1 for im in _p.get_image_info()): continue
+        except Exception: pass
+        hb.append(f'стр.{i}: „{lines[-1][:40]}“')
 rep('Набор', 'Няма заглавие като последен ред на страница', not hb if HTMLF else False, '; '.join(hb) if HTMLF else 'няма HTML - не е проверено')
 rep('Набор', 'Няма дълго тире (—)', '—' not in ALL, f'{ALL.count("—")} бр.')
-junk = [k for k in ('**', '{width', '<div', '</', '](', '{.', '\\') if k in ALL]
+junk = [k for k in ('**', '{width', '<div', '</', '](', '{.') if k in ALL] + (['\\'] if re.search(r'\\[A-Za-z{]', ALL) else [])  # „\ \ \“ като пример за коси линии е съдържание
 rep('Набор', 'Няма технически остатъци (**, {width…}, тагове)', not junk, ' '.join(junk))
 if HTMLF:
     try:

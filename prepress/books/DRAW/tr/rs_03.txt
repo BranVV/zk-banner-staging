@@ -1,0 +1,204 @@
+473|KORAK 2. PODELI SKALU NA PET DELOVA
+474|Nacrtaj dugačak pravougaonik. Podeli ga na <b>pet jednakih polja</b>. Ona će predstavljati:
+475|<b>1 - belo; 2 - svetlosivo; 3 - srednje sivo; 4 - tamnosivo; 5 - najtamnije</b>
+476|KORAK 3. PROBAJ SA PARALELNIM LINIJAMA
+477|Nacrtaj mali kvadrat. Popuni ga samo paralelnim kosim linijama. Drugi kvadrat popuni na isti način, ali linije postavi bliže jednu drugoj. Treći - još gušće.
+478|Primetićeš nešto važno: ton ne menjaš samo pritiskom. Menjaš ga i <b>gustinom šrafura</b>.
+479|KORAK 4. UNAKRSNO ŠRAFIRANJE
+480|Nacrtaj novi kvadrat. Prvo dodaj linije u jednom smeru: ///////
+481|Zatim preko njih dodaj drugi sloj u suprotnom smeru: \\\\\\\
+482|Dobićeš mrežu. To se zove <b>unakrsno šrafiranje</b>.
+483|KORAK 5. KRUŽNO ŠRAFIRANJE
+484|Sada popuni malo polje veoma laganim kružnim pokretima. Ne crtaj zasebne, jasno vidljive kružiće. Vodi olovku u malim krugovima koji se preklapaju. Na taj način možeš da dobiješ mekšu površinu.
+485|Probaj tri polja:
+486|svetlo;
+487|srednje;
+488|tamno.
+489|Ton kontroliši pritiskom i brojem slojeva.
+490|KORAK 6. ISTI TON U CELOM POLJU
+491|Nacrtaj kvadrat od oko 5 × 5 cm. Izaberi srednje sivi ton. Pokušaj da ceo kvadrat popuniš ujednačeno. Zatim pogledaj:
+492|Ima li svetlih mrlja? Ima li veoma tamnih delova? Da li se vide oštre pruge?
+493|VEŽBA 14. MEKI PRELAZ (GRADIJENT)
+494|<b>Šta je gradijent.</b> Zamisli belu loptu osvetljenu sa jedne strane. Svetlo na njoj se ne menja ovako: <b>belo | sivo | tamnosivo | crno</b>, sa jasnim linijama između zona.
+495|Umesto toga prelaz je postepen: <b>svetlo → malo tamnije → još tamnije → tamno</b>. Nema jasnog mesta na kom se jedan ton naglo završava, a drugi počinje. Upravo taj meki prelaz stvara utisak zaobljene površine.
+496|KORAK 1. NAPRAVI POLJE ZA GRADIJENT
+497|Nacrtaj dugačak pravougaonik. Na primer, oko: <b>15 cm dužine i 4 cm visine</b>. Veličina ne mora da bude potpuno tačna. Podeli ga u mislima na tri glavne oblasti: <b>svetla → srednja → tamna</b>. Ne crtaj linije između njih.
+498|KORAK 2. ODREDI SMER
+499|Počećemo ovako: <b>levo = svetlo; desno = tamno</b>
+500|Krajnji levi deo treba skoro da se stopi sa belinom papira. Krajnji desni biće najtamniji. Između njih ne sme da bude oštrih granica.
+501|KORAK 3. POČNI OD SVETLE STRANE
+502|Na levom kraju dodiruj papir sasvim lagano. Ne pritiskaj. Šrafure treba da budu toliko svetle da se skoro ne vide. Mali deo pravougaonika možeš čak da ostaviš potpuno belim. Zatim postepeno počni da pojačavaš pritisak.
+503|KORAK 4. IZGRADI SREDNJI DEO
+504|Kada stigneš do sredine pravougaonika, ton već treba jasno da se vidi. Ali još ne sme da bude previše taman. Radi umerenim pritiskom. Neka šrafure budu:
+505|blizu jedna drugoj;
+506|u istom smeru;
+507|mirne;
+508|ujednačene.
+509|KORAK 5. POSTEPENO TAMNI
+510|Nastavi ka desnom kraju. Postepeno pojačavaj pritisak. Možeš i da dodaješ još slojeva.
+511|KORAK 6. IZGRADI NAJTAMNIJI KRAJ
+512|Poslednji deo treba da bude najtamniji. Ali ni ovde ne pritiskaj olovku do kraja od prvog trenutka. Napravi nekoliko slojeva. Postepeno nanosi grafit. Ako koristiš 2B ili 4B, možeš da je uključiš samo na najtamnijem kraju. Ali i prelaz do nje mora da bude mek.
+513|VEŽBA 15. LOPTA
+514|KORAK 1. NACRTAJ KRUG
+515|Nacrtaj krug srednje veličine. Ne mora da bude savršen. Ne pravi spoljnu konturu previše tamnom. Ona je samo granica koja će ti pomoći da izgradiš oblik.
+516|KORAK 2. ODREDI ODAKLE DOLAZI SVETLO
+517|Zamisli da lampa svetli iz gornjeg levog ugla. Nacrtaj malu strelicu izvan kruga: <b>↘ svetlo</b>. Ona je samo orijentir. Ako svetlo dolazi odozgo sleva, onda će:
+518|gornji levi deo lopte biti svetliji;
+519|suprotna strana biti tamnija;
+520|bačena senka ići otprilike udesno i nadole.
+521|KORAK 3. NE MISLI SAMO „SVETLO I TAMNO“
+522|Na lopti nema samo dve zone. Ima nekoliko važnih stepena. Od svetle ka tamnoj strani uslovno možemo da razlikujemo:
+523|1. svetli odsjaj;
+524|2. svetlu zonu;
+525|3. polutonove;
+526|4. granicu između svetla i senke;
+527|5. sopstvenu senku;
+528|6. blagi odbijeni svetli ton u senci.
+529|KORAK 4. OSTAVI NAJSVETLIJE MESTO
+530|U gornjem levom delu lopte izaberi malu zonu koja će ostati veoma svetla. Ne popunjavaj je. To će biti najjače osvetljeni deo. Ako je predmet mat, svetla mrlja može da bude meka i prilično velika. Ako je sjajan, može da bude manja i jasnija.
+531|KORAK 5. DODAJ PRVI LAGANI TON
+532|Olovkom HB počni da dodaješ veoma svetao sloj oko najsvetlije zone. Ne ocrtavaj svetlu mrlju linijom. Pusti da se ton postepeno pojavi. Koristi:
+533|lagane paralelne šrafure;
+534|ili male kružne pokrete.
+535|Ne pritiskaj. Ton na početku treba da bude skoro nevidljiv.
+536|KORAK 6. IZGRADI POLUTONOVE
+537|Nastavi ka srednjem delu lopte. Ovde ton treba postepeno da postaje tamniji. Iskoristi ono što si naučio kod gradijenta: <b>svetlo → malo tamnije → srednje</b>
+538|Između ovih oblasti nema jasne linije. Prelaz treba da bude mek. Zamisli da svetlo postepeno klizi po zaobljenoj površini.
+539|KORAK 7. PRONAĐI MESTO GDE SVETLO PRELAZI U SENKU
+540|Kada zaobljena površina počne da se okreće od svetla, ton se menja jače. Ta oblast je obično tamnija od srednjih tonova. Ali ne crtaj tvrdu crnu liniju. To je <b>zona</b>, a ne kontura. Kod lopte ona prati krivinu oblika. Zato i tama treba da se oseća zaobljeno.
+541|KORAK 8. IZGRADI SOPSTVENU SENKU
+542|Strana okrenuta od svetla nalazi se u sopstvenoj senci. Na primer, ako je svetlo gore levo, sopstvena senka biće uglavnom desno i dole. Postepeno dodaj još grafita. Za tamnije delove možeš da koristiš 2B. Ali ne pretvaraj celu tamnu stranu u jednu crnu mrlju. I u senci postoje različiti tonovi.
+543|KORAK 9. NE PRAVI IVICU SVUDA NAJTAMNIJOM
+544|Pusti da ton određuje ivicu. Na svetloj strani kontura može da bude:
+545|veoma lagana;
+546|meka;
+547|skoro nevidljiva.
+548|Na tamnoj strani može da bude jasnija. Tako će oblik izgledati mnogo prirodnije.
+550|KORAK 10. DODAJ ODBIJENO SVETLO
+551|Sada posmatraj donji deo tamne strane. Kod stvarnog predmeta često ćeš videti da krajnja tamna ivica nije potpuno crna. Svetlo može da se odbije od stola ili okoline i blago osvetli stranu u senci. To se zove <b>odbijeno svetlo</b> ili <b>refleks</b>. Ostavi usku zonu u senci malo svetlijom.
+552|Ali pazi: ona ne sme da bude svetla kao osvetljena strana lopte. To je svetlo <b>unutar senke</b>.
+553|KORAK 11. DODAJ POVRŠINU
+554|Lopta mora na nečemu da stoji. Nacrtaj veoma laganu vodoravnu površinu iza ili ispod nje. Ne moraš da crtaš ceo sto. Samo pokaži da predmet ne lebdi u vazduhu.
+555|VEŽBA 16. KOCKA
+556|Kocka je sastavljena od <b>ravnih površina</b>. Zato je ton na svakoj njenoj strani obično mnogo ujednačeniji.
+557|KORAK 1. NACRTAJ KVADRAT
+558|Nacrtaj kvadrat srednje veličine. Radi veoma laganim linijama. Ne koristi lenjir.
+559|KORAK 2. DODAJ DUBINU
+560|Iz gornjeg levog, gornjeg desnog i donjeg desnog ugla povuci kose linije. Neka budu otprilike:
+561|istog nagiba;
+562|iste dužine.
+563|Zatim poveži njihove krajnje tačke. Sada već treba da vidiš:
+564|prednju stranu;
+565|gornju stranu;
+566|desnu bočnu stranu.
+567|KORAK 3. ODREDI ODAKLE DOLAZI SVETLO
+568|Zamisli lampu koja se nalazi <b>gore levo i malo napred</b>. Nacrtaj malu strelicu izvan kocke. Sada se zapitaj:
+569|<b>Koja strana je najviše okrenuta ka svetlu?</b>
+570|Obično će to biti gornja strana. Ona će biti najsvetlija.
+571|KORAK 4. ODREDI TRI OSNOVNA TONA
+572|Za prvu kocku koristićemo samo tri tona.
+573|<b>Gornja strana - svetao ton</b> <b>Prednja strana - srednji ton</b> <b>Bočna strana - taman ton</b>
+574|KORAK 5. OSTAVI GORNJU STRANU SVETLOM
+575|Gornja strana dobija najviše svetla. Možeš:
+576|da je ostaviš skoro belom;
+577|ili da dodaš veoma lagan ton.
+578|KORAK 6. DODAJ SREDNJI TON NAPRED
+579|Sada popuni prednju stranu srednje sivim tonom. Koristi ujednačene šrafure. Pokušaj da cela ravan ima otprilike istu vrednost.
+580|KORAK 7. NAPRAVI BOČNU STRANU TAMNOM
+581|Na desnoj strani koristi tamniji ton. Možeš da dodaš:
+582|više slojeva;
+583|malo jači pritisak;
+584|mekšu olovku.
+585|Ali ne pritiskaj jako odmah. Tamu gradi postepeno. Kada završiš, treba jasno da razlikuješ <b>svetlo → srednje → tamno</b> na tri ravni.
+587|VEŽBA 17. VALJAK
+588|Valjak ima:
+589|ravnu gornju površinu;
+590|ravnu donju površinu;
+591|zaobljenu bočnu površinu.
+592|Zato ćeš na njemu istovremeno naći <b>jasno određene ivice</b> i <b>meke prelaze između svetla i senke</b>.
+593|KORAK 1. POČNI OD GORNJEG OVALA
+594|Nacrtaj vodoravan oval. Taj oval će biti gornji deo valjka. Zapamti: ako valjak gledaš odozgo pod uglom, njegova okrugla površina izgleda kao <b>oval</b>.
+595|KORAK 2. SPUSTI DVE BOČNE LINIJE
+596|Sa levog i desnog kraja ovala spusti dve linije nadole. Ako valjak stoji uspravno i gledaš ga spreda, one mogu da budu skoro uspravne. Pokušaj da obe linije budu:
+597|otprilike iste dužine;
+598|paralelne jedna sa drugom.
+599|KORAK 3. DODAJ DONJI OVAL
+600|Poveži donje krajeve još jednim ovalom. On treba da prati isti opšti pravac kao gornji. Deo donjeg ovala koji je skriven iza valjka obično ne mora da se vidi na završenom crtežu. Zato ćemo u konačnoj verziji ostaviti uglavnom prednju krivinu. U konstrukcionoj skici ipak možeš lagano da nacrtaš ceo oval.
+601|KORAK 4. ODREDI SMER SVETLA
+602|Zamisli da svetlo dolazi <b>odozgo sleva</b>. Nacrtaj malu strelicu izvan oblika. Ta strelica će te podsećati na logiku svih tonova i senki. Ako svetlo dolazi sleva, levi deo valjka biće svetliji. Desni će postepeno prelaziti u senku.
+603|KORAK 5. OSTAVI NAJSVETLIJU ZONU
+604|Ne počinji da senčiš ceo valjak. Prvo odluči gde će biti najsvetlija uspravna zona. Kod svetla sleva ona može da bude malo levo od sredine. Ostavi je:
+605|belom;
+606|ili skoro belom.
+607|Najsvetliji deo ne mora da bude tačno uz levu spoljnu konturu. U zavisnosti od položaja lampe, može da se nalazi malo unutra.
+608|Ako imaš pravi predmet ispred sebe - posmatraj ga.
+609|KORAK 6. DODAJ SVETLI POLUTON
+610|Oko svetle zone počni da dodaješ veoma lagan grafit. Koristi olovku HB. Pritisak treba da bude slab. Postepeno pređi na sledeću zonu. Ne crtaj jasnu liniju između svetla i polutona.
+611|KORAK 7. POSTEPENO TAMNI
+612|Nastavi po zaobljenoj površini ka strani koja je dalje od svetla. Ton treba postepeno da postaje <b>svetliji → srednji → tamniji</b>.
+613|Radi u slojevima. Bolje je napraviti tri lagana sloja nego jedan pretaman.
+614|KORAK 8. PRONAĐI ZONU SOPSTVENE SENKE
+615|U jednom trenutku površina se dovoljno okrene od svetla i prelazi u senku. Ta strana biće najtamniji deo glavnog tela valjka. Možeš da koristiš 2B ili 4B. Ali opet: ne pravi tvrdu uspravnu crnu prugu. Prelaz do nje mora da bude mek.
+617|VEŽBA 18. KUPA
+618|KORAK 1. NACRTAJ OSNOVU
+619|Počni od vodoravnog ovala. On će biti osnova kupe. Ne pritiskaj konturu.
+620|KORAK 2. ODREDI VRH
+621|Stavi jednu tačku iznad sredine ovala. To će biti vrh kupe. Što višu tačku postaviš, kupa će biti viša i uža. Što nižu - biće niža i šira.
+622|KORAK 3. POVEŽI VRH SA OSNOVOM
+623|Od vrha spusti dve prave linije do levog i desnog kraja ovala. Sada imaš osnovnu konstrukciju: <b>oval + dve linije + vrh</b>.
+624|KORAK 4. ODREDI SMER SVETLA
+625|Zamisli da svetlo dolazi <b>odozgo sleva</b>. Nacrtaj malu strelicu izvan kupe.
+626|To će odrediti:
+627|svetlu stranu;
+628|tamnu stranu;
+629|bačenu senku.
+630|Ne počinji senke pre nego što odlučiš odakle dolazi svetlo.
+631|KORAK 5. OSTAVI SVETLU ZONU
+632|Kod svetla sleva levi deo kupe biće svetliji. Ostavi zonu sa veoma malo grafita. Ona može da bude prilično uska ili šira, u zavisnosti od položaja lampe. Ne ocrtavaj je. Pusti da se ton oko nje postepeno pojavi.
+634|KORAK 6. DODAJ POLUTONOVE
+635|Počni lagano da šrafiraš ka srednjem delu. Prelaz treba da bude mek.
+636|KORAK 7. POSTEPENO IZGRADI TAMNU STRANU
+637|Ka suprotnoj strani pojačavaj:
+638|pritisak;
+639|broj slojeva;
+640|količinu grafita.
+641|Ako je potrebno, koristi 2B. Ne pretvaraj tamnu stranu u crnu traku. Traži postepeno tamnjenje.
+642|KORAK 8. OBRADI OSNOVU
+643|Kod kupe koja stoji uspravno obično vidiš samo prednji deo ovalne osnove. Zadnji deo može da bude skriven samim telom. Ako si u konstrukciji nacrtao ceo oval, sada možeš da prigušiš nevidljivu zadnju liniju. Prednju ivicu ostavi jasnijom. To će pomoći da kupa izgleda kao da stoji na površini.
+644|VEŽBA 19. BAČENA SENKA
+645|<b>Koja je razlika između sopstvene i bačene senke</b>
+646|<b>Sopstvena senka</b> - to je tamni deo <b>na samom predmetu</b>.
+647|<b>Bačena senka</b> - to je senka koju predmet baca <b>na drugu površinu</b>.
+648|KORAK 1. NAPRAVI JEDNOSTAVAN EKSPERIMENT
+649|Postavi predmet na sto. Ugasi ili priguši druga jaka svetla, ako možeš. Usmeri jednu lampu ka njemu sleva. Pogledaj senku. Šta primećuješ? Ako svetlo dolazi sleva, senka se pojavljuje na suprotnoj strani. Pomeri lampu udesno. I senka menja pravac. To je prva i najvažnija veza: <b>svetlo i senka su na suprotnim stranama</b>.
+650|KORAK 2. NACRTAJ PREDMET VEOMA JEDNOSTAVNO
+651|Nacrtaj krug i postavi ga na zamišljenu vodoravnu površinu. Nacrtaj malu strelicu koja pokazuje odakle dolazi svetlo.
+652|KORAK 3. ODREDI SMER SENKE
+653|Ako je svetlo <b>gore levo</b>, senka će ići otprilike <b>udesno i nadole po površini</b>. Ne moraš da računaš tačne stepene. Ali pravac mora da bude logičan.
+654|KORAK 4. POČNI OD MESTA DODIRA
+655|Pre nego što nacrtaš veliku bačenu senku, pronađi mesto na kom predmet dodiruje sto. Upravo tu se pojavljuje <b>kontaktna senka</b>.
+656|Ona je obično:
+657|mala;
+658|veoma tamna;
+659|jasne ivice;
+660|čvrsto povezana sa predmetom.
+661|Ova zona je važna jer oku poručuje: <b>„Ovaj predmet stoji na ovoj površini.“</b>
+662|KORAK 5. PROŠIRI SENKU
+663|Od kontaktne senke počni postepeno da gradiš bačenu senku. Kod lopte ona često izgleda kao:
+664|spljošten oval;
+665|izdužena meka mrlja;
+666|oblik koji se postepeno širi.
+667|KORAK 6. NE KOPIRAJ OBLIK PREDMETA MEHANIČKI
+668|Lopta je okrugla. Ali njena senka na stolu nije obavezno krug. Kocka je kvadratna. Ali njena bačena senka nije uvek savršen kvadrat. Zašto?
+669|Zato što je senka <b>projekcija predmeta na drugu ravan</b>. Njen oblik zavisi od:
+670|oblika predmeta;
+671|ugla svetla;
+672|nagiba površine;
+673|udaljenosti.
+674|KORAK 7. NAJTAMNIJE JE BLIZU PREDMETA
+675|Bačena senka je obično najgušća blizu predmeta. Naročito u zoni dodira. Kako se senka udaljava, može da postane:
+676|malo svetlija;
+677|mekša;
+678|razlivenija.
+679|KORAK 8. TVRDA I MEKA IVICA
+680|Pažljivo pogledaj senku. Blizu predmeta ivica često izgleda jasnije. Dalje može da postane mekša. To znači da ne treba da ocrtavaš celu senku istom tvrdom linijom. Probaj: <b>jasno → mekše → skoro rastopljeno</b> ka kraju senke.

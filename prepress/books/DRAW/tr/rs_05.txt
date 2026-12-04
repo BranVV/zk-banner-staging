@@ -1,0 +1,335 @@
+939|VEŽBA 26. KAŠIKA
+940|KORAK 1. NACRTAJ SREDIŠNJU OSU
+941|Kašika je po dužini otprilike simetrična. Povuci veoma laganu pravu liniju:
+942|od vrha udubljenog dela;
+943|preko sredine;
+944|do kraja drške.
+945|KORAK 2. ODREDI UKUPNU DUŽINU
+946|Označi:
+947|najvišu tačku udubljenog dela;
+948|najniži kraj drške.
+949|Sada imaš celu dužinu. Zatim pogledaj koliki deo zauzima udubljeni deo.
+950|Na primer: <b>udubljeni deo = oko jedne trećine, drška = oko dve trećine</b>.
+951|KORAK 3. ODREDI ŠIRINU UDUBLJENOG DELA
+952|Pronađi najšire mesto. Označi jednu tačku levo i jednu desno od središnje ose. Uporedi: <b>širinu udubljenog dela u odnosu na njegovu dužinu</b>. Da li je pre okrugao? Ili dug i ovalan?
+953|KORAK 4. NACRTAJ OSNOVNI OVAL
+954|Izgradi udubljeni deo kao izduženi oval. Ne pravi ga kao savršenu geometrijsku elipsu ako model tako ne izgleda. Kod mnogih kašika:
+955|vrh je zaobljeniji;
+956|donji deo se sužava ka dršci.
+957|Zato počni od ovala, a zatim ispravljaj.
+958|KORAK 5. IZGRADI PRELAZ KA DRŠCI
+959|Ovo je važno mesto. Udubljeni deo se ne završava naglo i ne počinje posebna palica.
+960|Oblik se postepeno sužava. Posmatraj obe strane i gradi ih istovremeno: <b>levo → desno → levo → desno</b>.
+961|KORAK 6. NACRTAJ DRŠKU
+962|Drška može da izgleda skoro prava, ali obično ima male promene:
+963|blago sužavanje;
+964|širenje na kraju;
+965|meku krivinu;
+966|zaobljen kraj.
+967|Ne crtaj je kao jednu debelu liniju. Ona ima dve strane i sopstvenu širinu. Pokaži:
+968|levu konturu;
+969|desnu konturu;
+970|oblik kraja.
+971|KORAK 7. PROVERI SIMETRIJU
+972|Pre nego što dodaš senke, uporedi dve polovine. Proveri: <b>Da li je udubljeni deo centriran? Da li je jedna strana šira od druge? Da li drška izlazi iz sredine? Da li je prelaz ka dršci mek?</b>
+973|KORAK 8. POSMATRAJ UNUTRAŠNJU ZAPREMINU
+974|Pogledaj udubljeni deo. Još ne traži sve odsjaje. Prvo pokušaj da shvatiš:
+975|koji deo izgleda bliže tebi;
+976|gde površina počinje da se savija;
+977|gde je najdublja zona.
+978|Možda ćeš primetiti da se tonovi oko unutrašnjih krivina menjaju prilično brzo.
+979|KORAK 9. PRONAĐI NAJSVETLIJI ODSJAJ
+980|Metal često ima deo koji je skoro svetao kao belina papira. Ostavi ga nepokrivenim. Ne ocrtavaj ga. Ne crtaj debelu liniju oko njega. Samo sačuvaj papir belim.
+981|KORAK 10. PRONAĐI NAJTAMNIJI ODRAZ
+982|Sada pronađi najtamniju zonu. Može da izgleda iznenađujuće tamno. Ponekad sjajni metal ima skoro crne odraze odmah pored jarkih belih delova. To je normalno. Upravo taj jak kontrast pomaže da materijal izgleda metalno.
+983|KORAK 11. POSTAVI VELIKE TAMNE OBLIKE, DODAJ SREDNJE TONOVE
+984|KORAK 12. POSMATRAJ IVICE ODRAZA
+985|Izaberi jednu tamnu mrlju. Pogledaj njenu ivicu. Da li je svuda jednako oštra? Verovatno nije. Jedan deo može da bude:
+986|veoma jasan;
+987|a drugi:
+988|da postepeno nestaje.
+989|Crtaj konkretnu ivicu. Ne samo tamnu mrlju.
+990|KORAK 13. POKAŽI UDUBLJENJE KAŠIKE
+991|Unutrašnja površina može da ima jako zakrivljene tonske oblike. Ne pravi ih nasumičnim. Oni treba da prate osećaj ovalnog udubljenja. Možeš da koristiš šrafure koje se blago savijaju po obliku. To će pomoći da udubljeni deo izgleda šupalj, a ne ravan.
+992|KORAK 14. PRATI DUŽINU DRŠKE
+993|KORAK 15. KORISTI GUMICU ZA ODSJAJE
+994|Ako si neki deo već osenčio, gumicu možeš da koristiš kao alat za svetlo. Tankom ivicom gumice možeš pažljivo da podigneš grafit i napraviš:
+995|svetlu prugu;
+996|mali odsjaj;
+997|meku svetlu mrlju.
+998|Ne pravi mnogo ovakvih akcenata. Jedan ili dva dobro postavljena odsjaja mogu da budu dovoljni.
+1000|VEŽBA 27. KLJUČEVI
+1001|KORAK 1. ODREDI UKUPNU DUŽINU
+1002|Povuci veoma laganu osu duž ključa. Ona ne mora da bude potpuno vodoravna. Prati nagib stvarnog predmeta. Označi:
+1003|jedan kraj;
+1004|drugi kraj.
+1005|KORAK 2. PRONAĐI ŠIRINU
+1006|Uporedi ukupnu dužinu sa najširim delom glave ključa. Zapitaj se: <b>Koliko puta širina staje u dužinu?</b> Ne moraš tačno da meriš.
+1007|KORAK 3. IZGRADI GLAVU KLJUČA
+1008|Pogledaj kakav joj je oblik. Može da bude:
+1009|okrugla;
+1010|ovalna;
+1011|pravougaona sa zaobljenim uglovima;
+1012|nepravilna.
+1013|Prvo je pojednostavi. Ako je ovalna, počni od ovala. Ako je više pravougaona, koristi pravougaonik sa zaobljenim uglovima. Zatim ispravi konturu.
+1014|KORAK 4. DODAJ RUPU
+1015|Ne crtaj je napamet. Pogledaj:
+1016|koliko je velika;
+1017|gde se nalazi;
+1018|koliki je razmak do spoljne konture.
+1019|Ovde koristi negativni prostor.
+1020|KORAK 5. IZGRADI TELO KLJUČA
+1021|Iz glave izvedi dve duge linije. Proveri:
+1022|da li se jednako udaljavaju jedna od druge;
+1023|da li postoji blago sužavanje;
+1024|da li je telo centrirano u odnosu na glavu.
+1025|Ne podrazumevaj da je savršeno pravougaono. Posmatraj konkretan ključ.
+1026|KORAK 6. OSTAVI ZUPCE ZA KRAJ
+1027|Za sada nacrtaj nazubljeni kraj kao jednostavan opšti oblik. Možeš da ga smestiš u pravougaoni okvir. Tako ćeš znati:
+1028|njegovu ukupnu dužinu;
+1029|ukupnu visinu.
+1030|Tek posle toga dodajemo male promene.
+1031|KORAK 7. POSMATRAJ ZUPCE KAO NIZ
+1032|Sada pojačaj pažnju. Ne razmišljaj: <b>„Ovde treba da bude nekoliko zubaca.“</b> Gledaj konkretan redosled. Na primer: <b>kratak deo → nadole → dug → nagore → kratak → ponovo nadole</b>.
+1033|KORAK 8. OZNAČI VAŽNE TAČKE
+1034|Pre nego što povežeš zupce, stavi male tačke na mesta gde kontura menja pravac. Na primer:
+1035|početak prvog ureza;
+1036|najdublja tačka;
+1037|sledeći vrh;
+1038|drugi urez.
+1039|Zatim ih poveži.
+1040|KORAK 9. UPOREDI VISINE
+1041|Nisu svi zupci isti. Proveri:
+1042|koji je najviši;
+1043|koji je najniži;
+1044|koji deo je najduži;
+1045|koliko su duboka udubljenja.
+1046|Ne moraš da ih preslikaš sa tehničkom preciznošću. Ali ukupan ritam treba da liči na model.
+1047|KORAK 10. KORISTI NEGATIVNI PROSTOR
+1048|Pogledaj male praznine između pojedinačnih ureza. I one se mogu posmatrati kao oblici.
+1049|Umesto: <b>„Kako da nacrtam ovaj zubac?“</b> pitaj: <b>„Kakav je oblik praznog mesta pored njega?“</b>
+1050|KORAK 11. POSMATRAJ METAL KAO TONSKE OBLIKE
+1051|Kao i kašika, ključ je metalni. Ali njegova mala površina znači da će odrazi biti sitniji. Ne pokušavaj da preslikaš svaku svetlu tačku. Zažmuri malo i pronađi:
+1052|najsvetliji deo;
+1053|najtamniji;
+1054|jedan ili dva srednja tona.
+1055|KORAK 12. POKAŽI DEBLJINU
+1056|Ključ nije potpuno ravan list. Ima malu debljinu. Ako ga gledaš pod blagim uglom, možeš da vidiš usku bočnu ivicu. Ta ivica je često
+1057|tamnija
+1058|ili svetlija,
+1059|u zavisnosti od svetla. Dodaj je samo tamo gde je zaista vidiš.
+1061|KORAK 13. DODAJ SVETLE I TAMNE ODRAZE
+1062|I rupa ima svetlo i senku. Dodaj kontaktnu i bačenu senku.
+1063|KORAK 14. ODREDI ŠTA JE NAPRED, A ŠTA POZADI
+1064|Kod ključeva koji se preklapaju neke linije će nestajati iza drugih predmeta. Ne crtaj sve providno.
+1065|Ako ključ A leži na ključu B, kontura ključa B mora da se prekine tamo gde je pokrivena. To odmah stvara dubinu.
+1066|KORAK 15. NACRTAJ KARIKU
+1067|Karika za ključeve često izgleda kao:
+1068|krug;
+1069|elipsa;
+1070|dva skoro paralelna kruga zbog debljine metala.
+1071|Ne komplikuj. Prvo pronađi veliki oval. Zatim pokaži debljinu.
+1072|VEŽBA 28. NAOČARE ZA SUNCE
+1073|KORAK 1. NACRTAJ ZAJEDNIČKU VODORAVNU OSU
+1074|Povuci veoma laganu liniju kroz približni centar oba stakla. Ona će ti pomoći da upoređuješ:
+1075|visinu;
+1076|nagib;
+1077|njihov raspored.
+1078|Ako su naočare malo okrenute, linija može da bude nagnuta. Ne teraj je da bude potpuno vodoravna.
+1079|KORAK 2. PRONAĐI SREDINU IZMEĐU DVA STAKLA
+1080|Označi mesto mostića. On će biti orijentir za ceo predmet. Od njega možeš da upoređuješ:
+1081|koliko je daleko levi okvir;
+1082|koliko je daleko desni;
+1083|da li jedan izgleda uži zbog perspektive.
+1085|KORAK 3. ODREDI UKUPNU ŠIRINU
+1086|Označi:
+1087|krajnju levu tačku okvira;
+1088|krajnju desnu.
+1089|Sada znaš koliko će široka biti cela slika. Zatim označi:
+1090|najvišu tačku;
+1091|najnižu.
+1092|Tako stvaraš nevidljiv okvir oko celog predmeta.
+1093|KORAK 4. POJEDNOSTAVI PRVO STAKLO
+1094|Ne počinji od tačne ukrasne konture. Pogledaj opšti oblik. On može da bude otprilike:
+1095|oval;
+1096|pravougaonik sa zaobljenim uglovima;
+1097|trapez;
+1098|kap;
+1099|krug.
+1100|KORAK 5. POJEDNOSTAVI DRUGO STAKLO
+1101|Uradi isto i sa druge strane. Ali ga ne kopiraj mehanički. Uporedi sa stvarnim modelom. Ako je jedno staklo dalje od tebe, ono može da izgleda:
+1102|uže;
+1103|malo manje;
+1104|drugačije nagnuto.
+1105|KORAK 6. DODAJ MOSTIĆ
+1106|Pogledaj kako su dva okvira povezana. Mostić može da bude:
+1107|tanka krivina;
+1108|debeo plastični oblik;
+1109|dve metalne linije;
+1110|skoro prava veza.
+1111|Prvo pronađi:
+1112|mesto spoja sa levim okvirom;
+1113|mesto spoja sa desnim.
+1114|Zatim ih poveži.
+1115|Ne crtaj mostić kao nasumičnu liniju između stakala.
+1116|KORAK 7. IZGRADI SPOLJNI OKVIR
+1117|Sada ispravi pojednostavljene oblike prema pravim naočarima. Posmatraj:
+1118|gornju krivinu;
+1119|bočnu ivicu;
+1120|donju krivinu;
+1121|mesta na kojima okvir postaje deblji.
+1122|KORAK 8. POKAŽI DEBLJINU OKVIRA
+1123|Okvir nije samo jedna linija oko stakla. On ima širinu. Nacrtaj njegovu unutrašnju konturu.
+1124|Dobijaš: <b>spoljna kontura + unutrašnja kontura = okvir sa debljinom</b>.
+1125|Upoređuj debljinu. Na nekim mestima može da bude:
+1126|ista;
+1127|šira;
+1128|tanja.
+1129|KORAK 9. PRONAĐI TAČKE SPOJA DRŠKI
+1130|Ne crtaj drške odmah od krajeva.
+1131|KORAK 10. ODREDI PRAVAC SVAKE DRŠKE
+1132|Pogledaj pažljivo. Jedna može da ide:
+1133|unazad;
+1134|malo prema spolja;
+1135|skoro vodoravno po papiru.
+1136|Druga može da se vidi iz sasvim drugog ugla. Povuci laganu središnju liniju za svaku dršku. Prvo pravac, a zatim debljina.
+1137|KORAK 11. DODAJ DEBLJINU DRŠKI
+1138|Oko središnje linije dodaj drugu konturu. Ne pravi ih predebelim. Uporedi njihovu širinu sa okvirom. Ako je drška tanka metalna, debljina može da bude sasvim mala.
+1139|KORAK 12. POKAŽI PREKLAPANJE
+1140|Jedna drška može:
+1141|da prolazi iza stakla;
+1142|da bude delimično skrivena;
+1143|da se vizuelno ukršta sa drugom.
+1144|Ne crtaj sve linije preko predmeta. Kada je jedan deo pozadi, njegova kontura mora da se prekine.
+1145|KORAK 13. ODREDI OPŠTI TON STAKALA
+1146|KORAK 14. NE UNIŠTAVAJ PROVIDNOST
+1147|Ako staklo svuda zatamniš do pune crne, izgledaće kao neprovidna ploča. Ostavi varijacije.
+1148|KORAK 15. DODAJ ODRAZE
+1149|KORAK 16. OSTAVI NAJSVETLIJE ODSJAJE I DODAJ TAMNE ODRAZE
+1150|KORAK 17. POKAŽI DELOVE IZA STAKLA
+1151|KORAK 18. DAJ OKVIRU ZAPREMINU
+1152|VEŽBA 29. SLUŠALICE
+1153|KORAK 1. ODREDI UKUPNU ŠIRINU I VISINU
+1154|Označi veoma lagano:
+1155|krajnju levu tačku;
+1156|krajnju desnu;
+1157|najvišu;
+1158|najnižu.
+1159|KORAK 2. NACRTAJ ZAJEDNIČKU SREDIŠNJU OSU
+1160|Ako su slušalice okrenute otprilike prema tebi, postavi laganu uspravnu osu kroz sredinu. Ona će ti pomoći da upoređuješ
+1161|levu
+1162|i desnu polovinu.
+1163|Ako je predmet okrenut, osa možda neće deliti vidljive delove potpuno simetrično.
+1164|KORAK 3. POSTAVI DVE GLAVNE ŠKOLJKE
+1165|Nacrtaj dva veoma lagana ovala ili kruga. Ne dodaj im detalje. Proveri:
+1166|razmak između njih;
+1167|visinu;
+1168|širinu;
+1169|da li su na istoj visini;
+1170|da li jedna izgleda manja zbog perspektive.
+1172|KORAK 4. PRONAĐI CENTRE ŠKOLJKI
+1173|Stavi malu pomoćnu tačku u približni centar svake. To će ti pomoći kod:
+1174|unutrašnjih jastučića;
+1175|ukrasnih krugova;
+1176|provere simetrije.
+1177|KORAK 5. NACRTAJ VELIKI LUK
+1178|Sada pređi na traku iznad glave. Prvo je zamisli kao jednu veliku zakrivljenu središnju liniju. Ona povezuje dve strane. Ne crtaj odmah debljinu.
+1179|KORAK 6. DODAJ DEBLJINU TRAKE
+1180|Sada nacrtaj drugi luk koji prati prvi. Dobijaš: <b>spoljnu ivicu + unutrašnju ivicu</b>.
+1181|KORAK 7. POVEŽI TRAKU SA ŠKOLJKAMA
+1182|Pogledaj kako je konstrukcija zaista povezana. Kod nekih slušalica postoji:
+1183|direktna veza;
+1184|mali metalni okvir;
+1185|zglob;
+1186|pravougaoni držač.
+1187|KORAK 8. UPOREDI ŠKOLJKE
+1188|KORAK 9. DODAJ JASTUČIĆE
+1189|Većina velikih slušalica ima mek jastučić oko dela za uho.
+1190|On može da se prikaže kao <b>drugi, unutrašnji oval</b>. Nacrtaj ga unutar školjke.
+1191|KORAK 10. POKAŽI MEKOĆU JASTUČIĆA
+1192|Meki deo nije tvrd plastični okvir. Kontura može da bude:
+1193|blago neravna;
+1194|zaobljenija;
+1195|mekša.
+1196|KORAK 11. DODAJ REGULATORE
+1197|Ako slušalice imaju vidljive mehanizme za podešavanje veličine, pojednostavi ih. Mogu da izgledaju kao:
+1198|uska pravougaona traka;
+1199|mali metalni deo;
+1200|niz kratkih podeoka.
+1201|Prvo nacrtaj veliki oblik. Podeoci dolaze tek na kraju.
+1202|KORAK 12. POKAŽI DEBLJINU ŠKOLJKI
+1203|Školjka nije ravan krug. Ima bočni zid. Ako je gledaš pod uglom, mogu da se vide:
+1204|prednja ovalna površina;
+1205|bočna debljina.
+1206|KORAK 13. ODREDI OPŠTI SMER SVETLA
+1207|VEŽBA 30. PATIKA
+1208|KORAK 1. ODREDI UKUPNU DUŽINU
+1209|Povuci veoma laganu liniju koja pokazuje približan pravac patike. Ona može da ide
+1210|blago nagore,
+1211|skoro vodoravno
+1212|ili blago nadole,
+1213|u zavisnosti od modela.
+1214|Označi:
+1215|vrh prstiju;
+1216|kraj pete.
+1217|KORAK 2. ODREDI UKUPNU VISINU
+1218|KORAK 3. NACRTAJ VELIKI SPOLJNI OBLIK
+1219|Veoma laganim linijama ocrtaj opštu siluetu. Još ne dodaj:
+1220|pertle;
+1221|šavove;
+1222|panele;
+1223|logo.
+1224|KORAK 4. ODVOJI ĐON
+1225|Đon je jedan od najvažnijih delova. Prvo pronađi njegovu gornju granicu. Ona odvaja <b>gornji deo patike</b> od <b>đona</b>. Nacrtaj je kao dugu liniju koja prati oblik patike.
+1226|KORAK 5. POKAŽI DEBLJINU ĐONA
+1227|Sada nacrtaj njegovu donju ivicu. Dobijaš: <b>gornja linija + donja linija = debljina đona</b>. Ne pravi ga svuda jednako debelim ako stvarni model nije takav. Kod mnogih patika:
+1228|peta je deblja;
+1229|srednji deo tanji;
+1230|vrh se blago podiže.
+1232|KORAK 6. PRONAĐI VELIKU GORNJU MASU
+1233|Iznad đona je glavno telo patike. Pojednostavi ga kao jedan veliki nepravilan oblik. Još ne razmišljaj o pojedinačnim panelima. Pogledaj:
+1234|kako se diže od prstiju;
+1235|gde dostiže najveću visinu;
+1236|kako se spušta ka peti.
+1237|KORAK 7. ODVOJI ZONU PRSTIJU
+1238|Prednji deo obično ima mekši i niži oblik. U mislima ga možeš posmatrati kao <b>spljošten oval ili zaobljen klin</b>. Označi granicu gde prelazi u srednji deo.
+1239|KORAK 8. PRONAĐI PETU
+1240|Peta je obično uspravnija i čvršća. Možeš da je pojednostaviš kao:
+1241|zaobljen pravougaonik;
+1242|blago nagnut uspravan oblik.
+1243|Proveri:
+1244|koliko je visoka;
+1245|koliko je široka;
+1246|da li se naginje napred ili nazad.
+1247|KORAK 9. PRONAĐI JEZIK
+1248|Jezik je veliki oblik koji se često nalazi ispod pertli. Ne crtaj ga kao mali detalj. On ima:
+1249|visinu;
+1250|širinu;
+1251|nagib.
+1252|KORAK 10. DODAJ OTVOR PATIKE
+1253|Gornji otvor je važan negativni oblik. Pogledaj prazan prostor unutra. Može da izgleda kao:
+1254|oval;
+1255|nepravilna kap;
+1256|izdužena krivina.
+1257|KORAK 11. DODAJ GLAVNE PANELE
+1258|Sada već možeš da počneš da deliš gornji deo. Potraži 3-5 najvećih panela. Na primer:
+1259|prednja zona;
+1260|bočni panel;
+1261|zona oko pertli;
+1262|peta.
+1263|KORAK 12. IZGRADI ZONU PERTLI
+1264|Ne počinji od samih pertli. Prvo pronađi dve strane između kojih su zategnute.
+1265|To mogu da budu:
+1266|dva reda rupica;
+1267|dve kose linije;
+1268|dva panela.
+1269|Postavi ih.
+1270|KORAK 13. OZNAČI RUPICE
+1271|Još ih ne crtaj sve kao savršene kružiće. Prvo stavi male tačke tamo gde se nalaze.
+1272|KORAK 14. DODAJ PERTLE KAO LINIJE
+1273|Sada poveži odgovarajuće rupice. Ne crtaj mehanički <b>X, X, X, X</b> ako model ne izgleda baš tako.
+1274|KORAK 15. DODAJ SLOBODNE KRAJEVE
+1275|Ako ima pertli koje vise, ostavi ih za kraj. One su kao mali kablovi. Možeš da ih nacrtaš jednim mekim pokretom. Ne pravi ih predebelim.
+1276|KORAK 16. ODREDI SMER SVETLA, IZGRADI VELIKE TONOVE
+1277|KORAK 17. DODAJ ŠAVOVE
+1278|Šavovi dolaze skoro na kraju. Ne crtaj ih svuda. Izaberi nekoliko karakterističnih. Možeš da ih pokažeš pomoću:

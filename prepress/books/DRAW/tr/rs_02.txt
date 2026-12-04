@@ -1,0 +1,242 @@
+228|KORAK 1. KRUG U VAZDUHU
+229|Pre nego što olovkom dodirneš papir, napravi nekoliko kružnih pokreta u vazduhu. Zamisli da vrh olovke već crta krug. Zatim približi olovku papiru i ponovi isti pokret. Ova mala „proba“ pomaže ruci da zapamti putanju.
+230|KORAK 2. PRVI KRUGOVI
+231|Nacrtaj 10 slobodnih krugova. Ne popravljaj ih. Ne koristi gumicu. Ne pokušavaj da budu potpuno jednaki. Samo se trudi da pokret bude neprekidan. Nacrtaj krug jednim mekim okretom. Zatim pređi na sledeći.
+232|KORAK 3. NE CRTAJ PRESPORO
+233|Prvo pokušaj da nacrtaš jedan krug veoma sporo. Zatim nacrtaj drugi slobodnijim pokretom. Uporedi rezultate. Presporo kretanje često stvara više drhtanja i oklevanja. Traži brzinu pri kojoj se ruka kreće mirno i sigurno.
+234|KORAK 4. KRUG IZ NEKOLIKO LAKIH KRUGOVA
+235|Umesto da pokušavaš da savršen oblik dobiješ iz prve, vodi olovku istom kružnom putanjom dva ili tri puta. Na primer: prva linija je vrlo lagana; druga preciznije određuje oblik; treća naglašava najbolju konturu. To ne znači da treba više puta da škrabaš. Pokret mora da ostane lagan i kontrolisan. Ova tehnika je posebno korisna kod skiciranja.
+236|KORAK 5. MALI KRUGOVI
+237|Nacrtaj niz od 10 malih krugova. Pokušaj da budu otprilike jednaki. Ne meri. Procenjuj okom.
+238|KORAK 6. SREDNJI KRUGOVI
+239|Sada nacrtaj 10 krugova srednje veličine. Pokušaj da ih ne crtaš premalim pokretima prstiju. Pusti da učestvuju ručni zglob i podlaktica. Posmatraj kako veći pokret postaje prirodniji kada koristiš veći deo ruke.
+240|KORAK 7. VELIKI KRUGOVI
+241|Nacrtaj nekoliko velikih krugova. Što je krug veći, to ga je teže nacrtati samo iz ručnog zgloba.
+242|KORAK 8. OD MALOG KA VELIKOM
+243|Nacrtaj niz krugova tako da svaki sledeći bude malo veći. Na primer: mali → srednji → veći → još veći. Nacrtaj 6-8 krugova. Zatim obrni redosled: veliki → srednji → mali.
+244|KORAK 9. KRUG U KRUGU
+245|Nacrtaj jedan veliki krug. U njemu nacrtaj manji. Zatim još jedan. Dobićeš nešto nalik meti. Pokušaj da razmak između krugova bude prilično ujednačen. Ne koristi pribor za merenje.
+246|VEŽBA 6. OVALI U SVIM PRAVCIMA
+247|Oval je jedan od najkorisnijih oblika u crtanju, jer mnogi predmeti koji su u stvarnosti okrugli zbog perspektive zapravo izgledaju kao oval.
+248|KORAK 1. OD KRUGA DO OVALA
+249|Nacrtaj jedan krug. Pored njega nacrtaj oblik koji je malo širi. Zatim još jedan, još razvučeniji.
+250|Uradi isto u uspravnom pravcu: <b>krug → visok oval → još viši oval</b>
+251|KORAK 2. VODORAVNI OVALI
+252|Nacrtaj 10 vodoravnih ovala. Pokušaj da pokret bude:
+253|mek;
+254|neprekidan;
+255|bez oštrih uglova.
+256|Ne crtaj prvo gornju, pa onda donju polovinu. Pokušaj da ceo oval nacrtaš jednim pokretom.
+257|KORAK 3. USPRAVNI OVALI
+258|Sada okreni oblik. Nacrtaj 10 uspravnih ovala. Treba da budu viši nego što su široki.
+259|KORAK 4. RAZLIČITA ŠIRINA
+260|Nacrtaj niz vodoravnih ovala. Neka prvi bude skoro okrugao. Sledeći malo pljosnatiji. Zatim još pljosnatiji. Nastavi dok poslednji ne postane veoma uzak.
+261|KORAK 5. RAZLIČITA VISINA
+262|Uradi isto sa uspravnim ovalima. Počni od skoro okruglog oblika. Zatim ga postepeno izdužuj nagore i nadole. Pokušaj da nacrtaš najmanje 6 različitih varijanti.
+263|KORAK 6. NAGNUTI OVALI
+264|Do sada su ovali bili samo vodoravni i uspravni. Sada ih nagni. Nacrtaj 5 ovala nagnutih udesno. Zatim 5 nagnutih ulevo.
+265|VEŽBA 7. KVADRATI, PRAVOUGAONICI I TROUGLOVI
+266|KORAK 1. PRVI KVADRAT
+267|Povuci jednu vodoravnu liniju. Zatim sa oba njena kraja spusti po jednu uspravnu liniju nadole. Na kraju poveži donje krajeve još jednom vodoravnom linijom.
+268|KORAK 2. NACRTAJ 10 KVADRATA
+269|Nacrtaj 10 kvadrata različite veličine.
+270|Na primer:
+271|3 mala;
+272|4 srednja;
+273|3 velika.
+274|KORAK 3. PROVERAVAJ UGLOVE
+275|Kvadrat ima četiri ugla. Oni treba da budu otprilike pravi. Ne moraš matematički da znaš koliko su stepeni.
+276|Nacrtaj nekoliko zasebnih uglova: L
+277|Zatim u suprotnom smeru: Γ ┘ ┐
+278|KORAK 4. TAČNO ZATVORI OBLIK
+279|Kada crtaš kvadrat, linije treba da se spoje. Nacrtaj 5 kvadrata i pokušaj da se svaka linija zaustavi otprilike tamo gde počinje sledeća.
+280|KORAK 5. PRAVOUGAONIK
+281|Pravougaonik je sličan kvadratu, ali ima drugačije proporcije.
+282|Na primer:
+283|širok i nizak;
+284|uzak i visok;
+285|skoro kvadratan;
+286|veoma izdužen.
+287|Nacrtaj jedan širok pravougaonik. Zatim jedan visok. Uporedi ih.
+288|KORAK 6. RAZLIČITE PROPORCIJE
+289|Nacrtaj 6 pravougaonika. Pokušaj da nacrtaš:
+290|1. skoro kvadratan;
+291|2. dva puta širi nego što je visok;
+292|3. veoma širok i nizak;
+293|4. dva puta viši nego što je širok;
+294|5. veoma uzak i visok;
+295|6. srednje izdužen.
+296|Ne meri. Samo upoređuj.
+297|KORAK 7. TROUGAO
+298|Stavi tri tačke na papir. Poveži ih sa tri prave linije. Dobićeš trougao.
+299|Trouglovi mogu da izgledaju na mnogo različitih načina. Nacrtaj:
+300|širok trougao;
+301|visok i uzak;
+302|nagnut;
+303|skoro jednakostraničan;
+304|nepravilan.
+305|VEŽBA 8. OD RAVNOG OBLIKA DO ZAPREMINE
+306|DEO 1. OD KRUGA DO LOPTE
+307|KORAK 1. NACRTAJ KRUG
+308|Nacrtaj jedan krug srednje veličine. Ne mora da bude savršen. Iskoristi ono što si naučio u prethodnim vežbama i nacrtaj ga laganim, slobodnim pokretom. Sam po sebi on je i dalje samo ravan oblik. Sada ćemo ga pretvoriti u loptu.
+309|KORAK 2. ZAMISLI SVETLO
+310|Zamisli da lampa osvetljava krug iz gornjeg levog ugla. To znači: gore levo biće najsvetlije; dole desno biće tamnije. Nacrtaj malu strelicu izvan kruga, da te podseti odakle dolazi svetlo.
+311|KORAK 3. OSTAVI SVETLU MRLJU
+312|Izaberi malu zonu u gornjem levom delu kruga. Ostavi je skoro belu. To će biti mesto do kog svetlo dopire najjače. Ne moraš da ga ocrtavaš. Samo zapamti gde se nalazi.
+313|KORAK 4. POČNI LAGANO DA TAMNIŠ
+314|Od svetle zone postepeno počni da dodaješ grafit. Koristi lagan pritisak. Što se više pomeraš ka suprotnoj strani, ton može da postaje tamniji. Traži mek prelaz: <b>svetlo → srednje → tamno.</b> Ne pravi oštre granice.
+315|KORAK 5. NAJTAMNIJA ZONA
+316|Napravi donju desnu stranu malo tamnijom. Ne boji je potpuno crno. Ostavi prostora za različite tonove. Krug već počinje da liči na loptu. To je snaga svetla i senke.
+317|KORAK 6. DODAJ BAČENU SENKU
+318|Zamisli da lopta leži na stolu. Na njenoj tamnoj strani nacrtaj meku senku na površini. Može da bude blago ovalna. Najbliže lopti obično je najtamnija. Kako se udaljava, može postepeno da postaje svetlija. Sada lopta ne samo da ima zapreminu. Počinje da izgleda kao da <b>stoji na površini</b>.
+319|DEO 2. OD KVADRATA DO KOCKE
+320|KORAK 7. NACRTAJ KVADRAT
+321|Nacrtaj kvadrat srednje veličine.
+322|KORAK 8. DODAJ LINIJE ZA DUBINU
+323|Iz gornjeg levog, gornjeg desnog i donjeg desnog ugla povuci tri kratke kose linije u približno istom pravcu. Na primer, nagore i udesno.
+324|Pokušaj da tri linije imaju otprilike:
+325|istu dužinu;
+326|isti nagib.
+327|KORAK 9. POVEŽI KRAJNJE TAČKE
+328|Poveži krajeve kosih linija. Dobićeš još nekoliko strana.
+329|DEO 3. OD PRAVOUGAONIKA DO KUTIJE
+330|KORAK 10. NACRTAJ PRAVOUGAONIK
+331|Nacrtaj jedan širok pravougaonik. Zamisli da je to prednja strana kutije.
+332|KORAK 11. DODAJ DUBINU
+333|Iz tri ugla povuci kratke kose linije. Sve treba da idu otprilike u istom pravcu.
+334|KORAK 12. POVEŽI LINIJE
+335|Poveži njihove krajnje tačke pravim linijama. Pravougaonik se pretvara u pravougaonu kutiju. To je oblik koji ćeš koristiti izuzetno često.
+336|DEO 4. DUBINA MOŽE DA SE MENJA
+337|Nacrtaj tri jednaka kvadrata. Od prvog napravi veoma plitku kocku. Linije za dubinu neka budu kratke. Kod drugog ih napravi srednje dugim. Kod trećeg - dužim.
+339|VEŽBA 9. CRTANJE JEDNOM NEPREKIDNOM LINIJOM
+340|<b>Šta znači „neprekidna linija“</b>
+341|Zamisli da olovka za sobom ostavlja trag kao konac. Kada započneš crtež, taj konac ne sme da se prekine.
+342|KORAK 1. POČNI OD VEOMA JEDNOSTAVNOG PREDMETA
+343|Počni od predmeta jasnog oblika. Postavi predmet ispred sebe.
+344|KORAK 2. POGLEDAJ PRE NEGO ŠTO CRTAŠ
+345|Pre nego što olovka dodirne papir, posmatraj predmet 15-20 sekundi. Ne razmišljaj kako se zove. Gledaj:
+346|gde počinje kontura;
+347|gde se savija;
+348|gde postaje prava;
+349|koji delovi izlaze napolje;
+350|koji se uvlače unutra;
+351|koji je deo najviši;
+352|koji je najširi.
+353|KORAK 3. IZABERI POČETNU TAČKU
+354|Izaberi jedno mesto na konturi. Na primer, kod šolje možeš da počneš od gornje leve ivice. Stavi olovku na papir. Od tog trenutka: ne podiži je.
+355|KORAK 4. PRATI KONTURU
+356|Počni polako da pomeraš olovku. Istovremeno očima prati ivicu predmeta. Ako se kontura savija - savij liniju. Ako ide nadole - vodi olovku nadole. Ako postoji mala promena - pokušaj da je primetiš. Ne žuri da „pogodiš“ oblik. <b>Gledaj i prati</b>.
+357|KORAK 5. NE VRAĆAJ SE DA POPRAVLJAŠ
+358|Ako linija ne padne tačno tamo gde si želeo, nastavi. Ne počinji da brišeš. Ne pokušavaj da prikriješ grešku.
+359|KORAK 6. KADA TREBA DA PREĐEŠ NA DRUGI DETALJ
+360|Recimo da crtaš šolju i da si završio spoljnu konturu. Sada želiš da nacrtaš dršku. Ali olovka ne sme da napusti papir. Možeš da se vratiš preko dela linije koju si već povukao i odatle da pređeš na dršku. Linije mogu da se preklapaju.
+361|VEŽBA 10. KONTURA BEZ DETALJA
+362|<b>Šta je kontura</b>
+363|Kontura je linija koja odvaja predmet od prostora oko njega. Da je predmet isečen iz crnog papira, video bi samo njegovu siluetu. To je njegova spoljna kontura.
+364|KORAK 1. IZABERI JEDNOSTAVAN PREDMET
+365|Postavi ispred sebe predmet jasne siluete.
+366|KORAK 2. ZABORAVI KAKO SE ZOVE
+367|Pogledaj predmet. Na trenutak prestani da misliš: „Ovo je šolja.“
+368|Umesto toga postavi sebi pitanja:
+369|Koliko je visok?
+370|Koliko je širok?
+371|Gde je najširi deo?
+372|Gde se sužava?
+373|Ima li pravu liniju?
+374|Ima li jaku krivinu?
+375|Ima li deo koji izlazi napolje?
+376|KORAK 3. PRONAĐI NAJVIŠU I NAJNIŽU TAČKU
+377|Pre nego što počneš da crtaš, odredi:
+378|najvišu tačku predmeta;
+379|najnižu tačku;
+380|krajnju levu;
+381|krajnju desnu.
+382|Možeš da označiš četiri veoma lagane tačke na papiru. One će ti pomoći da odrediš koliko će mesta crtež zauzeti.
+383|To je jednostavan način da izbegneš situaciju u kojoj počneš preveliko i ne ostane ti mesta za ceo predmet.
+384|KORAK 4. UPOREDI VISINU I ŠIRINU
+385|Pogledaj predmet.
+386|Da li izgleda:
+387|više visok nego širok;
+388|više širok nego visok;
+389|skoro isti u oba pravca?
+390|KORAK 5. NACRTAJ SAMO SPOLJNU IVICU
+391|Počni od jedne tačke na predmetu. Prati konturu postepeno.
+392|KORAK 6. RADI VELIKIM POKRETIMA
+393|Ne gradi konturu od desetina malih crtica. Pokušaj da vidiš veće deonice.
+394|KORAK 7. PROVERI SILUETU
+395|Kada završiš konturni crtež, zamisli da je cela unutrašnjost popunjena crnom bojom. Da li bi se predmet i dalje prepoznao?
+396|VEŽBA 11. CRTANJE PRAZNOG PROSTORA
+397|<b>Šta je prazan prostor</b>
+398|Postavi ruku ispred svetlog zida i raširi prste. Obično odmah vidiš dlan, palac, prste.
+399|Ali između prstiju postoje i drugi oblici. Oni nisu deo ruke. To su prazni prostori između njenih delova.
+400|<b>Ne gledaj samo predmet. Gledaj i oblike oko njega.</b>
+401|KORAK 1. POČNI OD SVOJE RUKE
+402|Raširi prste jedne ruke. Postavi je ispred svetle pozadine. Ne gledaj same prste. Pogledaj prostor <b>između njih</b>. Izaberi prazninu između palca i kažiprsta. Kako izgleda?
+403|da li je široka;
+404|da li je uska;
+405|ima li oštar ugao;
+406|ima li krivine;
+407|gde je najšira?
+408|Sada nacrtaj <b>samo taj prazan oblik</b>. Ne crtaj ruku.
+409|KORAK 2. NACRTAJ OSTALE PRAZNINE
+410|Nastavi sa prostorom između:
+411|kažiprsta i srednjeg prsta;
+412|srednjeg i domalog;
+413|domalog i malog prsta.
+414|Nacrtaj svaki kao poseban oblik.
+415|KORAK 3. UPOREĐUJ VELIČINE
+416|Pogledaj dve praznine između prstiju. Koja je šira? Koja je viša? Gde se sužava? Ne pokušavaj da ih napraviš jednakim. Crtaj ono što vidiš.
+417|KORAK 4. NACRTAJ JEDAN PRAZAN OBLIK KAO SLAGALICU
+418|Izaberi najjasniji negativni prostor. Ocrtaj ga. Zatim pronađi oblik odmah pored njega. Pa još jedan. Misli o stranici kao o slagalici. Umesto da pokušavaš da nacrtaš ceo predmet odjednom, slažeš oblik do oblika. To smanjuje složenost.
+419|KORAK 5. GLEDAJ UGLOVE
+420|Prazan prostor je posebno koristan kada treba da odrediš nagib. Na primer, između dve noge stolice može da postoji oblik čija jedna strana ide:
+421|skoro uspravno;
+422|blago koso;
+423|veoma nagnuto.
+424|VEŽBA 12. TVOJ PRVI PRAVI CRTEŽ - ŠOLJA
+425|KORAK 1. ODREDI MESTO CRTEŽA
+426|Pre nego što nacrtaš šolju, odluči koliko će biti velika na papiru. Označi veoma lagano:
+427|najvišu tačku;
+428|najnižu;
+429|krajnju levu;
+430|krajnju desnu, zajedno sa drškom.
+432|KORAK 2. UPOREDI VISINU I ŠIRINU
+433|Pogledaj samo telo šolje, bez drške. Koliko je visoko u odnosu na svoju širinu?
+434|KORAK 3. NACRTAJ GORNJI OVAL
+435|Nacrtaj vodoravan oval za gornji obod šolje. Ne crtaj ga kao savršen krug. Pošto šolju gledaš pod uglom, njen okrugli otvor izgleda kao <b>oval</b>.
+436|KORAK 4. SPUSTI STRANICE
+437|Sa levog i desnog kraja ovala spusti zidove šolje. Pre nego što to uradiš, pogledaj predmet. Zidovi:
+438|da li su potpuno uspravni;
+439|da li se blago šire nagore;
+440|da li se blago sužavaju ka dnu?
+441|KORAK 5. IZGRADI DNO
+442|Pogledaj donji deo šolje. On se retko završava potpuno pravom linijom. Obično vidiš blagu krivinu. Poveži dve strane mekom linijom.
+443|KORAK 6. POGLEDAJ PRAZAN PROSTOR DRŠKE
+444|Ne počinji odmah da crtaš dršku. Pogledaj prazan prostor između nje i tela šolje. Kako izgleda?
+445|da li je skoro ovalan;
+446|da li je izdužen;
+447|da li je širi gore;
+448|da li je uži dole?
+449|KORAK 7. DODAJ SPOLJNU KONTURU DRŠKE
+450|Kada je unutrašnji prostor otprilike tačan, dodaj spoljnu liniju. Drška se obično može izgraditi od:
+451|jedne velike C-linije;
+452|još jedne manje C-linije sa unutrašnje strane.
+453|KORAK 8. POKAŽI DEBLJINU OTVORA
+454|Pogledaj gornji deo šolje. Da li vidiš unutrašnju stranu oboda? Ako da, dodaj drugi, veoma blizak oval ili samo njegov vidljivi deo.
+455|KORAK 9. DODAJ UNUTRAŠNJOST
+456|Unutrašnjost šolje je obično tamnija od najsvetlije spoljne površine. Dodaj lagan ton unutar otvora. Ako je šolja prazna, posmatraj kako svetlo pada po unutrašnjem zidu.
+458|DEO II - SVETLO, SENKA I ZAPREMINA
+459|Linija pokazuje kakav je oblik. Svetlo pokazuje da oblik ima zapreminu.
+460|VEŽBA 13. OD BELOG DO CRNOG
+461|Predmet može da bude nacrtan pravilnom konturom, a da ipak izgleda ravno. Ono što mu daje osećaj zapremine često je način na koji se svetlo menja na njegovoj površini.
+462|<b>Šta je ton</b>
+463|U crtanju <b>ton</b> znači koliko svetlo ili tamno izgleda određeno mesto. Između belog i crnog postoji ogroman broj nijansi sive. I upravo nam te nijanse omogućavaju da pokažemo:
+464|svetlo;
+465|senku;
+466|zapreminu;
+467|dubinu;
+468|različite materijale;
+469|atmosferu.
+470|KORAK 1. UPOZNAJ PRITISAK OLOVKE
+471|Pre nego što napraviš skalu, nacrtaj nekoliko slobodnih mrlja. Prvo pomeraj olovku skoro bez pritiska. Neka vrh jedva dodiruje papir. Zatim napravi drugu mrlju malo jačim pritiskom. Zatim treću. Pa još jednu.
+472|Na kraju napravi najtamniji ton koji možeš da postigneš, a da ne oštetiš papir. Uporedi ih. Samo jednom olovkom već imaš nekoliko različitih nijansi sive.

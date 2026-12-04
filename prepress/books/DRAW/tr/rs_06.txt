@@ -1,0 +1,346 @@
+1279|isprekidane linije;
+1280|niza malih crtica;
+1281|lagane svetle ili tamne ivice.
+1282|Oni treba da prate oblik patike.
+1283|KORAK 18. DODAJ LOGO SAMO AKO JE POTREBNO
+1284|Ako patika ima jasan logo, možeš da ga dodaš. Ali i on leži na zapremini. Ne crtaj ga kao ravnu nalepnicu. Ako se bočna površina savija, logo može blago da se deformiše.
+1285|VEŽBA 31. STONA LAMPA
+1286|KORAK 1. ODREDI UKUPNU VISINU I ŠIRINU
+1287|KORAK 2. PRONAĐI GLAVNI PRAVAC
+1288|Pogledaj opštu konstrukciju. Lampa može da ima:
+1289|uspravno postolje;
+1290|nagnutu ruku;
+1291|dve povezane ruke.
+1292|Povuci kroz njih veoma lagane linije osa. One će biti „kostur“ predmeta.
+1294|KORAK 3. IZGRADI POSTOLJE
+1295|Pogledaj postolje. Ono može da bude:
+1296|okruglo;
+1297|ovalno;
+1298|pravougaono;
+1299|težak oblik valjka.
+1300|Ako je okruglo i gledaš ga pod uglom, izgledaće kao <b>oval.</b>
+1301|KORAK 4. PRONAĐI TAČKU SPOJA
+1302|Pogledaj gde je ruka pričvršćena za postolje. Tu se često nalazi:
+1303|mali valjak;
+1304|okrugli zglob;
+1305|uspravni držač.
+1306|Pojednostavi ga. Ne crtaj šrafove. Dovoljno je da pokažeš glavnu mehaničku zapreminu.
+1307|KORAK 5. IZGRADI PRVU RUKU
+1308|Prati pomoćnu osu koju si već nacrtao. Sada dodaj debljinu sa obe njene strane. Ruku možeš da zamisliš kao:
+1309|uzak kvadar;
+1310|dugačak valjak;
+1311|metalnu traku.
+1312|KORAK 6. DODAJ ZGLOB
+1313|Ako lampa ima pokretni zglob, on se često može pojednostaviti kao <b>mali krug ili valjak</b>. Postavi ga tamo gde se prva ruka spaja sa sledećom.
+1314|KORAK 7. IZGRADI DRUGU RUKU
+1315|Ako model ima dva dela, uradi isto:
+1316|1. prvo osa;
+1317|2. zatim debljina.
+1318|KORAK 8. PRONAĐI OSU ABAŽURA
+1319|Prvo povuci liniju kroz njegov centar. To je njegova <b>osa</b>. Ako je abažur usmeren nadole udesno, osa treba da prati upravo taj pravac.
+1320|KORAK 9. NACRTAJ OTVOR
+1321|Ako vidiš otvor abažura, on će izgledati kao <b>oval</b>. Taj oval treba da bude upravan na osu abažura. Ne na papir.
+1322|KORAK 10. POVEŽI ABAŽUR SA RUKOM
+1323|Obično postoji mali spojni deo. On može da bude:
+1324|valjak;
+1325|zglob;
+1326|mali pravougaoni element.
+1327|KORAK 11. PRECIZIRAJ KONTURE
+1328|KORAK 12. POKAŽI DEBLJINU RUKU
+1329|KORAK 13. ODREDI SPOLJNI IZVOR SVETLA
+1330|KORAK 14. POKAŽI RAZLIČITE MATERIJALE
+1331|Lampa može da sadrži:
+1332|metal;
+1333|plastiku;
+1334|gumu;
+1335|tkaninu.
+1336|KORAK 15. KABL DODAJ NA KRAJU
+1337|Kabl je detalj. Kada je glavni predmet gotov, prati njegovu putanju. Najčešće može da se nacrta <b>jednom dugom neprekidnom linijom.</b>
+1338|KORAK 16. DODAJ SAMO VAŽNE MEHANIČKE DETALJE
+1339|Sada možeš da dodaš:
+1340|jedan šrafić;
+1341|regulator;
+1342|prekidač;
+1343|malu spojnicu.
+1344|VEŽBA 32. STOLICA
+1345|KORAK 1. ODREDI UKUPNU VISINU
+1346|KORAK 2. ODREDI UKUPNU ŠIRINU
+1347|KORAK 3. IZGRADI SEDIŠTE KAO PLITKU KUTIJU
+1348|Zanemari noge i naslon. Pogledaj samo sedište. Zamisli ga kao <b>plitku pravougaonu kutiju</b>. Veoma lagano nacrtaj vidljivi gornji oblik. On verovatno neće izgledati kao savršen pravougaonik. Zbog perspektive biće bliži četvorouglu sa nagnutim stranama.
+1349|KORAK 4. UPOREDI PREDNJU I ZADNJU IVICU
+1350|Pogledaj sedište. Prednja ivica je bliža tebi. Zadnja - dalja. Uporedi:
+1351|njihovu dužinu;
+1352|nagib;
+1353|razmak između njih.
+1355|KORAK 5. UPOREDI LEVU I DESNU BOČNU IVICU
+1356|Jedna može da bude vidljivija. Druga - skraćenija.
+1357|KORAK 6. DODAJ DEBLJINU SEDIŠTA
+1358|Ispod gornjeg oblika dodaj donju ivicu. Tako sedište postaje plitka kutija. Pokaži:
+1359|prednju stranu;
+1360|vidljivu bočnu stranu.
+1361|KORAK 7. POSTAVI ČETIRI TAČKE NOGU
+1362|Pre nego što nacrtaš same noge, označi gde su pričvršćene za sedište. Imaš otprilike četiri mesta:
+1363|napred levo;
+1364|napred desno;
+1365|pozadi levo;
+1366|pozadi desno.
+1367|KORAK 8. PRONAĐI PRAVAC SVAKE NOGE
+1368|KORAK 9. ODREDI DUŽINU NOGU
+1369|KORAK 10. DODAJ DEBLJINU PREDNJIH NOGU
+1370|KORAK 11. DODAJ ZADNJE NOGE
+1371|KORAK 12. IZGRADI NASLON
+1372|Sada pogledaj konstrukciju iznad sedišta. Prvo pronađi dve glavne uspravne ili nagnute strane. Kod mnogih stolica one su nastavak zadnjih nogu. Nacrtaj ih kao lagane ose.
+1373|KORAK 13. PROVERI NAGIB NASLONA
+1374|Naslon nije uvek uspravan. Često je blago nagnut unazad.
+1375|KORAK 14. ODREDI ŠIRINU NASLONA
+1376|KORAK 15. DODAJ VODORAVNE ELEMENTE
+1377|Ako stolica ima
+1378|gornju dasku,
+1379|nekoliko poprečnih letvica
+1380|ili jednu veliku ploču naslona,
+1381|prvo ih zamisli kao jednostavne pravougaone oblike.
+1382|KORAK 16. PROVERI NEGATIVNE PROSTORE
+1383|Ovo je jedan od najjačih metoda za crtanje stolice. Pogledaj prazne oblike:
+1384|između prednjih nogu;
+1385|između prednje i zadnje noge;
+1386|ispod sedišta;
+1387|između letvica naslona.
+1388|KORAK 17. ODREDI SMER SVETLA
+1389|KORAK 18. MATERIJAL DODAJ NA KRAJU
+1390|Ako je stolica drvena, možeš da dodaš malo:
+1391|godova;
+1392|fine teksture;
+1393|promena u tonu.
+1394|Ali tek kada konstrukcija funkcioniše. Ne crtaj svaku liniju drveta. Dovoljno je nekoliko.
+1395|VEŽBA 33. SAKSIJA SA BILJKOM
+1396|KORAK 1. NACRTAJ SREDIŠNJU OSU
+1397|Povuci veoma laganu uspravnu liniju kroz saksiju. Ova osa će ti pomoći da
+1398|gornji obod,
+1399|zidovi
+1400|i dno
+1401|ostanu simetrični.
+1402|KORAK 2. ODREDI VISINU I ŠIRINU SAKSIJE
+1403|KORAK 3. NACRTAJ GORNJI OVAL
+1404|Gornji obod saksije je u prostoru krug. Iz tvog ugla gledanja on izgleda kao <b>oval</b>. Nacrtaj ga lagano. Proveri:
+1405|da li je centriran u odnosu na osu;
+1406|koliko je otvoren;
+1407|da li su krajevi mekani.
+1408|Ne pravi oblik nalik oku sa zašiljenim krajevima.
+1409|KORAK 4. ODREDI OBLIK ZIDOVA
+1410|Pogledaj kako se saksija menja ka dnu. Nacrtaj samo glavni nagib obe strane.
+1411|KORAK 5. IZGRADI DONJU IVICU
+1412|Ako je dno okruglo, konstrukciono možeš da zamisliš drugi oval. Često ćeš videti samo njegov deo. Meko poveži strane sa osnovom. Sada saksija treba da izgleda kao predmet sa zapreminom, još bez ijednog detalja.
+1413|KORAK 6. POKAŽI DEBLJINU OBODA
+1414|Ako saksija ima debeo obod, dodaj drugi, unutrašnji oval. Tako pokazuješ:
+1415|spoljnu ivicu;
+1416|unutrašnju ivicu;
+1417|debljinu.
+1418|KORAK 7. DODAJ ZEMLJU
+1419|Unutar gornjeg ovala možeš da vidiš zemlju. Ne crtaj je kao ravnu vodoravnu liniju. Ona leži u istom okruglom obliku. Možeš da koristiš:
+1420|lagan unutrašnji oval;
+1421|nepravilnu organsku ivicu.
+1422|Još ne dodaj teksturu zemlje.
+1423|KORAK 8. VIDI BILJKU KAO JEDNU VELIKU MASU
+1424|Veoma lagano označi njene opšte granice.
+1425|KORAK 9. PRONAĐI GLAVNE STABLJIKE
+1426|Pre listova potraži glavne pravce. Nacrtaj ih kao <b>meke linije</b>. Možda imaš:
+1427|jednu središnju stabljiku;
+1428|nekoliko grananja;
+1429|savijene peteljke listova.
+1430|Ne koristi jednake prave linije. Prati prirodni pokret.
+1431|KORAK 10. POSTAVI NAJVEĆE LISTOVE
+1432|Ne počinji od najmanjih. Pronađi 3-5 najvećih listova. Postavi ih kao jednostavne oblike. List možeš da zamisliš kao:
+1433|oval;
+1434|kap;
+1435|zašiljen oval;
+1436|oblik srca.
+1437|KORAK 11. NE PRAVI LISTOVE JEDNAKIM
+1438|KORAK 12. POKAŽI LISTOVE U PERSPEKTIVI
+1439|List koji je okrenut skoro prema tebi može da izgleda širok. Isti list, okrenut u stranu, može da izgleda veoma uzak. Ne crtaj ceo oblik samo zato što znaš kako list izgleda. Crtaj njegov vidljivi oblik.
+1440|KORAK 13. DODAJ SREDNJE LISTOVE
+1441|KORAK 14. ISKORISTI PREKLAPANJE
+1442|Neki listovi će biti:
+1443|ispred drugih;
+1444|iza stabljika;
+1445|delimično skriveni.
+1446|Ne crtaj sve konture preko njih. Ako je jedan list napred, on prekida oblik iza sebe.
+1447|KORAK 15. PROVERAVAJ NEGATIVNE PROSTORE
+1448|KORAK 16. ZEMLJA
+1449|Zemlja je obično tamnija od saksije. Ali je ne boji kao ravnu crnu mrlju. Dodaj:
+1450|opšti taman ton;
+1451|nekoliko malih neravnina;
+1452|malo dublju senku oko stabljika.
+1453|Tekstura treba da ostane u drugom planu.
+1454|KORAK 17. PAŽLJIVO DODAJ NERVATURU
+1455|Nervi lista su detalj. Ne crtaj ih sve. Kod velikog lista može da bude dovoljno:
+1456|jedan središnji;
+1457|dva ili tri bočna.
+1458|Koristi lakšu liniju od spoljne konture. Oni treba da prate oblik.
+1459|KORAK 18. DODAJ MATERIJAL SAKSIJE
+1461|VEŽBA 34. MOJ RADNI STO
+1462|KORAK 1. ODREDI OKVIR KOMPOZICIJE
+1463|Odluči koji deo radnog stola ćeš crtati. Ne moraš da obuhvatiš ceo sto. Možeš da izabereš samo mali deo. Na primer: <b>levi deo stola + lampa + knjiga + šolja</b>. To je tvoj okvir kompozicije.
+1464|KORAK 2. NAPRAVI TRI MALE SKICE KOMPOZICIJE
+1465|KORAK 3. PRONAĐI LINIJU STOLA
+1466|Pogledaj površinu. Ako vidiš njenu zadnju ivicu, ona može da ima blag nagib zbog perspektive.
+1467|KORAK 4. POSTAVI NAJVEĆI PREDMET
+1468|Izaberi najveći oblik u kompoziciji. Nacrtaj ga veoma pojednostavljeno. Samo veliku zapreminu.
+1469|KORAK 5. POSTAVI DRUGI PO VELIČINI PREDMET
+1470|KORAK 6. NASTAVI SA OSTALIM VELIKIM OBLICIMA
+1471|Dodaj ostale predmete samo kao jednostavne konstrukcije.
+1472|KORAK 7. PROVERI PREKLAPANJA
+1473|KORAK 8. POSMATRAJ NEGATIVNE PROSTORE
+1474|KORAK 9. SMANJI DETALJE IZVAN FOKUSA
+1475|KORAK 10. DODAJ KARAKTERISTIČNE DETALJE
+1476|Tek sada dodaj male elemente. Na primer:
+1477|dršku šolje;
+1478|nekoliko stranica knjige;
+1479|deo tastera;
+1480|nekoliko listova papira;
+1481|kabl;
+1482|prekidač lampe.
+1484|DEO IV - PRIRODA KAO UČITELJ
+1485|U prirodi skoro da nema savršenih linija. Upravo zato je ona divno mesto da se oslobodiš straha od grešaka.
+1486|VEŽBA 35. JEDAN LIST
+1487|KORAK 1. ODREDI OPŠTI PRAVAC
+1488|Pogledaj kako list leži. On može da bude:
+1489|uspravan;
+1490|nagnut ulevo;
+1491|nagnut udesno;
+1492|blago savijen.
+1493|Povuci veoma laganu liniju u tom glavnom pravcu. Ona će biti približna središnja osa.
+1494|KORAK 2. GLAVNI NERV NE MORA DA BUDE PRAV
+1495|Glavni nerv može blago:
+1496|da se savija;
+1497|da menja pravac;
+1498|da se naginje.
+1499|Prati taj pokret. Ne pretvaraj ga automatski u liniju povučenu lenjirom. Priroda retko radi tako.
+1500|KORAK 3. OZNAČI POČETAK I KRAJ
+1501|Označi:
+1502|osnovu lista;
+1503|vrh.
+1504|To određuje ukupnu dužinu. Ako postoji peteljka, možeš da je ostaviš za malo kasnije.
+1505|KORAK 4. PRONAĐI NAJŠIRE MESTO
+1506|Povuci veoma laganu poprečnu pomoćnu liniju. Označi širinu levo i desno od glavnog nerva.
+1507|KORAK 5. DODAJ JOŠ NEKOLIKO ORIJENTACIONIH ŠIRINA
+1508|Oblik možeš da proveriš na još dva ili tri mesta:
+1509|blizu vrha;
+1510|oko sredine;
+1511|blizu osnove.
+1512|Ne crtaj mnogo linija. Dovoljno je nekoliko tačaka.
+1514|KORAK 6. IZGRADI PRVU STRANU
+1515|Počni od osnove i meko prati konturu ka vrhu. Ne crtaj svaki mali zubac. Prvo traži <b>veliku krivinu</b>.
+1516|KORAK 7. IZGRADI DRUGU STRANU
+1517|Ne kopiraj je kao odraz u ogledalu. Ponovo pogledaj model. Prati njenu konkretnu:
+1518|širinu;
+1519|krivinu;
+1520|promenu.
+1521|Dve strane treba da izgledaju povezane jednim zajedničkim oblikom, ali ne mehanički jednake.
+1522|KORAK 8. PROVERI SILUETU
+1523|KORAK 9. PRECIZIRAJ GLAVNI NERV
+1524|Napravi ga malo jasnijim. Pogledaj da li je:
+1525|svuda jednako debeo;
+1526|deblji pri osnovi;
+1527|tanji ka vrhu.
+1528|Obično se postepeno sužava. Ne crtaj ga kao crnu pravu crtu od kraja do kraja.
+1529|KORAK 10. PRONAĐI PRVE VELIKE BOČNE NERVE
+1530|Ne počinji da crtaš sve. Izaberi samo nekoliko najvidljivijih. Pogledaj:
+1531|gde izlaze iz sredine;
+1532|pod kojim uglom;
+1533|dokle stižu.
+1534|Nacrtaj ih lagano.
+1535|KORAK 11. BOČNI NERVI PRATE OBLIK
+1536|KORAK 12. POKAŽI PREVOJ
+1537|Ako postoji mesto na kom se list naglo menja, možeš da vidiš:
+1538|jači taman deo;
+1539|svetlu ivicu;
+1540|jasniju granicu.
+1541|Ne ocrtavaj ga automatski crnom linijom. Iskoristi razliku u tonovima.
+1542|KORAK 13. DODAJ PETELJKU
+1543|Ako list ima peteljku, sada je trenutak da je nacrtaš. Prvo povuci njenu osu. Zatim dodaj malo debljine. Ona treba logično da se nastavlja na glavni nerv. Ne postavljaj je kao zaseban štapić zalepljen odozdo.
+1544|VEŽBA 36. TRI RAZLIČITA LISTA
+1545|KORAK 1. NACRTAJ TRI GLAVNE OSE
+1546|Ostavi dovoljno mesta za tri crteža. Za svaki list povuci veoma laganu središnju liniju. Ne pravi ih jednakim.
+1547|KORAK 2. UPOREDI DUŽINE
+1548|Označi početak i kraj svakog lista. Ne moraš da ih crtaš u prirodnoj veličini.
+1549|KORAK 3. UPOREDI ODNOS DUŽINE I ŠIRINE
+1550|KORAK 4. PRONAĐI NAJŠIRU ZONU SVAKOG LISTA
+1551|KORAK 5. IZGRADI VELIKU KONTURU LISTOVA
+1552|Počni od osnove. Prati:
+1553|veliku krivinu;
+1554|najveću širinu;
+1555|prelaz ka vrhu.
+1556|Zanemari male zupce. Traži samo siluetu.
+1557|KORAK 6. UPOREDI VRHOVE I OSNOVE
+1558|KORAK 7. DODAJ PETELJKE
+1559|KORAK 8. PRECIZIRAJ GLAVNE NERVE
+1560|KORAK 9. NE KORISTI ISTO SVETLO I SENKU ZA SVA TRI LISTA
+1561|KORAK 10. ZATAMNI MESTA PREKLAPANJA ILI SAVIJANJA
+1562|KORAK 11. DODAJ SAMO KARAKTERISTIČNE SITNE OSOBINE
+1563|Sada možeš da označiš:
+1564|malu rupicu;
+1565|pocepanu ivicu;
+1566|mrljicu;
+1567|osušen kraj.
+1568|Ali ne mora svaki list da ima mnogo detalja. Izaberi samo ono po čemu se prepoznaje.
+1569|VEŽBA 37. GRANČICA
+1570|KORAK 1. PRONAĐI GLAVNU OSU
+1571|Pogledaj glavnu stabljiku. Povuci jednu veoma laganu liniju koja prati njen put: <b>osnova → vrh</b>.
+1572|Još ne razmišljaj o debljini. Samo o pokretu.
+1573|KORAK 2. OZNAČI POČETAK I VRH
+1574|Označi:
+1575|najdeblji početni deo;
+1576|krajnji vrh.
+1577|To određuje ukupnu dužinu. Sada proveri da li grančica zauzima pravu količinu mesta na papiru.
+1578|KORAK 3. POSTAVI GLAVNE TAČKE GRANANJA
+1579|Još ne crtaj same grane. Pronađi mesta na kojima najveće sporedne grane izlaze iz glavne stabljike. Označi ih malim tačkama.
+1580|KORAK 4. NACRTAJ SPOREDNE OSE
+1581|Iz svake tačke povuci po jednu laganu liniju u pravcu grane. Prvo nacrtaj samo najveće.
+1582|KORAK 5. UPOREDI DUŽINE
+1583|KORAK 6. DODAJ TREĆI NIVO GRANANJA
+1584|KORAK 7. DODAJ DEBLJINU GLAVNE STABLJIKE
+1585|KORAK 8. IZGRADI SPOJEVE IZMEĐU GRANA
+1586|Tamo gde bočna grana izlazi iz glavne, ne crtaj je kao liniju zalepljenu pod oštrim uglom.
+1587|KORAK 9. MENJAJ JAČINU LINIJE
+1588|Pri osnovi možeš da koristiš malo jaču konturu. Ka tankim vrhovima:
+1589|smanji pritisak;
+1590|koristi tanju liniju.
+1591|KORAK 10. POSTAVI PETELJKE LISTOVA
+1592|KORAK 11. POSTAVI NAJVEĆE LISTOVE
+1593|Izaberi 4-6 najjasnijih. Prvo nacrtaj:
+1594|njihovu središnju osu;
+1595|opšti oblik.
+1596|Ne dodaj nerve.
+1597|KORAK 12. DODAJ OSTALE VAŽNE LISTOVE
+1598|KORAK 13. DAJ STABLJICI ZAPREMINU
+1599|Ako je grančica dovoljno debela, zamisli je kao mali valjak. Jedna strana može da bude
+1600|svetlija,
+1601|a druga tamnija.
+1602|KORAK 14. ZATAMNI MESTA GRANANJA
+1603|Na nekim tačkama gde jedna grana izlazi iz druge može da postoji:
+1604|mala senka;
+1605|tamnija ivica;
+1606|kora drugačijeg tona.
+1608|VEŽBA 38. JEDNOSTAVAN CVET
+1609|KORAK 1. ODREDI UKUPNU VELIČINU
+1610|KORAK 2. PRONAĐI CENTAR
+1611|KORAK 3. ODREDI NAGIB CVETA
+1612|Ako cvet gledaš pravo spreda, centar će izgledati skoro okrugao. Ako je nagnut, može da izgleda kao <b>oval</b>.
+1613|KORAK 4. NACRTAJ GLAVNE PRAVCE
+1614|Sada iz centra povuci nekoliko veoma laganih linija ka spolja. Misli o njima kao o <b>osama latica</b>. Još ne crtaj same latice. Prvo nacrtaj samo 6-10 najvažnijih pravaca.
+1615|KORAK 5. OZNAČI DUŽINU GLAVNIH LATICA
+1616|KORAK 6. NACRTAJ PRVIH 4-5 VELIKIH LATICA
+1617|Izaberi najjasnije. Za svaku koristi: <b>osa → leva strana → desna strana</b>. Ne crtaj laticu sa dve nasumične linije. Neka unutrašnja osa određuje njen pokret.
+1618|KORAK 7. DODAJ OSTALE VELIKE LATICE
+1619|Nastavi oko centra. Ali ne koristi prvu kao šablon za sve ostale.
+1620|KORAK 8. DODAJ STABLJIKU
+1621|Pronađi odakle cvet vizuelno izlazi. Prvo povuci jednu liniju: <b>osu stabljike</b>.
+1622|KORAK 9. DAJ STABLJICI DEBLJINU
+1623|Dodaj drugu konturu. Ne pravi je jednako debelom kao marker. Može blago da se sužava nagore.
+1624|KORAK 10. DODAJ ČAŠIČNE LISTIĆE AKO SE VIDE
+1625|Ispod latica mogu da postoje mali zeleni oblici. Ne crtaj ih sve detaljno. Dovoljno je nekoliko:
+1626|malih trouglastih;
+1627|zašiljenih;
+1628|savijenih oblika.
+1629|Oni treba da prate zapreminu ispod cveta.
+1630|KORAK 11. DODAJ JEDAN ILI DVA LISTA NA STABLJICI
