@@ -1,0 +1,17 @@
+{
+  "book": "PIANO",
+  "market": "BG",
+  "date": "2026-12-04",
+  "source_campaign": "SCOUT тест SC-20261204-03 (тогава / сега)",
+  "generated_at": "2026-12-04T11:04:24+00:00",
+  "banners": [
+    {
+      "name": "PIANO_BG_banner_TS-06-lineika",
+      "path": "BG/PIANO/2026-12-04/PIANO_BG_banner_TS-06-lineika.png",
+      "source": "source/PIANO/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/PIANO/2026-12-04/PIANO_BG_banner_TS-06-lineika.png"
+    }
+  ]
+}
