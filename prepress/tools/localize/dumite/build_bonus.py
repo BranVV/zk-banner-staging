@@ -27,7 +27,8 @@ html = f"""<html><head><style>
 .txt {{ position: absolute; left: 17mm; right: 17mm; top: 11mm; text-align: center; color: #000; hyphens: none; }}
 .k {{ font: 700 8.5pt I; letter-spacing: .25em; }}
 .t {{ font: 700 25pt/1.05 CG; text-transform: uppercase; margin: 1.5mm 0 2.6mm; }}
-.d {{ font: 400 11.2pt/1.3 CG; }}
+.d {{ font: 400 11.2pt/1.3 CG; font-variant-numeric: lining-nums; }}
+.t {{ font-variant-numeric: lining-nums; }}
 .q {{ font: 600 8pt/1.3 I; margin-top: 2.4mm; }}
 .tab {{ position: absolute; left: {QX - 5}mm; top: {QY - 5}mm; right: 0; bottom: 0; background: #fff; border-top-left-radius: 4mm; }}
 .qr {{ position: absolute; left: {QX}mm; top: {QY}mm; }}

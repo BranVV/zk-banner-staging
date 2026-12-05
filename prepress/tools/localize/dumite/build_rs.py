@@ -181,7 +181,7 @@ p.num {{ text-indent: 0; padding-left: 14pt; }}
 .fullimg img {{ width: 113mm; }}
 .fullimg.tbl img {{ width: auto; height: 172mm; }}
 table.mt {{ width: 100%; border-collapse: collapse; margin: 3mm 0 3mm; font-size: {FONT-1}pt; line-height: 1.15; break-inside: avoid; }}
-table.mt td, table.mt th {{ border: .6pt solid #000; padding: 1.6mm 2mm; vertical-align: top; text-align: left; hyphens: auto; }}
+table.mt td, table.mt th {{ border: .6pt solid #000; padding: 1.6mm 2mm; vertical-align: top; text-align: left; hyphens: manual; }}
 table.mt th {{ font-weight: 700; }}
 section {{ }}
 .front {{ page: front; }}
