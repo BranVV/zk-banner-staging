@@ -1,0 +1,17 @@
+{
+  "book": "DUMITE",
+  "market": "BG",
+  "date": "2026-12-05-bonus159",
+  "source_campaign": "Предпечат RS - Reči koje prodaju, бонус стр. 159 (илюстрация)",
+  "generated_at": "2026-12-05T17:38:40+00:00",
+  "banners": [
+    {
+      "name": "DUMITE_BG_BONUS160_illustration",
+      "path": "BG/DUMITE/2026-12-05-bonus159/DUMITE_BG_BONUS160_illustration.png",
+      "source": "source/DUMITE/DUMITE_BG_ad160_art.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/DUMITE/2026-12-05-bonus159/DUMITE_BG_BONUS160_illustration.png"
+    }
+  ]
+}
