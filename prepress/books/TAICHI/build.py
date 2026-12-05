@@ -22,6 +22,8 @@ FIX = [
     # упр. 8: редът в текста = редът в картинката (надясно -> център -> наляво)
     ('Премести я плавно наляво, върни я в центъра и повтори надясно', 'Премести я плавно надясно, върни я в центъра и повтори наляво'),
     ('Премести топката наляво, върни я, после надясно.', 'Премести топката надясно, върни я, после наляво.'),
+    ('Премести я малко наляво, като запазиш разстоянието между дланите. Върни я в центъра и повтори надясно.',
+     'Премести я малко надясно, като запазиш разстоянието между дланите. Върни я в центъра и повтори наляво.'),
 ]
 def fix(x):
     x = re.sub(r'“([^”“„]{1,80})”', r'„\1“', x).replace('–', '-').replace('—', '-')
@@ -287,8 +289,10 @@ for sg in segs:
         k = re.search(r'(\d)/8', rest).group(1); name = strip(bl[0]['x']); bl = bl[1:]
         a = nid(); toc.append((a, 'mv', f'Движение {k}/8 · {name}'))
         items = render(bl)
-        body.append(f'<section class="mv"><div class="kw"><div class="mh" id="{a}"><span class="mk">{k}/8</span><span class="mt">{html.escape(name)}</span></div>{items[0]}</div>'
-                    + '\n'.join(items[1:]) + '</section>')
+        # заглавие + времето + картинката заедно (иначе заглавието остава най-долу без картинката)
+        nk = 2 if len(items) > 1 and items[0].startswith('<div class="time"') else 1
+        body.append(f'<section class="mv"><div class="kw"><div class="mh" id="{a}"><span class="mk">{k}/8</span><span class="mt">{html.escape(name)}</span></div>{"".join(items[:nk])}</div>'
+                    + '\n'.join(items[nk:]) + '</section>')
     elif n == 6:
         mm = re.search(r'СЕДМИЦА (\d) • ДЕН (\d+)', rest); w, d = int(mm.group(1)), int(mm.group(2))
         name = strip(bl[0]['x']); bl = bl[1:]
