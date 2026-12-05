@@ -1,0 +1,26 @@
+{
+ "book": "DOGS",
+ "market": "BG",
+ "date": "2026-12-05-ad161",
+ "source_campaign": "Предпечат - Щастливо куче, щастлив стопанин, рекламна стр. 161 (илюстрация)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "BG/PC/2026-12-01-ad161/_raw/PC_BG_AD161_illustration.png",
+   "format": "AD161",
+   "angle": "illustration",
+   "references": [
+    "source/DOGS/prepress/ref_char.png"
+   ],
+   "prompt": "The FIRST input image is a LAYOUT AND STYLE REFERENCE only: a soft semi-realistic animated illustration in black-and-white grayscale used as a full-page ad inside a printed book (empty top band, white QR square bottom-right, gray wave bottom-left). The SECOND input image is the CHARACTER REFERENCE: a friendly woman in her 30s with long hair in a light knitted sweater and a golden retriever dog.\n\nCreate a NEW illustration in exactly the drawing style, soft lighting and grayscale tonality of the FIRST image, with the woman and the golden retriever from the SECOND image. SCENE: a cosy, bright home living room. The woman sits on the floor on a soft rug, smiling, holding a small treat in her hand; the golden retriever sits calmly and attentively in front of her looking at her face, tail relaxed. Next to them, on a low coffee table, a laptop shows a generic video lesson: a simple video player frame with a play-progress bar and a trainer with a dog on the screen. Generic only, NO real brand logos.\n\nCOMPOSITION (critical): portrait 3:4. Top 28% of the image: completely EMPTY, calm, very light plain wall background with nothing in it (a large headline will be added there later). Bottom-right area: an empty, clean, pure WHITE square about 20% of the image width with thin dark corner brackets around it and a small curved arrow pointing to it from the left; keep the square completely empty (a QR code will be placed there). Bottom-left: a soft darker gray wave shape (a button will be added later).\nFULL GRAYSCALE, no colour at all, good contrast for offset print. No text, no letters, no numbers, no watermark anywhere. Hands natural, five fingers each. Dog anatomy natural, four legs."
+  }
+ ]
+}

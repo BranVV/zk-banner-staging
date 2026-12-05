@@ -1,0 +1,26 @@
+{
+ "book": "DOGS",
+ "market": "BG",
+ "date": "2026-12-05-bonus160",
+ "source_campaign": "Предпечат - Щастливо куче, щастлив стопанин, бонус стр. 160 (илюстрация)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "BG/PC/2026-12-01-bonus160/_raw/PC_BG_BONUS160_illustration.png",
+   "format": "BONUS160",
+   "angle": "illustration",
+   "references": [
+    "source/DOGS/prepress/ref_char.png"
+   ],
+   "prompt": "The FIRST input image is a LAYOUT AND STYLE REFERENCE only: a soft semi-realistic animated illustration in black-and-white grayscale used as a full-page bonus page inside a printed book (calm empty area top-left for a text card, white QR square bottom-right, gray band bottom-left). The SECOND input image is the CHARACTER REFERENCE: a friendly woman in her 30s with long hair in a light knitted sweater and a golden retriever dog.\n\nCreate a NEW illustration in exactly the drawing style, soft lighting and grayscale tonality of the FIRST image, with the SAME woman and the SAME golden retriever. SCENE: a cosy bright living room; the woman kneels next to a small happy puppy-like golden retriever and holds up a tablet towards the viewer with one hand, smiling. Around her, three printed sheets float gently in the air with light motion lines: one shows a tiny drawing of a puppy in a dog bed with a simple 7-box checklist, one shows a person walking a dog on a loose leash, and one shows a few cardboard boxes and a ball (dog games). Generic drawings only, no readable text, NO real brand logos.\n\nCOMPOSITION (critical): portrait 3:4. Top-left 45% width x 30% height: calm, light, uncluttered wall background with nothing in it (a white text card will be placed there later). Bottom-right area: an empty, clean, pure WHITE square about 24% of the image width with thin dark corner brackets around it; keep the square completely empty (a QR code will be placed there). Bottom-left: a soft darker gray rounded band (a button will be added later).\nFULL GRAYSCALE, no colour at all, good contrast for offset print. No text, no letters, no numbers, no watermark anywhere. Hands natural, five fingers each. Dog anatomy natural, four legs."
+  }
+ ]
+}
