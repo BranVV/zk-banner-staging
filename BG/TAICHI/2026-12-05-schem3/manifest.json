@@ -1,0 +1,17 @@
+{
+  "book": "TAICHI",
+  "market": "BG",
+  "date": "2026-12-05-schem3",
+  "source_campaign": "Предпечат - Тай чи на стол, схеми 5, 14, 19 по текста",
+  "generated_at": "2026-12-05T17:42:49+00:00",
+  "banners": [
+    {
+      "name": "TAICHI_BG_SCHEM_s19",
+      "path": "BG/TAICHI/2026-12-05-schem3/TAICHI_BG_SCHEM_s19.png",
+      "source": "source/TAICHI/prepress/s19.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/TAICHI/2026-12-05-schem3/TAICHI_BG_SCHEM_s19.png"
+    }
+  ]
+}
