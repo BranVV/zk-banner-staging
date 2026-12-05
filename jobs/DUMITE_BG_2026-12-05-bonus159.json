@@ -1,0 +1,23 @@
+{
+ "book": "DUMITE",
+ "market": "BG",
+ "date": "2026-12-05-bonus159",
+ "source_campaign": "Предпечат RS - Reči koje prodaju, бонус стр. 159 (илюстрация)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/DUMITE/DUMITE_BG_ad160_art.png",
+   "format": "BONUS160",
+   "angle": "illustration",
+   "prompt": "The input image is a STYLE REFERENCE only: a soft semi-realistic black-and-white grayscale watercolor-like illustration of a smiling young woman with curly hair in a messy bun, wearing a blazer, sitting at a desk with a laptop, a coffee mug and a plant, used as a full-page ad inside a printed book. Create a NEW, different illustration in exactly the same drawing style, line quality, soft window lighting and grayscale tonality, with the SAME young woman.\n\nSCENE: the same woman sits at the same kind of desk, smiling confidently while she holds a tablet that shows a list of simple message bubbles (empty lines, no words). She wears over-ear headphones around her neck. On the desk next to her: a printed checklist sheet on a clipboard with empty check boxes and check marks (no words), a small smartphone showing a play button and a sound wave, a coffee mug, a small plant and a small gift box with a ribbon.\n\nCOMPOSITION (critical): portrait 2:3. Top 30% of the image: completely EMPTY, calm, very light plain wall background with nothing in it (a large headline will be added there later). Bottom-right area: an empty, clean, pure WHITE square about 22% of the image width with thin dark corner brackets around it; keep the square completely empty (a QR code will be placed there).\nFULL GRAYSCALE, no colour at all, good contrast for offset print. No text, no letters, no numbers, no watermark anywhere. Hands natural, five fingers each. Fill the whole frame naturally, no bars, no borders."
+  }
+ ]
+}
