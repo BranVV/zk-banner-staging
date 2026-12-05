@@ -1,0 +1,23 @@
+{
+ "book": "DOGS",
+ "market": "BG",
+ "date": "2026-12-05-coverart",
+ "source_campaign": "Предпечат - Щастливо куче, щастлив стопанин, корица (арт без текст)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "BG/DOGS/2026-11-20/_raw/DOGS_BG_cover_idea1-puppy-and-dog.png",
+   "format": "COVERART",
+   "angle": "flat",
+   "prompt": "The input image is a 3D mockup of a printed book cover. Recreate ONLY the flat front-cover ARTWORK (no book mockup, no 3D, no page edges, no shadow, no white background around it) as a full-bleed flat portrait image filling the whole canvas edge to edge.\n\nKeep exactly the same two dogs (the tricolour beagle puppy raising its right paw on the left and the smiling golden labrador retriever sitting on the right), the same photographic look, lighting and the same soft pale mint gradient studio background.\n\nCOMPOSITION (critical): the dogs sit lower and slightly smaller than in the input: their heads start at about 30% of the image height from the top and their paws end at about 66% of the height. The top 28% is plain empty mint background. The bottom 34% is plain empty mint background, very light and calm (text and a dark band will be added there later). Keep the dogs centred horizontally with some margin on both sides.\nNO text, no letters, no numbers, no badge, no paw icons, no logos, no band, no watermark anywhere. Photorealistic dog fur, natural anatomy, four legs each."
+  }
+ ]
+}
