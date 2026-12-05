@@ -53,7 +53,7 @@ html = f"""<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>{cs
 <div class="a badge">ПРАКТИЧНО<br>ЛЕСНО<br>ПОЛЕЗНО</div>
 <div class="a c ft"><span class="o">Щастливо</span> куче,<br><span class="o">щастлив</span> стопанин</div>
 <div class="a c lea">L.E.A.S.H.</div><div class="a paws">{PAW * 5}</div>
-<div class="a c fs">Научи как с лесната система L.E.A.S.H. за кученца и възрастни кучета да спреш дърпането на каишката, лаенето, изгризаните обувки и „изненадите“ вкъщи.</div>
+<div class="a c fs">Научи как с лесната система L.E.A.S.H. за кученца и възрастни кучета, да спреш дърпането на каишката, лаенето, изгризаните обувки и „изненадите“ вкъщи.</div>
 <div class="a band"></div><div class="a icons">{''.join(ICONS)}</div>
 <div class="a sp"><span class="s3">ЗЛАТЕН КЛЮЧ</span><span class="s2"><span class="o">Щастливо</span> куче, <span class="o">щастлив</span> стопанин</span><span class="s3">L.E.A.S.H.</span></div>
 <div class="a bk bh">Как да имаш <span class="o">послушно, спокойно и щастливо</span> куче - без викане, без наказания</div>
