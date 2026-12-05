@@ -250,8 +250,14 @@ def qr(i):
     out = f'{tmp}/q{i}'
     subprocess.run(['pdftoppm', '-r', '300', '-gray', '-f', str(i), '-l', str(i), '-png', '-singlefile', PDF, out], check=True)
     img = cv2.imread(out + '.png', 0)
-    ok, vals, _, _ = cv2.QRCodeDetector().detectAndDecodeMulti(img)
-    return [v for v in (vals if ok else []) if v]
+    d = cv2.QRCodeDetector()
+    ok, vals, _, _ = d.detectAndDecodeMulti(img)
+    vals = [v for v in (vals if ok else []) if v]
+    if not vals:  # детекторът на OpenCV не хваща голям QR върху снимка при 300 dpi - пробва и по-малки мащаби (05.12.2026)
+        for s in (0.5, 0.35, 0.25):
+            v = d.detectAndDecode(cv2.resize(img, None, fx=s, fy=s, interpolation=cv2.INTER_AREA))[0]
+            if v: vals = [v]; break
+    return vals
 END = (N - 1, N) if M['pages'] == 160 else (N - 2, N - 1)  # RS: бонус 159, реклама 160 = последна (Bran, 30.11.2026)
 for i, name, need in ((END[0], 'Бонус', M['bonus']), (END[1], 'Реклама на курса', M['ad'])):
     v = qr(i); good = any(all(k in x for k in need) for x in v)

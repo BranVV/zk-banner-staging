@@ -1,0 +1,26 @@
+{
+ "book": "DOGS",
+ "market": "BG",
+ "date": "2026-12-05-fig1",
+ "source_campaign": "Предпечат - Щастливо куче, фиг. 1 в стила на книгата",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1536x1024",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/DOGS/prepress/img1_orig.png",
+   "format": "FIG1",
+   "angle": "redraw",
+   "references": [
+    "source/DOGS/prepress/style_ref.png"
+   ],
+   "prompt": "The FIRST input image is a simple line drawing with two panels: LEFT panel - a person holding a loose leash while a golden retriever sniffs the ground; RIGHT panel - the same person and dog, the dog standing calmly with its head up, looking around and observing. The SECOND input image is the STYLE REFERENCE: a semi-realistic grayscale illustration with soft shading used in the same book (woman in a sweater with a golden retriever, rounded black frames around panels).\n\nRedraw the FIRST image as two side-by-side panels in exactly the style, tonality and frame style of the SECOND image: soft semi-realistic grayscale, thin rounded black frame around each panel, light outdoor park background (grass, a few trees, path). LEFT panel: the woman from the style reference holds a loose relaxed leash, the golden retriever (on a harness) sniffs the grass with its nose to the ground. RIGHT panel: the same woman and dog; the dog stands calmly with head raised, ears soft, looking into the distance and observing. Leave a plain white strip about 12% of the image height under each panel (labels will be added later).\nFULL GRAYSCALE, no colour. No text, no letters, no numbers anywhere. Natural anatomy, five fingers, four legs."
+  }
+ ]
+}
