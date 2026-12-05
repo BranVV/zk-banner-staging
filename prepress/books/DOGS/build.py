@@ -39,7 +39,7 @@ def src_of(name):
     p = f'newimg/{name}.png'
     if os.path.exists(f'out/{p}'): return p, Image.open(f'out/{p}').size
     return f'img/{name}.png', Image.open(f'out/img/{name}.png').size
-PHOTO = {f'image{n}' for n in (1, 18, 19, 20, 21, 56, 61, 62, 63)}  # снимки без надписи - по-малки
+PHOTO = {f"image{n}" for n in (18, 19, 20, 21, 56, 61, 62, 63)}  # снимки без надписи - по-малки
 PHW = float(os.environ.get('PHW', '88'))
 FIT = json.load(open('out/figfit.json')) if os.path.exists('out/figfit.json') else {'h': {}, 'mv': {}}
 FIT.setdefault('mv', {}); FIT.setdefault('h', {})
@@ -323,7 +323,7 @@ html {{ font-family: Lora; font-size: {FONT}pt; line-height: {LEAD}; color: #000
 .cb {{ display: inline-block; width: 3.4mm; height: 3.4mm; border: .9pt solid #000; vertical-align: -.5mm; }}
 table {{ border-collapse: collapse; width: 100%; break-inside: avoid; font: 400 .86em/1.25 Inter; margin: .4em 0 .7em; }}
 td, th {{ border: .5pt solid #000; padding: 1.2mm 1.8mm; text-align: left; vertical-align: top; }} th {{ background: #e6e6e6; font-weight: 700; }}
-table.log td {{ height: 10mm; }}
+table.log td {{ height: 10mm; }} table.c3 td:first-child, table.c3 th:first-child {{ width: 24%; hyphens: manual; }}
 .front {{ page: nonum; break-after: page; }}
 .title {{ text-align: center; padding-top: 48mm; height: 150mm; position: relative; }}
 .title .t {{ font: 800 27pt/1.12 Inter; text-transform: uppercase; hyphens: none; }} .title .s {{ font: 400 12pt/1.45 Lora; margin-top: 9mm; hyphens: none; }}
