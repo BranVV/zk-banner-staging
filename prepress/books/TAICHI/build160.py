@@ -20,7 +20,7 @@ css = f"""
 @page {{ size: 158mm 220mm; margin: 0; }} body {{ margin: 0; }}
 .pg {{ position: relative; width: 158mm; height: 220mm; overflow: hidden; }}
 .art {{ position: absolute; left: 0; top: {OFF:.2f}mm; width: {PW}mm; height: {PH:.2f}mm; }}
-.card {{ position: absolute; left: 12mm; top: 12mm; width: 74mm; background: rgba(255,255,255,.95); border: .4mm solid #000;
+.card {{ position: absolute; left: 10mm; top: 10mm; width: 64mm; background: rgba(255,255,255,.95); border: .4mm solid #000;
   border-radius: 3mm; padding: 3.2mm 4.5mm 3.4mm; font-family: Inter; }}
 .k {{ font: 700 7.5pt Inter; letter-spacing: .2em; }} .t {{ font: 800 18pt/1.04 Inter; margin: 1.4mm 0 2mm; }}
 .li {{ font: 600 8.6pt/1.3 Inter; padding-left: 3.4mm; position: relative; margin-bottom: .6mm; }}
