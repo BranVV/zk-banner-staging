@@ -1,0 +1,17 @@
+{
+  "book": "DOGS",
+  "market": "BG",
+  "date": "2026-12-05-coverart",
+  "source_campaign": "Предпечат - Щастливо куче, щастлив стопанин, корица (арт без текст)",
+  "generated_at": "2026-12-05T17:27:45+00:00",
+  "banners": [
+    {
+      "name": "DOGS_BG_COVERART_flat",
+      "path": "BG/DOGS/2026-12-05-coverart/DOGS_BG_COVERART_flat.png",
+      "source": "BG/DOGS/2026-11-20/_raw/DOGS_BG_cover_idea1-puppy-and-dog.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/DOGS/2026-12-05-coverart/DOGS_BG_COVERART_flat.png"
+    }
+  ]
+}
