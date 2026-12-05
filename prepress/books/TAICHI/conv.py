@@ -33,6 +33,8 @@ def para(p, out, cell=False):
         src, w, h, name = gray(b.get(qn('r:embed')))
         out.append({'t': 'img', 'src': src, 'w': w, 'h': h, 'name': name})
     tx = runs(p)
+    if not tx.strip():   # текст извън w:r (напр. в w:ins/smartTag) - python-docx не го дава в p.runs
+        tx = html.escape(''.join(t.text or '' for t in p._p.iter(qn('w:t'))).strip())
     if re.sub(r'<[^>]+>', '', tx).strip(): out.append({'t': p.style.name, 'x': tx})
 blocks = []
 for el in d.element.body.iterchildren():

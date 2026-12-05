@@ -51,7 +51,7 @@ def fig(name, kind='auto', cap=None):
     src, (w, h) = src_of(name)
     r = w / h
     if kind == 'day':   # еднаква височина на всички схеми в дните
-        mh = float(os.environ.get('DAYH', '23')); mw = mh * r
+        mh = float(os.environ.get('DAYH', '21.5')); mw = mh * r
         return f'<img src="{src}" style="width:{mw:.1f}mm;height:{mh:.1f}mm">'
     if name in SCHEM:
         mh = float(os.environ.get('H3', '34')) if frames(name) == 3 else float(os.environ.get('H2', '38'))
@@ -258,6 +258,7 @@ def ex_head(n, name, goal):
     return (f'<div class="ph" id="P{n}"><div class="num">{n}</div><div class="phr"><div class="ek" id="{a}">УПРАЖНЕНИЕ</div>'
             f'<div class="et">{html.escape(name)}</div></div></div>' + (f'<div class="goal">{goal}</div>' if goal else ''))
 
+WEEK = {1: 'Опора и основни жестове', 2: 'Редуване и съчетаване на ръцете', 3: 'Повече комбинации', 4: 'Самостоятелно свързване на движенията'}
 body = []
 # предна част: „Преди да започнеш“ (без ръкописното съдържание)
 fr = []
@@ -283,8 +284,9 @@ for sg in segs:
             goal = bl[0]['x']; bl = bl[1:]
         elif bl and len(bl) > 1 and 'Целта' in bl[1].get('x', ''):
             goal = bl[0]['x'] + ' ' + bl[1]['x']; bl = bl[2:]
+        head = ex_head(num, name, goal)   # първо заглавието: съдържанието трябва да е в реда на страниците
         items = render(bl)
-        body.append(f'<section class="ex"><div class="kw">{ex_head(num, name, goal)}{items[0]}</div>' + '\n'.join(items[1:]) + '</section>')
+        body.append(f'<section class="ex"><div class="kw">{head}{items[0]}</div>' + '\n'.join(items[1:]) + '</section>')
     elif n == 5:
         k = re.search(r'(\d)/8', rest).group(1); name = strip(bl[0]['x']); bl = bl[1:]
         a = nid(); toc.append((a, 'mv', f'Движение {k}/8 · {name}'))
@@ -297,11 +299,16 @@ for sg in segs:
         mm = re.search(r'СЕДМИЦА (\d) • ДЕН (\d+)', rest); w, d = int(mm.group(1)), int(mm.group(2))
         name = strip(bl[0]['x']); bl = bl[1:]
         a = nid(); toc.append((a, 'day', f'Ден {d} · {name}'))
+        wk = f'<div class="wk">Седмица {w} · {WEEK[w]}</div>' if d in (1, 8, 15, 22) else ''
         intro = []
         while bl and bl[0]['t'] == 'normal': intro.append(bl.pop(0))
         items = render(bl, 'day')
         it = ''.join(f'<div class="{"dg" if k == 0 else "dp"}">{x["x"]}</div>' for k, x in enumerate(intro))
-        body.append(f'<section class="day"><div class="kw"><div class="dh" id="{a}"><div class="dk">СЕДМИЦА {w} · ДЕН</div><div class="dn">{d:02d}</div>'
+        # краят на деня (Насока + Отбележи + справка) заедно, без самотни редове на следващата страница
+        for k, it2 in enumerate(items):
+            if it2.startswith('<div class="kw"><div class="hs"'):
+                items = items[:k] + ['<div class="dend">' + ''.join(items[k:]) + '</div>']; break
+        body.append(f'<section class="day"><div class="kw">{wk}<div class="dh" id="{a}"><div class="dk">СЕДМИЦА {w} · ДЕН</div><div class="dn">{d:02d}</div>'
                     f'<div class="dtl">{html.escape(name)}</div></div>{it}</div>' + '\n'.join(items) + '</section>')  # заглавие + увод заедно
     else:
         items = render(bl)
@@ -345,7 +352,7 @@ KEEP_S = {'Преди да започнеш', 'Как да съчетаваш д
 for a, k, l in toc:
     if k == 'day':
         d = int(re.match(r'Ден (\d+)', l).group(1))
-        if d in (1, 8, 15, 22): toc2.append((a, 'w', f'Седмица {(d - 1) // 7 + 1} · {l.split(" · ", 1)[1]}'))
+        if d in (1, 8, 15, 22): toc2.append((a, 'w', f'Седмица {(d - 1) // 7 + 1} · {WEEK[(d - 1) // 7 + 1]}'))
         continue
     if k == 'mv': continue
     if os.environ.get('TOCSHORT') == '1' and k == 's' and l not in KEEP_S: continue
@@ -384,7 +391,7 @@ html {{ font-family: Lora; font-size: {FONT}pt; line-height: {LEAD}; color: #000
 .dh {{ display: grid; grid-template-columns: auto 1fr; column-gap: 3.5mm; border-bottom: 1.4pt solid #000; padding-bottom: 2.5mm; margin-bottom: 2.5mm; }}
 .dk {{ grid-column: 1 / 3; font: 700 8pt Inter; letter-spacing: .2em; margin-bottom: 1mm; }}
 .dn {{ font: 800 34pt/0.85 Inter; }} .dtl {{ font: 800 15pt/1.12 Inter; align-self: end; }}
-.dg {{ font-weight: 700; margin: 0 0 .25em; }} .dp {{ font-size: .9em; margin: 0 0 .4em; }}
+.wk {{ font: 800 10pt Inter; letter-spacing: .04em; text-transform: uppercase; background: #000; color: #fff; padding: 1.2mm 2.5mm; margin-bottom: 3mm; }} .dend {{ break-inside: avoid; }} .dg {{ font-weight: 700; margin: 0 0 .25em; }} .dp {{ font-size: .9em; margin: 0 0 .4em; }}
 .tblk {{ display: flex; align-items: baseline; gap: 2.5mm; margin: .6em 0 .2em; border-top: .5pt solid #000; padding-top: .35em; }}
 .tblk .tm {{ font: 700 .8em Inter; background: #000; color: #fff; padding: .4mm 1.6mm; border-radius: 1mm; white-space: nowrap; }} .tblk .tn {{ font-weight: 700; font-size: 1em; }}
 .dblk img {{ max-width: 46mm; }} .dblk {{ display: flex; gap: 3.5mm; align-items: flex-start; break-inside: avoid; margin: 0 0 .3em; }} .dblk img {{ flex: none; }} .dblk .dt {{ font-size: {os.environ.get('DTF','.88')}em; line-height: 1.28; }}
@@ -400,13 +407,13 @@ html {{ font-family: Lora; font-size: {FONT}pt; line-height: {LEAD}; color: #000
 .err .n {{ position: absolute; left: 0; top: .05em; width: 1.6em; height: 1.6em; border-radius: 50%; background: #000; color: #fff; font: 700 .8em/2em Inter; text-align: center; }}
 .q {{ margin-top: .8em; }}
 table {{ border-collapse: collapse; width: 100%; break-inside: avoid; font: 400 .88em/1.25 Inter; margin: .4em 0 .7em; }}
-td, th {{ border: .5pt solid #000; padding: 1.2mm 1.8mm; text-align: left; vertical-align: top; }} th {{ background: #e6e6e6; font-weight: 700; }}
+td, th {{ border: .5pt solid #000; padding: 1.2mm 1.8mm; text-align: left; vertical-align: top; }} th {{ background: #e6e6e6; font-weight: 700; hyphens: manual; }}
 table.cal td, table.cal th {{ text-align: center; height: 11mm; vertical-align: middle; padding: .5mm; }} table.cal td:first-child, table.cal th:first-child {{ width: 13mm; }}
 table.cal .cb {{ margin: 1mm 0 0; }}
 table.diary td {{ height: 11mm; }} table.diary td:nth-child(4) {{ width: 52%; }}
 .wq {{ display: flex; align-items: center; gap: 2mm; font: 700 1em Inter; margin: .75em 0 .1em; }} .wq .hi {{ width: 5.2mm; height: 5.2mm; }} .wl {{ border-bottom: .5pt solid #000; height: 8mm; }} .fl {{ display: inline-block; width: 40mm; border-bottom: .5pt solid #000; }}
 .front {{ page: nonum; break-after: page; }}
-.title {{ text-align: center; padding-top: 50mm; height: 145mm; position: relative; }}
+.title {{ text-align: center; padding-top: 50mm; height: 122mm; position: relative; }}
 .title .t {{ font: 800 30pt/1.1 Inter; text-transform: uppercase; hyphens: none; }} .title .s {{ font: 400 12.5pt/1.4 Lora; margin-top: 8mm; hyphens: none; }}
 .title .pub {{ position: absolute; bottom: 0; width: 100%; font: 400 10pt Inter; }}
 .imprint {{ font-size: 8pt; line-height: 1.4; padding-top: 85mm; }}
