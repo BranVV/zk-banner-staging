@@ -256,7 +256,8 @@ for c in chap:
     else: lab, name = 'Приложения', h; tl = h
     a = nid(); toc.append((a, tl))
     items = render(c['b'])
-    body.append(f'<section class="ch"><div class="kw"><div class="chh" id="{a}"><div class="cl">{lab}</div><div class="ct">{html.escape(name)}</div></div>{items[0]}</div>'
+    st = f' style="line-height:{FIT["chl"][lab]}"' if lab in FIT.get('chl', {}) else ''
+    body.append(f'<section class="ch"{st}><div class="kw"><div class="chh" id="{a}"><div class="cl">{lab}</div><div class="ct">{html.escape(name)}</div></div>{items[0]}</div>'
                 + '\n'.join(items[1:]) + '</section>')
 
 # ---------- две еднакви иконки подред (< 700 знака) ----------
