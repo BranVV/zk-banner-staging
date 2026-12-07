@@ -1,0 +1,17 @@
+{
+  "book": "RSGREEK",
+  "market": "RS",
+  "date": "2026-12-07-travel",
+  "source_campaign": "CBO | GREEK | INT | TRAVEL BANNERS - 21102026 (BG, ID 120249060122220027)",
+  "generated_at": "2026-12-07T08:50:29+00:00",
+  "banners": [
+    {
+      "name": "RSGREEK_RS_banner_realni-situatsii",
+      "path": "RS/RSGREEK/2026-12-07-travel/RSGREEK_RS_banner_realni-situatsii.png",
+      "source": "source/GREEK/GREEK_BG_travel_realni-situatsii.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSGREEK/2026-12-07-travel/RSGREEK_RS_banner_realni-situatsii.png"
+    }
+  ]
+}
