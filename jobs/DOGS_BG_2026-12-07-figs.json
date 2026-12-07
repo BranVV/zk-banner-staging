@@ -1,0 +1,43 @@
+{
+ "book": "DOGS",
+ "market": "BG",
+ "date": "2026-12-07-figs",
+ "source_campaign": "Предпечат - Щастливо куче v05: фиг. 15 същата четка, нови фиг. в края на гл. 12 и 13",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/DOGS/prepress/img15_orig.png",
+   "format": "FIG15",
+   "angle": "brush",
+   "api_size": "1536x1024",
+   "prompt": "Edit this two-panel book illustration. Keep EVERYTHING exactly as it is: both header boxes with the Bulgarian text letter for letter, the numbers 1 and 2, the arrow, the frames, the golden retriever in both panels, the backgrounds, the hand in the left panel, grayscale tonality and composition. Change ONLY the brush in the RIGHT panel: replace it with exactly the same brush as in the LEFT panel - a round-headed pin brush with a round soft pad, metal pins with ball tips and the same dark straight handle, same size and same proportions. In the right panel the hand holds this identical brush naturally by its handle, the pins pressed gently into the fur on the side of the dog's neck, brushing downward with the grain of the fur, the handle pointing down-left toward the hand, so that it looks like a real person brushing the dog. The two brushes must look like one and the same object. Full grayscale, no colour."
+  },
+  {
+   "source": "source/DOGS/prepress/blank_portrait.png",
+   "format": "FIG62",
+   "angle": "senior",
+   "api_size": "1024x1536",
+   "references": [
+    "source/DOGS/prepress/style_ref.png"
+   ],
+   "prompt": "The FIRST input image is a blank canvas - ignore its content, use only its portrait size. Create a NEW book illustration. Scene: a calm cosy living room. the same woman as in the style reference (dark ponytail, grey fleece zip jacket, dark cargo trousers, treat pouch on the belt) kneels on a rug next to an OLDER golden retriever with a clearly greying muzzle and grey eyebrows, lying relaxed on a thick soft orthopaedic dog bed. She calmly offers a small treat from her open flat palm, the old dog takes it gently, looking content. Soft daylight from a window, a few plants, a low shelf. The mood shows patient, slow training of a senior dog. Style: exactly the same as the SECOND input image (style reference) - soft semi-realistic FULL GRAYSCALE illustration, fine pencil-like shading, light background, thin rounded black frame around the whole scene with white margin outside the frame. Natural anatomy, five fingers per hand, four legs. NO text, no letters, no numbers, no speech bubbles anywhere."
+  },
+  {
+   "source": "source/DOGS/prepress/blank_portrait.png",
+   "format": "FIG65",
+   "angle": "vet",
+   "api_size": "1024x1536",
+   "references": [
+    "source/DOGS/prepress/style_ref.png"
+   ],
+   "prompt": "The FIRST input image is a blank canvas - ignore its content, use only its portrait size. Create a NEW book illustration. Scene: a bright, calm veterinary examination room. A friendly female veterinarian in a short-sleeved medical tunic listens to the chest of a relaxed adult golden retriever with a stethoscope; the dog stands calmly on a low examination table with a non-slip mat. the same woman as in the style reference (dark ponytail, grey fleece zip jacket, dark cargo trousers, treat pouch on the belt) stands beside the dog, gently stroking its head with one hand and holding a small treat in the other. Shelves with neat boxes and a wall chart without readable text in the background. Calm, trusting atmosphere of a routine check-up. Style: exactly the same as the SECOND input image (style reference) - soft semi-realistic FULL GRAYSCALE illustration, fine pencil-like shading, light background, thin rounded black frame around the whole scene with white margin outside the frame. Natural anatomy, five fingers per hand, four legs. NO text, no letters, no numbers, no speech bubbles anywhere."
+  }
+ ]
+}
