@@ -8,7 +8,9 @@ PX = 25.4 / 96
 F = 'out/figfit.json'
 fit = json.load(open(F)) if os.path.exists(F) else {'h': {}, 'mv': {}}
 fit.setdefault('o', {})
+for k in ('chl', 'notes', 'rows', 'rowh', 'big'): fit.setdefault(k, {})
 env = dict(os.environ, SUF='fit')
+KEEP = {k: fit.get(k, {}) for k in ('chl', 'notes', 'rows', 'rowh', 'big')}
 for it in range(PASSES):
     json.dump(fit, open(F, 'w'), ensure_ascii=False, indent=1)
     r = subprocess.run(['python3', 'build.py', PT, LD], capture_output=True, text=True, env=env)
@@ -27,8 +29,8 @@ for it in range(PASSES):
             newh = (g - (H - IH) - 3) * PX
             if cur is None or newh < cur - .5:
                 fit['h'][name] = round(newh, 1); ch += 1
-        elif fit['mv'].get(name, 0) < 4:
-            fit['mv'][name] = fit['mv'].get(name, 0) + 1; ch += 1
+        elif fit['mv'].get(name, 0) > -3:   # Bran 07.12.2026: картинката отива на горната страница (преди последния абзац)
+            fit['mv'][name] = fit['mv'].get(name, 0) - 1; ch += 1
     print('   changes', ch)
     if not ch: break
 json.dump(fit, open(F, 'w'), ensure_ascii=False, indent=1)

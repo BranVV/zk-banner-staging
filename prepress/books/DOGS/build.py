@@ -48,6 +48,8 @@ def fig(name, cap=None):
     mw = PHW if name in PHOTO else IMGW; mh = mw / r
     if mh > 150: mh = 150; mw = mh * r
     if name in FIT['h']: mh = min(mh, FIT['h'][name]); mw = mh * r
+    if name in FIT.get('big', {}): mh = FIT['big'][name]; mw = mh * r
+    if mw > TW: mw = TW; mh = mw / r
     c = f'<div class="cap">{cap}</div>' if cap else ''
     return f'<div class="fig" id="F{name}"><img src="{src}" style="width:{mw:.2f}mm;height:{mh:.2f}mm">{c}</div>'
 
@@ -112,15 +114,42 @@ tid = [0]; toc = []
 def nid(): tid[0] += 1; return f't{tid[0]}'
 BOLDLINE = lambda x: re.fullmatch(r'\s*<b>[^<]+</b>\s*', x or '')
 
+# допълнителни редове в таблиците (Bran, 07.12.2026: да не стоят самотни на празна страница)
+ADDROWS = {
+    'Чеклист за подготовка на дома': [
+        ('Място за тоалетна навън или подложки', '□'), ('Ензимен препарат за почистване на петна', '□'),
+        ('Играчки за дъвчене според възрастта', '□'), ('Преграда за стълбите и опасните стаи', '□'),
+        ('Телефон на ветеринар и спешна клиника', '□'), ('Чип, паспорт и регистрация', '□'),
+        ('Спокоен кът за почивка', '□'), ('Подходяща храна за възрастта', '□')],
+    'Проблем - възможна причина - първи стъпки': [
+        ('Скачане върху хора', 'Търсене на внимание, възбуда', 'Награди четирите лапи на земята; не отговаряй на скачането.'),
+        ('Хапане на ръце', 'Игра, смяна на зъбите', 'Подай играчка; прекъсни играта за кратко.'),
+        ('Скимтене при раздяла', 'Тревога при самота', 'Кратки отсъствия; спокойно излизане и връщане.'),
+        ('Не идва при повикване', 'Средата е по-интересна', 'Дълъг повод; награда при всяко идване.'),
+        ('Пазене на храна и играчки', 'Страх от загуба на ресурс', 'Не взимай насила; размяна срещу награда.'),
+        ('Страх от шумове', 'Фойерверки, гръмотевици', 'Безопасно място; постепенно привикване.'),
+        ('Ядене от земята', 'Любопитство, глад', 'Команда „Пусни“; дълъг повод и наблюдение.'),
+        ('Копаене в двора', 'Скука, жега, ловен инстинкт', 'Повече занимания; разрешено място за копаене.'),
+        ('Бягство от двора', 'Скука, страх, разгонване', 'Провери оградата; повече разходки и игри.'),
+        ('Нощно лаене в двора', 'Шумове, скука, самота', 'Повече занимания денем; място до дома.'),
+        ('Неспокойство в колата', 'Непривичност, гадене', 'Кратки пътувания; ветеринар при гадене.')],
+}
 def cellhtml(c):
     return '<br>'.join(re.sub(r'□', '<span class="cb"></span>', x.get('x', '')) for x in c if 'x' in x)
 def table(b, title=None):
-    rows = b['rows']; nc = len(rows[0])
+    rows = [list(r) for r in b['rows']]; nc = len(rows[0])
+    for r in ADDROWS.get(title, []): rows.append([[{'t': 'Normal', 'x': v}] for v in r])
+    chk = 'Отметка' in cellhtml(rows[0][-1])
+    for _ in range(FIT.get('rows', {}).get(title, 0)):
+        rows.append([[] for _ in range(nc - 1)] + [[{'t': 'Normal', 'x': '□'}] if chk else []])
     empty = sum(1 for r in rows[1:] for c in r if not cellhtml(c).strip())
     cls = 'tb' + (' log' if empty > len(rows) else '')
     hd = '<tr>' + ''.join(f'<th>{cellhtml(c)}</th>' for c in rows[0]) + '</tr>'
     bd = ''.join('<tr>' + ''.join(f'<td>{cellhtml(c)}</td>' for c in r) + '</tr>' for r in rows[1:])
-    return f'<table class="{cls} c{nc}">{hd}{bd}</table>'
+    rh = FIT.get('rowh', {}).get(title)
+    sty = f' style="--rh:{rh}mm"' if rh else ''
+    if rh: cls += ' rh'
+    return f'<table class="{cls} c{nc}"{sty}>{hd}{bd}</table>'
 
 DAYM = re.compile(r'Време:\s*(.*?)\s*Критерий:\s*(.*?)\s*По-лесен вариант:\s*(.*)$', re.S)
 def render(bl):
@@ -132,7 +161,9 @@ def render(bl):
             if i + 1 < len(bl) and bl[i + 1]['t'] == 'Caption':
                 cap = strip(bl[i + 1]['x']); i += 1
             out.append(fig(b['name'], cap)); i += 1; continue
-        if t == 'table': out.append(table(b)); i += 1; continue
+        if t == 'table':
+            ttl = next((strip(bl[k].get('x', '')) for k in range(i - 1, -1, -1) if bl[k]['t'].startswith('Heading')), None)
+            out.append(table(b, ttl)); i += 1; continue
         if t == 'Caption': out.append(f'<div class="cap">{s}</div>'); i += 1; continue
         # списъци (Word) и ръчни „• “
         if 'li' in b or s.startswith('• '):
@@ -164,7 +195,7 @@ def render(bl):
                 out.append(f'<div class="dh"><span class="dn">Ден {d}</span><span class="dt">{html.escape(name)}</span></div>')
             elif long_: out.append(f'<div class="p">{x}</div>')
             elif i + 1 < len(bl) and bl[i + 1]['t'] == 'table':
-                out.append(f'<div class="kw">{h3(s, "table")}{table(bl[i + 1])}</div>'); i += 2; continue
+                out.append(f'<div class="kw">{h3(s, "table")}{table(bl[i + 1], s)}</div>'); i += 2; continue
             else: out.append(h3(s))
         elif t == 'Normal' and BOLDLINE(x) and len(s) < 100:
             if re.match(r'Игра \d+:', s):
@@ -201,8 +232,9 @@ def render(bl):
         for j, l in enumerate(out):
             if f'id="F{nm}"' in l:
                 el = out.pop(j); t = j
-                for _ in range(kk):   # не минава през заглавие - картинката остава в своя раздел
-                    if t < len(out) and not re.match(r'<div class="(h2|h3|h4|dh|game)', out[t]): t += 1
+                for _ in range(abs(kk)):   # не минава през заглавие - картинката остава в своя раздел
+                    if kk > 0 and t < len(out) and not re.match(r'<div class="(h2|h3|h4|dh|game)', out[t]): t += 1
+                    if kk < 0 and t > 0 and not re.match(r'<div class="(h2|h3|h4|dh|game)', out[t - 1]): t -= 1
                 out.insert(t, el); break
     # заглавие + следващия блок заедно
     res = []; k = 0
@@ -245,6 +277,10 @@ for b in B[2:]:
     if cur is None: front.append(b)
     else: cur['b'].append(b)
 
+def notes_end(lab):
+    n = FIT.get('notes', {}).get(lab, 0)
+    if n < 3: return ''
+    return '<div class="nend"><div class="nth">Моите бележки</div>' + '<div class="wl"></div>' * n + '</div>'
 body = []
 howto = None
 for c in chap:
@@ -258,7 +294,7 @@ for c in chap:
     items = render(c['b'])
     st = f' style="line-height:{FIT["chl"][lab]}"' if lab in FIT.get('chl', {}) else ''
     body.append(f'<section class="ch"{st}><div class="kw"><div class="chh" id="{a}"><div class="cl">{lab}</div><div class="ct">{html.escape(name)}</div></div>{items[0]}</div>'
-                + '\n'.join(items[1:]) + '</section>')
+                + '\n'.join(items[1:]) + notes_end(lab) + '</section>')
 
 # ---------- две еднакви иконки подред (< 700 знака) ----------
 def dedupe(H):
@@ -334,6 +370,7 @@ table.log td {{ height: 10mm; }} table.c3 td:first-child, table.c3 th:first-chil
 .toc ul {{ list-style: none; padding: 0; margin: 0; font: 400 9pt/1.25 Inter; }} .toc li {{ margin: 0 0 2.3mm; }}
 .toc a {{ color: #000; text-decoration: none; }} .toc a::after {{ content: leader('.') target-counter(attr(href), page); }}
 .howto {{ margin-top: 8mm; border: 1pt solid #000; border-radius: 1.6mm; padding: 3mm 4mm; font-size: .95em; }} .howto .hh {{ font: 800 10pt Inter; margin-bottom: 1.5mm; }}
+.nend {{ break-inside: avoid; margin-top: 5mm; }} .nend .nth {{ font: 800 11pt Inter; border-bottom: 1.2pt solid #000; padding-bottom: 1.5mm; }} table.rh td {{ height: var(--rh); }}
 .notes {{ break-before: page; }} .notes .nt {{ font: 800 14pt Inter; border-bottom: 1.4pt solid #000; padding-bottom: 2mm; margin-bottom: 2mm; }} .wl {{ border-bottom: .5pt solid #000; height: 8.6mm; }}
 .slot {{ page: full; break-before: page; height: 210mm; }}
 .last {{ page: nonum; break-before: page; text-align: center; padding-top: 60mm; font: 400 9pt/1.5 Inter; }} .last .t {{ font-weight: 800; font-size: 12pt; text-transform: uppercase; }}
