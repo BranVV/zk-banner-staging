@@ -20,7 +20,7 @@ fit = json.load(open(F))
 for k in ('chl', 'notes', 'rows', 'rowh'): fit.setdefault(k, {})
 fit['notes'] = {}; fit['rows'] = {}; fit['rowh'] = {}
 if os.environ.get('RESET'): fit['chl'] = {}
-for it in range(25 if os.environ.get('RESET') else 1):
+for it in range(25):
     rep, ends = build(); n = len(rep)
     print(it, 'pages', n, {l: round(rep[e - 1]['gap'], 2) for l, e in ends.items()})
     if n <= TARGET: break
@@ -36,15 +36,19 @@ TABLE_END = {'Глава 3': ('rows', 'Чеклист за подготовка 
              'Глава 6': ('rows', 'Пример за запис на разходка', 7.3), 'Глава 7': ('rows', 'Дневник на епизодите на лаене', 10.9),
              'Глава 10': ('rowh', 'План на заниманията за седмицата', 7)}
 H = 184.0
+import importlib.util
+POOLN = {}
+src = open('build.py').read(); i = src.index('POOL = {'); j = src.index('def tkey')
+ns = {}; exec(src[i:j], ns); POOLN = ns['POOL']
 rep, ends = build(); base_ends = dict(ends); assert len(rep) == TARGET
 def plan(l, g):
     if g < 14: return None
     if l in TABLE_END:
         kind, t, rh = TABLE_END[l]
         if kind == 'rows':
-            k = int((g - 4) // rh); return ('rows', t, k) if k > 0 else None
+            k = min(int((g - 4) // rh), len(POOLN.get(t, []))); return ('rows', t, k) if k > 0 else None
         return ('rowh', t, round(7.0 + (g - 8) / 7 * 0.92, 1))
-    k = int((g - 15) // 8.9); return ('notes', l, k) if k >= 3 else None
+    return None   # v05: без „Моите бележки“ (Bran 07.12.2026)
 def apply(ch, sign=1):
     kind, key, v = ch
     if kind == 'rowh': fit['rowh'][key] = v if sign > 0 else None

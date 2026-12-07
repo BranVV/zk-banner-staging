@@ -272,6 +272,40 @@ if M['isbn']:
 else:
     rep('Последни стр.', 'Без ISBN (за този пазар)', not isbns, ', '.join(isbns))
 
+# ---------- ПРАЗНО МЯСТО И ТАБЛИЦИ (Щастливо куче BG, Bran 07.12.2026) ----------
+# 1) Без „Моите бележки“ и линии за писане вместо съдържание в края на главите.
+nb = [i for i in range(1, N + 1) if re.search(r'(?m)^\s*(Моите бележки|Бележки|Moje beleške|Notițele mele)\s*$', TX[i])]
+rep('Празно', 'Няма „Моите бележки“ / линии за писане като пълнеж', not nb, ' '.join(f'стр.{i}' for i in nb))
+# 2) Без почти празни страници: свободното отдолу е до 50% от наборното поле (стр. 4..N-3).
+try:
+    import fitz
+    _d = fitz.open(PDF); emp = []
+    for i in range(3, N - 3):
+        pg = _d[i]; H0 = pg.rect.height; top, bot = 0.09 * H0, 0.90 * H0
+        ys = [b[3] for b in pg.get_text('blocks') if b[3] < bot and not re.fullmatch(r'\s*\d{1,3}\s*', b[4])]
+        ys += [im['bbox'][3] for im in pg.get_image_info()]
+        low = max(ys) if ys else top
+        free = (bot - low) / (bot - top)
+        if free > 0.5: emp.append(f'стр.{i + 1} ({int(free * 100)}% празно)')
+    rep('Празно', 'Няма почти празна страница (над 50% празно отдолу)', not emp, '; '.join(emp))
+except Exception as e:
+    rep('Празно', 'Няма почти празна страница (над 50% празно отдолу)', False, f'не може да се провери: {e}')
+# 3) Таблиците нямат празни редове/клетки. Изключение: една таблица за попълване, чийто първи ред е попълнен пример
+#    и празните редове са накрая.
+if HTMLF:
+    bad = []; fillt = 0
+    for k, tb in enumerate(re.findall(r'<table[^>]*>(.*?)</table>', H, re.S), 1):
+        rows = re.findall(r'<tr>(.*?)</tr>', tb, re.S)[1:]
+        cells = [[re.sub(r'<(?!svg|span class="cb")[^>]+>', '', c).strip() for c in re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)] for r in rows]
+        emptyrow = [all(not c for c in r) for r in cells]
+        part = [any(not c for c in r) and not all(not c for c in r) for r in cells]
+        if not any(emptyrow) and not any(part): continue
+        title = re.sub('<[^>]+>', '', (re.findall(r'<div class="h3">(.*?)</div>', H[:H.find(tb)], re.S) or [''])[-1]).strip()
+        ok_fill = cells and not emptyrow[0] and not part[0] and not any(part) and emptyrow == sorted(emptyrow)
+        if ok_fill and fillt == 0: fillt += 1; continue
+        bad.append(f'„{title[:40]}“: {sum(emptyrow)} празни реда, {sum(part)} реда с празни клетки')
+    rep('Празно', 'Таблиците нямат празни редове/клетки (освен 1 за попълване с примерен ред)', not bad, '; '.join(bad))
+
 # ---------- ЗАГЛАВИЕ ----------
 # Заглавието вътре = заглавието в офертата (фунията) на пазара (Bran, 30.11.2026). Подава се с PREFLIGHT_TITLE.
 T = os.environ.get('PREFLIGHT_TITLE')
