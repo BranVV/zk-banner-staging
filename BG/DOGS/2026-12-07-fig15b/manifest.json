@@ -1,0 +1,22 @@
+{
+  "book": "DOGS",
+  "market": "BG",
+  "date": "2026-12-07-fig15b",
+  "source_campaign": "Предпечат - Щастливо куче v06: фиг. 15, четката с косъма към козината",
+  "generated_at": "2026-12-07T19:56:49+00:00",
+  "banners": [
+    {
+      "name": "DOGS_BG_FIG15_a",
+      "path": "BG/DOGS/2026-12-07-fig15b/DOGS_BG_FIG15_a.png",
+      "status": "skipped"
+    },
+    {
+      "name": "DOGS_BG_FIG15_b",
+      "path": "BG/DOGS/2026-12-07-fig15b/DOGS_BG_FIG15_b.png",
+      "source": "source/DOGS/prepress/img15_v05.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/DOGS/2026-12-07-fig15b/DOGS_BG_FIG15_b.png"
+    }
+  ]
+}
