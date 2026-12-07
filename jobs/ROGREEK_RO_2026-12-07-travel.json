@@ -1,0 +1,172 @@
+{
+ "book": "ROGREEK",
+ "market": "RO",
+ "date": "2026-12-07-travel",
+ "source_campaign": "CBO | GREEK | INT | TRAVEL BANNERS - 21102026 (BG, ID 120249060122220027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "extra_rules": [
+   "Romanian with correct diacritics ă â î ș ț rendered exactly (comma-below ș ț).",
+   "Keep the layout, colours, photos, people's faces and hands, props and button shapes identical; change only the text.",
+   "Do not duplicate words. Do not add any new text, names or logos.",
+   "Greek and English words already in the photo (shop signs, chalkboard menus, vase lettering, map labels such as ΕΛΛΑΔΑ (GREECE), Thessaloniki, Athens, Aegean Sea, Ταβέρνα, Καλή Όρεξη, Good Food Good People, Greece postcards) stay exactly as they are - they are NOT Bulgarian, do not translate them.",
+   "CRITICAL: the book in the image must show the Romanian cover from the reference image, letter for letter: title 'Limba greacă' / 'pentru începători', subtitle 'Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată.' Keep the cover photo (Greek flag, blue dome church, white houses) identical. Keep the book's position, size and angle identical. No Bulgarian/Cyrillic letters may remain anywhere in the image."
+  ],
+  "cover": "covers/ROGREEK_RO_cover.png"
+ },
+ "banners": [
+  {
+   "source": "source/GREEK/GREEK_BG_travel_vsyako-lyato.png",
+   "format": "banner",
+   "angle": "vsyako-lyato",
+   "translations": [
+    {
+     "source": "Ходиш в Гърция всяко лято.",
+     "target": "Mergi în Grecia în fiecare vară,"
+    },
+    {
+     "source": "Но още не знаеш гръцки?",
+     "target": "dar încă nu știi greacă?"
+    },
+    {
+     "source": "Практичен гръцки за начинаещи",
+     "target": "Greacă practică pentru începători"
+    },
+    {
+     "source": "Научи думи и фрази, които реално ще използваш",
+     "target": "Învață cuvinte și expresii pe care chiar le vei folosi"
+    },
+    {
+     "source": "Вземи с 4 бонуса >",
+     "target": "Comandă cu 4 bonusuri >"
+    },
+    {
+     "source": "Гръцки език (корица)",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи (корица)",
+     "target": "pentru începători"
+    },
+    {
+     "source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика. (корица)",
+     "target": "Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată."
+    }
+   ],
+   "extra_rules": []
+  },
+  {
+   "source": "source/GREEK/GREEK_BG_travel_obichash.png",
+   "format": "banner",
+   "angle": "obichash",
+   "translations": [
+    {
+     "source": "Обичаш да ходиш в Гърция.",
+     "target": "Îți place să mergi în Grecia."
+    },
+    {
+     "source": "Не е ли време да започнеш да я разбираш?",
+     "target": "Nu crezi că e timpul s-o și înțelegi?"
+    },
+    {
+     "source": "Научи думи и изрази за реални ситуации",
+     "target": "Învață cuvinte și expresii pentru situații reale"
+    },
+    {
+     "source": "Разбери Гърция >",
+     "target": "Descoperă Grecia >"
+    },
+    {
+     "source": "Гръцки език (корица)",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи (корица)",
+     "target": "pentru începători"
+    },
+    {
+     "source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика. (корица)",
+     "target": "Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată."
+    }
+   ],
+   "extra_rules": []
+  },
+  {
+   "source": "source/GREEK/GREEK_BG_travel_po-hubava.png",
+   "format": "banner",
+   "angle": "po-hubava",
+   "translations": [
+    {
+     "source": "Гърция е още по-хубава,",
+     "target": "Grecia e și mai frumoasă"
+    },
+    {
+     "source": "когато разбираш езика.",
+     "target": "când înțelegi limba."
+    },
+    {
+     "source": "Практичен гръцки за начинаещи",
+     "target": "Greacă practică pentru începători"
+    },
+    {
+     "source": "Разбери Гърция >",
+     "target": "Descoperă Grecia >"
+    },
+    {
+     "source": "Гръцки език (корица)",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи (корица)",
+     "target": "pentru începători"
+    },
+    {
+     "source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика. (корица)",
+     "target": "Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată."
+    }
+   ],
+   "extra_rules": []
+  },
+  {
+   "source": "source/GREEK/GREEK_BG_travel_realni-situatsii.png",
+   "format": "banner",
+   "angle": "realni-situatsii",
+   "translations": [
+    {
+     "source": "Научи гръцки за реални ситуации!",
+     "target": "Învață greaca pentru situații reale!"
+    },
+    {
+     "source": "Езикът такъв, какъвто реално се говори в Гърция",
+     "target": "Limba așa cum se vorbește cu adevărat în Grecia"
+    },
+    {
+     "source": "Научи фрази и думи, които можеш да използваш веднага",
+     "target": "Învață expresii și cuvinte pe care le poți folosi imediat"
+    },
+    {
+     "source": "Вземи с 4 бонуса >",
+     "target": "Comandă cu 4 bonusuri >"
+    },
+    {
+     "source": "Гръцки език (корица)",
+     "target": "Limba greacă"
+    },
+    {
+     "source": "за начинаещи (корица)",
+     "target": "pentru începători"
+    },
+    {
+     "source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика. (корица)",
+     "target": "Greacă ușoară pentru călătorii și conversații de zi cu zi - fără gramatică complicată."
+    }
+   ],
+   "extra_rules": []
+  }
+ ]
+}
