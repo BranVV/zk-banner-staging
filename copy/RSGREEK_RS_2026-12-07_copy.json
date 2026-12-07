@@ -1,0 +1,95 @@
+{
+ "book": "RSGREEK",
+ "market": "RS",
+ "date": "2026-12-07",
+ "funnel": "RS-GRK",
+ "source": "BG CBO | GREEK | INT | TRAVEL BANNERS - 21102026 (ID 120249060122220027; повторно пускане на TRAVEL BANNERS - 08092026). Победителки: travel-03 (po-hubava, 183 поръч., ROAS 3.67) и travel-01 (vsyako-lyato, 10 поръч., ROAS 8.95); travel-04 4 поръч. ROAS 3.62; travel-02 1 поръч. ROAS 0.99. Всички BG реклами имат едни и същи 3 текста; основният (B1 „Гърция е още по-хубава…“) е дословен на победителките, на 02 и 04 опция 1 е дословният превод на текста с тяхната кука (B3 и B2), опция 2 е къса.",
+ "author_note": "Заглавие Grčki jezik za početnike (колона AE), автор Katerina Georgiu (AF), система - празна (AG); на банерите и в копито няма автор и система.",
+ "link": "https://greecers.zlatenkluch.eu",
+ "naturalness_fixes": [
+  "„Znaš plaže” -> „Poznaješ plaže”",
+  "„Odgovara ti čak i ako” -> „Pogodna je čak i ako”",
+  "„bez da pretvoriš učenje u težak proces” -> „a da učenje ne postane mučenje”",
+  "„Ne posećuj samo Grčku” -> „Nemoj samo da posećuješ Grčku”",
+  "„Možda ideš tamo svako leto” -> „Možda letuješ tamo svake godine”",
+  "„Uzmi uz 4 bonusa” (CTA) -> „Poruči uz 4 bonusa”"
+ ],
+ "ads": [
+  {
+   "nn": "01",
+   "slug": "vsyako-lyato",
+   "winner": true,
+   "option1_literal": true,
+   "literal_of": "B1",
+   "primary_texts": [
+    "Grčka je još lepša kad razumeš jezik.\nKad možeš da pročitaš jelovnik.\nKad razumeš šta ti kažu u prodavnici.\nKad sam možeš da pitaš za put, cenu ili preporuku.\n\nNe moraš da govoriš savršeno.\n\nDovoljno je da znaš prave reči i fraze za situacije u kojima se stvarno nađeš.\n\n📘 Knjiga „Grčki jezik za početnike” nastala je za ljude koji žele praktičan grčki za putovanja i svakodnevne razgovore - bez nepotrebno komplikovane gramatike.\n\nAko je Grčka jedno od tvojih omiljenih mesta, neka ti sledeće putovanje bude još prijatnije.\n\n👉 Pogledaj knjigu ovde:\nhttps://greecers.zlatenkluch.eu",
+    "Ideš u Grčku svakog leta, a grčki još uvek ne znaš?\nNauči reči i fraze koje ćeš zaista koristiti.\n👉 https://greecers.zlatenkluch.eu\n\n📘 Knjiga „Grčki jezik za početnike”:\n✅ praktičan grčki za tavernu, hotel, prodavnicu i put\n✅ svakodnevni razgovori bez teške gramatike\n✅ od nule, korak po korak\n\n👉 Poruči svoj primerak uz 4 poklon bonusa."
+   ],
+   "headlines": [
+    "Nauči grčki sa lakoćom 👉",
+    "Pričaj grčki samouvereno 👉"
+   ],
+   "descriptions": [
+    "⭐ Preko 40.000 zadovoljnih kupaca"
+   ],
+   "hook": "CALLOUT"
+  },
+  {
+   "nn": "02",
+   "slug": "obichash",
+   "winner": false,
+   "option1_literal": true,
+   "literal_of": "B3",
+   "primary_texts": [
+    "Voliš da ideš u Grčku.\nZar nije vreme da je i razumeš?\n\nMožda letuješ tamo svake godine.\n\nPoznaješ plaže.\nImaš omiljene taverne.\nZnaš gde je dobra kafa.\n\nAli kad ti se neko obrati na grčkom… razgovor se obično završi na „Kalimera”.\n\nA zamisli da sledeći put sam naručiš, postaviš pitanje i razumeš bar ono glavno iz odgovora.\n\n📘 Knjiga „Grčki jezik za početnike” pomoći će ti da kreneš sa praktičnim rečima i izrazima za svakodnevne situacije - a da učenje ne postane mučenje.\n\nNemoj samo da posećuješ Grčku.\nPočni da je razumeš.\n\n👉 Saznaj više:\nhttps://greecers.zlatenkluch.eu",
+    "Voliš da ideš u Grčku? Vreme je da je i razumeš.\n👉 https://greecers.zlatenkluch.eu\n\n📘 Knjiga „Grčki jezik za početnike”:\n✅ sam naručuješ u taverni\n✅ pitaš i razumeš odgovor\n✅ bez komplikovane gramatike\n\n👉 Neka sledeće letovanje u Grčkoj bude drugačije."
+   ],
+   "headlines": [
+    "Nauči grčki sa lakoćom 👉",
+    "Pričaj grčki samouvereno 👉"
+   ],
+   "descriptions": [
+    "⭐ Preko 40.000 zadovoljnih kupaca"
+   ],
+   "hook": "DREAM"
+  },
+  {
+   "nn": "03",
+   "slug": "po-hubava",
+   "winner": true,
+   "option1_literal": true,
+   "literal_of": "B1",
+   "primary_texts": [
+    "Grčka je još lepša kad razumeš jezik.\nKad možeš da pročitaš jelovnik.\nKad razumeš šta ti kažu u prodavnici.\nKad sam možeš da pitaš za put, cenu ili preporuku.\n\nNe moraš da govoriš savršeno.\n\nDovoljno je da znaš prave reči i fraze za situacije u kojima se stvarno nađeš.\n\n📘 Knjiga „Grčki jezik za početnike” nastala je za ljude koji žele praktičan grčki za putovanja i svakodnevne razgovore - bez nepotrebno komplikovane gramatike.\n\nAko je Grčka jedno od tvojih omiljenih mesta, neka ti sledeće putovanje bude još prijatnije.\n\n👉 Pogledaj knjigu ovde:\nhttps://greecers.zlatenkluch.eu",
+    "Grčka je još lepša kad razumeš jezik.\nJelovnik, prodavnica, put - sve postaje lakše.\n👉 https://greecers.zlatenkluch.eu\n\n📘 Knjiga „Grčki jezik za početnike”:\n✅ praktičan grčki za putovanja\n✅ lako, korak po korak\n✅ bez komplikovane gramatike\n\n👉 Neka ti sledeće putovanje bude još prijatnije."
+   ],
+   "headlines": [
+    "Nauči grčki sa lakoćom 👉",
+    "Pričaj grčki samouvereno 👉"
+   ],
+   "descriptions": [
+    "⭐ Preko 40.000 zadovoljnih kupaca"
+   ],
+   "hook": "DREAM"
+  },
+  {
+   "nn": "04",
+   "slug": "realni-situatsii",
+   "winner": false,
+   "option1_literal": true,
+   "literal_of": "B2",
+   "primary_texts": [
+    "Nauči grčki za stvarne situacije! 🇬🇷\nJezik kakav se zaista govori u Grčkoj.\n\nU taverni.\nU hotelu.\nU prodavnici.\nNa putu.\nKad želiš nešto da pitaš ili samo da razumeš odgovor.\n\nNe treba ti gomila komplikovane teorije da bi počeo.\n\nTrebaju ti korisne reči i fraze koje odmah možeš da upotrebiš.\n\n📘 Uz knjigu „Grčki jezik za početnike” krećeš od nule i učiš grčki za prave situacije sa kojima se srećeš dok boraviš u Grčkoj.\n\nPogodna je čak i ako za sada znaš samo „Kalimera” i „Efharisto”.\n\n👉 Pogledaj knjigu:\nhttps://greecers.zlatenkluch.eu",
+    "Nauči grčki za stvarne situacije! 🇬🇷\nU taverni, u hotelu, u prodavnici - reči koje odmah koristiš.\n👉 https://greecers.zlatenkluch.eu\n\n📘 Knjiga „Grčki jezik za početnike”:\n✅ od nule, čak i ako znaš samo „Kalimera”\n✅ korisne fraze, a ne teorija\n✅ bez teške gramatike\n\n👉 Poruči svoj primerak uz 4 poklon bonusa."
+   ],
+   "headlines": [
+    "Nauči grčki sa lakoćom 👉",
+    "Pričaj grčki samouvereno 👉"
+   ],
+   "descriptions": [
+    "⭐ Preko 40.000 zadovoljnih kupaca"
+   ],
+   "hook": "PROMISE"
+  }
+ ]
+}

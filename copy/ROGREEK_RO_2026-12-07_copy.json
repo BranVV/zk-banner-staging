@@ -1,0 +1,95 @@
+{
+ "book": "ROGREEK",
+ "market": "RO",
+ "date": "2026-12-07",
+ "funnel": "RO-GRK",
+ "source": "BG CBO | GREEK | INT | TRAVEL BANNERS - 21102026 (ID 120249060122220027; повторно пускане на TRAVEL BANNERS - 08092026). Победителки: travel-03 (po-hubava, 183 поръч., ROAS 3.67) и travel-01 (vsyako-lyato, 10 поръч., ROAS 8.95); travel-04 4 поръч. ROAS 3.62; travel-02 1 поръч. ROAS 0.99. Всички BG реклами имат едни и същи 3 текста; основният (B1 „Гърция е още по-хубава…“) е дословен на победителките, на 02 и 04 опция 1 е дословният превод на текста с тяхната кука (B3 и B2), опция 2 е къса.",
+ "author_note": "Заглавие Limba greacă pentru începători (колона AE), автор Katerina Georgiou (AF), система - празна (AG); на банерите и в копито няма автор и система.",
+ "link": "https://greecero.zlatenkluch.eu",
+ "naturalness_fixes": [
+  "„Știi plajele” -> „Cunoști plajele”",
+  "„Nu doar vizita Grecia” -> „Nu te mulțumi doar să vizitezi Grecia”",
+  "„înțelegi măcar ideea răspunsului” -> „înțelegi măcar în mare ce ți se răspunde”",
+  "„Potrivită chiar dacă până acum știi doar” -> „E potrivită chiar dacă deocamdată știi doar”",
+  "„Nu e timpul s-o înțelegi?” (банер 02) -> „Nu crezi că e timpul s-o și înțelegi?”",
+  "„Ia-o cu 4 bonusuri” (CTA) -> „Comandă cu 4 bonusuri”"
+ ],
+ "ads": [
+  {
+   "nn": "01",
+   "slug": "vsyako-lyato",
+   "winner": true,
+   "option1_literal": true,
+   "literal_of": "B1",
+   "primary_texts": [
+    "Grecia e și mai frumoasă când înțelegi limba.\nCând poți citi meniul.\nCând înțelegi ce ți se spune în magazin.\nCând poți întreba singur de drum, de preț sau ce-ți recomandă.\n\nNu trebuie să vorbești perfect.\n\nE suficient să știi cuvintele și expresiile potrivite pentru situațiile prin care chiar treci.\n\n📘 „Limba greacă pentru începători” a fost scrisă pentru cei care vor o greacă practică, pentru călătorii și conversații de zi cu zi - fără gramatică inutil de complicată.\n\nDacă Grecia e unul dintre locurile tale preferate, fă-ți următoarea călătorie și mai plăcută.\n\n👉 Vezi cartea aici:\nhttps://greecero.zlatenkluch.eu",
+    "Mergi în Grecia în fiecare vară, dar încă nu știi greacă?\nÎnvață cuvintele și expresiile pe care chiar le vei folosi.\n👉 https://greecero.zlatenkluch.eu\n\n📘 „Limba greacă pentru începători”:\n✅ greacă practică pentru tavernă, hotel, magazin și drum\n✅ conversații de zi cu zi, fără gramatică grea\n✅ de la zero, pas cu pas\n\n👉 Comandă cartea, cu 4 bonusuri cadou."
+   ],
+   "headlines": [
+    "Învață greaca cu ușurință 👉",
+    "Vorbește greaca cu încredere 👉"
+   ],
+   "descriptions": [
+    "⭐ Peste 40 000 de clienți mulțumiți"
+   ],
+   "hook": "CALLOUT"
+  },
+  {
+   "nn": "02",
+   "slug": "obichash",
+   "winner": false,
+   "option1_literal": true,
+   "literal_of": "B3",
+   "primary_texts": [
+    "Îți place să mergi în Grecia.\nNu crezi că e timpul s-o și înțelegi?\n\nPoate mergi acolo în fiecare vară.\n\nCunoști plajele.\nAi tavernele tale preferate.\nȘtii unde se bea o cafea bună.\n\nDar când cineva îți vorbește în greacă… conversația se oprește de obicei la „Kalimera”.\n\nAcum imaginează-ți că data viitoare comanzi singur, pui o întrebare și înțelegi măcar în mare ce ți se răspunde.\n\n📘 „Limba greacă pentru începători” te ajută să începi cu cuvinte și expresii practice pentru situații de zi cu zi - fără să transformi învățatul într-o corvoadă.\n\nNu te mulțumi doar să vizitezi Grecia.\nÎncepe s-o înțelegi.\n\n👉 Vezi mai multe:\nhttps://greecero.zlatenkluch.eu",
+    "Îți place să mergi în Grecia? E timpul s-o și înțelegi.\n👉 https://greecero.zlatenkluch.eu\n\n📘 „Limba greacă pentru începători”:\n✅ comanzi singur la tavernă\n✅ pui întrebări și înțelegi răspunsul\n✅ fără gramatică complicată\n\n👉 Fă-ți următoarea vacanță în Grecia altfel."
+   ],
+   "headlines": [
+    "Învață greaca cu ușurință 👉",
+    "Vorbește greaca cu încredere 👉"
+   ],
+   "descriptions": [
+    "⭐ Peste 40 000 de clienți mulțumiți"
+   ],
+   "hook": "DREAM"
+  },
+  {
+   "nn": "03",
+   "slug": "po-hubava",
+   "winner": true,
+   "option1_literal": true,
+   "literal_of": "B1",
+   "primary_texts": [
+    "Grecia e și mai frumoasă când înțelegi limba.\nCând poți citi meniul.\nCând înțelegi ce ți se spune în magazin.\nCând poți întreba singur de drum, de preț sau ce-ți recomandă.\n\nNu trebuie să vorbești perfect.\n\nE suficient să știi cuvintele și expresiile potrivite pentru situațiile prin care chiar treci.\n\n📘 „Limba greacă pentru începători” a fost scrisă pentru cei care vor o greacă practică, pentru călătorii și conversații de zi cu zi - fără gramatică inutil de complicată.\n\nDacă Grecia e unul dintre locurile tale preferate, fă-ți următoarea călătorie și mai plăcută.\n\n👉 Vezi cartea aici:\nhttps://greecero.zlatenkluch.eu",
+    "Grecia e și mai frumoasă când înțelegi limba.\nMeniul, magazinul, drumul - totul devine mai simplu.\n👉 https://greecero.zlatenkluch.eu\n\n📘 „Limba greacă pentru începători”:\n✅ greacă practică pentru călătorii\n✅ ușor, pas cu pas\n✅ fără gramatică complicată\n\n👉 Fă-ți următoarea călătorie și mai plăcută."
+   ],
+   "headlines": [
+    "Învață greaca cu ușurință 👉",
+    "Vorbește greaca cu încredere 👉"
+   ],
+   "descriptions": [
+    "⭐ Peste 40 000 de clienți mulțumiți"
+   ],
+   "hook": "DREAM"
+  },
+  {
+   "nn": "04",
+   "slug": "realni-situatsii",
+   "winner": false,
+   "option1_literal": true,
+   "literal_of": "B2",
+   "primary_texts": [
+    "Învață greaca pentru situații reale! 🇬🇷\nLimba așa cum se vorbește cu adevărat în Grecia.\n\nLa tavernă.\nLa hotel.\nÎn magazin.\nLa drum.\nCând vrei să întrebi ceva sau doar să înțelegi răspunsul.\n\nNu-ți trebuie o grămadă de teorie complicată ca să începi.\n\nÎți trebuie cuvinte și expresii utile, pe care le poți folosi imediat.\n\n📘 Cu „Limba greacă pentru începători” pornești de la zero și înveți greaca de care ai nevoie în situațiile reale prin care treci când ești în Grecia.\n\nE potrivită chiar dacă deocamdată știi doar „Kalimera” și „Efharisto”.\n\n👉 Vezi cartea:\nhttps://greecero.zlatenkluch.eu",
+    "Învață greaca pentru situații reale! 🇬🇷\nLa tavernă, la hotel, în magazin - cuvinte pe care le folosești imediat.\n👉 https://greecero.zlatenkluch.eu\n\n📘 „Limba greacă pentru începători”:\n✅ de la zero, chiar dacă știi doar „Kalimera”\n✅ expresii utile, nu teorie\n✅ fără gramatică grea\n\n👉 Comandă cartea, cu 4 bonusuri cadou."
+   ],
+   "headlines": [
+    "Învață greaca cu ușurință 👉",
+    "Vorbește greaca cu încredere 👉"
+   ],
+   "descriptions": [
+    "⭐ Peste 40 000 de clienți mulțumiți"
+   ],
+   "hook": "PROMISE"
+  }
+ ]
+}
