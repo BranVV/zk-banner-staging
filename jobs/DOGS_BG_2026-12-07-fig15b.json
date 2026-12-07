@@ -1,0 +1,29 @@
+{
+ "book": "DOGS",
+ "market": "BG",
+ "date": "2026-12-07-fig15b",
+ "source_campaign": "Предпечат - Щастливо куче v06: фиг. 15, четката с косъма към козината",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "input_fidelity": "high",
+  "api_size": "1536x1024"
+ },
+ "banners": [
+  {
+   "source": "source/DOGS/prepress/img15_v05.png",
+   "format": "FIG15",
+   "angle": "a",
+   "prompt": "Edit this two-panel book illustration. Keep EVERYTHING exactly as it is: both header boxes with the Bulgarian text letter for letter, the numbers 1 and 2, the arrow, the frames, both dogs, the backgrounds, the LEFT panel completely unchanged, grayscale. Fix ONE error in the RIGHT panel: the brush is held the wrong way round - its pins face the viewer, so it touches the dog with its back. Turn the brush over: the pins/bristles must press INTO the fur on the side of the dog's neck, and the viewer must see only the smooth, plain BACK of the oval brush head (no pins visible from the front, at most a thin row of pin tips at the edge touching the fur). Same brush as in the left panel (same shape, same dark handle), the hand holds the handle naturally from below-left with a realistic grip, brushing downward with the grain of the fur. Full grayscale."
+  },
+  {
+   "source": "source/DOGS/prepress/img15_v05.png",
+   "format": "FIG15",
+   "angle": "b",
+   "prompt": "Edit this two-panel book illustration. Keep EVERYTHING exactly as it is: both header boxes with the Bulgarian text letter for letter, the numbers 1 and 2, the arrow, the frames, both dogs, the backgrounds, the LEFT panel completely unchanged, grayscale. Fix ONE error in the RIGHT panel: the brush is held the wrong way round - its pins face the viewer, so it touches the dog with its back. Turn the brush over: the pins/bristles must press INTO the fur on the side of the dog's neck, and the viewer must see only the smooth, plain BACK of the oval brush head (no pins visible from the front, at most a thin row of pin tips at the edge touching the fur). Same brush as in the left panel (same shape, same dark handle), the hand holds the handle naturally from below-left with a realistic grip, brushing downward with the grain of the fur. Full grayscale. Make the back of the brush head clearly visible as a smooth wooden-looking oval surface."
+  }
+ ]
+}
