@@ -1,0 +1,62 @@
+{
+ "book": "RSGREEK",
+ "market": "RS",
+ "date": "2026-12-07-travel",
+ "source_campaign": "CBO | GREEK | INT | TRAVEL BANNERS - 21102026 (BG, ID 120249060122220027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "extra_rules": [
+   "Serbian in LATIN script only (no Cyrillic at all), ekavian, with correct letters č ć š ž đ rendered exactly.",
+   "Keep the layout, colours, photos, people's faces and hands, props and button shapes identical; change only the text.",
+   "Do not duplicate words. Do not add any new text, names or logos.",
+   "Greek and English words already in the photo (shop signs, chalkboard menus, vase lettering, map labels such as ΕΛΛΑΔΑ (GREECE), Thessaloniki, Athens, Aegean Sea, Ταβέρνα, Καλή Όρεξη, Good Food Good People, Greece postcards) stay exactly as they are - they are NOT Bulgarian, do not translate them.",
+   "CRITICAL: there is no separate cover file - keep the book's design, photo (Greek flag, blue dome church, white houses), colours, position, size and angle identical, and replace ONLY the Bulgarian cover lettering with this Serbian Latin text, letter for letter: title line 1 'Grčki jezik', title line 2 'za početnike', subtitle 'Lak grčki za putovanja i svakodnevne razgovore - bez komplikovane gramatike.' Same fonts and colours as the original cover lettering (dark blue serif title, lighter blue second line). No Bulgarian/Cyrillic letters may remain anywhere in the image."
+  ]
+ },
+ "banners": [
+  {
+   "source": "source/GREEK/GREEK_BG_travel_po-hubava.png",
+   "format": "banner",
+   "angle": "po-hubava",
+   "translations": [
+    {
+     "source": "Гърция е още по-хубава,",
+     "target": "Grčka je još lepša (NO comma at the end of this line)"
+    },
+    {
+     "source": "когато разбираш езика.",
+     "target": "kad razumeš jezik."
+    },
+    {
+     "source": "Практичен гръцки за начинаещи",
+     "target": "Praktičan grčki za početnike"
+    },
+    {
+     "source": "Разбери Гърция >",
+     "target": "Upoznaj Grčku >"
+    },
+    {
+     "source": "Гръцки език (корица)",
+     "target": "Grčki jezik"
+    },
+    {
+     "source": "за начинаещи (корица)",
+     "target": "za početnike"
+    },
+    {
+     "source": "Лесен гръцки за пътуване и ежедневни разговори — без сложна граматика. (корица)",
+     "target": "Lak grčki za putovanja i svakodnevne razgovore - bez komplikovane gramatike."
+    }
+   ],
+   "extra_rules": [
+    "The headline is exactly 'Grčka je još lepša' / 'kad razumeš jezik.' - there is NO comma after 'lepša'.",
+    "Map labels: write every place name only ONCE, never repeat it in brackets (no 'Atina (Atina)', no 'Egejsko more (Egejsko more)'). Either keep the original Greek bracket text from the source map (Αθήνα, Αιγαίο Πέλαγος, Πελοπόννησος, Ρόδος, Θήρα) or leave the bracket out."
+   ]
+  }
+ ]
+}
