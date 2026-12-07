@@ -1,0 +1,17 @@
+{
+  "book": "DOGS",
+  "market": "BG",
+  "date": "2026-12-07-figs",
+  "source_campaign": "Предпечат - Щастливо куче v05: фиг. 15 същата четка, нови фиг. в края на гл. 12 и 13",
+  "generated_at": "2026-12-07T17:39:38+00:00",
+  "banners": [
+    {
+      "name": "DOGS_BG_FIG65_vet",
+      "path": "BG/DOGS/2026-12-07-figs/DOGS_BG_FIG65_vet.png",
+      "source": "source/DOGS/prepress/blank_portrait.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/DOGS/2026-12-07-figs/DOGS_BG_FIG65_vet.png"
+    }
+  ]
+}
