@@ -1,0 +1,379 @@
+1631|PASUL 12. DĂ VOLUM UNEI PETALE
+1632|PASUL 13. NU UMBRI TOATE PETALELE LA FEL
+1633|Una este întoarsă spre lumină. Alta se înclină dinspre ea. A treia este parțial sub cea vecină. De aceea fiecare primește un ton diferit. Acesta este unul dintre modurile prin care floarea capătă volum.
+1634|PASUL 14. ÎNTUNECĂ LOCURILE DE SUPRAPUNERE
+1635|Când o petală stă peste alta, aproape de locul de contact poate exista o mică umbră. Folosește-o. Nu e nevoie de un contur negru.
+1636|PASUL 15. LASĂ MARGINILE LUMINOASE
+1637|Unele capete ale petalelor pot fi puternic luminate. Nu le contura. Lasă albul hârtiei să lucreze.
+1639|PASUL 16. DĂ VOLUM CENTRULUI
+1640|Dacă mijlocul florii este bombat, te poți gândi la el ca la: <b>o mică jumătate de sferă</b>.
+1641|PASUL 17. ADAUGĂ TEXTURA CENTRULUI
+1642|Acum poți pune câteva:
+1643|puncte;
+1644|liniuțe scurte;
+1645|cerculețe mici.
+1646|Nu umple mecanic tot mijlocul.
+1647|EXERCIȚIUL 39. UN TRANDAFIR
+1648|PASUL 1. TRASEAZĂ SILUETA GENERALĂ
+1649|Marchează:
+1650|punctul cel mai de sus;
+1651|cel mai de jos;
+1652|cel mai din stânga;
+1653|cel mai din dreapta.
+1654|În jurul lor fă un cerc sau un oval foarte ușor. El nu este conturul final. Este doar cadrul în care vei construi forma.
+1655|PASUL 2. GĂSEȘTE CENTRUL
+1656|Pune un mic reper acolo unde se adună petalele cele mai din interior. Nu presupune că acesta este centrul geometric al ovalului mare. La un trandafir înclinat, el poate fi ușor deplasat.
+1657|PASUL 3. TRASEAZĂ O MICĂ SPIRALĂ INTERIOARĂ
+1658|Nu face o spirală decorativă adevărată. Folosește 2-3 linii curbe ușoare, care arată răsucirea generală a centrului.
+1659|PASUL 4. ÎMPARTE TRANDAFIRUL ÎN TREI ZONE
+1660|Marchează în gând:
+1661|1. un mic centru interior;
+1662|2. o zonă de mijloc;
+1663|3. petalele exterioare.
+1664|Nu desena trei cercuri concentrice. Folosește asta doar ca logică.
+1665|PASUL 5. ÎNCEPE CU 3-5 FORME INTERIOARE
+1666|Privește centrul și găsește câteva margini clare. Ele pot semăna cu:
+1667|mici linii în formă de C;
+1668|ovale înguste;
+1669|benzi îndoite.
+1670|Desenează doar pe acestea. Nu pe toate.
+1671|PASUL 6. ADAUGĂ STRATUL DE MIJLOC
+1672|Acum găsește 4-6 petale mai mari. Mai întâi stabilește:
+1673|direcția;
+1674|lățimea;
+1675|locul unde se îndoaie.
+1676|Nu încerca să închizi fiecare petală ca pe o formă perfectă. O parte din ea poate fi ascunsă.
+1677|PASUL 7. CONSTRUIEȘTE PETALELE EXTERIOARE
+1678|Ele sunt de obicei:
+1679|mai mari;
+1680|mai late;
+1681|mai libere;
+1682|mai puternic curbate.
+1683|Forma lor stabilește adesea silueta generală a trandafirului. Așază-le mai întâi pe cele mai mari.
+1684|PASUL 8. DĂ VOLUM UNEI PETALE
+1685|Alege o petală exterioară clar vizibilă. Urmărește:
+1686|unde începe;
+1687|cum se curbează;
+1688|unde se îndoaie.
+1689|Tonul poate trece: <b>luminos → semiton → întunecat</b> și apoi poate apărea din nou o mică margine luminoasă. Asta arată curbura.
+1690|PASUL 9. ARATĂ MARGINEA ÎNDOITĂ
+1691|Multe petale de trandafir au capătul ușor răsfrânt. Îl poți arăta prin:
+1692|o dungă subțire luminoasă;
+1693|o zonă mai închisă chiar sub ea.
+1694|PASUL 10. ÎNTUNECĂ ÎNTRE STRATURI
+1695|Cele mai adânci umbre sunt adesea:
+1696|în centru;
+1697|între două petale care se suprapun;
+1698|sub o margine interioară.
+1699|Folosește 2B sau 4B cu atenție. Nu face toate fantele la fel de negre.
+1700|PASUL 11. ADAUGĂ SEPALELE
+1701|Dacă vezi partea verde de jos, simplific-o. Ea poate fi alcătuită din:
+1702|câteva frunzulițe ascuțite;
+1703|o mică bază în formă de cupă.
+1704|Nu o face mai complicată decât trandafirul însuși.
+1705|PASUL 12. ADAUGĂ TULPINA
+1706|Trasează mai întâi o linie pentru direcție. Apoi puțină grosime. Tulpina poate fi:
+1707|ușor curbată;
+1708|neuniformă;
+1709|cu mici noduri.
+1711|EXERCIȚIUL 40. UN CACTUS
+1712|PASUL 1. STABILEȘTE ÎNĂLȚIMEA TOTALĂ
+1713|PASUL 2. STABILEȘTE LĂȚIMEA MAXIMĂ
+1714|PASUL 3. TRASEAZĂ O AXĂ CENTRALĂ
+1715|Dacă corpul principal este aproximativ vertical, pune o linie centrală foarte ușoară.
+1716|PASUL 4. SIMPLIFICĂ CORPUL PRINCIPAL
+1717|PASUL 5. CONSTRUIEȘTE RAMIFICAȚIILE
+1718|Dacă are părți laterale, nu începe cu conturul lor. Mai întâi trasează:
+1719|locul de unde ies;
+1720|direcția lor centrală;
+1721|lungimea.
+1722|Apoi adaugă grosimea. Este același principiu pe care l-am folosit la rămurică: <b>axă → formă</b>.
+1723|PASUL 6. CONSTRUIEȘTE GHIVECIUL
+1724|Acum adaugă vasul. Începe cu:
+1725|axa centrală;
+1726|ovalul de sus;
+1727|pereții;
+1728|fundul.
+1729|Nu lăsa ghiveciul să devină mai important decât cactusul. El este suportul.
+1730|PASUL 7. ARATĂ PĂMÂNTUL
+1731|În interiorul ovalului de sus adaugă pământul vizibil. Nu-l umple imediat cu pietricele mici. Mai întâi folosește un ton general:
+1732|mediu;
+1733|sau mai închis.
+1734|PASUL 8. CAUTĂ COASTELE PRINCIPALE
+1735|La unii cactuși cilindrici suprafața nu este perfect netedă. Există coaste verticale bombate. Nu le desena ca pe niște linii drepte paralele. Privește cum se curbează pe volum.
+1736|PASUL 9. DĂ VOLUM RAMIFICAȚIILOR
+1737|Fiecare parte laterală are și ea un volum propriu. Dacă este cilindrică, lumina trebuie să se rotească în jurul ei. Nu umbri brațul lateral ca pe o formă plată.
+1738|PASUL 10. GĂSEȘTE LOCURILE ȚEPILOR
+1739|Înainte de țepii înșiși, privește unde sunt grupați. La mulți cactuși ei cresc din mici puncte sau noduri. Aceste locuri se numesc adesea areole. În desen le poți simplifica ca:
+1740|un punct mic;
+1741|un oval mic;
+1742|o pată mică, închisă sau deschisă.
+1743|PASUL 11. AȘAZĂ MAI ÎNTÂI CÂTEVA AREOLE
+1744|Alege un rând sau o zonă mică. Apoi adaugă treptat altele.
+1745|PASUL 12. ADAUGĂ ȚEPII
+1746|Dintr-o areolă pot ieși câțiva țepi subțiri. Desenează-i cu o mișcare scurtă, rapidă și controlată. Redu apăsarea spre vârf. Țepul trebuie să se termine fin.
+1747|PASUL 13. ADAUGĂ MICILE DENIVELĂRI
+1748|Unii cactuși au:
+1749|pete mici;
+1750|mici cicatrici;
+1751|creșteri noi;
+1752|zone mai deschise.
+1753|Alege doar câteva caracteristice. Nu transforma suprafața în zgomot.
+1754|PASUL 14. ADAUGĂ TEXTURA PĂMÂNTULUI
+1755|Acum poți pune:
+1756|câteva pietricele;
+1757|mici pete închise;
+1758|un ton granulat.
+1760|EXERCIȚIUL 41. UN COPAC
+1761|PASUL 1. STABILEȘTE ÎNĂLȚIMEA TOTALĂ
+1762|Marchează:
+1763|punctul cel mai înalt;
+1764|locul unde trunchiul intră în pământ.
+1765|Aceasta este înălțimea totală. Nu începe de la trunchi ca să crești în sus fără o limită stabilită dinainte. Altfel copacul poate deveni ușor prea înalt sau poate să nu încapă pe foaie.
+1766|PASUL 2. STABILEȘTE LĂȚIMEA TOTALĂ
+1767|PASUL 3. SIMPLIFICĂ COROANA CA PE O SINGURĂ FORMĂ
+1768|Nu privi ramurile separate. Imaginează-ți coroana ca pe o singură siluetă mare.
+1769|PASUL 4. GĂSEȘTE AXA PRINCIPALĂ A TRUNCHIULUI
+1770|Trage o linie foarte ușoară de la pământ în sus. Ea arată: <b>mișcarea principală a copacului</b>. Trunchiul poate fi:
+1771|drept;
+1772|ușor în formă de S;
+1773|înclinat;
+1774|curbat într-o singură direcție.
+1775|PASUL 5. STABILEȘTE GROSIMEA TRUNCHIULUI
+1776|Marchează lățimea:
+1777|jos, la bază;
+1778|pe la mijloc;
+1779|mai sus.
+1780|De obicei se îngustează treptat în sus. Nu folosi două linii perfect paralele.
+1781|PASUL 6. GĂSEȘTE LOCUL RAMIFICĂRII MARI
+1782|Privește unde se împarte trunchiul în:
+1783|două;
+1784|trei;
+1785|sau mai multe ramuri principale.
+1786|Marchează aceste puncte. Ele stabilesc construcția întregii coroane.
+1787|PASUL 7. TRASEAZĂ RAMURILE PRINCIPALE CA AXE
+1788|Nu adăuga încă grosime. Folosește linii ușoare.
+1789|PASUL 8. ADAUGĂ GROSIMEA RAMURILOR MARI
+1790|Acum transformă axele în forme. Ramura trebuie:
+1791|să fie mai groasă aproape de trunchi;
+1792|să se subțieze treptat spre capăt.
+1793|Trecerea trebuie să fie naturală. Nu o face ca pe o țeavă lipită de trunchi.
+1795|PASUL 9. ADAUGĂ AL DOILEA NIVEL DE RAMURI
+1796|Din ramurile principale adaugă câteva medii. Din nou:
+1797|întâi direcția;
+1798|apoi grosimea.@@p@@Nu e nevoie să le desenezi pe toate. Alege-le pe cele care:
+1799|formează silueta;
+1800|creează goluri mari;
+1801|explică construcția.
+1802|PASUL 10. FOLOSEȘTE UN CONTUR MAI PUTERNIC LA BAZĂ
+1803|Partea de jos a trunchiului poate fi mai clară.
+1804|Spre ramurile mici, treptat:
+1805|subțiază linia;
+1806|redu apăsarea.
+1807|Așa, doar prin linie, poți arăta ierarhia.
+1808|PASUL 11. NU FĂRÂMIȚA RAMURILE MICI PREA DEVREME
+1809|Aceasta este o capcană de bază. După două-trei ramificații, oprește-te. Verifică tot copacul. Dacă construcția funcționează, atunci poți adăuga mai multe. Nu desena o rețea de sute de linii.
+1810|PASUL 12. ÎMPARTE COROANA ÎN MASE MARI
+1811|PASUL 13. LASĂ GOLURI
+1812|Nu umple toată coroana. Între grupurile de frunze se pot vedea:
+1813|cerul;
+1814|fundalul;
+1815|părți din ramuri.
+1816|PASUL 14. ADAUGĂ FRUNZE SEPARATE DOAR PE MARGINILE IMPORTANTE
+1817|Pe silueta exterioară poți arăta câteva:
+1818|forme mici de frunze;
+1819|rămurele scurte.
+1820|PASUL 15. ADAUGĂ SCOARȚA
+1821|Nu desena scoarța ca pe niște zgârieturi oarecare, fără sfârșit. Textura poate fi:
+1822|crăpată pe verticală;
+1823|netedă;
+1824|pătată;
+1825|în plăci mari.
+1826|PASUL 16. ADAUGĂ BAZA ȘI PĂMÂNTUL
+1827|Trunchiul nu trebuie să se termine ca un cilindru tăiat. Observă cum intră în pământ. Poate exista:
+1828|o lărgire;
+1829|rădăcini vizibile;
+1830|iarbă;
+1831|o mică umbră.
+1832|Folosește-le ca să ancorezi copacul.
+1833|EXERCIȚIUL 42. O PIATRĂ
+1834|PASUL 1. STABILEȘTE LĂȚIMEA ȘI ÎNĂLȚIMEA TOTALĂ
+1835|PASUL 2. TRASEAZĂ O SILUETĂ SIMPLIFICATĂ
+1836|Uită micile denivelări. Desenează doar:
+1837|înclinațiile mari;
+1838|proeminențele principale;
+1839|adânciturile mari.
+1840|PASUL 3. GĂSEȘTE SCHIMBĂRILE MARI DE DIRECȚIE
+1841|Privește conturul. În unele locuri el poate:
+1842|să se curbeze lin;
+1843|să-și schimbe brusc direcția;
+1844|să formeze o margine aproape plată.
+1845|Marchează aceste puncte importante. Apoi unește forma dintre ele.
+1847|PASUL 4. IMAGINEAZĂ-ȚI PIATRA CA PE CÂTEVA PLANURI
+1848|Acum nu privi doar conturul exterior. Caută locurile unde suprafața își schimbă înclinația. De exemplu:
+1849|planul de sus;
+1850|cel din față;
+1851|cel lateral;
+1852|un mic plan înclinat între ele.
+1853|PASUL 5. MARCHEAZĂ DOAR CELE MAI IMPORTANTE MARGINI INTERIOARE
+1854|PASUL 6. ÎNTUNECĂ ADÂNCITURILE
+1855|PASUL 7. CRĂPĂTURILE TREBUIE SĂ URMEZE FORMA
+1856|Nu le desena ca pe niște linii negre întâmplătoare. Crăpătura are:
+1857|lățime;
+1858|direcție;
+1859|uneori umbră pe o parte.
+1860|PASUL 8. ADAUGĂ MICI DEFECTE PE MARGINE
+1861|Pe conturul exterior poate exista:
+1862|o mică ciobitură;
+1863|o adâncitură;
+1864|un colț ascuțit.
+1865|Adaugă doar pe cele care schimbă clar silueta. Nu zimța tot conturul la întâmplare.
+1866|EXERCIȚIUL 43. O PANĂ
+1867|PASUL 1. STABILEȘTE DIRECȚIA GENERALĂ
+1868|Trasează o linie foarte ușoară de la bază spre vârf. Nu folosi rigla.
+1869|PASUL 2. MARCHEAZĂ ÎNCEPUTUL ȘI VÂRFUL
+1870|Marchează:
+1871|capătul de jos;
+1872|vârful penei.
+1873|Așa stabilești lungimea totală. Nu adăuga încă părțile laterale.
+1875|PASUL 3. GĂSEȘTE ZONA CEA MAI LATĂ
+1876|Privește unde atinge pana lățimea maximă. Aceasta poate fi:
+1877|aproape de mijloc;
+1878|sub mijloc;
+1879|destul de jos.
+1880|Fă un mic semn ajutător transversal.
+1881|PASUL 4. MARCHEAZĂ ÎNCĂ DOUĂ SAU TREI LĂȚIMI
+1882|De exemplu:
+1883|aproape de bază;
+1884|pe la mijloc;
+1885|aproape de vârf.
+1886|Asta te va ajuta să construiești silueta generală.
+1887|PASUL 5. TRASEAZĂ CONTURUL EXTERIOR FOARTE UȘOR
+1888|Nu desena încă fiecare fir în parte. Imaginează-ți că pana este o singură formă întreagă. Unește reperele mari cu o linie lină.
+1889|Fă:
+1890|partea stângă;
+1891|partea dreaptă.
+1892|PASUL 6. CONSTRUIEȘTE PARTEA DE JOS
+1893|La bază, pana devine de obicei:
+1894|mai îngustă;
+1895|cu un ax mai clar vizibil;
+1896|uneori cu fire mai rare și mai moi.
+1897|Nu continua forma lată până la capăt.
+1898|PASUL 7. TRASEAZĂ DOAR CÂTEVA LINII ORIENTATIVE
+1899|Nu începe cu toată textura. Pe fiecare parte desenează câte 5-7 linii ușoare.
+1900|PASUL 8. URMEAZĂ MIȘCAREA DE LA BAZĂ SPRE MARGINE
+1901|Când desenezi un fir, începe aproape de axa centrală. Mișcă creionul: <b>spre exterior, către margine</b>.
+1902|Asta va crea o direcție naturală. Redu apăsarea la capăt. Linia trebuie să devină mai fină.
+1903|PASUL 9. LASĂ MICI ÎNTRERUPERI
+1904|Dacă vezi porțiuni unde firele sunt despărțite, nu le închide. Aceste mici fante sunt importante.
+1905|PASUL 10. ARATĂ SUPRAPUNEREA SMOCURILOR
+1906|Uneori câteva fire se adună vizual și formează o bandă mai închisă. Nu e nevoie să le desenezi pe fiecare separat. Poți folosi:
+1907|un ton puțin mai dens;
+1908|câteva linii apropiate.
+1909|PASUL 11. ARATĂ CURBURA SUPRAFEȚEI
+1910|Dacă o parte a penei se înclină dinspre lumină, ea poate fi mai închisă. Cealaltă poate fi mai deschisă. Așa toată forma capătă un ușor volum.
+1911|PASUL 12. ADAUGĂ MICILE DESPĂRȚITURI DE PE MARGINE
+1912|În câteva locuri poți arăta fire care:
+1913|se desprind;
+1914|ies în afară;
+1915|schimbă conturul general.
+1916|Folosește o linie foarte subțire. Este o metodă excelentă de a arăta ușurința.
+1917|EXERCIȚIUL 44. UN PEISAJ MIC
+1918|PASUL 1. TRASEAZĂ CADRUL
+1919|Stabilește mărimea peisajului pe foaie.
+1920|PASUL 2. GĂSEȘTE LINIA ORIZONTULUI
+1921|Orizontul este nivelul aproximativ unde pământul sau suprafața îndepărtată întâlnește cerul. În scena reală el poate fi:
+1922|ascuns în spatele copacilor;
+1923|ascuns în spatele dealurilor;
+1924|parțial vizibil.
+1925|PASUL 3. SEPARĂ CELE TREI PLANURI
+1926|Împarte în gând scena în:
+1927|<b>Primul plan</b> - zona cea mai apropiată.
+1928|<b>Planul de mijloc</b> - copacii principali, pietrele, tufișurile sau poiana.
+1929|<b>Fundalul</b> - dealuri, copaci îndepărtați, munți sau cerul.
+1930|Nu e nevoie să trasezi granițe între ele. Trebuie doar să știi unde sunt.
+1931|PASUL 4. AȘAZĂ CELE MAI MARI FORME
+1932|Desenează doar siluetele elementelor principale. De exemplu:
+1933|o piatră mare în față;
+1934|un copac la mijloc;
+1935|un deal în fundal.
+1936|PASUL 5. FOLOSEȘTE SUPRAPUNEREA
+1937|Dacă un tufiș stă în fața unui copac, el trebuie să acopere o parte din trunchi. Dacă un copac este în fața unui deal, silueta lui întrerupe linia dealului. Suprapunerea spune clar: <b>acesta este în față, iar celălalt este în spatele lui</b>.
+1938|PASUL 6. CONSTRUIEȘTE PRIMUL PLAN
+1939|Primul plan poate conține:
+1940|o piatră;
+1941|iarbă;
+1942|o ramură;
+1943|o parte dintr-o potecă;
+1944|un tufiș mic.
+1945|Nu-l supraîncărca. Alege 1-3 elemente principale.
+1947|PASUL 7. CONSTRUIEȘTE PLANUL DE MIJLOC
+1948|Acesta este de obicei locul unde se află subiectul principal. De exemplu:
+1949|un copac mare;
+1950|un grup de tufișuri;
+1951|un drum scurt;
+1952|o poiană.
+1953|Aici poți arăta mai multă structură decât în fundal.
+1954|PASUL 8. CONSTRUIEȘTE FUNDALUL
+1955|Fundalul trebuie să fie mai simplificat. De exemplu, dealurile îndepărtate pot fi doar:
+1956|o linie lină;
+1957|o masă tonală mare.
+1958|Nu e nevoie să desenezi fiecare copac îndepărtat.
+1959|PASUL 9. FOLOSEȘTE LINII MAI CLARE ÎN FAȚĂ
+1960|În primul plan poți avea:
+1961|margini mai clare;
+1962|linii mai variate;
+1963|mai multe schimbări mici.
+1964|De exemplu, piatra din față poate avea:
+1965|o siluetă distinctă;
+1966|câteva crăpături.
+1967|PASUL 10. SIMPLIFICĂ SPRE FUNDAL
+1968|În planul de mijloc folosește mai puține detalii. În fundal și mai puține. Dealul îndepărtat poate fi doar o formă liniștită. Asta creează senzația de distanță.
+1969|PASUL 11. REDU CONTRASTUL SPRE DEPĂRTARE
+1970|Obiectele îndepărtate par adesea:
+1971|mai deschise;
+1972|mai puțin contrastante;
+1973|mai moi.
+1974|Motivul este că între tine și ele există mai mult aer și ceață atmosferică. Acest efect se numește: <b>perspectivă atmosferică</b>.
+1975|PASUL 12. AȘAZĂ MASELE CELE MAI ÎNTUNECATE
+1976|Nu le împrăștia uniform peste tot. De obicei câteva zone întunecate mai puternice sunt suficiente. De exemplu:
+1977|partea umbrită a unui copac mare;
+1978|baza unei pietre din față;
+1979|umbra de sub un tufiș.
+1980|PASUL 13. NU UMPLE CERUL AUTOMAT
+1981|Dacă cerul este luminos, îl poți lăsa aproape alb. Dacă are nori, privește-i mai întâi ca pe: mase mari luminoase și medii. Nu contura fiecare nor cu o linie.
+1982|PASUL 14. ARATĂ PĂMÂNTUL CA PE O SUPRAFAȚĂ
+1983|Nu umple pământul cu linii haotice. Caută:
+1984|suprafețe luminoase;
+1985|suprafețe umbrite;
+1986|direcții mari.
+1987|Dacă există iarbă, liniile trebuie să urmeze spațiul.
+1988|PASUL 15. ADAUGĂ CÂTEVA DETALII ÎN PRIMUL PLAN
+1989|De exemplu:
+1990|5-10 fire de iarbă;
+1991|o crăpătură în piatră;
+1992|o frunză mică;
+1993|o rămurică.
+1994|PASUL 16. REDU DETALIILE DIN PLANUL DE MIJLOC
+1995|La copac poți arăta:
+1996|câteva ramuri;
+1997|grupuri de frunze.@@p@@Nu desena fiecare frunză.
+1998|PASUL 17. ELIMINĂ APROAPE TOATE DETALIILE DIN FUNDAL
+1999|Formele îndepărtate pot rămâne:
+2000|moi;
+2001|simple;
+2002|tonale.
+2004|PUR ȘI SIMPLU CONTINUĂ SĂ DESENEZI
+2005|Dacă ai ajuns până aici, întoarce-te pentru o clipă la prima pagină. Acolo am început cu ceva foarte simplu: <b>o linie</b>.
+2006|Fără obiecte complicate. Fără portrete. Fără perspectivă. Fără încercarea de a crea o „operă de artă”. Doar un creion, o foaie și o mișcare a mâinii.
+2007|Iar acum poți deja să privești un obiect și să cauți în el:
+2008|forma de bază;
+2009|proporțiile;
+2010|direcția;
+2011|lumina;
+2012|umbra;
+2013|volumul;
+2014|spațiul gol din jurul lui.
+2015|Poți transforma un cerc într-o sferă. Poți construi un cub, un cilindru și un con. Poți desena o cană, o sticlă, o carte, căști, un adidas, un scaun sau o mică compoziție întreagă pe biroul tău. Poți privi o frunză, o floare, un trandafir, un cactus, un copac sau o piatră și, în loc să-ți spui: <b>„Este prea complicat.”</b> să începi să cauți: <b>„Care este forma mare?”</b>
+2016|Și tocmai acesta este progresul adevărat.
+2017|Cel mai important lucru pe care ți-l poate oferi această carte nu este un anumit mod de a desena o cană, un trandafir sau un copac. Mai important este că începi să înțelegi <b>cum să abordezi ceva ce n-ai mai desenat niciodată</b>.

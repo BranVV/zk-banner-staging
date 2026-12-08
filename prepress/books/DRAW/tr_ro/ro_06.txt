@@ -1,0 +1,346 @@
+1279|o linie întreruptă;
+1280|un rând de liniuțe mici;
+1281|o margine ușoară, luminoasă sau întunecată.
+1282|Ele trebuie să urmeze forma pantofului.
+1283|PASUL 18. ADAUGĂ LOGO-UL DOAR DACĂ ESTE NECESAR
+1284|Dacă adidasul are un logo clar, îl poți adăuga. Dar și el stă pe volum. Nu-l desena ca pe un abțibild plat. Dacă suprafața laterală se curbează, logo-ul se poate deforma ușor.
+1285|EXERCIȚIUL 31. O LAMPĂ DE BIROU
+1286|PASUL 1. STABILEȘTE ÎNĂLȚIMEA ȘI LĂȚIMEA TOTALĂ
+1287|PASUL 2. GĂSEȘTE DIRECȚIA PRINCIPALĂ
+1288|Privește construcția generală. Lampa poate avea:
+1289|un suport vertical;
+1290|un braț înclinat;
+1291|două brațe legate între ele.
+1292|Trage linii de axă foarte ușoare prin ele. Ele vor fi „scheletul” obiectului.
+1294|PASUL 3. CONSTRUIEȘTE BAZA
+1295|Privește baza. Ea poate fi:
+1296|rotundă;
+1297|ovală;
+1298|dreptunghiulară;
+1299|o formă cilindrică grea.
+1300|Dacă este rotundă și o privești dintr-un unghi, va arăta ca: <b>un oval.</b>
+1301|PASUL 4. GĂSEȘTE PUNCTUL DE LEGĂTURĂ
+1302|Privește unde se prinde brațul de bază. Adesea acolo există:
+1303|un mic cilindru;
+1304|o articulație rotundă;
+1305|un suport vertical.
+1306|Simplifică-l. Nu desena șuruburile. Este suficient să arăți volumul mecanic principal.
+1307|PASUL 5. CONSTRUIEȘTE PRIMUL BRAȚ
+1308|Urmează axa ajutătoare pe care ai trasat-o deja. Acum adaugă grosime de ambele ei părți. Te poți gândi la braț ca la:
+1309|un paralelipiped dreptunghic îngust;
+1310|un cilindru lung;
+1311|o bandă de metal.
+1312|PASUL 6. ADAUGĂ ARTICULAȚIA
+1313|Dacă lampa are o articulație mobilă, ea poate fi adesea simplificată ca: <b>un mic cerc sau cilindru</b>. Pune-o acolo unde primul braț îl întâlnește pe următorul.
+1314|PASUL 7. CONSTRUIEȘTE AL DOILEA BRAȚ
+1315|Dacă modelul are două părți, fă la fel:
+1316|1. mai întâi axa;
+1317|2. apoi grosimea.
+1318|PASUL 8. GĂSEȘTE AXA ABAJURULUI
+1319|Mai întâi trasează o linie prin centrul lui. Aceasta este: <b>axa</b> lui. Dacă abajurul este îndreptat în jos spre dreapta, axa trebuie să urmeze exact această direcție.
+1320|PASUL 9. DESENEAZĂ DESCHIDEREA
+1321|Dacă vezi deschiderea abajurului, ea va arăta ca: <b>un oval</b>. Acest oval trebuie să fie perpendicular pe axa abajurului. Nu pe foaie.
+1322|PASUL 10. UNEȘTE ABAJURUL CU BRAȚUL
+1323|De obicei există o mică piesă de legătură. Ea poate fi:
+1324|un cilindru;
+1325|o articulație;
+1326|un mic element dreptunghiular.
+1327|PASUL 11. PRECIZEAZĂ CONTURURILE
+1328|PASUL 12. ARATĂ GROSIMEA BRAȚELOR
+1329|PASUL 13. STABILEȘTE O SURSĂ DE LUMINĂ EXTERIOARĂ
+1330|PASUL 14. ARATĂ MATERIALELE DIFERITE
+1331|Lampa poate conține:
+1332|metal;
+1333|plastic;
+1334|cauciuc;
+1335|textil.
+1336|PASUL 15. ADAUGĂ CABLUL LA FINAL
+1337|Cablul este un detaliu. Când obiectul principal este gata, urmărește-i traseul. Cel mai adesea poate fi desenat cu: <b>o singură linie lungă și continuă.</b>
+1338|PASUL 16. ADAUGĂ DOAR DETALIILE MECANICE IMPORTANTE
+1339|Acum poți adăuga:
+1340|un șurub mic;
+1341|un regulator;
+1342|un buton;
+1343|o mică clemă.
+1344|EXERCIȚIUL 32. UN SCAUN
+1345|PASUL 1. STABILEȘTE ÎNĂLȚIMEA TOTALĂ
+1346|PASUL 2. STABILEȘTE LĂȚIMEA TOTALĂ
+1347|PASUL 3. CONSTRUIEȘTE ȘEZUTUL CA PE O CUTIE PLATĂ
+1348|Ignoră picioarele și spătarul. Privește doar șezutul. Imaginează-ți-l ca pe: <b>o cutie dreptunghiulară puțin adâncă</b>. Desenează foarte ușor forma de sus vizibilă. Probabil nu va arăta ca un dreptunghi perfect. Din cauza perspectivei va fi mai aproape de un patrulater cu laturi înclinate.
+1349|PASUL 4. COMPARĂ MARGINEA DIN FAȚĂ ȘI CEA DIN SPATE
+1350|Privește șezutul. Marginea din față este mai aproape de tine. Cea din spate - mai departe. Compară:
+1351|lungimea lor;
+1352|înclinația;
+1353|distanța dintre ele.
+1355|PASUL 5. COMPARĂ MARGINILE LATERALE STÂNGĂ ȘI DREAPTĂ
+1356|Una poate fi mai vizibilă. Cealaltă - mai scurtată.
+1357|PASUL 6. ADAUGĂ GROSIMEA ȘEZUTULUI
+1358|Sub forma de sus adaugă o margine de jos. Așa șezutul devine o cutie puțin adâncă. Arată:
+1359|fața din față;
+1360|fața laterală vizibilă.
+1361|PASUL 7. AȘAZĂ CELE PATRU PUNCTE ALE PICIOARELOR
+1362|Înainte să desenezi picioarele însele, marchează unde sunt prinse de șezut. Ai aproximativ patru locuri:
+1363|față stânga;
+1364|față dreapta;
+1365|spate stânga;
+1366|spate dreapta.
+1367|PASUL 8. GĂSEȘTE DIRECȚIA FIECĂRUI PICIOR
+1368|PASUL 9. STABILEȘTE LUNGIMEA PICIOARELOR
+1369|PASUL 10. ADAUGĂ GROSIMEA PICIOARELOR DIN FAȚĂ
+1370|PASUL 11. ADAUGĂ PICIOARELE DIN SPATE
+1371|PASUL 12. CONSTRUIEȘTE SPĂTARUL
+1372|Acum privește construcția de deasupra șezutului. Mai întâi găsește cele două laturi principale, verticale sau înclinate. La multe scaune ele sunt continuarea picioarelor din spate. Desenează-le ca pe niște axe ușoare.
+1373|PASUL 13. VERIFICĂ ÎNCLINAȚIA SPĂTARULUI
+1374|Spătarul nu este întotdeauna vertical. Adesea este ușor înclinat înapoi.
+1375|PASUL 14. STABILEȘTE LĂȚIMEA SPĂTARULUI
+1376|PASUL 15. ADAUGĂ ELEMENTELE ORIZONTALE
+1377|Dacă scaunul are:
+1378|o scândură sus;
+1379|câteva șipci transversale;
+1380|o singură placă mare de spătar,
+1381|mai întâi redă-le ca pe niște forme dreptunghiulare simple.
+1382|PASUL 16. VERIFICĂ SPAȚIILE NEGATIVE
+1383|Aceasta este una dintre cele mai puternice metode de a desena un scaun. Privește formele goale:
+1384|dintre picioarele din față;
+1385|dintre un picior din față și unul din spate;
+1386|de sub șezut;
+1387|dintre șipcile spătarului.
+1388|PASUL 17. STABILEȘTE DIRECȚIA LUMINII
+1389|PASUL 18. ADAUGĂ MATERIALUL LA FINAL
+1390|Dacă scaunul este din lemn, poți adăuga puține:
+1391|fibre;
+1392|textură fină;
+1393|schimbări de ton.
+1394|Dar numai după ce construcția funcționează. Nu desena fiecare linie a lemnului. Sunt suficiente câteva.
+1395|EXERCIȚIUL 33. UN GHIVECI CU O PLANTĂ
+1396|PASUL 1. TRASEAZĂ O AXĂ CENTRALĂ
+1397|Trage o linie verticală foarte ușoară prin ghiveci. Această axă te va ajuta să păstrezi:
+1398|marginea de sus;
+1399|pereții;
+1400|fundul
+1401|simetrice.
+1402|PASUL 2. STABILEȘTE ÎNĂLȚIMEA ȘI LĂȚIMEA GHIVECIULUI
+1403|PASUL 3. DESENEAZĂ OVALUL DE SUS
+1404|Marginea de sus a ghiveciului este un cerc în spațiu. Din punctul tău de vedere, el arată ca: <b>un oval</b>. Desenează-l ușor. Verifică:
+1405|este centrat față de axă;
+1406|cât de deschis este;
+1407|dacă capetele sunt line.
+1408|Nu face o formă ca un ochi cu capete ascuțite.
+1409|PASUL 4. STABILEȘTE FORMA PEREȚILOR
+1410|Privește cum se schimbă ghiveciul spre fund. Trasează doar înclinația principală a celor două laturi.
+1411|PASUL 5. CONSTRUIEȘTE MARGINEA DE JOS
+1412|Dacă fundul este rotund, îți poți imagina, constructiv, un al doilea oval. Adesea vei vedea doar o parte din el. Unește lin laturile cu baza. Acum ghiveciul trebuie să arate ca un obiect cu volum, încă fără niciun detaliu.
+1413|PASUL 6. ARATĂ GROSIMEA MARGINII
+1414|Dacă ghiveciul are o margine groasă, adaugă un al doilea oval interior. Așa arăți:
+1415|marginea exterioară;
+1416|marginea interioară;
+1417|grosimea.
+1418|PASUL 7. ADAUGĂ PĂMÂNTUL
+1419|În interiorul ovalului de sus poți vedea pământ. Nu-l desena ca pe o linie orizontală plată. El stă în aceeași formă rotundă. Poți folosi:
+1420|un oval interior ușor;
+1421|o margine organică neregulată.
+1422|Nu adăuga încă textura pământului.
+1423|PASUL 8. VEZI PLANTA CA PE O SINGURĂ MASĂ MARE
+1424|Marchează foarte ușor limitele generale.
+1425|PASUL 9. GĂSEȘTE TULPINILE PRINCIPALE
+1426|Înainte de frunze, caută direcțiile principale. Desenează-le ca: <b>linii line</b>. Poți avea:
+1427|o tulpină centrală;
+1428|câteva ramificații;
+1429|codițe de frunze care se curbează.
+1430|Nu folosi linii drepte identice. Urmează mișcarea naturală.
+1431|PASUL 10. AȘAZĂ CELE MAI MARI FRUNZE
+1432|Nu începe cu cele mai mici. Găsește 3-5 dintre cele mai mari frunze. Așază-le ca pe niște forme simple. Te poți gândi la frunză ca la:
+1433|un oval;
+1434|o picătură;
+1435|un oval ascuțit;
+1436|o formă de inimă.
+1437|PASUL 11. NU FACE FRUNZELE LA FEL
+1438|PASUL 12. ARATĂ FRUNZELE ÎN PERSPECTIVĂ
+1439|O frunză întoarsă aproape spre tine poate părea lată. Același tip de frunză, rotită lateral, poate părea foarte îngustă. Nu desena forma completă doar pentru că știi cum arată frunza. Desenează forma ei vizibilă.
+1440|PASUL 13. ADAUGĂ FRUNZELE MEDII
+1441|PASUL 14. FOLOSEȘTE SUPRAPUNEREA
+1442|Unele frunze vor fi:
+1443|în fața altora;
+1444|în spatele tulpinilor;
+1445|parțial ascunse.
+1446|Nu desena toate contururile prin ele. Dacă o frunză este în față, ea întrerupe forma din spatele ei.
+1447|PASUL 15. VERIFICĂ SPAȚIILE NEGATIVE
+1448|PASUL 16. PĂMÂNTUL
+1449|Pământul este de obicei mai închis decât ghiveciul. Dar nu-l colora ca pe o pată neagră plată. Adaugă:
+1450|un ton general închis;
+1451|câteva mici denivelări;
+1452|o umbră puțin mai adâncă în jurul tulpinilor.
+1453|Textura trebuie să rămână secundară.
+1454|PASUL 17. ADAUGĂ NERVURILE CU ATENȚIE
+1455|Nervurile sunt un detaliu. Nu le desena pe toate. La o frunză mare poate fi suficient:
+1456|una centrală;
+1457|două sau trei laterale.
+1458|Folosește o linie mai ușoară decât conturul exterior. Ele trebuie să urmeze forma.
+1459|PASUL 18. ADAUGĂ MATERIALUL GHIVECIULUI
+1461|EXERCIȚIUL 34. BIROUL MEU
+1462|PASUL 1. STABILEȘTE CADRUL COMPOZIȚIEI
+1463|Hotărăște ce parte din birou vei desena. Nu e nevoie să incluzi toată masa. Poți alege doar o porțiune mică. De exemplu: <b>partea stângă a biroului + lampa + o carte + o cană</b> Acesta este cadrul tău compozițional.
+1464|PASUL 2. FĂ TREI SCHIȚE MICI DE COMPOZIȚIE
+1465|PASUL 3. GĂSEȘTE LINIA BIROULUI
+1466|Privește suprafața. Dacă îi vezi marginea din spate, ea poate avea o ușoară înclinație de perspectivă.
+1467|PASUL 4. AȘAZĂ CEL MAI MARE OBIECT
+1468|Alege cea mai mare formă din compoziție. Desenează-o foarte simplificat. Doar volumul mare.
+1469|PASUL 5. AȘAZĂ AL DOILEA OBIECT CA MĂRIME
+1470|PASUL 6. CONTINUĂ CU CELELALTE FORME MARI
+1471|Adaugă celelalte obiecte doar ca pe niște construcții simple.
+1472|PASUL 7. VERIFICĂ SUPRAPUNERILE
+1473|PASUL 8. OBSERVĂ SPAȚIILE NEGATIVE
+1474|PASUL 9. REDU DETALIILE DIN AFARA FOCUSULUI
+1475|PASUL 10. ADAUGĂ DETALIILE CARACTERISTICE
+1476|Abia acum adaugă elemente mici. De exemplu:
+1477|toarta cănii;
+1478|câteva pagini ale cărții;
+1479|o parte din taste;
+1480|câteva frunze;
+1481|un cablu;
+1482|butonul lămpii.
+1484|PARTEA a IV-a - NATURA CA PROFESOR
+1485|În natură aproape că nu există linii perfecte. Și tocmai de aceea ea este un loc minunat ca să te eliberezi de frica de greșeli.
+1486|EXERCIȚIUL 35. O FRUNZĂ
+1487|PASUL 1. STABILEȘTE DIRECȚIA GENERALĂ
+1488|Privește cum stă frunza. Ea poate fi:
+1489|verticală;
+1490|înclinată spre stânga;
+1491|înclinată spre dreapta;
+1492|ușor curbată.
+1493|Trasează o linie foarte ușoară în această direcție principală. Ea va fi axa centrală aproximativă.
+1494|PASUL 2. NERVURA CENTRALĂ NU ESTE OBLIGATORIU DREAPTĂ
+1495|Nervura centrală poate, ușor:
+1496|să se curbeze;
+1497|să-și schimbe direcția;
+1498|să se încline.
+1499|Urmează această mișcare. Nu o transforma automat într-o linie trasă cu rigla. Natura rareori funcționează așa.
+1500|PASUL 3. MARCHEAZĂ ÎNCEPUTUL ȘI SFÂRȘITUL
+1501|Marchează:
+1502|baza frunzei;
+1503|vârful.
+1504|Asta stabilește lungimea totală. Dacă are codiță, o poți lăsa pentru puțin mai târziu.
+1505|PASUL 4. GĂSEȘTE LOCUL CEL MAI LAT
+1506|Fă o linie ajutătoare transversală foarte ușoară. Marchează lățimea la stânga și la dreapta nervurii centrale.
+1507|PASUL 5. ADAUGĂ ÎNCĂ CÂTEVA LĂȚIMI ORIENTATIVE
+1508|Poți verifica forma în încă două sau trei locuri:
+1509|aproape de vârf;
+1510|pe la mijloc;
+1511|aproape de bază.
+1512|Nu desena multe linii. Sunt suficiente câteva puncte.
+1514|PASUL 6. CONSTRUIEȘTE PRIMA LATURĂ
+1515|Începe de la bază și urmează lin conturul spre vârf. Nu desena fiecare mică zimțătură. Mai întâi caută <b>curba mare</b>.
+1516|PASUL 7. CONSTRUIEȘTE CEALALTĂ LATURĂ
+1517|Nu o copia ca pe o imagine în oglindă. Privește din nou modelul. Urmează-i concret:
+1518|lățimea;
+1519|curba;
+1520|schimbarea.
+1521|Cele două laturi trebuie să pară legate printr-o formă comună, dar nu identice mecanic.
+1522|PASUL 8. VERIFICĂ SILUETA
+1523|PASUL 9. PRECIZEAZĂ NERVURA CENTRALĂ
+1524|Fă-o puțin mai clară. Privește dacă este:
+1525|la fel de groasă peste tot;
+1526|mai groasă la bază;
+1527|mai subțire spre vârf.
+1528|De obicei se îngustează treptat. Nu o desena ca pe o linie neagră dreaptă de la un capăt la altul.
+1529|PASUL 10. GĂSEȘTE PRIMELE NERVURI LATERALE MARI
+1530|Nu începe să le desenezi pe toate. Alege doar câteva dintre cele mai clar vizibile. Privește:
+1531|unde ies din centru;
+1532|sub ce unghi;
+1533|cât de departe ajung.
+1534|Desenează-le ușor.
+1535|PASUL 11. NERVURILE LATERALE URMEAZĂ FORMA
+1536|PASUL 12. ARATĂ ÎNDOITURA
+1537|Dacă există un loc unde frunza se schimbă brusc, poți vedea:
+1538|o porțiune întunecată mai puternică;
+1539|o margine luminoasă;
+1540|o limită mai clară.
+1541|Nu o contura automat cu o linie neagră. Folosește diferența de tonuri.
+1542|PASUL 13. ADAUGĂ CODIȚA
+1543|Dacă frunza are codiță, acum este momentul s-o desenezi. Mai întâi trasează-i axa. Apoi adaugă puțină grosime. Ea trebuie să continue logic nervura centrală. Nu o pune ca pe un bețișor separat, lipit dedesubt.
+1544|EXERCIȚIUL 36. TREI FRUNZE DIFERITE
+1545|PASUL 1. TRASEAZĂ TREI AXE PRINCIPALE
+1546|Lasă suficient loc pentru cele trei desene. Pentru fiecare frunză trasează o linie centrală foarte ușoară. Nu le face la fel.
+1547|PASUL 2. COMPARĂ LUNGIMILE
+1548|Marchează începutul și sfârșitul fiecărei frunze. Nu e nevoie să le desenezi la mărime reală.
+1549|PASUL 3. COMPARĂ RAPORTUL DINTRE LUNGIME ȘI LĂȚIME
+1550|PASUL 4. GĂSEȘTE ZONA CEA MAI LATĂ A FIECĂREI FRUNZE
+1551|PASUL 5. CONSTRUIEȘTE CONTURUL MARE AL FRUNZELOR
+1552|Începe de la bază. Urmează:
+1553|curba mare;
+1554|lățimea maximă;
+1555|trecerea spre vârf.
+1556|Ignoră zimțăturile mici. Caută doar silueta.
+1557|PASUL 6. COMPARĂ VÂRFURILE ȘI BAZELE
+1558|PASUL 7. ADAUGĂ CODIȚELE
+1559|PASUL 8. PRECIZEAZĂ NERVURILE CENTRALE
+1560|PASUL 9. NU FOLOSI ACELEAȘI LUMINI ȘI UMBRE PENTRU CELE TREI FRUNZE
+1561|PASUL 10. ÎNTUNECĂ LOCURILE DE SUPRAPUNERE SAU DE CURBURĂ
+1562|PASUL 11. ADAUGĂ DOAR PARTICULARITĂȚILE MĂRUNTE CARACTERISTICE
+1563|Acum poți marca:
+1564|o găurică;
+1565|o margine ruptă;
+1566|o pată mică;
+1567|un capăt uscat.
+1568|Dar nu e nevoie ca fiecare frunză să aibă multe detalii. Alege doar ce o face recognoscibilă.
+1569|EXERCIȚIUL 37. O RĂMURICĂ
+1570|PASUL 1. GĂSEȘTE AXA PRINCIPALĂ
+1571|Privește tulpina principală. Trasează o linie foarte ușoară, care îi urmează drumul de la: <b>bază → vârf</b>.
+1572|Nu te gândi încă la grosime. Doar la mișcare.
+1573|PASUL 2. MARCHEAZĂ ÎNCEPUTUL ȘI VÂRFUL
+1574|Marchează:
+1575|partea de început, cea mai groasă;
+1576|vârful de la capăt.
+1577|Asta stabilește lungimea totală. Acum verifică dacă rămurica ocupă suficient loc pe foaie.
+1578|PASUL 3. AȘAZĂ PUNCTELE PRINCIPALE DE RAMIFICARE
+1579|Nu desena încă ramurile însele. Găsește locurile unde cele mai mari ramuri secundare ies din tulpina principală. Marchează-le cu puncte mici.
+1580|PASUL 4. TRASEAZĂ AXELE SECUNDARE
+1581|Din fiecare punct trage câte o linie ușoară în direcția ramurii. Mai întâi desenează doar pe cele mai mari.
+1582|PASUL 5. COMPARĂ LUNGIMILE
+1583|PASUL 6. ADAUGĂ AL TREILEA NIVEL DE RAMIFICAȚII
+1584|PASUL 7. ADAUGĂ GROSIMEA TULPINII PRINCIPALE
+1585|PASUL 8. CONSTRUIEȘTE LEGĂTURILE DINTRE RAMIFICAȚII
+1586|Acolo unde o ramură laterală iese din cea principală, nu o face ca pe o linie lipită sub un unghi ascuțit.
+1587|PASUL 9. VARIAZĂ FORȚA LINIEI
+1588|La bază poți folosi un contur puțin mai puternic. Spre vârfurile fine:
+1589|redu apăsarea;
+1590|folosește o linie mai subțire.
+1591|PASUL 10. AȘAZĂ CODIȚELE FRUNZELOR
+1592|PASUL 11. AȘAZĂ CELE MAI MARI FRUNZE
+1593|Alege 4-6 dintre cele mai clare. Mai întâi trasează:
+1594|axa lor centrală;
+1595|forma generală.
+1596|Nu adăuga nervurile.
+1597|PASUL 12. ADAUGĂ CELELALTE FRUNZE IMPORTANTE
+1598|PASUL 13. DĂ VOLUM TULPINII
+1599|Dacă rămurica este suficient de groasă, imaginează-ți-o ca pe un mic cilindru. O parte poate fi:
+1600|mai luminoasă;
+1601|cealaltă mai întunecată.
+1602|PASUL 14. ÎNTUNECĂ LOCURILE DE RAMIFICARE
+1603|În unele puncte, unde o ramură iese din alta, poate exista:
+1604|o mică umbră;
+1605|o margine mai închisă;
+1606|o scoarță de alt ton.
+1608|EXERCIȚIUL 38. O FLOARE SIMPLĂ
+1609|PASUL 1. STABILEȘTE MĂRIMEA GENERALĂ
+1610|PASUL 2. GĂSEȘTE CENTRUL
+1611|PASUL 3. STABILEȘTE ÎNCLINAȚIA CAPULUI FLORII
+1612|Dacă privești floarea drept din față, centrul va părea aproape rotund. Dacă este înclinată, el poate arăta ca: <b>un oval</b>.
+1613|PASUL 4. TRASEAZĂ DIRECȚIILE PRINCIPALE
+1614|Acum, din centru, trage câteva linii foarte ușoare spre exterior. Gândește-te la ele ca la: <b>axele petalelor</b>. Nu desena încă petalele însele. Fă mai întâi doar 6-10 dintre cele mai importante direcții.
+1615|PASUL 5. MARCHEAZĂ LUNGIMEA PETALELOR PRINCIPALE
+1616|PASUL 6. DESENEAZĂ PRIMELE 4-5 PETALE MARI
+1617|Alege-le pe cele mai clare. Pentru fiecare folosește: <b>axă → latura stângă → latura dreaptă</b>. Nu desena petala din două linii oarecare. Lasă axa interioară să-i stabilească mișcarea.
+1618|PASUL 7. ADAUGĂ CELELALTE PETALE MARI
+1619|Continuă în jurul centrului. Dar nu folosi prima petală ca șablon pentru toate celelalte.
+1620|PASUL 8. ADAUGĂ TULPINA
+1621|Găsește de unde iese vizual capul florii. Trasează mai întâi o linie: <b>axa tulpinii</b>.
+1622|PASUL 9. DĂ GROSIME TULPINII
+1623|Adaugă un al doilea contur. Nu-l face la fel de gros peste tot, ca un marker. Se poate îngusta ușor în sus.
+1624|PASUL 10. ADAUGĂ SEPALELE, DACĂ SE VĂD
+1625|Sub petale pot exista mici forme verzi. Nu le desena pe toate în detaliu. Sunt suficiente câteva:
+1626|mici, triunghiulare;
+1627|ascuțite;
+1628|forme curbate.
+1629|Ele trebuie să urmeze volumul de sub floare.
+1630|PASUL 11. ADAUGĂ UNA SAU DOUĂ FRUNZE PE TULPINĂ

@@ -1,0 +1,335 @@
+939|EXERCIȚIUL 26. O LINGURĂ
+940|PASUL 1. TRASEAZĂ O AXĂ CENTRALĂ
+941|Lingura este aproximativ simetrică pe lungime. Fă o linie dreaptă foarte ușoară de la:
+942|vârful căușului;
+943|prin mijloc;
+944|până la capătul cozii.
+945|PASUL 2. STABILEȘTE LUNGIMEA TOTALĂ
+946|Marchează:
+947|punctul cel mai de sus al căușului;
+948|capătul cel mai de jos al cozii.
+949|Acum ai toată lungimea. Apoi privește ce parte din ea ocupă căușul.
+950|De exemplu: <b>căușul = cam o treime, coada = cam două treimi</b>.
+951|PASUL 3. STABILEȘTE LĂȚIMEA CĂUȘULUI
+952|Găsește locul cel mai lat. Marchează un punct la stânga și unul la dreapta axei centrale. Compară: <b>lățimea căușului față de lungimea lui</b>. Este mai degrabă rotund? Sau lung și oval?
+953|PASUL 4. DESENEAZĂ OVALUL DE BAZĂ
+954|Construiește căușul ca pe un oval alungit. Nu-l face ca pe o elipsă geometrică perfectă, dacă modelul nu arată așa. La multe linguri:
+955|vârful este mai rotunjit;
+956|partea de jos se îngustează spre coadă.
+957|De aceea începe cu un oval, apoi corectează.
+958|PASUL 5. CONSTRUIEȘTE TRECEREA SPRE COADĂ
+959|Acesta este un loc important. Căușul nu se termină brusc și nu începe un băț separat.
+960|Forma se îngustează treptat. Observă ambele laturi și construiește-le în același timp: <b>stânga → dreapta → stânga → dreapta</b>.
+961|PASUL 6. DESENEAZĂ COADA
+962|Coada poate părea aproape dreaptă, dar de obicei are mici schimbări:
+963|o îngustare ușoară;
+964|o lărgire la capăt;
+965|o curbă lină;
+966|un capăt rotunjit.
+967|Nu o desena ca pe o singură linie groasă. Are două laturi și o lățime proprie. Arată:
+968|conturul stâng;
+969|conturul drept;
+970|forma capătului.
+971|PASUL 7. VERIFICĂ SIMETRIA
+972|Înainte să adaugi umbre, compară cele două jumătăți. Verifică: <b>Căușul este centrat? O parte este mai lată decât cealaltă? Coada iese din mijloc? Trecerea spre coadă este lină?</b>
+973|PASUL 8. OBSERVĂ VOLUMUL INTERIOR
+974|Privește căușul. Nu căuta încă toate reflexiile. Încearcă mai întâi să înțelegi:
+975|ce parte pare mai aproape de tine;
+976|unde începe suprafața să se curbeze;
+977|unde este zona cea mai adâncă.
+978|Poți observa că tonurile se schimbă destul de repede în jurul curbelor interioare.
+979|PASUL 9. GĂSEȘTE REFLEXUL CEL MAI LUMINOS
+980|Metalul are adesea o porțiune aproape la fel de luminoasă ca albul foii. Las-o neacoperită. Nu o contura. Nu desena o linie groasă în jurul ei. Pur și simplu păstrează hârtia albă.
+981|PASUL 10. GĂSEȘTE REFLEXIA CEA MAI ÎNTUNECATĂ
+982|Acum găsește zona cea mai întunecată. Poate părea surprinzător de închisă. Uneori metalul lucios conține reflexii aproape negre chiar lângă porțiuni albe strălucitoare. Este normal. Tocmai acest contrast puternic ajută materialul să pară metalic.
+983|PASUL 11. AȘAZĂ FORMELE ÎNTUNECATE MARI, ADAUGĂ TONURILE MEDII
+984|PASUL 12. OBSERVĂ MARGINILE REFLEXIILOR
+985|Alege o pată întunecată. Privește-i marginea. Este la fel de clară peste tot? Probabil nu. O parte poate fi:
+986|foarte clară;
+987|iar alta:
+988|să dispară treptat.
+989|Desenează marginea concretă. Nu doar pata întunecată în sine.
+990|PASUL 13. ARATĂ ADÂNCITURA CĂUȘULUI
+991|Suprafața interioară poate avea forme tonale puternic curbate. Nu le face la întâmplare. Ele trebuie să urmeze senzația unei adâncituri ovale. Poți folosi hașuri care se curbează ușor după formă. Asta va ajuta căușul să pară scobit, nu plat.
+992|PASUL 14. URMEAZĂ LUNGIMEA COZII
+993|PASUL 15. FOLOSEȘTE GUMA PENTRU REFLEXE
+994|Dacă ai umbrit deja o anumită porțiune, poți folosi guma ca instrument pentru lumină. Cu o margine subțire a gumei poți ridica atent grafitul și poți crea:
+995|o dungă luminoasă;
+996|un mic reflex;
+997|o pată luminoasă moale.
+998|Nu face multe astfel de accente. Unul sau două reflexe bine plasate pot fi suficiente.
+1000|EXERCIȚIUL 27. CHEI
+1001|PASUL 1. STABILEȘTE LUNGIMEA TOTALĂ
+1002|Trasează o axă foarte ușoară pe lungimea cheii. Nu este obligatoriu să fie complet orizontală. Urmează înclinația obiectului real. Marchează:
+1003|un capăt;
+1004|celălalt capăt.
+1005|PASUL 2. GĂSEȘTE LĂȚIMEA
+1006|Compară lungimea totală cu partea cea mai lată a mânerului. Întreabă-te: <b>De câte ori încape lățimea în lungime?</b> Nu e nevoie să măsori exact.
+1007|PASUL 3. CONSTRUIEȘTE MÂNERUL
+1008|Privește ce formă are. Poate fi:
+1009|rotund;
+1010|oval;
+1011|dreptunghiular cu colțuri rotunjite;
+1012|neregulat.
+1013|Mai întâi simplifică-l. Dacă este oval, începe cu un oval. Dacă este mai dreptunghiular, folosește un dreptunghi cu colțuri rotunjite. Apoi corectează conturul.
+1014|PASUL 4. ADAUGĂ ORIFICIUL
+1015|Nu-l pune din memorie. Privește:
+1016|cât de mare este;
+1017|unde se află;
+1018|ce distanță este până la conturul exterior.
+1019|Aici folosește spațiul negativ.
+1020|PASUL 5. CONSTRUIEȘTE TIJA
+1021|Din mâner trage două linii lungi. Verifică:
+1022|se depărtează la fel una de alta;
+1023|există o ușoară îngustare;
+1024|tija este centrată față de mâner.
+1025|Nu presupune că este perfect dreptunghiulară. Observă cheia concretă.
+1026|PASUL 6. LASĂ DINȚII LA FINAL
+1027|Deocamdată desenează capătul zimțat ca pe o formă generală simplă. Îl poți încadra într-un dreptunghi. Așa vei ști:
+1028|lungimea lui totală;
+1029|înălțimea totală.
+1030|Abia după aceea vom adăuga micile schimbări.
+1031|PASUL 7. OBSERVĂ DINȚII CA PE O SUCCESIUNE
+1032|Acum mărește atenția. Nu te gândi: <b>„Aici trebuie să fie câțiva dinți.”</b> Privește succesiunea concretă. De exemplu: <b>porțiune scurtă → în jos → lungă → în sus → scurtă → din nou în jos</b>.
+1033|PASUL 8. MARCHEAZĂ PUNCTELE IMPORTANTE
+1034|Înainte să unești dinții, pune puncte mici în locurile unde conturul își schimbă direcția. De exemplu:
+1035|începutul primei crestături;
+1036|punctul cel mai adânc;
+1037|vârful următor;
+1038|a doua crestătură.
+1039|Apoi unește-le.
+1040|PASUL 9. COMPARĂ ÎNĂLȚIMILE
+1041|Nu toți dinții sunt la fel. Verifică:
+1042|care este cel mai înalt;
+1043|care este cel mai scund;
+1044|care porțiune este cea mai lungă;
+1045|cât de adânci sunt crestăturile.
+1046|Nu e nevoie să-i copiezi cu precizie tehnică. Dar ritmul general trebuie să semene cu modelul.
+1047|PASUL 10. FOLOSEȘTE SPAȚIUL NEGATIV
+1048|Privește golurile mici dintre crestături. Și ele pot fi privite ca forme.
+1049|În loc de: <b>„Cum desenez acest dinte?”</b> întreabă: <b>„Ce formă are spațiul gol de lângă el?”</b>
+1050|PASUL 11. PRIVEȘTE METALUL CA PE NIȘTE FORME TONALE
+1051|Ca și lingura, cheia este din metal. Dar suprafața ei mică înseamnă că reflexiile vor fi mai mărunte. Nu încerca să copiezi fiecare punct luminos. Mijește ochii și găsește:
+1052|porțiunea cea mai luminoasă;
+1053|pe cea mai întunecată;
+1054|unul sau două tonuri medii.
+1055|PASUL 12. ARATĂ GROSIMEA
+1056|Cheia nu este o foaie complet plată. Are o mică grosime. Dacă o privești dintr-un unghi ușor, poți vedea o margine laterală îngustă. Această margine este adesea:
+1057|mai închisă;
+1058|sau mai deschisă,
+1059|în funcție de lumină. Adaug-o doar acolo unde o vezi cu adevărat.
+1061|PASUL 13. ADAUGĂ REFLEXIILE LUMINOASE ȘI ÎNTUNECATE
+1062|Și orificiul are lumină și umbră. Adaugă umbra de contact și umbra purtată.
+1063|PASUL 14. STABILEȘTE CE ESTE ÎN FAȚĂ ȘI CE ESTE ÎN SPATE
+1064|La cheile care se suprapun, unele linii vor dispărea în spatele altor obiecte. Nu desena totul transparent.
+1065|Dacă cheia A este peste cheia B, conturul lui B trebuie să se întrerupă acolo unde este acoperit. Asta creează imediat adâncime.
+1066|PASUL 15. DESENEAZĂ INELUL
+1067|Inelul brelocului arată adesea ca:
+1068|un cerc;
+1069|o elipsă;
+1070|două cercuri aproape paralele, din cauza grosimii metalului.
+1071|Nu-l complica. Mai întâi găsește ovalul mare. Apoi arată grosimea.
+1072|EXERCIȚIUL 28. OCHELARI DE SOARE
+1073|PASUL 1. TRASEAZĂ O AXĂ ORIZONTALĂ COMUNĂ
+1074|Trage o linie foarte ușoară prin centrul aproximativ al celor două lentile. Ea te va ajuta să compari:
+1075|înălțimea;
+1076|înclinația;
+1077|poziția lor.
+1078|Dacă ochelarii sunt ușor rotiți, linia poate fi înclinată. Nu o forța să fie perfect orizontală.
+1079|PASUL 2. GĂSEȘTE CENTRUL DINTRE CELE DOUĂ LENTILE
+1080|Marchează locul punții. El va fi reperul pentru tot obiectul. De la el poți compara:
+1081|cât de departe este rama din stânga;
+1082|cât de departe este cea din dreapta;
+1083|dacă una pare mai îngustă din cauza perspectivei.
+1085|PASUL 3. STABILEȘTE LĂȚIMEA TOTALĂ
+1086|Marchează:
+1087|punctul cel mai din stânga al ramei;
+1088|cel mai din dreapta.
+1089|Acum știi deja cât de lată va fi toată imaginea. Apoi marchează:
+1090|punctul cel mai înalt;
+1091|cel mai de jos.
+1092|Așa creezi un cadru invizibil în jurul întregului obiect.
+1093|PASUL 4. SIMPLIFICĂ PRIMA LENTILĂ
+1094|Nu începe cu conturul decorativ exact. Privește forma generală. Ea poate fi aproximativ:
+1095|un oval;
+1096|un dreptunghi cu colțuri rotunjite;
+1097|un trapez;
+1098|o picătură;
+1099|un cerc.
+1100|PASUL 5. SIMPLIFICĂ A DOUA LENTILĂ
+1101|Fă același lucru și pe cealaltă parte. Dar nu o copia mecanic. Compară cu modelul real. Dacă o lentilă este mai departe de tine, ea poate părea:
+1102|mai îngustă;
+1103|puțin mai mică;
+1104|cu altă înclinație.
+1105|PASUL 6. ADAUGĂ PUNTEA
+1106|Privește cum sunt legate cele două rame. Puntea poate fi:
+1107|o curbă subțire;
+1108|o formă groasă de plastic;
+1109|două linii metalice;
+1110|o legătură aproape dreaptă.
+1111|Mai întâi găsește:
+1112|locul de prindere de rama din stânga;
+1113|locul de prindere de cea din dreapta.
+1114|Apoi unește-le.
+1115|Nu desena puntea ca pe o linie oarecare între lentile.
+1116|PASUL 7. CONSTRUIEȘTE RAMA EXTERIOARĂ
+1117|Acum corectează formele simplificate după ochelarii adevărați. Observă:
+1118|curba de sus;
+1119|marginea laterală;
+1120|curba de jos;
+1121|locurile unde rama devine mai groasă.
+1122|PASUL 8. ARATĂ GROSIMEA RAMEI
+1123|Rama nu este doar o linie în jurul lentilei. Are lățime. Desenează-i conturul interior.
+1124|Obții: <b>contur exterior + contur interior = ramă cu grosime</b>.
+1125|Compară grosimea. În unele locuri poate fi:
+1126|la fel;
+1127|mai lată;
+1128|mai subțire.
+1129|PASUL 9. GĂSEȘTE PUNCTELE DE PRINDERE ALE BRAȚELOR
+1130|Nu desena brațele imediat de la capete.
+1131|PASUL 10. STABILEȘTE DIRECȚIA FIECĂRUI BRAȚ
+1132|Privește atent. Unul poate merge:
+1133|înapoi;
+1134|ușor spre exterior;
+1135|aproape orizontal pe foaie.
+1136|Celălalt poate fi văzut dintr-un unghi foarte diferit. Fă o linie centrală ușoară pentru fiecare braț. Mai întâi direcția, apoi grosimea.
+1137|PASUL 11. ADAUGĂ GROSIMEA BRAȚELOR
+1138|În jurul liniei centrale adaugă un al doilea contur. Nu le face prea groase. Compară-le lățimea cu rama. Dacă brațul este subțire, din metal, grosimea poate fi foarte mică.
+1139|PASUL 12. ARATĂ SUPRAPUNEREA
+1140|Un braț poate:
+1141|să treacă în spatele lentilei;
+1142|să fie parțial ascuns;
+1143|să se intersecteze vizual cu celălalt.
+1144|Nu desena toate liniile prin obiect. Când o parte este în spate, conturul ei trebuie să se întrerupă.
+1145|PASUL 13. STABILEȘTE TONUL GENERAL AL LENTILELOR
+1146|PASUL 14. NU DISTRUGE TRANSPARENȚA
+1147|Dacă întuneci lentila până la negru compact peste tot, ea va arăta ca o placă opacă. Lasă variații.
+1148|PASUL 15. ADAUGĂ REFLEXIILE
+1149|PASUL 16. LASĂ REFLEXELE CELE MAI LUMINOASE ȘI ADAUGĂ REFLEXIILE ÎNTUNECATE
+1150|PASUL 17. ARATĂ PĂRȚILE DIN SPATELE LENTILEI
+1151|PASUL 18. DĂ VOLUM RAMEI
+1152|EXERCIȚIUL 29. CĂȘTI
+1153|PASUL 1. STABILEȘTE LĂȚIMEA ȘI ÎNĂLȚIMEA TOTALĂ
+1154|Marchează foarte ușor:
+1155|punctul cel mai din stânga;
+1156|cel mai din dreapta;
+1157|cel mai de sus;
+1158|cel mai de jos.
+1159|PASUL 2. TRASEAZĂ O AXĂ CENTRALĂ COMUNĂ
+1160|Dacă căștile sunt aproximativ cu fața spre tine, pune o axă verticală ușoară prin mijloc. Ea te va ajuta să compari:
+1161|jumătatea stângă;
+1162|jumătatea dreaptă.
+1163|Dacă obiectul este rotit, axa poate să nu împartă părțile vizibile perfect simetric.
+1164|PASUL 3. AȘAZĂ CELE DOUĂ CUPE PRINCIPALE
+1165|Desenează două ovale sau cercuri foarte ușoare. Nu le detalia. Verifică:
+1166|distanța dintre ele;
+1167|înălțimea;
+1168|lățimea;
+1169|dacă sunt la același nivel;
+1170|dacă una pare mai mică din cauza perspectivei.
+1172|PASUL 4. GĂSEȘTE CENTRELE CUPELOR
+1173|Pune un mic punct ajutător în centrul aproximativ al fiecăreia. Asta te va ajuta la:
+1174|pernițele interioare;
+1175|cercurile decorative;
+1176|verificarea simetriei.
+1177|PASUL 5. DESENEAZĂ ARCUL MARE
+1178|Acum treci la banda de deasupra capului. Gândește-te mai întâi la ea ca la o singură linie centrală mare și curbată. Ea leagă cele două părți. Nu desena imediat grosimea.
+1179|PASUL 6. ADAUGĂ GROSIMEA BENZII
+1180|Acum desenează un al doilea arc, care îl urmează pe primul. Obții: <b>margine exterioară + margine interioară</b>.
+1181|PASUL 7. UNEȘTE BANDA CU CUPELE
+1182|Privește cum se leagă de fapt construcția. La unele căști există:
+1183|o legătură directă;
+1184|un mic cadru metalic;
+1185|o articulație;
+1186|un suport dreptunghiular.
+1187|PASUL 8. COMPARĂ CUPELE
+1188|PASUL 9. ADAUGĂ PERNIȚELE
+1189|Majoritatea căștilor mari au o perniță moale în jurul părții pentru ureche.
+1190|Ea poate fi redată printr-un <b>al doilea oval interior</b>. Desenează-l în interiorul cupei.
+1191|PASUL 10. ARATĂ MOLICIUNEA PERNIȚEI
+1192|Partea moale nu este o ramă tare de plastic. Conturul poate fi:
+1193|ușor neregulat;
+1194|mai rotunjit;
+1195|mai moale.
+1196|PASUL 11. ADAUGĂ REGLAJELE
+1197|Dacă căștile au mecanisme vizibile de reglare a mărimii, simplifică-le. Pot arăta ca:
+1198|o bandă dreptunghiulară îngustă;
+1199|o mică piesă metalică;
+1200|o serie de gradații scurte.
+1201|Mai întâi desenează forma mare. Gradațiile vin abia la final.
+1202|PASUL 12. ARATĂ GROSIMEA CUPELOR
+1203|Cupa nu este un cerc plat. Are un perete lateral. Dacă o privești dintr-un unghi, se pot vedea:
+1204|suprafața ovală din față;
+1205|grosimea laterală.
+1206|PASUL 13. STABILEȘTE DIRECȚIA GENERALĂ A LUMINII
+1207|EXERCIȚIUL 30. UN ADIDAS
+1208|PASUL 1. STABILEȘTE LUNGIMEA TOTALĂ
+1209|Trasează o linie foarte ușoară, care arată direcția aproximativă a pantofului. Ea poate merge:
+1210|ușor în sus;
+1211|aproape orizontal;
+1212|ușor în jos,
+1213|după model.
+1214|Marchează:
+1215|vârful degetelor;
+1216|capătul călcâiului.
+1217|PASUL 2. STABILEȘTE ÎNĂLȚIMEA TOTALĂ
+1218|PASUL 3. DESENEAZĂ FORMA EXTERIOARĂ MARE
+1219|Cu linii foarte ușoare, conturează silueta generală. Nu adăuga încă:
+1220|șireturi;
+1221|cusături;
+1222|panouri;
+1223|logo.
+1224|PASUL 4. SEPARĂ TALPA
+1225|Talpa este una dintre cele mai importante părți. Mai întâi găsește-i limita de sus. Ea separă: <b>partea de sus a pantofului</b> de <b>talpă</b>. Desenează-o ca pe o linie lungă, care urmează forma pantofului.
+1226|PASUL 5. ARATĂ GROSIMEA TĂLPII
+1227|Acum desenează-i marginea de jos. Obții: <b>linia de sus + linia de jos = grosimea tălpii</b>. Nu o face la fel de groasă peste tot, dacă modelul real nu este așa. La mulți adidași:
+1228|călcâiul este mai gros;
+1229|partea din mijloc mai subțire;
+1230|vârful se ridică ușor.
+1232|PASUL 6. GĂSEȘTE MASA MARE DE SUS
+1233|Deasupra tălpii ai corpul principal al pantofului. Simplifică-l ca pe o singură formă mare, neregulată. Nu te gândi încă la panourile separate. Privește:
+1234|cum se ridică de la degete;
+1235|unde atinge înălțimea maximă;
+1236|cum coboară spre călcâi.
+1237|PASUL 7. SEPARĂ ZONA DEGETELOR
+1238|Partea din față are de obicei o formă mai lină și mai joasă. O poți privi în gând ca pe: <b>un oval turtit sau o pană rotunjită</b>. Marchează limita unde ea trece în partea din mijloc.
+1239|PASUL 8. GĂSEȘTE CĂLCÂIUL
+1240|Călcâiul este de obicei mai vertical și mai rigid. Îl poți simplifica ca:
+1241|un dreptunghi rotunjit;
+1242|o formă verticală ușor înclinată.
+1243|Verifică:
+1244|cât de înalt este;
+1245|cât de lat este;
+1246|dacă se înclină înainte sau înapoi.
+1247|PASUL 9. GĂSEȘTE LIMBA
+1248|Limba este o formă mare, care stă adesea sub șireturi. Nu o desena ca pe un detaliu mic. Ea are:
+1249|înălțime;
+1250|lățime;
+1251|înclinație.
+1252|PASUL 10. ADAUGĂ DESCHIDEREA PANTOFULUI
+1253|Deschiderea de sus este o formă negativă importantă. Privește spațiul gol dinăuntru. El poate arăta ca:
+1254|un oval;
+1255|o picătură neregulată;
+1256|o curbă alungită.
+1257|PASUL 11. ADAUGĂ PANOURILE PRINCIPALE
+1258|Acum poți începe să împarți partea de sus. Caută 3-5 dintre cele mai mari panouri. De exemplu:
+1259|zona din față;
+1260|panoul lateral;
+1261|zona din jurul șireturilor;
+1262|călcâiul.
+1263|PASUL 12. CONSTRUIEȘTE ZONA ȘIRETURILOR
+1264|Nu începe cu șireturile însele. Mai întâi găsește cele două laturi între care sunt întinse.
+1265|Acestea pot fi:
+1266|două rânduri de găuri;
+1267|două linii înclinate;
+1268|două panouri.
+1269|Așază-le.
+1270|PASUL 13. MARCHEAZĂ GĂURILE
+1271|Nu le desena încă pe toate ca pe niște cerculețe perfecte. Mai întâi pune puncte mici acolo unde se află.
+1272|PASUL 14. ADAUGĂ ȘIRETURILE CA LINII
+1273|Acum unește găurile corespunzătoare. Nu desena mecanic: <b>X, X, X, X</b> dacă modelul nu arată exact așa.
+1274|PASUL 15. ADAUGĂ CAPETELE LIBERE
+1275|Dacă există șireturi atârnând, lasă-le pentru final. Sunt ca niște cabluri mici. Le poți desena dintr-o singură mișcare lină. Nu le face prea groase.
+1276|PASUL 16. STABILEȘTE DIRECȚIA LUMINII, CONSTRUIEȘTE TONURILE MARI
+1277|PASUL 17. ADAUGĂ CUSĂTURILE
+1278|Cusăturile vin aproape la final. Nu le desena peste tot. Alege câteva caracteristice. Le poți arăta prin:

@@ -1,0 +1,251 @@
+681|PASUL 9. SCHIMBĂ ÎNĂLȚIMEA LUMINII
+682|Fă un experiment cu lampa. Pune-o sus, deasupra obiectului. Ce se întâmplă?
+683|Umbra devine de obicei:
+684|mai scurtă;
+685|mai aproape de obiect.
+686|Acum coboară lampa mai jos. Umbra se lungește. Aceasta este o legătură foarte importantă: <b>Lumină sus → umbră mai scurtă. Lumină jos → umbră mai lungă</b>.
+687|EXERCIȚIUL 20. UN MĂR CU LUMINI ȘI UMBRE
+688|La prima vedere mărul seamănă cu o sferă. Dar dacă îl privești atent, vei observa că nu este perfect rotund. Are:
+689|o formă ușor turtită;
+690|o adâncitură în jurul codiței;
+691|lățimi diferite sus și jos;
+692|mici denivelări;
+693|asimetrie.
+694|PASUL 1. STABILEȘTE MĂRIMEA
+695|Marchează foarte ușor:
+696|punctul cel mai de sus;
+697|cel mai de jos;
+698|cel mai din stânga;
+699|cel mai din dreapta.
+700|Apoi compară: <b>lățimea față de înălțime</b>.
+702|PASUL 2. DESENEAZĂ FORMA DE BAZĂ
+703|Apăsând foarte ușor creionul, fă conturul general. Poți începe mai întâi cu un cerc sau un oval. Apoi corectează-l după mărul real. De exemplu:
+704|adâncește ușor partea de sus;
+705|fă o parte puțin mai plină;
+706|turtește ușor fundul;
+707|schimbă lățimea.
+708|PASUL 3. ADAUGĂ ADÂNCITURA DIN JURUL CODIȚEI
+709|Privește partea de sus. De obicei codița nu iese pur și simplu dintr-o suprafață plană. Ea stă într-o mică adâncitură. Arată această schimbare cu câteva curbe foarte ușoare. Nu contura o gaură mare. Doar sugerează forma.
+710|PASUL 4. ADAUGĂ CODIȚA
+711|Desenează codița cu o formă simplă. Verifică:
+712|înclinația;
+713|lungimea;
+714|grosimea.
+715|PASUL 5. GĂSEȘTE LOCUL CEL MAI LUMINOS
+716|Privește unde cade lumina cel mai puternic. Lasă acel loc alb sau aproape alb.
+717|PASUL 6. ADAUGĂ CEL MAI DESCHIS TON DE GRI
+718|În jurul zonei luminoase începe să hașurezi foarte ușor. Apăsarea trebuie să fie minimă. Nu umple tot mărul deodată. Poți folosi:
+719|mișcări circulare mici;
+720|hașuri curbe ușoare;
+721|linii scurte care se suprapun.
+722|PASUL 7. CONSTRUIEȘTE SEMITONURILE
+723|Continuă spre zonele care primesc mai puțină lumină. Aici folosește puțin mai mult grafit. Trebuie să ai o schimbare lină: <b>luminos → gri deschis → gri mediu</b>. Nu face „benzi” separate. Mărul este rotunjit. De aceea tonurile trebuie să treacă treptat unul în altul.
+724|PASUL 8. GĂSEȘTE UMBRA PROPRIE
+725|Privește partea mărului întoarsă departe de lampă. Acolo vei vedea o zonă întunecată mai mare. Aceasta este umbra proprie. Nu o desena ca pe o pată neagră plată. Și ea are:
+726|părți mai deschise;
+727|părți mai închise;
+728|treceri line.
+729|EXERCIȚIUL 21. O FOAIE DE HÂRTIE MOTOTOLITĂ
+730|PASUL 1. PRIVEȘTE CU OCHII MIJIȚI
+731|Înainte să desenezi, mijește ușor ochii. Asta va reduce detaliile. Pliurile nu vor mai părea atât de complicate. Vei începe să vezi câteva zone mari:
+732|o pată luminoasă mare;
+733|o zonă medie mare;
+734|una sau două zone foarte întunecate.
+735|PASUL 2. UITĂ CĂ ESTE HÂRTIE
+736|PASUL 3. AȘAZĂ PLIURILE MARI
+737|Cu câteva linii foarte ușoare, marchează doar cele mai importante schimbări din interior.
+738|PASUL 4. GĂSEȘTE CELE TREI GRUPURI TONALE PRINCIPALE
+739|PASUL 5. LASĂ ZONELE LUMINOASE GOALE
+740|Nu începe cu cel mai închis. Mai întâi hotărăște ce locuri vor rămâne albul foii. Acestea sunt părțile cele mai puternic luminate. Nu e nevoie ca toate locurile luminoase să fie complet albe. Dar pe cele mai luminoase lasă-le neatinse.
+741|PASUL 6. UMPLE TONURILE MEDII
+742|PASUL 7. ADAUGĂ ZONELE ÎNTUNECATE MARI
+743|PASUL 8. CAUTĂ MARGINILE TARI
+744|Acum începe să examinezi locurile unde un ton trece în altul. Unele treceri sunt foarte bruște. De exemplu, un pliu puternic poate crea: <b>plan luminos | plan întunecat</b> cu o margine clară între ele. Aceasta este o trecere tare. Nu o înmuia prea mult.
+745|PASUL 9. CAUTĂ TRECERILE MOI
+746|În alte locuri hârtia se poate curba ușor, în loc să se îndoaie brusc. Acolo tonul se schimbă treptat: <b>luminos → mediu → întunecat.</b> Aceasta este o trecere moale.
+747|PASUL 10. FOLOSEȘTE HAȘURI DUPĂ PLAN
+748|Urmărește direcția fiecărei suprafețe mari. Poți orienta ușor hașurile de-a lungul ei. De exemplu: dacă un pliu merge în diagonală, și hașurile pot urma această direcție generală.
+749|PASUL 11. NU DESENA TOATE MARGINILE HÂRTIEI
+750|Multe dintre pliuri nu au o linie neagră reală.
+751|PASUL 12. CONSTRUIEȘTE ADÂNCITURILE PROFUNDE
+752|Unele locuri dintre pliuri pot fi foarte întunecate. Acolo lumina aproape nu ajunge.
+753|Aceste mici accente întunecate sunt importante. Dar folosește cel mai închis ton doar acolo unde îl vezi cu adevărat. Dacă faci prea multe locuri negre, desenul își va pierde ierarhia.
+755|EXERCIȚIUL 22. MINI NATURĂ STATICĂ
+756|Natura statică este un desen sau o pictură cu obiecte nemișcate, aranjate într-o compoziție comună.
+757|PASUL 1. FOLOSEȘTE O SINGURĂ SURSĂ DE LUMINĂ
+758|Pune lampa <b>sus în stânga</b>. Stinge sau redu celelalte lămpi puternice, dacă poți.
+759|Privește trei obiecte. Observă cum aceeași lumină creează un efect diferit pe forme diferite.
+760|PASUL 2. PRIVEȘTE SCENA CA PE UN ÎNTREG
+761|Înainte să desenezi, nu privi obiectele separat, unul câte unul. Privește tot grupul.
+762|Pune-ți întrebări: <b>Care este cel mai înalt obiect? Care este cel mai lat? Care este cel mai aproape de mine? Care este cel mai în spate? Unde se află zona cea mai luminoasă? Unde este cea mai întunecată? Care umbră este cea mai lungă?</b>
+763|PASUL 3. STABILEȘTE MĂRIMEA GENERALĂ A COMPOZIȚIEI
+764|Imaginează-ți un dreptunghi care cuprinde toate cele trei obiecte. Nu e nevoie să-l desenezi. Doar marchează foarte ușor:
+765|punctul cel mai de sus;
+766|cel mai de jos;
+767|cel mai din stânga;
+768|cel mai din dreapta.
+769|PASUL 4. NU TERMINA UN SINGUR OBIECT PÂNĂ LA CAPĂT
+770|Dacă faci asta, poți obține ușor trei obiecte cu mărimi și raporturi diferite. Lucrează la toate trei <b>în același timp</b>.
+771|PASUL 5. TRASEAZĂ CELE MAI MARI VOLUME GEOMETRICE
+772|Simplifică obiectele.
+773|PASUL 6. COMPARĂ MĂRIMILE
+774|Privește obiectele reale. Nu e nevoie să măsori cu rigla.
+775|PASUL 7. VERIFICĂ DISTANȚELE
+776|Nu privi doar mărimile. Privește spațiul gol dintre obiecte.
+777|PASUL 8. CONSTRUIEȘTE SUPRAPUNEREA
+778|PASUL 9. ADAUGĂ DETALIILE CARACTERISTICE
+779|Acum poți adăuga doar părțile distinctive principale. Încă nu adăuga modele, inscripții sau texturi.
+781|PASUL 10. GĂSEȘTE OBIECTUL SAU ZONA CEA MAI LUMINOASĂ
+782|Lasă acel loc aproape alb. El va fi reperul pentru toată scala tonală
+783|PASUL 11. GĂSEȘTE LOCUL CEL MAI ÎNTUNECAT
+784|Nu face toate umbrele atât de închise. Păstrează cel mai profund ton pentru o suprafață mică. Astfel desenul va avea un contrast mai bun.
+785|PASUL 12. ÎMPARTE SCENA ÎN GRUPURI TONALE MARI
+786|PASUL 13. ÎNCEPE CU TONURILE MEDII
+787|PASUL 14. ADAUGĂ UMBRELE DE CONTACT
+788|Fiecare obiect atinge masa. Sub fiecare trebuie să existe o umbră de contact. Dar nu e nevoie să fie la fel.
+789|PASUL 15. ADAUGĂ UMBRELE PURTATE
+790|Acum observă cum fiecare obiect aruncă o umbră. Pentru că lumina este comună, umbrele trebuie să meargă aproximativ în aceeași direcție.
+791|PASUL 16. ADAUGĂ PUȚINE DETALII
+793|PARTEA a III-a - OBIECTELE DIN JURUL TĂU
+794|Nu e nevoie să cauți modele speciale. Următoarele tale desene sunt deja în jurul tău.
+795|EXERCIȚIUL 23. O CARTE
+796|PASUL 1. GĂSEȘTE CELE PATRU COLȚURI PRINCIPALE
+797|Privește coperta de sus. Vezi patru colțuri principale. Marchează-le foarte ușor pe foaie. Nu te grăbi să le unești. Compară:
+798|care este mai sus;
+799|care este mai jos;
+800|care distanță este mai mare;
+801|sub ce înclinație merg marginile.
+802|PASUL 2. UNEȘTE PUNCTELE
+803|Unește cele patru puncte cu linii ușoare. Obții forma copertei de sus. Dar pe foaie probabil nu va arăta ca un dreptunghi perfect. Este normal. Din cauza perspectivei:
+804|unele margini par mai lungi;
+805|altele mai scurte;
+806|unele se înclină mai mult.
+807|PASUL 3. ADAUGĂ GROSIMEA
+808|Acum privește marginile laterale vizibile. Din colțurile de jos sau din cele din față ale copertei coboară linii scurte. Ele arată grosimea cărții. Apoi unește-le.
+809|PASUL 4. VERIFICĂ PERSPECTIVA
+810|Privește marginile care merg în aceeași direcție pe cartea reală. În desen, ele trebuie să pară legate logic. Încă nu e nevoie să folosești puncte de fugă. Dar evită ca:
+811|o margine să se încline în sus;
+812|o altă margine paralelă să se încline puternic în jos fără motiv.
+813|PASUL 5. ARATĂ PAGINILE
+814|Acum cartea are deja un volum general. Poți adăuga diferența dintre:
+815|copertă;
+816|pagini.
+817|Dacă vezi blocul de pagini, fă o linie interioară puțin mai înăuntru față de marginea exterioară. Așa vei arăta grosimea copertei. Nu desena fiecare pagină. Sunt suficiente:
+818|o limită principală;
+819|câteva linii foarte fine pe margine.
+820|PASUL 6. ADAUGĂ COTORUL
+821|Dacă cotorul se vede, observă-i forma. La unele cărți este:
+822|drept;
+823|ușor rotunjit;
+824|gros;
+825|foarte subțire.
+826|Nu-l desena automat ca pe o dungă neagră dreaptă.
+827|PASUL 7. GĂSEȘTE PLANUL CEL MAI LUMINOS
+828|Privește de unde vine lumina. Dacă lampa este sus în stânga, coperta de sus va fi probabil printre cele mai luminoase părți. Dar nu presupune, ci observă. Lasă zona cea mai luminoasă albă sau aproape albă.
+829|PASUL 8. DĂ UN TON DIFERIT PLANURILOR DIFERITE
+830|PASUL 9. DIFERENȚIAZĂ COPERTA DE PAGINI
+831|Dacă paginile sunt mai deschise decât coperta, folosește asta:
+832|copertă închisă;
+833|bloc de pagini deschis.
+834|Sau invers. Nu te gândi doar la culoare. Compară tonurile reale. Chiar și paginile albe pot fi destul de închise, dacă sunt în umbră.
+836|PASUL 10. ADAUGĂ UMBRA DE CONTACT
+837|Privește locul unde cartea stă pe masă. Chiar sub unele margini poate exista o umbră subțire și închisă. Aceasta este umbra de contact. Ea ajută cartea să arate ca și cum stă cu adevărat pe suprafață. Nu contura uniform toată latura de jos. Observă unde umbra este cea mai puternică.
+838|PASUL 11. DESENEAZĂ UMBRA PURTATĂ
+839|Dacă lampa este în stânga, umbra va fi orientată spre partea opusă.
+840|Cartea este un obiect jos și plat. De aceea umbra ei purtată este adesea relativ aproape de ea. Forma poate fi:
+841|geometrică;
+842|alungită;
+843|cu margini clare aproape de carte.
+844|Nu o contura cu o linie neagră. Construiește-o din ton.
+845|EXERCIȚIUL 24. O STICLĂ
+846|PASUL 1. TRASEAZĂ AXA CENTRALĂ
+847|Fă o linie verticală foarte ușoară. Ea trebuie să fie aproximativ cât de înaltă va fi sticla. Nu apăsa. Este o linie ajutătoare. Ea împarte obiectul în:
+848|jumătatea stângă;
+849|jumătatea dreaptă.
+850|PASUL 2. MARCHEAZĂ PUNCTUL CEL MAI DE SUS ȘI CEL MAI DE JOS
+851|Pune o liniuță mică la capătul de sus al axei. Acesta este vârful sticlei. Apoi marchează punctul cel mai de jos. Acum știi deja înălțimea totală. Înainte să adaugi lățimea, privește obiectul real.
+852|PASUL 3. GĂSEȘTE PARTEA CEA MAI LATĂ
+853|Unde este sticla cea mai lată? De obicei acesta este corpul principal. Fă o linie ajutătoare orizontală foarte ușoară la această înălțime. De la axa centrală, măsoară o distanță aproximativ egală spre stânga și spre dreapta.
+854|Marchează două puncte. Acestea sunt limitele exterioare ale sticlei în zona cea mai lată.
+855|PASUL 4. GĂSEȘTE LĂȚIMEA GÂTULUI
+856|Privește gâtul. El este mult mai îngust. Fă o altă linie orizontală ușoară. Marchează:
+857|partea stângă;
+858|partea dreaptă.
+859|Compară-le față de axa centrală. Nu te baza doar pe senzație. Caută simetria.
+860|PASUL 5. STABILEȘTE LOCUL UMERILOR
+861|Umerii sunt trecerea dintre corpul lat și gâtul îngust. Aceasta este una dintre cele mai caracteristice părți ale sticlei. La unele sticle trecerea este:
+862|foarte lină;
+863|rotunjită.
+864|La altele:
+865|mai bruscă;
+866|aproape colțuroasă.
+867|Marchează înălțimea la care corpul începe să se îngusteze.
+868|PASUL 6. CONSTRUIEȘTE CONTURUL STÂNG ȘI DREPT ÎN ACELAȘI TIMP
+869|Începe din partea de jos. Fă o mică porțiune din conturul stâng. Apoi desenează porțiunea corespunzătoare din dreapta. Apoi continuă în sus: <b>stânga → dreapta → stânga → dreapta</b>. Este mult mai bine decât să termini întâi toată partea stângă și abia apoi să încerci s-o copiezi.
+870|PASUL 7. CONSTRUIEȘTE CORPUL
+871|Dacă sticla are laturi aproape drepte, nu le face complet mecanice. Privește obiectul real. Poate exista:
+872|o ușoară lărgire;
+873|o îngustare spre fund;
+874|o curbă aproape imperceptibilă.
+875|PASUL 8. CONSTRUIEȘTE UMERII
+876|Aici treci de la partea lată la cea îngustă. Folosește o mișcare lină. Nu desena umerii ca pe două semicercuri întâmplătoare. Privește:
+877|cât de sus începe îngustarea;
+878|cât de repede se apropie de gât;
+879|dacă curba este moale sau mai bruscă.
+880|PASUL 9. CONSTRUIEȘTE GÂTUL
+881|După umeri, liniile pot deveni aproape verticale. Verifică: <b>Partea stângă și cea dreaptă a gâtului sunt la fel de departe de axa centrală?</b> Dacă nu, corectează ușor. Nu apăsa încă pe conturul final.
+882|PASUL 10. DESENEAZĂ DESCHIDEREA DE SUS
+883|Dacă vezi partea de sus a sticlei, deschiderea nu va arăta ca o linie dreaptă. Va arăta ca: <b>un oval</b>. Desenează un oval al cărui centru se află pe axa verticală. Verifică dacă jumătățile lui stângă și dreaptă sunt echilibrate.
+884|PASUL 11. ADAUGĂ FUNDUL
+885|Fundul sticlei este și el rotund în spațiu. De aceea marginea de jos poate avea o curbă ușoară. Nu este obligatoriu să vezi tot ovalul.
+887|EXERCIȚIUL 25. O CANĂ CU TOARTĂ
+888|PASUL 1. TRASEAZĂ O AXĂ CENTRALĂ
+889|Fă o linie verticală foarte ușoară prin locul unde va fi centrul cănii. Această linie te va ajuta să păstrezi:
+890|ovalul de sus;
+891|partea de jos;
+892|corpul
+893|aliniate.
+894|PASUL 2. STABILEȘTE ÎNĂLȚIMEA
+895|Marchează:
+896|punctul cel mai de sus;
+897|punctul cel mai de jos.
+898|Apoi compară înălțimea cu lățimea. Îți poți spune în gând: „<b>Cana este de aproximativ o dată și jumătate mai înaltă decât lată.</b>” Sau ce arată modelul concret.
+899|PASUL 3. DESENEAZĂ OVALUL DE SUS
+900|Marginea de sus este una dintre cele mai importante părți. Desenează un oval ușor în jurul axei centrale. Folosește o mișcare liberă. Poți face mai întâi câteva rotiri aproape invizibile, până găsești forma corectă. Nu face capetele ascuțite. Ovalul trebuie să fie:
+901|lin;
+902|simetric;
+903|centrat față de axă.
+904|PASUL 4. COBOARĂ LINIILE LATERALE
+905|Din partea stângă și din cea dreaptă a ovalului de sus, coboară contururile cănii. Nu presupune automat că sunt perfect verticale. Unele căni:
+906|se lărgesc ușor în sus;
+907|se îngustează spre fund;
+908|au laturi rotunjite.
+909|PASUL 5. CONSTRUIEȘTE FUNDUL
+910|Privește partea de jos. Rareori arată ca o linie perfect dreaptă. Adesea are o curbă ușoară. Îți poți imagina, constructiv, încă un oval. Dar în desenul terminat vei vedea de obicei doar arcul lui din față. Unește lin laturile cu fundul.
+911|PASUL 6. ARATĂ GROSIMEA MARGINII
+912|O cană adevărată nu este făcută dintr-o linie infinit de subțire. Are un perete. De aceea, în interiorul ovalului de sus desenează un al doilea oval, puțin mai mic.
+913|PASUL 7. ARATĂ INTERIORUL
+914|Pentru că privești cana puțin de sus, vezi o parte din suprafața ei interioară. Interiorul este de obicei mai închis decât partea exterioară cea mai puternic luminată. Adaugă un ton foarte ușor înăuntru. Dar încă nu-l termina.
+915|PASUL 8. GĂSEȘTE UNDE ÎNCEPE TOARTA
+916|Înainte să desenezi curba însăși, marchează două locuri pe corp:
+917|punctul de prindere de sus;
+918|punctul de prindere de jos.
+919|Verifică unde se află față de înălțimea cănii. De exemplu, partea de sus a toartei poate începe puțin sub margine, iar cea de jos - pe la mijloc sau mai jos.
+920|PASUL 9. GĂSEȘTE PUNCTUL CEL MAI EXTERIOR AL TOARTEI
+921|Privește cât de departe iese toarta din corp. Marchează foarte ușor acest punct extrem.
+922|PASUL 10. DESENEAZĂ CONTURUL EXTERIOR
+923|Unește cele trei repere cu o curbă lină. Nu o face din segmente mici. Fă mai întâi mișcarea în aer. Apoi trasează linia. Poate semăna cu:
+924|un C;
+925|un arc oval mare;
+926|o curbă mai colțuroasă,
+927|în funcție de cana concretă.
+928|PASUL 11. ADAUGĂ CONTURUL INTERIOR
+929|Toarta are grosime. De aceea desenează o a doua curbă în interiorul primei. Ea trebuie să urmeze forma generală, dar nu e nevoie să fie peste tot la o distanță perfect egală. Privește modelul. Adesea toarta este mai groasă:
+930|în jurul locurilor de prindere;
+931|în anumite curbe.
+932|PASUL 12. VERIFICĂ MĂRIMEA TOARTEI
+933|PASUL 13. ARATĂ SUPRAPUNEREA
+934|Toarta este prinsă de corp și o parte din ea se poate ascunde vizual în spatele cănii. Nu desena toate liniile prin corp. În locurile unde cana acoperă toarta, întrerupe conturul respectiv. Asta arată ce este:
+935|în față;
+936|în spate.
+937|Suprapunerea creează spațiu.

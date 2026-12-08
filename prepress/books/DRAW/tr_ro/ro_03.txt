@@ -1,0 +1,204 @@
+473|PASUL 2. ÎMPARTE SCALA ÎN CINCI PĂRȚI
+474|Trasează un dreptunghi lung. Împarte-l în <b>cinci câmpuri egale</b>. Ele vor reprezenta:
+475|<b>1 - alb; 2 - gri deschis; 3 - gri mediu; 4 - gri închis; 5 - cel mai închis</b>
+476|PASUL 3. ÎNCEARCĂ CU LINII PARALELE
+477|Trasează un pătrat mic. Umple-l doar cu linii diagonale paralele. Umple al doilea pătrat la fel, dar pune liniile mai aproape una de alta. Pe al treilea - și mai dens.
+478|Vei observa ceva important: tonul se poate schimba nu doar prin apăsare. Se poate schimba și prin <b>densitatea hașurilor</b>.
+479|PASUL 4. HAȘURARE ÎNCRUCIȘATĂ
+480|Fă un pătrat nou. Mai întâi adaugă linii într-o singură direcție: ///////
+481|Apoi, peste ele, adaugă un al doilea strat în direcția opusă: \\\\\\\
+482|Iese o rețea. Aceasta se numește <b>hașurare încrucișată</b>.
+483|PASUL 5. HAȘURARE CIRCULARĂ
+484|Acum fă un câmp mic din mișcări circulare foarte ușoare. Nu desena cerculețe separate, clar vizibile. Mișcă creionul în cercuri mici care se suprapun. Acest mod poate crea o suprafață mai moale.
+485|Încearcă trei câmpuri:
+486|luminos;
+487|mediu;
+488|întunecat.
+489|Controlează tonul prin apăsare și prin numărul de straturi.
+490|PASUL 6. ACELAȘI TON PE TOT CÂMPUL
+491|Trasează un pătrat de aproximativ 5 × 5 cm. Alege un ton de gri mediu. Încearcă să umpli tot pătratul uniform. Apoi privește:
+492|Există pete luminoase? Există porțiuni foarte închise? Se văd dungi bruște?
+493|EXERCIȚIUL 14. GRADIENT LIN
+494|<b>Ce este un gradient.</b> Imaginează-ți o minge albă, luminată dintr-o parte. Lumina pe ea nu se schimbă așa: <b>alb | gri | gri închis | negru</b>, cu linii clare între zone.
+495|În schimb, trecerea este treptată: <b>luminos → puțin mai închis → și mai închis → întunecat</b>. Fără un loc clar în care un ton se termină brusc și începe altul. Tocmai această trecere lină creează senzația de suprafață rotunjită.
+496|PASUL 1. FĂ UN CÂMP PENTRU GRADIENT
+497|Trasează un dreptunghi lung. De exemplu, de aproximativ: <b>15 cm lungime și 4 cm înălțime</b>. Mărimea nu trebuie să fie perfect exactă. Împarte-l în gând în trei zone principale: <b>luminoasă → medie → întunecată</b>. Nu trasa linii între ele.
+498|PASUL 2. STABILEȘTE DIRECȚIA
+499|Vom începe așa: <b>stânga = luminos; dreapta = întunecat</b>
+500|Capătul cel mai din stânga trebuie aproape să se contopească cu albul hârtiei. Cel mai din dreapta va fi cel mai închis. Între ele nu trebuie să existe granițe bruște.
+501|PASUL 3. ÎNCEPE DIN PARTEA LUMINOASĂ
+502|La capătul din stânga atinge foaia foarte ușor. Nu apăsa. Hașurile trebuie să fie atât de deschise încât aproape să nu se vadă. O mică parte din dreptunghi o poți lăsa chiar complet albă. Apoi începe treptat să crești apăsarea.
+503|PASUL 4. CONSTRUIEȘTE PARTEA DIN MIJLOC
+504|Când ajungi spre centrul dreptunghiului, tonul trebuie deja să se vadă clar. Dar încă nu trebuie să fie foarte închis. Lucrează cu o apăsare moderată. Păstrează hașurile:
+505|aproape una de alta;
+506|în aceeași direcție;
+507|liniștite;
+508|uniforme.
+509|PASUL 5. ÎNTUNECĂ TREPTAT
+510|Continuă spre capătul din dreapta. Crește apăsarea treptat. Poți adăuga și mai multe straturi.
+511|PASUL 6. CONSTRUIEȘTE CAPĂTUL CEL MAI ÎNCHIS
+512|Ultima parte trebuie să fie cea mai închisă. Dar nici aici nu apăsa creionul la maximum din primul moment. Fă câteva straturi. Acumulează grafitul treptat. Dacă folosești 2B sau 4B, îl poți folosi doar la capătul cel mai închis. Dar și trecerea spre el trebuie să fie lină.
+513|EXERCIȚIUL 15. SFERA
+514|PASUL 1. DESENEAZĂ UN CERC
+515|Desenează un cerc de mărime medie. Nu e nevoie să fie perfect. Nu face conturul exterior prea închis. El este doar o limită care te va ajuta să construiești forma.
+516|PASUL 2. STABILEȘTE DE UNDE VINE LUMINA
+517|Imaginează-ți că o lampă luminează din colțul din stânga sus. Fă o săgeată mică în afara cercului: <b>↘ lumină</b>. Este doar un reper. Dacă lumina vine din stânga sus, atunci:
+518|partea din stânga sus a sferei va fi mai luminoasă;
+519|partea opusă va fi mai întunecată;
+520|umbra purtată va fi orientată aproximativ spre dreapta și în jos.
+521|PASUL 3. NU TE GÂNDI DOAR LA „LUMINOS ȘI ÎNTUNECAT”
+522|Pe sferă nu există doar două zone. Există câteva trepte importante. Din partea luminoasă spre cea întunecată putem distinge, convențional:
+523|1. reflexul luminos;
+524|2. zona luminoasă;
+525|3. semitonul;
+526|4. granița dintre lumină și umbră;
+527|5. umbra proprie;
+528|6. un ton ușor luminos, reflectat în umbră.
+529|PASUL 4. LASĂ LOCUL CEL MAI LUMINOS
+530|În partea din stânga sus a sferei alege o zonă mică, care va rămâne foarte luminoasă. Nu o umple. Aceasta va fi partea cea mai puternic luminată. Dacă obiectul este mat, pata luminoasă poate fi moale și relativ mare. Dacă este lucios, poate fi mai mică și clară.
+531|PASUL 5. ADAUGĂ PRIMUL TON UȘOR
+532|Cu un creion HB începe să adaugi un strat foarte deschis în jurul zonei celei mai luminoase. Nu contura pata luminoasă cu o linie. Lasă tonul să apară treptat. Folosește:
+533|hașuri paralele ușoare;
+534|sau mici mișcări circulare.
+535|Nu apăsa. La început tonul trebuie să fie aproape invizibil.
+536|PASUL 6. CONSTRUIEȘTE SEMITONURILE
+537|Continuă spre partea din mijloc a sferei. Aici tonul trebuie să devină treptat mai închis. Folosește ce ai învățat la gradient: <b>luminos → puțin mai închis → mediu</b>
+538|Nu există o linie clară între aceste zone. Trecerea trebuie să fie lină. Imaginează-ți că lumina alunecă treptat pe suprafața rotunjită.
+539|PASUL 7. GĂSEȘTE LOCUL UNDE LUMINA SE TRANSFORMĂ ÎN UMBRĂ
+540|Când suprafața rotunjită începe să se întoarcă dinspre lumină, tonul se schimbă mai puternic. Această zonă este de obicei mai închisă decât tonurile medii. Dar nu desena o linie neagră tare. Este o <b>zonă</b>, nu un contur. La sferă, ea urmează curbura formei. De aceea și întunericul trebuie să se simtă rotunjit.
+541|PASUL 8. CONSTRUIEȘTE UMBRA PROPRIE
+542|Partea întoarsă dinspre lumină se află în umbra proprie. De exemplu, dacă lumina este în stânga sus, umbra proprie va fi mai ales în dreapta și jos. Adaugă treptat mai mult grafit. Poți folosi 2B pentru părțile mai închise. Dar nu transforma toată partea întunecată într-o singură pată neagră. Și în umbră există tonuri diferite.
+543|PASUL 9. NU FACE MARGINEA CEA MAI ÎNCHISĂ PESTE TOT
+544|Lasă tonul să definească marginea. Pe partea luminoasă, conturul poate fi:
+545|foarte ușor;
+546|moale;
+547|aproape să dispară.
+548|Pe partea întunecată poate fi mai clar. Astfel forma va arăta mult mai natural.
+550|PASUL 10. ADAUGĂ LUMINA REFLECTATĂ
+551|Acum observă partea de jos a laturii întunecate. La un obiect real vei vedea adesea că marginea întunecată cea mai din exterior nu este complet neagră. Lumina se poate reflecta din masă sau din mediul înconjurător și poate lumina ușor partea umbrită. Aceasta se numește <b>lumină reflectată</b> sau <b>reflex</b>. Lasă o zonă îngustă din umbră puțin mai deschisă.
+552|Dar atenție: ea nu trebuie să fie la fel de luminoasă ca partea luminată a sferei. Este lumină <b>în interiorul umbrei</b>.
+553|PASUL 11. ADAUGĂ SUPRAFAȚA
+554|Sfera trebuie să stea pe ceva. Trasează o suprafață orizontală foarte ușoară în spatele sau sub ea. Nu e nevoie să desenezi o masă întreagă. Arată doar că obiectul nu plutește în aer.
+555|EXERCIȚIUL 16. CUBUL
+556|Cubul este construit din <b>suprafețe plane</b>. De aceea, pe fiecare față a lui tonul este de obicei mult mai uniform.
+557|PASUL 1. DESENEAZĂ UN PĂTRAT
+558|Fă un pătrat de mărime medie. Lucrează cu linii foarte ușoare. Nu folosi rigla.
+559|PASUL 2. ADAUGĂ ADÂNCIME
+560|Din colțul din stânga sus, din cel din dreapta sus și din cel din dreapta jos, fă linii diagonale. Să fie aproximativ:
+561|cu aceeași înclinație;
+562|de aceeași lungime.
+563|Apoi unește-le capetele. Acum trebuie să vezi deja:
+564|fața din față;
+565|fața de sus;
+566|fața laterală din dreapta.
+567|PASUL 3. STABILEȘTE DE UNDE VINE LUMINA
+568|Imaginează-ți o lampă care se află: <b>sus în stânga și puțin în față</b>. Fă o săgeată mică în afara cubului. Acum întreabă-te:
+569|<b>Care față este cel mai mult întoarsă spre lumină?</b>
+570|De obicei aceasta va fi fața de sus. Ea va fi cea mai luminoasă.
+571|PASUL 4. STABILEȘTE CELE TREI TONURI PRINCIPALE
+572|Pentru primul cub vom folosi doar trei tonuri.
+573|<b>Fața de sus - ton deschis</b> <b>Fața din față - ton mediu</b> <b>Fața laterală - ton închis</b>
+574|PASUL 5. LASĂ FAȚA DE SUS LUMINOASĂ
+575|Fața de sus primește cea mai multă lumină. Poți:
+576|s-o lași aproape albă;
+577|sau să adaugi un ton foarte ușor.
+578|PASUL 6. ADAUGĂ UN TON MEDIU ÎN FAȚĂ
+579|Acum umple fața din față cu un ton de gri mediu. Folosește hașuri uniforme. Încearcă ca tot planul să aibă aproximativ aceeași valoare.
+580|PASUL 7. FĂ FAȚA LATERALĂ ÎNCHISĂ
+581|Folosește un ton mai închis pe fața din dreapta. Poți adăuga:
+582|mai multe straturi;
+583|o apăsare puțin mai puternică;
+584|un creion mai moale.
+585|Dar nu apăsa tare imediat. Construiește întunericul treptat. Când termini, trebuie să distingi clar: <b>luminos → mediu → întunecat</b> între cele trei planuri.
+587|EXERCIȚIUL 17. CILINDRUL
+588|Cilindrul are:
+589|o suprafață plană sus;
+590|o suprafață plană jos;
+591|o suprafață laterală rotunjită.
+592|De aceea pe el vei descoperi în același timp: <b>muchii clar definite</b> și <b>treceri line între lumină și umbră</b>.
+593|PASUL 1. ÎNCEPE CU OVALUL DE SUS
+594|Desenează un oval orizontal. Acest oval va fi partea de sus a cilindrului. Ține minte: dacă privești cilindrul de sus, dintr-un unghi, suprafața lui rotundă arată ca un <b>oval</b>.
+595|PASUL 2. COBOARĂ DOUĂ LINII LATERALE
+596|Din capătul stâng și din cel drept al ovalului, coboară două linii. Dacă cilindrul stă drept și îl privești din față, ele pot fi aproape verticale. Încearcă ca cele două linii să fie:
+597|aproximativ de aceeași lungime;
+598|paralele una cu cealaltă.
+599|PASUL 3. ADAUGĂ OVALUL DE JOS
+600|Unește capetele de jos cu încă un oval. El trebuie să urmeze aceeași direcție generală ca cel de sus. Partea ovalului de jos care este ascunsă în spatele cilindrului de obicei nu trebuie să se vadă în desenul terminat. De aceea, în varianta finală vom lăsa în principal curba din față. În schița de construcție însă poți desena ușor tot ovalul.
+601|PASUL 4. STABILEȘTE DIRECȚIA LUMINII
+602|Imaginează-ți că lumina vine: <b>din stânga sus</b>. Desenează o săgeată mică în afara formei. Această săgeată îți va aminti de logica tuturor tonurilor și umbrelor. Dacă lumina vine din stânga, partea stângă a cilindrului va fi mai luminoasă. Partea dreaptă va trece treptat în umbră.
+603|PASUL 5. LASĂ ZONA CEA MAI LUMINOASĂ
+604|Nu începe să colorezi tot cilindrul. Mai întâi hotărăște unde va fi zona verticală cea mai luminoasă. Cu lumina din stânga, ea poate fi ușor la stânga centrului. Las-o:
+605|albă;
+606|sau aproape albă.
+607|Nu este obligatoriu ca partea cea mai luminoasă să fie chiar lângă conturul exterior din stânga. În funcție de poziția lămpii, se poate afla puțin mai spre interior.
+608|Dacă ai un obiect real în fața ta - observă-l.
+609|PASUL 6. ADAUGĂ SEMITONUL DESCHIS
+610|În jurul zonei luminoase începe să adaugi grafit foarte ușor. Folosește un creion HB. Apăsarea trebuie să fie slabă. Treci treptat la zona următoare. Nu desena o linie clară între lumină și semiton.
+611|PASUL 7. ÎNTUNECĂ TREPTAT
+612|Continuă pe suprafața rotunjită spre partea mai îndepărtată de lumină. Tonul trebuie să devină treptat: <b>mai deschis → mediu → mai închis</b>.
+613|Lucrează în straturi. E mai bine să faci trei straturi ușoare decât unul prea închis.
+614|PASUL 8. GĂSEȘTE ZONA UMBREI PROPRII
+615|La un moment dat, suprafața se întoarce suficient de departe de lumină și trece în umbră. Această parte va fi cea mai închisă din corpul principal al cilindrului. Poți folosi 2B sau 4B. Dar din nou: nu face o dungă neagră verticală și tare. Trecerea spre ea trebuie să fie lină.
+617|EXERCIȚIUL 18. CONUL
+618|PASUL 1. DESENEAZĂ BAZA
+619|Începe cu un oval orizontal. El va fi baza conului. Nu apăsa pe contur.
+620|PASUL 2. STABILEȘTE VÂRFUL
+621|Pune un punct deasupra centrului ovalului. Acesta va fi vârful conului. Cu cât pui punctul mai sus, cu atât conul va fi mai înalt și mai îngust. Cu cât mai jos - cu atât mai scund și mai lat.
+622|PASUL 3. UNEȘTE VÂRFUL CU BAZA
+623|Din vârf coboară două linii drepte spre capătul stâng și cel drept al ovalului. Acum ai construcția de bază: <b>oval + două linii + vârf</b>.
+624|PASUL 4. STABILEȘTE DIRECȚIA LUMINII
+625|Imaginează-ți că lumina vine din: <b>stânga sus</b>. Pune o săgeată mică în afara conului.
+626|Asta va stabili:
+627|partea luminoasă;
+628|partea întunecată;
+629|umbra purtată.
+630|Nu începe umbrele înainte să hotărăști de unde vine lumina.
+631|PASUL 5. LASĂ ZONA LUMINOASĂ
+632|Cu lumina din stânga, partea stângă a conului va fi mai luminoasă. Lasă o zonă cu foarte puțin grafit. Ea poate fi relativ îngustă sau mai lată, în funcție de poziția lămpii. Nu o contura. Lasă tonul din jurul ei să apară treptat.
+634|PASUL 6. ADAUGĂ SEMITONURILE
+635|Începe să hașurezi ușor spre partea din mijloc. Trecerea trebuie să fie lină.
+636|PASUL 7. CONSTRUIEȘTE TREPTAT PARTEA ÎNTUNECATĂ
+637|Spre partea opusă crește:
+638|apăsarea;
+639|numărul de straturi;
+640|cantitatea de grafit.
+641|Folosește 2B, dacă e nevoie. Nu transforma partea întunecată într-o bandă neagră. Caută o întunecare lină.
+642|PASUL 8. LUCREAZĂ BAZA
+643|La un con care stă drept, de obicei vezi doar partea din față a bazei ovale. Partea din spate poate fi ascunsă de corpul însuși. Dacă în construcție ai desenat tot ovalul, acum poți estompa linia invizibilă din spate. Lasă marginea din față mai clară. Asta va ajuta conul să arate ca și cum stă pe suprafață.
+644|EXERCIȚIUL 19. UMBRA PURTATĂ
+645|<b>Care este diferența dintre umbra proprie și umbra purtată</b>
+646|<b>Umbra proprie</b> - este partea întunecată <b>de pe obiectul însuși</b>.
+647|<b>Umbra purtată</b> - este umbra pe care obiectul o aruncă <b>pe o altă suprafață</b>.
+648|PASUL 1. FĂ UN EXPERIMENT SIMPLU
+649|Pune un obiect pe masă. Stinge sau redu celelalte lumini puternice, dacă poți. Îndreaptă o lampă spre el din stânga. Privește umbra. Ce observi? Dacă lumina vine din stânga, umbra apare pe partea opusă. Mută lampa în dreapta. Și umbra își schimbă direcția. Aceasta este prima și cea mai importantă legătură: <b>lumina și umbra sunt opuse</b>.
+650|PASUL 2. DESENEAZĂ OBIECTUL FOARTE SIMPLU
+651|Desenează un cerc și așază-l pe o suprafață orizontală imaginară. Fă o săgeată mică, ce arată de unde vine lumina.
+652|PASUL 3. STABILEȘTE DIRECȚIA UMBREI
+653|Dacă lumina este: <b>sus în stânga</b>, umbra va fi orientată aproximativ: <b>spre dreapta și în jos pe suprafață</b>. Nu e nevoie să calculezi grade exacte. Dar direcția trebuie să fie logică.
+654|PASUL 4. ÎNCEPE DE LA LOCUL DE CONTACT
+655|Înainte să desenezi umbra purtată mare, găsește locul unde obiectul atinge masa. Exact acolo apare: <b>umbra de contact</b>.
+656|Ea este de obicei:
+657|mică;
+658|foarte închisă;
+659|cu o margine clară;
+660|strâns legată de obiect.
+661|Această zonă este importantă, pentru că îi spune ochiului: <b>„Acest obiect stă pe această suprafață.”</b>
+662|PASUL 5. EXTINDE UMBRA
+663|Pornind de la umbra de contact, începe să construiești treptat umbra purtată. La sferă, ea arată adesea ca:
+664|un oval turtit;
+665|o pată moale, alungită;
+666|o formă care se lărgește treptat.
+667|PASUL 6. NU COPIA MECANIC FORMA OBIECTULUI
+668|Mingea este rotundă. Dar umbra ei pe masă nu este obligatoriu un cerc. Cubul este pătrat. Dar umbra lui purtată nu este întotdeauna un pătrat perfect. De ce?
+669|Pentru că umbra este <b>proiecția obiectului pe un alt plan</b>. Forma ei depinde de:
+670|forma obiectului;
+671|unghiul luminii;
+672|înclinația suprafeței;
+673|distanță.
+674|PASUL 7. CEL MAI ÎNCHIS ESTE APROAPE DE OBIECT
+675|Umbra purtată este de obicei cea mai densă aproape de obiect. Mai ales în zona de contact. Când umbra se îndepărtează, poate deveni:
+676|puțin mai deschisă;
+677|mai moale;
+678|mai difuză.
+679|PASUL 8. MARGINE TARE ȘI MARGINE MOALE
+680|Privește umbra cu atenție. Aproape de obiect, marginea pare adesea mai clară. Mai departe poate deveni mai moale. Asta înseamnă că nu trebuie să conturezi toată umbra cu aceeași linie tare. Încearcă: <b>clar → mai moale → aproape dizolvat</b> spre capătul umbrei.

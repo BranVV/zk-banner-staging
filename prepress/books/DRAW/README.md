@@ -26,3 +26,17 @@
 
 v03 (04.12.2026) = v02 + издател Golden Key Publishing Ltd. на стр. 2 (вместо „Izdavačka kuća Zlatni Ključ“) - решено от Bran, както на корицата; preflight 22/22.
 v04 (04.12.2026) = v03 + пренасянето е с обикновено тире (hyphenate-character: "-"); преди WeasyPrint слагаше U+2010, което Fira Sans няма, и тирето в края на реда излизаше от резервен шрифт (Inter). Същото и в текста на корицата. Preflight 22/22.
+
+## RO „Desenează cu ușurință!“ - 162 стр. (08.12.2026)
+
+Същият вход и работна папка. Заглавие като в RO офертата; без автор (офертата има Andrei Popescu, но важи решението за RS), издател Golden Key Publishing Ltd., Sofia, 2026.
+1. Превод `tr_ro/ro_0N.txt` (на „tu“, ș/ț със запетайка, кавички „…”) -> tm_ro.json. Проверки: 0 липсващи (2006), 0 кирилица, 0 седили, 0 дълги тирета, числата и <b> като RS, @@p@@ на 1798 и 1997; правопис с ro_RO (LibreOffice) през spylls - 0 грешки извън FLOW/HB/liner.
+2. `tools/fit_ro.py 11.0 1.40 6` -> fit_ro.json; `build_ro.py 11.0 1.40 ro 0` -> out/body_ro.pdf (159 стр., шрифт и полета като RS; CUPRINS, PRIMA EDIȚIE, lang ro).
+3. `ad/bonus160_ro.py` (стр. 160, QR към 04_Romanian Books/Просто нарисувай/Bonuses 1iS_v7hEHESc9pkqgYzWT_RdwutdKS5Wu),
+   `ad/ad161_ro.py` (стр. 161, QR https://rodraw.zlatenkluch.eu/course-sales-page?utm_source=book&utm_medium=qr&utm_campaign=DRAW_RO),
+   `ad/last162_ro.py` (стр. 162: заглавие, подзаглавие, Prima ediție, ISBN - празно, още няма RO ISBN, град, права).
+4. `assemble_ro.py v01 out/body_ro.pdf` -> `deliver.py out/DRAW_RO_162_raw_v01.pdf ro out/body_ro.html Draw_RO_162_print_5mm_bleed.pdf` с
+   PREFLIGHT_TITLE="Desenează cu ușurință!" PREFLIGHT_AD=rodraw.zlatenkluch.eu/course-sales-page,utm_source=book,utm_campaign=DRAW_RO
+   PREFLIGHT_BONUS=1iS_v7hEHESc9pkqgYzWT_RdwutdKS5Wu PREFLIGHT_ISBN="" PREFLIGHT_BG_HTML=out/bg_text.html -> 23/23.
+5. Корица `cov/cover_ro.py` (заглавие 43 pt, текстът на гърба 8.9 pt, за да не влиза в котето; гръб 13 pt + GOLDEN KEY PUBLISHING LTD) -> to_cmyk.py -> Cover_Draw_RO_print_5mm_bleed.pdf. Без баркод, докато няма ISBN.
+Статус: RO v01 (08.12.2026), preflight 23/23, чака одобрение. Когато дойде ISBN: ISBN в ad/last162_ro.py + баркод на корицата + preflight с PREFLIGHT_ISBN.
