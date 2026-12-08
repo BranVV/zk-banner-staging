@@ -5,8 +5,8 @@
 477|Trasează un pătrat mic. Umple-l doar cu linii diagonale paralele. Umple al doilea pătrat la fel, dar pune liniile mai aproape una de alta. Pe al treilea - și mai dens.
 478|Vei observa ceva important: tonul se poate schimba nu doar prin apăsare. Se poate schimba și prin <b>densitatea hașurilor</b>.
 479|PASUL 4. HAȘURARE ÎNCRUCIȘATĂ
-480|Fă un pătrat nou. Mai întâi adaugă linii într-o singură direcție: ///////
-481|Apoi, peste ele, adaugă un al doilea strat în direcția opusă: \\\\\\\
+480|Fă un pătrat nou. Mai întâi adaugă linii într-o singură direcție:&nbsp;<span style="white-space:nowrap">///////</span>
+481|Apoi, peste ele, adaugă un al doilea strat în direcția opusă:&nbsp;<span style="white-space:nowrap">\\\\\\\</span>
 482|Iese o rețea. Aceasta se numește <b>hașurare încrucișată</b>.
 483|PASUL 5. HAȘURARE CIRCULARĂ
 484|Acum fă un câmp mic din mișcări circulare foarte ușoare. Nu desena cerculețe separate, clar vizibile. Mișcă creionul în cercuri mici care se suprapun. Acest mod poate crea o suprafață mai moale.

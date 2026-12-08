@@ -40,3 +40,4 @@ v04 (04.12.2026) = v03 + пренасянето е с обикновено ти�
    PREFLIGHT_BONUS=1iS_v7hEHESc9pkqgYzWT_RdwutdKS5Wu PREFLIGHT_ISBN="" PREFLIGHT_BG_HTML=out/bg_text.html -> 23/23.
 5. Корица `cov/cover_ro.py` (заглавие 43 pt, текстът на гърба 8.9 pt, за да не влиза в котето; гръб 13 pt + GOLDEN KEY PUBLISHING LTD) -> to_cmyk.py -> Cover_Draw_RO_print_5mm_bleed.pdf. Без баркод, докато няма ISBN.
 Статус: RO v01 (08.12.2026), preflight 23/23, чака одобрение. Когато дойде ISBN: ISBN в ad/last162_ro.py + баркод на корицата + preflight с PREFLIGHT_ISBN.
+RO v02 (08.12.2026) = v01 + знаците „///////“ и „\\\\\\\“ в Упр. 13 стъпка 4 не се чупят на два реда (nowrap); 1 по-естествен словоред (976). Проверка: упражнения 1-44 и стъпките поред, 0 двойни интервали, 0 интервали пред препинателни знаци, всички страници прегледани; preflight 23/23.

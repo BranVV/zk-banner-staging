@@ -35,7 +35,7 @@
 973|PASUL 8. OBSERVĂ VOLUMUL INTERIOR
 974|Privește căușul. Nu căuta încă toate reflexiile. Încearcă mai întâi să înțelegi:
 975|ce parte pare mai aproape de tine;
-976|unde începe suprafața să se curbeze;
+976|unde începe să se curbeze suprafața;
 977|unde este zona cea mai adâncă.
 978|Poți observa că tonurile se schimbă destul de repede în jurul curbelor interioare.
 979|PASUL 9. GĂSEȘTE REFLEXUL CEL MAI LUMINOS
