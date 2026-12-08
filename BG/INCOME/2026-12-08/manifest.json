@@ -1,0 +1,17 @@
+{
+  "book": "INCOME",
+  "market": "BG",
+  "date": "2026-12-08",
+  "source_campaign": "T006 Допълнителен доход от вкъщи - тестови банери (PAIN, HERO, PROMISE), без кампания",
+  "generated_at": "2026-12-08T09:41:22+00:00",
+  "banners": [
+    {
+      "name": "INCOME_BG_banner_t006-03-promise-ratse",
+      "path": "BG/INCOME/2026-12-08/INCOME_BG_banner_t006-03-promise-ratse.png",
+      "source": "source/INCOME/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/INCOME/2026-12-08/INCOME_BG_banner_t006-03-promise-ratse.png"
+    }
+  ]
+}
