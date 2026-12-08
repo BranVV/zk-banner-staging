@@ -1,0 +1,17 @@
+{
+  "book": "BIZ",
+  "market": "BG",
+  "date": "2026-12-08",
+  "source_campaign": "T007 Онлайн бизнес от нулата - тестови банери (PAIN, HERO, PROMISE), без кампания",
+  "generated_at": "2026-12-08T10:16:35+00:00",
+  "banners": [
+    {
+      "name": "BIZ_BG_banner_t007-03-promise-svoe",
+      "path": "BG/BIZ/2026-12-08/BIZ_BG_banner_t007-03-promise-svoe.png",
+      "source": "source/BIZ/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/BIZ/2026-12-08/BIZ_BG_banner_t007-03-promise-svoe.png"
+    }
+  ]
+}
