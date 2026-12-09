@@ -1,0 +1,29 @@
+{
+ "book": "DUMITE",
+ "market": "BG",
+ "date": "2026-12-09-course",
+ "source_campaign": "Ребрандиране на курса към Думите - мокъп за upsale и course-sales-page",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1536x1024",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/DUMITE/course_mockup_old.jpg",
+   "format": "MOCKUP",
+   "angle": "v1",
+   "prompt": "Edit this image. It is a photo of a laptop showing an online course dashboard. KEEP EVERYTHING ELSE IDENTICAL: the laptop, the desk and background, the camera angle, the layout, the colour scheme (white, dark red, beige), the fonts, the icons, the video player with the coffee cup, notebook and the stack of red books (TRUST, RAPPORT, UNDERSTAND, SOLUTION, TRANSITION), the progress bar and the quote card. CHANGE ONLY THE TEXTS listed below. All texts are Bulgarian Cyrillic; reproduce every letter EXACTLY as written, no extra words, no typos, no Latin look-alike letters except \"T.R.U.S.T.\".\n\nTOP-LEFT LOGO (3 lines): line 1 \"СИСТЕМАТА\", line 2 big red \"T.R.U.S.T.\", line 3 small \"ДУМИТЕ, КОИТО ПРОДАВАТ\".\nTOP BAR, 4 icons with captions: \"9 МОДУЛА + БОНУС\" | \"НАД 4 ЧАСА ВИДЕО ОБУЧЕНИЕ\" | \"ДОЖИВОТЕН ДОСТЪП\" | \"ГЛЕДАШ ОТ ВСЯКО УСТРОЙСТВО\".\nLEFT SIDEBAR: first item (highlighted red) \"Добре дошли\". Then 9 numbered module items, each with a round number badge and two lines, make the rows a bit more compact so all 9 fit:\n1 \"Модул 1\" / \"Увереност\"\n2 \"Модул 2\" / \"Гласът и тялото\"\n3 \"Модул 3\" / \"Първият разговор\"\n4 \"Модул 4\" / \"Продуктът като решение\"\n5 \"Модул 5\" / \"Продажба в чата\"\n6 \"Модул 6\" / \"„Колко струва?“\"\n7 \"Модул 7\" / \"Затваряне без натиск\"\n8 \"Модул 8\" / \"Възраженията\"\n9 \"Модул 9\" / \"Клиентът се връща\"\nThen one item with a gift icon: \"Бонус: мрежов маркетинг\". Remove the items \"Бонус материали\", \"Често задавани въпроси\" and \"Подкрепа\".\nMAIN TITLE stays \"Добре дошли в курса!\". The line under it becomes: \"Тук ще научиш как да използваш правилните думи, за да продаваш уверено - в чата, по телефона и на живо.\"\nVIDEO THUMBNAIL TEXT: \"СИСТЕМАТА\" / big red \"T.R.U.S.T.\" / \"ПРОДАЖБИ БЕЗ НАТИСК\".\nBOX \"В това видео ще научиш:\" keep the title and these 4 check bullets: \"Какво ще откриеш в курса\" / \"Как да го гледаш, за да получиш най-голяма полза\" / \"Какви резултати можеш да постигнеш\" / \"Как системата T.R.U.S.T. ще промени начина, по който говориш и продаваш\".\nRIGHT PANEL \"Твоят напредък\": keep \"20%\" and change the small line to \"Изгледани уроци: 12 от 60\".\nRIGHT PANEL \"Бързи връзки\" 4 rows: \"Всички уроци\" | \"Разиграни разговори\" | \"Бонус: мрежов маркетинг\" | \"Моите бележки\".\nQUOTE CARD stays exactly: \"Продажбите не са натиск. Продажбите са доверие, правилни думи и грижа за хората.\" - \"Мартин Георгиев\".\nThe text \"МЛМ\" must not appear anywhere in the image. Photorealistic, sharp, no watermark."
+  },
+  {
+   "source": "source/DUMITE/course_mockup_old.jpg",
+   "format": "MOCKUP",
+   "angle": "v2",
+   "prompt": "Edit this image. It is a photo of a laptop showing an online course dashboard. KEEP EVERYTHING ELSE IDENTICAL: the laptop, the desk and background, the camera angle, the layout, the colour scheme (white, dark red, beige), the fonts, the icons, the video player with the coffee cup, notebook and the stack of red books (TRUST, RAPPORT, UNDERSTAND, SOLUTION, TRANSITION), the progress bar and the quote card. CHANGE ONLY THE TEXTS listed below. All texts are Bulgarian Cyrillic; reproduce every letter EXACTLY as written, no extra words, no typos, no Latin look-alike letters except \"T.R.U.S.T.\".\n\nTOP-LEFT LOGO (3 lines): line 1 \"СИСТЕМАТА\", line 2 big red \"T.R.U.S.T.\", line 3 small \"ДУМИТЕ, КОИТО ПРОДАВАТ\".\nTOP BAR, 4 icons with captions: \"9 МОДУЛА + БОНУС\" | \"НАД 4 ЧАСА ВИДЕО ОБУЧЕНИЕ\" | \"ДОЖИВОТЕН ДОСТЪП\" | \"ГЛЕДАШ ОТ ВСЯКО УСТРОЙСТВО\".\nLEFT SIDEBAR: first item (highlighted red) \"Добре дошли\". Then 9 numbered module items, each with a round number badge and two lines, make the rows a bit more compact so all 9 fit:\n1 \"Модул 1\" / \"Увереност\"\n2 \"Модул 2\" / \"Гласът и тялото\"\n3 \"Модул 3\" / \"Първият разговор\"\n4 \"Модул 4\" / \"Продуктът като решение\"\n5 \"Модул 5\" / \"Продажба в чата\"\n6 \"Модул 6\" / \"„Колко струва?“\"\n7 \"Модул 7\" / \"Затваряне без натиск\"\n8 \"Модул 8\" / \"Възраженията\"\n9 \"Модул 9\" / \"Клиентът се връща\"\nThen one item with a gift icon: \"Бонус: мрежов маркетинг\". Remove the items \"Бонус материали\", \"Често задавани въпроси\" and \"Подкрепа\".\nMAIN TITLE stays \"Добре дошли в курса!\". The line under it becomes: \"Тук ще научиш как да използваш правилните думи, за да продаваш уверено - в чата, по телефона и на живо.\"\nVIDEO THUMBNAIL TEXT: \"СИСТЕМАТА\" / big red \"T.R.U.S.T.\" / \"ПРОДАЖБИ БЕЗ НАТИСК\".\nBOX \"В това видео ще научиш:\" keep the title and these 4 check bullets: \"Какво ще откриеш в курса\" / \"Как да го гледаш, за да получиш най-голяма полза\" / \"Какви резултати можеш да постигнеш\" / \"Как системата T.R.U.S.T. ще промени начина, по който говориш и продаваш\".\nRIGHT PANEL \"Твоят напредък\": keep \"20%\" and change the small line to \"Изгледани уроци: 12 от 60\".\nRIGHT PANEL \"Бързи връзки\" 4 rows: \"Всички уроци\" | \"Разиграни разговори\" | \"Бонус: мрежов маркетинг\" | \"Моите бележки\".\nQUOTE CARD stays exactly: \"Продажбите не са натиск. Продажбите са доверие, правилни думи и грижа за хората.\" - \"Мартин Георгиев\".\nThe text \"МЛМ\" must not appear anywhere in the image. Photorealistic, sharp, no watermark."
+  }
+ ]
+}
