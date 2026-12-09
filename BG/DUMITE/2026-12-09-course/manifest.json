@@ -1,0 +1,17 @@
+{
+  "book": "DUMITE",
+  "market": "BG",
+  "date": "2026-12-09-course",
+  "source_campaign": "Ребрандиране на курса към Думите - мокъп за upsale и course-sales-page",
+  "generated_at": "2026-12-09T10:26:14+00:00",
+  "banners": [
+    {
+      "name": "DUMITE_BG_MOCKUP_v2",
+      "path": "BG/DUMITE/2026-12-09-course/DUMITE_BG_MOCKUP_v2.png",
+      "source": "source/DUMITE/course_mockup_old.jpg",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/DUMITE/2026-12-09-course/DUMITE_BG_MOCKUP_v2.png"
+    }
+  ]
+}
