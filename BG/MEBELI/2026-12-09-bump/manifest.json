@@ -1,0 +1,17 @@
+{
+  "book": "MEBELI",
+  "market": "BG",
+  "date": "2026-12-09-bump",
+  "source_campaign": "A/B тест на бъмпа в чекаута на Мебели BG: A палети, B реставрация",
+  "generated_at": "2026-12-09T11:40:01+00:00",
+  "banners": [
+    {
+      "name": "MEBELI_BG_BUMP_restavracia",
+      "path": "BG/MEBELI/2026-12-09-bump/MEBELI_BG_BUMP_restavracia.png",
+      "source": "source/MEBELI/bump_src_1.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/MEBELI/2026-12-09-bump/MEBELI_BG_BUMP_restavracia.png"
+    }
+  ]
+}
