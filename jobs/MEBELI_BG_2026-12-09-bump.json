@@ -1,0 +1,29 @@
+{
+ "book": "MEBELI",
+ "market": "BG",
+ "date": "2026-12-09-bump",
+ "source_campaign": "A/B тест на бъмпа в чекаута на Мебели BG: A палети, B реставрация",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/MEBELI/bump_src_1.png",
+   "format": "BUMP",
+   "angle": "paleti",
+   "prompt": "Edit this image. Keep the exact same photo style, desk, background, lighting, camera angle and the same tablet device standing on the wooden desk. Replace ONLY what is shown on the tablet screen with a new e-book cover in the same visual style (warm beige paper background, dark brown bold title, a realistic photo in the lower half). All text is Bulgarian Cyrillic; reproduce every letter EXACTLY, no other words, no typos, no watermark.\nSmall label at the top of the cover: \"ЕЛЕКТРОННА КНИГА\".\nBig title (3 lines): \"МЕБЕЛИ\" / \"ОТ ПАЛЕТИ\" / \"ЗА ДОМА И ДВОРА\".\nPhoto in the lower half: a cosy home-made sofa and coffee table built from wooden pallets, with cushions, on a terrace, warm daylight."
+  },
+  {
+   "source": "source/MEBELI/bump_src_1.png",
+   "format": "BUMP",
+   "angle": "restavracia",
+   "prompt": "Edit this image. Keep the exact same photo style, desk, background, lighting, camera angle and the same tablet device standing on the wooden desk. Replace ONLY what is shown on the tablet screen with a new e-book cover in the same visual style (warm beige paper background, dark brown bold title, a realistic photo in the lower half). All text is Bulgarian Cyrillic; reproduce every letter EXACTLY, no other words, no typos, no watermark.\nSmall label at the top of the cover: \"ЕЛЕКТРОННА КНИГА\".\nBig title (3 lines): \"РЕСТАВРАЦИЯ\" / \"НА СТАРИ МЕБЕЛИ\" / \"ОТ СТАРО - КАТО НОВО\".\nPhoto in the lower half: an old wooden chest of drawers, left half worn and scratched, right half freshly restored and painted, with a paint brush beside it."
+  }
+ ]
+}
