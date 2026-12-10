@@ -1,0 +1,33 @@
+{
+  "book": "GREEK",
+  "market": "BG",
+  "date": "2026-12-10-property-portraits",
+  "source_campaign": "CBO | GREEK | INT | PROPERTY OWNERS BANNERS - 11112026 -> VIDEOS FROM PROPERTY OWNERS BANNERS, портрети A и B",
+  "generated_at": "2026-12-10T16:16:49+00:00",
+  "banners": [
+    {
+      "name": "GREEK_BG_UGC-A_portret",
+      "path": "BG/GREEK/2026-12-10-property-portraits/GREEK_BG_UGC-A_portret.png",
+      "source": "source/EXCEL/blank_1080x1920.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GREEK/2026-12-10-property-portraits/GREEK_BG_UGC-A_portret.png"
+    },
+    {
+      "name": "GREEK_BG_UGC-B_portret-tya",
+      "path": "BG/GREEK/2026-12-10-property-portraits/GREEK_BG_UGC-B_portret-tya.png",
+      "source": "source/EXCEL/blank_1080x1920.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GREEK/2026-12-10-property-portraits/GREEK_BG_UGC-B_portret-tya.png"
+    },
+    {
+      "name": "GREEK_BG_UGC-B_portret-toy",
+      "path": "BG/GREEK/2026-12-10-property-portraits/GREEK_BG_UGC-B_portret-toy.png",
+      "source": "source/EXCEL/blank_1080x1920.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GREEK/2026-12-10-property-portraits/GREEK_BG_UGC-B_portret-toy.png"
+    }
+  ]
+}
