@@ -1,0 +1,43 @@
+{
+ "book": "WORD",
+ "market": "BG",
+ "date": "2026-12-10-splitpain-C",
+ "source_campaign": "CBO | WORD POWERPOINT | INT | STATUS BANNERS - 13112026 -> VIDEOS FROM STATUS BANNERS, кадри видео C K02-K05",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536"
+ },
+ "banners": [
+  {
+   "source": "source/WORD/WORD_BG_SPLIT_C_K01_ref.png",
+   "format": "POV-C",
+   "angle": "K02_razpechatka",
+   "prompt": "The input photo is a close-up from a vertical point-of-view smartphone video: the hands of a woman (silver mesh watch on the left wrist, light-blue knit sweater sleeves, nude nails) at a light-wood office desk with a silver laptop, a patterned mug and papers, in a bright office during the day. Create a NEW still frame for another shot of the SAME video: the SAME hands, watch, sleeves, desk, laptop and light. No face visible. It is a starting frame for an AI video model; keep the action simple.\nPHOTO STYLE (critical): a real, unedited smartphone photo. Natural daylight, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no studio light, no HDR.\nFRAMING: vertical 9:16, close-up seen from above / slightly in front, like the original.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere (screens and papers show nothing readable), except the book cover.\n\nSHOT: Both hands crumple a printed A4 page in anger above the desk; on the half-crumpled page you can see a crooked, misaligned table with broken lines (no readable text). The laptop is pushed slightly back."
+  },
+  {
+   "source": "source/WORD/WORD_BG_SPLIT_C_K01_ref.png",
+   "format": "POV-C",
+   "angle": "K03_kniga",
+   "prompt": "The input photo is a close-up from a vertical point-of-view smartphone video: the hands of a woman (silver mesh watch on the left wrist, light-blue knit sweater sleeves, nude nails) at a light-wood office desk with a silver laptop, a patterned mug and papers, in a bright office during the day. Create a NEW still frame for another shot of the SAME video: the SAME hands, watch, sleeves, desk, laptop and light. No face visible. It is a starting frame for an AI video model; keep the action simple.\nPHOTO STYLE (critical): a real, unedited smartphone photo. Natural daylight, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no studio light, no HDR.\nFRAMING: vertical 9:16, close-up seen from above / slightly in front, like the original.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere (screens and papers show nothing readable), except the book cover.\n\nSHOT: One hand slides the book across the desk and places it right next to the laptop, front cover facing up towards the camera and clearly visible, fingers resting on its edge. The attached second image is the book. Its FRONT cover must be reproduced exactly from that image (dark navy-blue cover, white title 'Word и PowerPoint за начинаещи', light-blue subtitle, laptop with a Word document and a PowerPoint slide illustration, author name 'Николай Тодоров' at the bottom) on a real paperback book lying flat with the correct perspective. Reproduce ONLY the printed book itself: the white background around it in the attached image is NOT part of the book. Copy every letter exactly. The book is closed.",
+   "cover": "covers/WORD_BG_cover.png"
+  },
+  {
+   "source": "source/WORD/WORD_BG_SPLIT_C_K01_ref.png",
+   "format": "POV-C",
+   "angle": "K04_printer",
+   "prompt": "The input photo is a close-up from a vertical point-of-view smartphone video: the hands of a woman (silver mesh watch on the left wrist, light-blue knit sweater sleeves, nude nails) at a light-wood office desk with a silver laptop, a patterned mug and papers, in a bright office during the day. Create a NEW still frame for another shot of the SAME video: the SAME hands, watch, sleeves, desk, laptop and light. No face visible. It is a starting frame for an AI video model; keep the action simple.\nPHOTO STYLE (critical): a real, unedited smartphone photo. Natural daylight, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no studio light, no HDR.\nFRAMING: vertical 9:16, close-up seen from above / slightly in front, like the original.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere (screens and papers show nothing readable), except the book cover.\n\nSHOT: A small white office printer at the edge of the same desk: a neat, well-formatted A4 document (clean headings, aligned paragraphs and a tidy table, all blurred, no readable text) is coming out of the printer and her hand is taking it. The laptop is visible in the background."
+  },
+  {
+   "source": "source/WORD/WORD_BG_SPLIT_C_K01_ref.png",
+   "format": "POV-C",
+   "angle": "K05_prizyv",
+   "prompt": "The input photo is a close-up from a vertical point-of-view smartphone video: the hands of a woman (silver mesh watch on the left wrist, light-blue knit sweater sleeves, nude nails) at a light-wood office desk with a silver laptop, a patterned mug and papers, in a bright office during the day. Create a NEW still frame for another shot of the SAME video: the SAME hands, watch, sleeves, desk, laptop and light. No face visible. It is a starting frame for an AI video model; keep the action simple.\nPHOTO STYLE (critical): a real, unedited smartphone photo. Natural daylight, natural colours, real skin texture, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT stock, no studio light, no HDR.\nFRAMING: vertical 9:16, close-up seen from above / slightly in front, like the original.\nThe image has plain bars along two edges purely as padding: fill the whole frame naturally, no bars, no borders.\nDo not add any captions, labels, logos, watermarks or readable text anywhere (screens and papers show nothing readable), except the book cover.\n\nSHOT: The book lies on the desk next to the laptop, front cover facing up towards the camera and fully visible; her hand above it points straight down at the book with the index finger. The attached second image is the book. Its FRONT cover must be reproduced exactly from that image (dark navy-blue cover, white title 'Word и PowerPoint за начинаещи', light-blue subtitle, laptop with a Word document and a PowerPoint slide illustration, author name 'Николай Тодоров' at the bottom) on a real paperback book lying flat with the correct perspective. Reproduce ONLY the printed book itself: the white background around it in the attached image is NOT part of the book. Copy every letter exactly. The book is closed.",
+   "cover": "covers/WORD_BG_cover.png"
+  }
+ ]
+}
