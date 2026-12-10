@@ -1,0 +1,35 @@
+{
+ "book": "GREEK",
+ "market": "BG",
+ "date": "2026-12-10-property-portraits",
+ "source_campaign": "CBO | GREEK | INT | PROPERTY OWNERS BANNERS - 11112026 -> VIDEOS FROM PROPERTY OWNERS BANNERS, портрети A и B",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536"
+ },
+ "banners": [
+  {
+   "source": "source/EXCEL/blank_1080x1920.png",
+   "format": "UGC-A",
+   "angle": "portret",
+   "prompt": "Create a photo of a 61-year-old Bulgarian woman, Maria, who owns an apartment in Greece, standing on the balcony of an ordinary apartment in a small seaside town in Northern Greece (like Paralia or Nea Kallikratia) in the morning: a metal balcony railing, a small round table with a coffee cup, a potted olive tree and basil, behind her ordinary white apartment buildings with awnings and a strip of blue sea in the distance. Not a touristic Santorini look. She has short ash-blonde hair, blue-grey eyes, light natural make-up, natural wrinkles and a slight tan. She wears a white linen shirt with rolled sleeves, a thin gold chain necklace, small gold stud earrings, no glasses, short natural nails. Warm, proud smile, looking straight into the camera.\n\nPHOTO STYLE (critical): it must look like a real, unedited photo taken with an ordinary smartphone camera (like an Instagram story or a selfie video still). Natural morning daylight, natural colours, real skin texture with pores and fine lines, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT a stock photo, NOT an advertising photo, no beauty filter, no studio lighting, no heavy background blur, no HDR look.\nFRAMING: vertical 9:16, the phone is on a small stand at eye level, so the person looks straight into the lens. Upper body and face clearly visible, head in the upper third.\nThe input image is only a blank grey canvas used for size: ignore it completely and replace it entirely with the photo. The image has plain bars along two edges purely as padding: fill the whole frame naturally with the photo, no bars, no borders.\nDo not add any text, letters, logos, watermarks or captions anywhere. Do not show any book in this photo. No other people in the photo.\n"
+  },
+  {
+   "source": "source/EXCEL/blank_1080x1920.png",
+   "format": "UGC-B",
+   "angle": "portret-tya",
+   "prompt": "Create a photo of a 57-year-old Bulgarian woman sitting at a breakfast table on the balcony of an ordinary apartment in a small seaside town in Northern Greece (like Paralia or Nea Kallikratia) in the morning: a metal balcony railing, a small round table with a coffee cup, a potted olive tree and basil, behind her ordinary white apartment buildings with awnings and a strip of blue sea in the distance. Not a touristic Santorini look. She has shoulder-length dark copper-red hair, green eyes, light make-up, natural wrinkles, slight tan. She wears a blue-and-white striped top, small silver hoop earrings, no glasses. Calm, cheerful smile, looking straight into the camera.\n\nPHOTO STYLE (critical): it must look like a real, unedited photo taken with an ordinary smartphone camera (like an Instagram story or a selfie video still). Natural morning daylight, natural colours, real skin texture with pores and fine lines, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT a stock photo, NOT an advertising photo, no beauty filter, no studio lighting, no heavy background blur, no HDR look.\nFRAMING: vertical 9:16, the phone is on a small stand at eye level, so the person looks straight into the lens. Upper body and face clearly visible, head in the upper third.\nThe input image is only a blank grey canvas used for size: ignore it completely and replace it entirely with the photo. The image has plain bars along two edges purely as padding: fill the whole frame naturally with the photo, no bars, no borders.\nDo not add any text, letters, logos, watermarks or captions anywhere. Do not show any book in this photo. No other people in the photo.\n"
+  },
+  {
+   "source": "source/EXCEL/blank_1080x1920.png",
+   "format": "UGC-B",
+   "angle": "portret-toy",
+   "prompt": "Create a photo of a 62-year-old Bulgarian man sitting at a breakfast table with a cup of coffee on the balcony of an ordinary apartment in a small seaside town in Northern Greece (like Paralia or Nea Kallikratia) in the morning: a metal balcony railing, a small round table with a coffee cup, a potted olive tree and basil, behind her ordinary white apartment buildings with awnings and a strip of blue sea in the distance. Not a touristic Santorini look. He has short grey hair, a neat grey moustache, brown eyes, a sun-tanned face with natural wrinkles. He wears a light-blue polo shirt and a watch with a brown leather strap. Good-natured, slightly sceptical expression, looking straight into the camera.\n\nPHOTO STYLE (critical): it must look like a real, unedited photo taken with an ordinary smartphone camera (like an Instagram story or a selfie video still). Natural morning daylight, natural colours, real skin texture with pores and fine lines, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT a stock photo, NOT an advertising photo, no beauty filter, no studio lighting, no heavy background blur, no HDR look.\nFRAMING: vertical 9:16, the phone is on a small stand at eye level, so the person looks straight into the lens. Upper body and face clearly visible, head in the upper third.\nThe input image is only a blank grey canvas used for size: ignore it completely and replace it entirely with the photo. The image has plain bars along two edges purely as padding: fill the whole frame naturally with the photo, no bars, no borders.\nDo not add any text, letters, logos, watermarks or captions anywhere. Do not show any book in this photo. No other people in the photo.\n"
+  }
+ ]
+}
