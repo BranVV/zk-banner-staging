@@ -1,0 +1,17 @@
+{
+  "book": "PIANO",
+  "market": "BG",
+  "date": "2026-12-10",
+  "source_campaign": "CBO | PIANO | INT | QUIT AS CHILD BANNERS (Спрях като дете)",
+  "generated_at": "2026-12-10T11:49:34+00:00",
+  "banners": [
+    {
+      "name": "PIANO_BG_banner_QC-05-stara-snimka",
+      "path": "BG/PIANO/2026-12-10/PIANO_BG_banner_QC-05-stara-snimka.png",
+      "source": "source/PIANO/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/PIANO/2026-12-10/PIANO_BG_banner_QC-05-stara-snimka.png"
+    }
+  ]
+}
