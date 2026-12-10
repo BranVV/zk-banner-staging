@@ -3,15 +3,15 @@
   "market": "BG",
   "date": "2026-12-10",
   "source_campaign": "CBO | SALE WORDS | INT | MEN SELLERS BANNERS (Мъже 35-54, които продават - Не съм роден продавач)",
-  "generated_at": "2026-12-10T16:34:57+00:00",
+  "generated_at": "2026-12-10T16:49:55+00:00",
   "banners": [
     {
-      "name": "SALEWORDS_BG_banner_MS-05-tabela-ne-natiskam",
-      "path": "BG/SALEWORDS/2026-12-10/SALEWORDS_BG_banner_MS-05-tabela-ne-natiskam.png",
+      "name": "SALEWORDS_BG_banner_MS-04c-promise-imoti-koli",
+      "path": "BG/SALEWORDS/2026-12-10/SALEWORDS_BG_banner_MS-04c-promise-imoti-koli.png",
       "source": "source/SALEWORDS/blank_1080x1350.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SALEWORDS/2026-12-10/SALEWORDS_BG_banner_MS-05-tabela-ne-natiskam.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SALEWORDS/2026-12-10/SALEWORDS_BG_banner_MS-04c-promise-imoti-koli.png"
     }
   ]
 }
