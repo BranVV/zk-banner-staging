@@ -1,0 +1,21 @@
+{
+ "book": "SALEWORDS",
+ "market": "BG",
+ "date": "2026-12-10",
+ "suffix": "men-sellers-fix2",
+ "book_title": "Думите, които продават",
+ "cover": "covers/SALEWORDS_BG_cover.png",
+ "source_campaign": "CBO | SALE WORDS | INT | MEN SELLERS BANNERS (Мъже 35-54, които продават - Не съм роден продавач)",
+ "setting": "Bulgarian men 40-50 years old, Eastern European/Slavic appearance, ordinary natural look (not models, not fitness, slight stubble or a little grey hair is fine), casual-smart everyday clothes. Ordinary real Bulgarian places (panel-block apartments, ordinary kitchens, an ordinary car), lived-in, not luxury, not staged.",
+ "banners": [
+  {
+   "angle": "MS-04c-promise-imoti-koli",
+   "format": "PROMISE",
+   "ref": "source/SALEWORDS/ref_MAGNET_inuse.jpg",
+   "book": "lying",
+   "layout": "0-15% only background. 17-34% the headline (3 lines). 35-41% the subheadline. 43-78% the agent with the couple at the table. 80-87% the CTA button. 88-100% only background.",
+   "scene": "An insurance agent, man about 48, in a light shirt with rolled sleeves, sits at the kitchen table of a Bulgarian couple in their late 50s in an ordinary apartment. He talks calmly and openly, one hand gesturing lightly, without pushing; the couple listen and nod, relaxed and trusting, the woman smiles slightly. On the table: a couple of paper documents, a pen, coffee cups, and the book lying flat on the table among the papers near the agent's elbow. Warm natural light. No laptop or phone screens facing the camera. IMPORTANT: the three people must look clearly different from each other. The agent: about 48, dark short hair, light stubble, light-blue shirt. The husband: about 58, mostly bald with grey hair on the sides, clean-shaven, round face, rectangular glasses, a dark-green knitted cardigan. The wife: about 56, shoulder-length chestnut hair. The husband must NOT resemble the agent. BOOK (critical, Bran: the book looked fake/pasted on): the book is SMALL in the frame (real paperback size 13x20 cm, about the size of one A5 sheet next to the A4 papers), lying flat on the table at a casual diagonal angle, seen in perspective from above like the papers, NOT tilted up towards the camera. It is in the same plane, light and focus as the papers: same warm side light, same soft shadow under it, slightly softer focus than the agent's face. A sheet of paper and the pen partly overlap one corner of the book, and a coffee cup stands close to it. The cover is recognisable but not dominant; the people are the main subject.",
+   "text": "1) Headline (white, heavy, subtle dark shadow, BIG): \"Продаваш имоти, коли или застраховки?\"\n2) Subheadline (warm yellow #F5C518, bold): \"Правилните думи решават сделката.\"\n3) CTA button: \"ВИЖ КНИГАТА →\""
+  }
+ ]
+}
