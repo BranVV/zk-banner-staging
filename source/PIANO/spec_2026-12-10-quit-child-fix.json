@@ -1,0 +1,21 @@
+{
+ "book": "PIANO",
+ "market": "BG",
+ "date": "2026-12-10",
+ "suffix": "quit-child-fix",
+ "book_title": "Пиано за начинаещи",
+ "cover": "covers/PIANO_BG_cover.png",
+ "source_campaign": "CBO | PIANO | INT | QUIT AS CHILD BANNERS (Спрях като дете)",
+ "setting": "Bulgarian people, Eastern European/Slavic appearance, natural look. Ordinary lived-in Bulgarian apartments (panel-block flat living rooms), not luxury, not staged.",
+ "banners": [
+  {
+   "angle": "QC-03b-split-talant",
+   "format": "SPLIT-PAIN",
+   "ref": "source/PIANO/ref_PIANO_split.png",
+   "book": "none",
+   "layout": "0-15% only background. 17-36% the headline across the full width (line 1 white, line 2 yellow). 38-78% the two halves of the split. 80-87% the CTA button. 88-100% only background.",
+   "scene": "One frame split vertically into two halves with a thin clean divider. LEFT half (cold, muted colours, slightly faded): a girl about 10 years old in a 1980s-style room sits at an upright piano in front of sheet music full of notes, a mechanical metronome on the piano, bored and unhappy: shoulders slumped, both hands resting limply on the keys, looking down and away from the sheet music with a sulky face. Her hands are NOT touching her face or chin; both hands and all fingers look natural and anatomically correct, five fingers each. RIGHT half (warm evening colours, present day): a woman about 50 years old plays an upright piano at home and smiles softly, relaxed; on the music stand an open book with simple coloured piano-key diagrams (no cover visible, no readable text in the book).",
+   "text": "1) Headline line 1 (white, heavy, subtle dark shadow, BIG): \"Не ти липсваше талант за пиано.\"\n2) Headline line 2 (warm yellow #F5C518, slightly smaller), exactly without a final full stop: \"Просто не ти го преподаваха по интересен начин\"\n3) CTA button: \"НАУЧИ СЕ ДА СВИРИШ →\""
+  }
+ ]
+}
