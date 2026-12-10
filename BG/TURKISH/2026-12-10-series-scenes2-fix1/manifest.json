@@ -1,0 +1,17 @@
+{
+  "book": "TURKISH",
+  "market": "BG",
+  "date": "2026-12-10-series-scenes2-fix1",
+  "source_campaign": "CBO | TURKISH | INT | TV SERIES and MUSIC BANNERS - 11112026 -> VIDEOS FROM TV SERIES BANNERS, кадри B S02-S06",
+  "generated_at": "2026-12-10T12:22:23+00:00",
+  "banners": [
+    {
+      "name": "TURKISH_BG_UGC-B_S06_prizyv",
+      "path": "BG/TURKISH/2026-12-10-series-scenes2-fix1/TURKISH_BG_UGC-B_S06_prizyv.png",
+      "source": "source/TURKISH/TURKISH_BG_SERIES_B_S01_ref.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/TURKISH/2026-12-10-series-scenes2-fix1/TURKISH_BG_UGC-B_S06_prizyv.png"
+    }
+  ]
+}
