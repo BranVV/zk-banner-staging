@@ -1,0 +1,17 @@
+{
+  "book": "WORD",
+  "market": "BG",
+  "date": "2026-12-10-status-scenes1",
+  "source_campaign": "CBO | WORD POWERPOINT | INT | STATUS BANNERS - 13112026 -> VIDEOS FROM STATUS BANNERS, кадри видео A и B S01",
+  "generated_at": "2026-12-10T10:56:46+00:00",
+  "banners": [
+    {
+      "name": "WORD_BG_UGC-A_S07_prizyv",
+      "path": "BG/WORD/2026-12-10-status-scenes1/WORD_BG_UGC-A_S07_prizyv.png",
+      "source": "source/WORD/WORD_BG_STATUS_A_portret.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/WORD/2026-12-10-status-scenes1/WORD_BG_UGC-A_S07_prizyv.png"
+    }
+  ]
+}
