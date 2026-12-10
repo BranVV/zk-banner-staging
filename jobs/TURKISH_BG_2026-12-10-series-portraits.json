@@ -1,0 +1,35 @@
+{
+ "book": "TURKISH",
+ "market": "BG",
+ "date": "2026-12-10-series-portraits",
+ "source_campaign": "CBO | TURKISH | INT | TV SERIES and MUSIC BANNERS - 11112026 -> VIDEOS FROM TV SERIES BANNERS, портрети A и B",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536"
+ },
+ "banners": [
+  {
+   "source": "source/EXCEL/blank_1080x1920.png",
+   "format": "UGC-A",
+   "angle": "portret",
+   "prompt": "Create a photo of a 58-year-old Bulgarian woman, a big fan of Turkish TV series, sitting on her sofa in the living room of an ordinary Bulgarian apartment in the evening: warm lamp light, a sofa with cushions, a flat TV on a cabinet in the background with a blurred paused image, a Turkish tulip-shaped tea glass on a saucer and a small plate of Turkish delight on the coffee table. She has chin-length dark-blonde hair in a bob with lighter highlights, grey-blue eyes, thin gold-rimmed glasses, light natural make-up, natural wrinkles. She wears a lilac knit cardigan over a white top, small gold hoop earrings, no necklace, short natural nails. She holds a TV remote loosely in one hand. Warm, slightly playful smile, looking straight into the camera.\n\nPHOTO STYLE (critical): it must look like a real, unedited photo taken with an ordinary smartphone camera (like an Instagram story or a selfie video still). Natural light, natural colours, real skin texture with pores and fine lines, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT a stock photo, NOT an advertising photo, no beauty filter, no studio lighting, no heavy background blur, no HDR look.\nFRAMING: vertical 9:16, the phone is on a small stand at eye level, so the person looks straight into the lens. Upper body and face clearly visible, head in the upper third.\nThe input image is only a blank grey canvas used for size: ignore it completely and replace it entirely with the photo. The image has plain bars along two edges purely as padding: fill the whole frame naturally with the photo, no bars, no borders.\nDo not add any text, letters, logos, watermarks or captions anywhere. Do not show any book in this photo. No other people in the photo. The TV screen, if visible, is blurred with no recognisable show, actors or text.\n"
+  },
+  {
+   "source": "source/EXCEL/blank_1080x1920.png",
+   "format": "UGC-B",
+   "angle": "portret-tya",
+   "prompt": "Create a photo of a 60-year-old Bulgarian woman sitting on a sofa in the living room of an ordinary Bulgarian apartment in the evening: warm lamp light, a sofa with cushions, a flat TV on a cabinet in the background with a blurred paused image, a Turkish tulip-shaped tea glass on a saucer and a small plate of Turkish delight on the coffee table. She has dark chestnut-brown hair pulled back in a low bun, brown eyes, light make-up with a soft coral lipstick, natural wrinkles. She wears a turquoise blouse, a thin bracelet with a small blue Turkish evil-eye (nazar) bead, small gold stud earrings. Calm, knowing smile, looking straight into the camera.\n\nPHOTO STYLE (critical): it must look like a real, unedited photo taken with an ordinary smartphone camera (like an Instagram story or a selfie video still). Natural light, natural colours, real skin texture with pores and fine lines, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT a stock photo, NOT an advertising photo, no beauty filter, no studio lighting, no heavy background blur, no HDR look.\nFRAMING: vertical 9:16, the phone is on a small stand at eye level, so the person looks straight into the lens. Upper body and face clearly visible, head in the upper third.\nThe input image is only a blank grey canvas used for size: ignore it completely and replace it entirely with the photo. The image has plain bars along two edges purely as padding: fill the whole frame naturally with the photo, no bars, no borders.\nDo not add any text, letters, logos, watermarks or captions anywhere. Do not show any book in this photo. No other people in the photo. The TV screen, if visible, is blurred with no recognisable show, actors or text.\n"
+  },
+  {
+   "source": "source/EXCEL/blank_1080x1920.png",
+   "format": "UGC-B",
+   "angle": "portret-priyatelkata",
+   "prompt": "Create a photo of a 61-year-old Bulgarian woman sitting on a sofa in the living room of an ordinary Bulgarian apartment in the evening: warm lamp light, a sofa with cushions, a flat TV on a cabinet in the background with a blurred paused image, a Turkish tulip-shaped tea glass on a saucer and a small plate of Turkish delight on the coffee table. She has shoulder-length white-blonde hair in soft curls, hazel eyes, no glasses, light make-up, natural wrinkles. She wears a burgundy knit top and a short pearl necklace, small pearl earrings. Friendly, curious expression, looking straight into the camera.\n\nPHOTO STYLE (critical): it must look like a real, unedited photo taken with an ordinary smartphone camera (like an Instagram story or a selfie video still). Natural light, natural colours, real skin texture with pores and fine lines, slight phone-camera noise, normal phone depth of field. NOT glossy, NOT retouched, NOT cinematic, NOT a stock photo, NOT an advertising photo, no beauty filter, no studio lighting, no heavy background blur, no HDR look.\nFRAMING: vertical 9:16, the phone is on a small stand at eye level, so the person looks straight into the lens. Upper body and face clearly visible, head in the upper third.\nThe input image is only a blank grey canvas used for size: ignore it completely and replace it entirely with the photo. The image has plain bars along two edges purely as padding: fill the whole frame naturally with the photo, no bars, no borders.\nDo not add any text, letters, logos, watermarks or captions anywhere. Do not show any book in this photo. No other people in the photo. The TV screen, if visible, is blurred with no recognisable show, actors or text.\n"
+  }
+ ]
+}
