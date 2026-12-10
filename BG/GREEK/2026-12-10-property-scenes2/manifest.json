@@ -1,0 +1,17 @@
+{
+  "book": "GREEK",
+  "market": "BG",
+  "date": "2026-12-10-property-scenes2",
+  "source_campaign": "CBO | GREEK | INT | PROPERTY OWNERS BANNERS - 11112026 -> VIDEOS FROM PROPERTY OWNERS BANNERS, кадри B S02-S06",
+  "generated_at": "2026-12-10T16:44:41+00:00",
+  "banners": [
+    {
+      "name": "GREEK_BG_UGC-B_S06_prizyv",
+      "path": "BG/GREEK/2026-12-10-property-scenes2/GREEK_BG_UGC-B_S06_prizyv.png",
+      "source": "source/GREEK/GREEK_BG_PROP_B_S01_ref.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GREEK/2026-12-10-property-scenes2/GREEK_BG_UGC-B_S06_prizyv.png"
+    }
+  ]
+}
