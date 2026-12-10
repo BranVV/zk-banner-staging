@@ -1,0 +1,17 @@
+{
+  "book": "WORD",
+  "market": "BG",
+  "date": "2026-12-10-splitpain-C",
+  "source_campaign": "CBO | WORD POWERPOINT | INT | STATUS BANNERS - 13112026 -> VIDEOS FROM STATUS BANNERS, кадри видео C K02-K05",
+  "generated_at": "2026-12-10T11:13:56+00:00",
+  "banners": [
+    {
+      "name": "WORD_BG_POV-C_K05_prizyv",
+      "path": "BG/WORD/2026-12-10-splitpain-C/WORD_BG_POV-C_K05_prizyv.png",
+      "source": "source/WORD/WORD_BG_SPLIT_C_K01_ref.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/WORD/2026-12-10-splitpain-C/WORD_BG_POV-C_K05_prizyv.png"
+    }
+  ]
+}
