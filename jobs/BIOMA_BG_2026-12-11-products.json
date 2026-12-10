@@ -1,0 +1,58 @@
+{
+ "book": "BIOMA",
+ "market": "BG",
+ "date": "2026-12-11-products",
+ "source_campaign": "BIOMA Wash тест - продуктови визии за фунията (мокъпи)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "input_fidelity": "low"
+ },
+ "banners": [
+  {
+   "source": "source/BIOMA/blank_1024.png",
+   "format": "PRODUCT",
+   "angle": "wash",
+   "api_size": "1024x1024",
+   "prompt": "The input image is only a blank grey canvas for size; ignore it completely and create a NEW image from scratch. Photorealistic e-commerce product photo, studio packshot, soft natural daylight from the left, subtle realistic shadow and reflection, pure white seamless background, product centred taking about 70% of the frame height, sharp label, premium but friendly, no people, no hands. BRAND DESIGN (keep identical in every image): the brand is 'BIOMA', a modern Bulgarian eco household brand with probiotics and enzymes. Packaging: matte white plastic with a deep teal (#0F766E) label band and soft mint (#CFF5E7) accents, a small leaf-and-dots (probiotic) icon above the word BIOMA. The word 'BIOMA' is in a clean bold rounded sans-serif, deep teal. All label text is printed crisply and spelled EXACTLY as given; no other text, no barcodes with numbers, no fake certification badges, no website. PRODUCT: one 1.5 litre laundry detergent bottle with an ergonomic integrated handle and a teal screw cap that doubles as a measuring cap. Label text, top to bottom: 'BIOMA' (large), 'Wash' (medium, teal), 'Перилен препарат с пробиотици и ензими' (small), '1.5 L · ~50 пранета' (small). No watermark."
+  },
+  {
+   "source": "source/BIOMA/blank_1024.png",
+   "format": "PRODUCT",
+   "angle": "wash-2",
+   "api_size": "1024x1024",
+   "prompt": "The input image is only a blank grey canvas for size; ignore it completely and create a NEW image from scratch. Photorealistic e-commerce product photo, studio packshot, soft natural daylight from the left, subtle realistic shadow and reflection, pure white seamless background, product centred taking about 70% of the frame height, sharp label, premium but friendly, no people, no hands. BRAND DESIGN (keep identical in every image): the brand is 'BIOMA', a modern Bulgarian eco household brand with probiotics and enzymes. Packaging: matte white plastic with a deep teal (#0F766E) label band and soft mint (#CFF5E7) accents, a small leaf-and-dots (probiotic) icon above the word BIOMA. The word 'BIOMA' is in a clean bold rounded sans-serif, deep teal. All label text is printed crisply and spelled EXACTLY as given; no other text, no barcodes with numbers, no fake certification badges, no website. PRODUCT: TWO identical 1.5 litre BIOMA Wash laundry detergent bottles standing side by side, slightly overlapping, the front one turned a little. Each bottle: ergonomic integrated handle, teal measuring cap, label 'BIOMA' (large), 'Wash' (medium, teal), 'Перилен препарат с пробиотици и ензими' (small), '1.5 L' (small). No watermark."
+  },
+  {
+   "source": "source/BIOMA/blank_1024.png",
+   "format": "PRODUCT",
+   "angle": "drum",
+   "api_size": "1024x1024",
+   "prompt": "The input image is only a blank grey canvas for size; ignore it completely and create a NEW image from scratch. Photorealistic e-commerce product photo, studio packshot, soft natural daylight from the left, subtle realistic shadow and reflection, pure white seamless background, product centred taking about 70% of the frame height, sharp label, premium but friendly, no people, no hands. BRAND DESIGN (keep identical in every image): the brand is 'BIOMA', a modern Bulgarian eco household brand with probiotics and enzymes. Packaging: matte white plastic with a deep teal (#0F766E) label band and soft mint (#CFF5E7) accents, a small leaf-and-dots (probiotic) icon above the word BIOMA. The word 'BIOMA' is in a clean bold rounded sans-serif, deep teal. All label text is printed crisply and spelled EXACTLY as given; no other text, no barcodes with numbers, no fake certification badges, no website. PRODUCT: a small white cardboard box (like a single-dose washing-machine cleaner pack) with one foil sachet leaning in front of it. Box label text: 'BIOMA' (large), 'Drum' (medium, teal), 'Почистване на пералнята' (small), '1 доза' (small). A small icon of a washing-machine drum on the box. No watermark."
+  },
+  {
+   "source": "source/BIOMA/blank_1024.png",
+   "format": "PRODUCT",
+   "angle": "fresh-mini",
+   "api_size": "1024x1024",
+   "prompt": "The input image is only a blank grey canvas for size; ignore it completely and create a NEW image from scratch. Photorealistic e-commerce product photo, studio packshot, soft natural daylight from the left, subtle realistic shadow and reflection, pure white seamless background, product centred taking about 70% of the frame height, sharp label, premium but friendly, no people, no hands. BRAND DESIGN (keep identical in every image): the brand is 'BIOMA', a modern Bulgarian eco household brand with probiotics and enzymes. Packaging: matte white plastic with a deep teal (#0F766E) label band and soft mint (#CFF5E7) accents, a small leaf-and-dots (probiotic) icon above the word BIOMA. The word 'BIOMA' is in a clean bold rounded sans-serif, deep teal. All label text is printed crisply and spelled EXACTLY as given; no other text, no barcodes with numbers, no fake certification badges, no website. PRODUCT: a small 100 ml white pocket spray bottle with a teal spray head, compact size (show it a bit smaller, about 50% of frame height). Label text: 'BIOMA' (large), 'Fresh Mini' (medium, teal), 'Спрей срещу миризми' (small), '100 ml' (small). No watermark."
+  },
+  {
+   "source": "source/BIOMA/blank_1536x1024.png",
+   "format": "PRODUCT",
+   "angle": "komplekt",
+   "api_size": "1536x1024",
+   "prompt": "The input image is only a blank grey canvas for size; ignore it completely and create a NEW image from scratch. Photorealistic e-commerce product photo, studio packshot, soft natural daylight from the left, subtle realistic shadow and reflection, pure white seamless background, product centred taking the group filling about 75% of the frame width, sharp label, premium but friendly, no people, no hands. BRAND DESIGN (keep identical in every image): the brand is 'BIOMA', a modern Bulgarian eco household brand with probiotics and enzymes. Packaging: matte white plastic with a deep teal (#0F766E) label band and soft mint (#CFF5E7) accents, a small leaf-and-dots (probiotic) icon above the word BIOMA. The word 'BIOMA' is in a clean bold rounded sans-serif, deep teal. All label text is printed crisply and spelled EXACTLY as given; no other text, no barcodes with numbers, no fake certification badges, no website. PRODUCT GROUP 'Цял дом' set, arranged neatly: on the left a 750 ml white trigger spray bottle with teal trigger, label 'BIOMA' / 'Fresh' / 'Спрей срещу миризми' / '750 ml'; in the middle a 500 ml white concentrate bottle with teal flip cap, label 'BIOMA' / 'Clean' / 'Концентрат за баня и кухня' / '500 ml'; on the right THREE small white boxes stacked, each labelled 'BIOMA' / 'Drum' / 'Почистване на пералнята'. No watermark."
+  },
+  {
+   "source": "source/BIOMA/blank_1536x1024.png",
+   "format": "PRODUCT",
+   "angle": "hero",
+   "api_size": "1536x1024",
+   "prompt": "The input image is only a blank grey canvas for size; ignore it completely and create a NEW image from scratch. Photorealistic lifestyle photo for a product landing page, bright clean Bulgarian home bathroom/laundry corner, front-loading washing machine with a neat stack of fluffy fresh white and light grey towels on top, morning daylight from a window, airy and clean but real (not a showroom). BRAND DESIGN (keep identical in every image): the brand is 'BIOMA', a modern Bulgarian eco household brand with probiotics and enzymes. Packaging: matte white plastic with a deep teal (#0F766E) label band and soft mint (#CFF5E7) accents, a small leaf-and-dots (probiotic) icon above the word BIOMA. The word 'BIOMA' is in a clean bold rounded sans-serif, deep teal. All label text is printed crisply and spelled EXACTLY as given; no other text, no barcodes with numbers, no fake certification badges, no website. PRODUCT: one 1.5 litre BIOMA Wash bottle with integrated handle and teal cap standing on the washing machine next to the towels, label facing the camera: 'BIOMA' (large), 'Wash' (medium, teal), 'Перилен препарат с пробиотици и ензими' (small). Leave calm empty space on the left third for text overlay; no text other than the label; no people. No watermark."
+  }
+ ]
+}
