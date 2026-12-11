@@ -1,0 +1,17 @@
+{
+  "book": "FACEYOGA",
+  "market": "BG",
+  "date": "2026-12-11",
+  "source_campaign": "SCOUT тест AS-20261211-01 (Testograph „8 признака на висок кортизол“, бяла дъска)",
+  "generated_at": "2026-12-11T11:48:32+00:00",
+  "banners": [
+    {
+      "name": "FACEYOGA_BG_banner_FY-03B-brachka-uprajnenie",
+      "path": "BG/FACEYOGA/2026-12-11/FACEYOGA_BG_banner_FY-03B-brachka-uprajnenie.png",
+      "source": "source/FACEYOGA/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/FACEYOGA/2026-12-11/FACEYOGA_BG_banner_FY-03B-brachka-uprajnenie.png"
+    }
+  ]
+}
