@@ -1,0 +1,78 @@
+{
+ "book": "FACEYOGA",
+ "market": "BG",
+ "date": "2026-12-11",
+ "suffix": "scout-dyska",
+ "book_title": "Тайните на Фейс Йога",
+ "cover": "covers/FACEYOGA_BG_cover.png",
+ "source_campaign": "SCOUT тест AS-20261211-01 (Testograph „8 признака на висок кортизол“, бяла дъска)",
+ "setting": "Bulgaria. Audience: women about 40-60 who care how their face looks.",
+ "banners": [
+  {
+   "angle": "FY-01A-7-priznaka",
+   "format": "UGLY",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_testograph_8priznaka.jpg",
+   "book": "none",
+   "layout": "0-14% only whiteboard. 15-25% the headline. 26-31% the subheadline. 32-79% the drawings with their labels. 80-86% the bottom line. 87-100% only whiteboard.",
+   "scene": "Hand-drawn infographic on a real WHITE WHITEBOARD photographed straight on with a phone (slight light reflection, faint marker ghosting), like IMAGE 2: everything is drawn by hand with whiteboard markers - BLACK marker for text and simple line drawings, plus ONE accent colour dark green #1E7B4F for the key word, circles, ticks and the final underline. Drawings are simple, friendly, slightly imperfect marker sketches (no photo, no 3D, no shading), same style for all icons. The whiteboard fills the whole frame. NO book, NO cover, NO product, NO person photo, NO CTA button, NO arrow button anywhere. All text is handwritten-style marker lettering (bold block capitals for the headline, neat handwriting for labels), large and legible on a phone. Under the headline: 7 small line drawings of a woman's face (same simple face each time), arranged 4 in the first row and 3 centred in the second row; on each face the problem zone is circled with the accent marker; under each drawing its 2-3 word label.",
+   "text": "1) Headline, black bold marker capitals, two lines: \"7 ПРИЗНАКА, ЧЕ\" and, much bigger, in the accent colour with a hand-drawn rectangle frame around it: \"ЛИЦЕТО ТИ\"\n2) Subheadline, black marker: \"остарява по-бързо\"\n3) Labels under the 7 drawings, in this order: \"Бръчки на челото\", \"Бръчка между веждите\", \"Гарвански крака\", \"Торбички под очите\", \"Назолабиални гънки\", \"Отпуснати бузи\", \"Увиснала брадичка\"\n4) Bottom line, accent colour, underlined twice: \"Метод от книгата „Тайните на Фейс Йога“\"",
+   "format_note": "Whiteboard marker infographic like IMAGE 2. NO CTA button and no arrow button anywhere (ignore any CTA rule below). Text colours: black marker and the accent colour only (ignore the white/yellow text rule below).",
+   "allowed_text": "only the labels listed in the text section"
+  },
+  {
+   "angle": "FY-01B-ogledalo",
+   "format": "UGLY",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_testograph_8priznaka.jpg",
+   "book": "none",
+   "layout": "0-14% only whiteboard. 15-28% the mirror drawing and the headline. 29-76% the drawings with checkboxes and labels. 77-86% the two bottom lines. 87-100% only whiteboard.",
+   "scene": "Hand-drawn infographic on a real WHITE WHITEBOARD photographed straight on with a phone (slight light reflection, faint marker ghosting), like IMAGE 2: everything is drawn by hand with whiteboard markers - BLACK marker for text and simple line drawings, plus ONE accent colour red #D93A3A for the key word, circles, ticks and the final underline. Drawings are simple, friendly, slightly imperfect marker sketches (no photo, no 3D, no shading), same style for all icons. The whiteboard fills the whole frame. NO book, NO cover, NO product, NO person photo, NO CTA button, NO arrow button anywhere. All text is handwritten-style marker lettering (bold block capitals for the headline, neat handwriting for labels), large and legible on a phone. At the top a small drawing of a round mirror. Under the headline: 7 small line drawings of a woman's face with the problem zone circled, 4 in the first row and 3 in the second; in front of each label an EMPTY hand-drawn checkbox square (no ticks).",
+   "text": "1) Headline, black bold marker capitals, two lines: \"КОЛКО ОТ ТЕЗИ\" and, bigger, in the accent colour: \"ВИЖДАШ В ОГЛЕДАЛОТО?\"\n2) Labels with an empty checkbox in front, in this order: \"Бръчки на челото\", \"Бръчка между веждите\", \"Гарвански крака\", \"Торбички под очите\", \"Назолабиални гънки\", \"Отпуснати бузи\", \"Увиснала брадичка\"\n3) Bottom line, black marker: \"3 или повече? Лицето ти има нужда от тренировка.\"\n4) Small line under it, accent colour, underlined: \"Метод от книгата „Тайните на Фейс Йога“\"",
+   "format_note": "Whiteboard marker infographic like IMAGE 2. NO CTA button and no arrow button anywhere (ignore any CTA rule below). Text colours: black marker and the accent colour only (ignore the white/yellow text rule below).",
+   "allowed_text": "only the labels listed in the text section"
+  },
+  {
+   "angle": "FY-02A-6-navika",
+   "format": "UGLY",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_testograph_8priznaka.jpg",
+   "book": "none",
+   "layout": "0-14% only whiteboard. 15-25% the headline. 26-31% the subheadline. 32-79% the drawings with their labels. 80-86% the bottom line. 87-100% only whiteboard.",
+   "scene": "Hand-drawn infographic on a real WHITE WHITEBOARD photographed straight on with a phone (slight light reflection, faint marker ghosting), like IMAGE 2: everything is drawn by hand with whiteboard markers - BLACK marker for text and simple line drawings, plus ONE accent colour dark green #1E7B4F for the key word, circles, ticks and the final underline. Drawings are simple, friendly, slightly imperfect marker sketches (no photo, no 3D, no shading), same style for all icons. The whiteboard fills the whole frame. NO book, NO cover, NO product, NO person photo, NO CTA button, NO arrow button anywhere. All text is handwritten-style marker lettering (bold block capitals for the headline, neat handwriting for labels), large and legible on a phone. Under the headline: 6 simple stick-figure / head drawings in 2 rows of 3, each showing the habit: a woman sleeping face down on a pillow; a woman looking down at a phone (we see the back of the phone); a woman frowning at a laptop (side view); a woman rubbing her eyes; a face with clenched teeth; a face with a big question mark (face muscles never trained). Under each drawing its label.",
+   "text": "1) Headline, black bold marker capitals, two lines: \"6 НАВИКА, КОИТО\" and, much bigger, in the accent colour with a hand-drawn frame: \"СЪСТАРЯВАТ\"\n2) Subheadline, black marker: \"лицето ти\"\n3) Labels, in this order: \"Спиш по корем\", \"Гледаш надолу в телефона\", \"Мръщиш се пред екрана\", \"Търкаш очите\", \"Стискаш зъби\", \"Не тренираш лицето\"\n4) Bottom line, accent colour, underlined twice: \"Метод от книгата „Тайните на Фейс Йога“\"",
+   "format_note": "Whiteboard marker infographic like IMAGE 2. NO CTA button and no arrow button anywhere (ignore any CTA rule below). Text colours: black marker and the accent colour only (ignore the white/yellow text rule below).",
+   "allowed_text": "only the labels listed in the text section"
+  },
+  {
+   "angle": "FY-02B-ne-e-ot-godinite",
+   "format": "UGLY",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_testograph_8priznaka.jpg",
+   "book": "none",
+   "layout": "0-14% only whiteboard. 15-25% the headline. 26-31% the subheadline. 32-79% the drawings with their labels. 80-86% the bottom line. 87-100% only whiteboard.",
+   "scene": "Hand-drawn infographic on a real WHITE WHITEBOARD photographed straight on with a phone (slight light reflection, faint marker ghosting), like IMAGE 2: everything is drawn by hand with whiteboard markers - BLACK marker for text and simple line drawings, plus ONE accent colour red #D93A3A for the key word, circles, ticks and the final underline. Drawings are simple, friendly, slightly imperfect marker sketches (no photo, no 3D, no shading), same style for all icons. The whiteboard fills the whole frame. NO book, NO cover, NO product, NO person photo, NO CTA button, NO arrow button anywhere. All text is handwritten-style marker lettering (bold block capitals for the headline, neat handwriting for labels), large and legible on a phone. In the centre a big simple drawing of a smartphone seen from the back (no screen content) with small zig-zag lines around it; around it 6 small drawings with labels (3 on the left, 3 on the right): sleeping face down, looking down at the phone, frowning at a screen, rubbing eyes, clenched teeth, a face with a question mark.",
+   "text": "1) Headline, black bold marker capitals, very big, with the accent colour underline: \"НЕ Е ОТ ГОДИНИТЕ.\"\n2) Subheadline, accent colour marker: \"Това състарява лицето ти\"\n3) Labels around the phone, in this order: \"Спиш по корем\", \"Гледаш надолу в телефона\", \"Мръщиш се пред екрана\", \"Търкаш очите\", \"Стискаш зъби\", \"Не тренираш лицето\"\n4) Bottom line, black marker, with „се тренират“ in the accent colour: \"Кремът не стига. Мускулите се тренират.\"",
+   "format_note": "Whiteboard marker infographic like IMAGE 2. NO CTA button and no arrow button anywhere (ignore any CTA rule below). Text colours: black marker and the accent colour only (ignore the white/yellow text rule below).",
+   "allowed_text": "only the labels listed in the text section"
+  },
+  {
+   "angle": "FY-03A-57-muskula",
+   "format": "EDU",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_testograph_8priznaka.jpg",
+   "book": "none",
+   "layout": "0-14% only whiteboard. 15-25% the headline. 26-31% the subheadline. 32-79% the drawings with their labels. 80-86% the bottom line. 87-100% only whiteboard.",
+   "scene": "Hand-drawn infographic on a real WHITE WHITEBOARD photographed straight on with a phone (slight light reflection, faint marker ghosting), like IMAGE 2: everything is drawn by hand with whiteboard markers - BLACK marker for text and simple line drawings, plus ONE accent colour teal #138A8A for the key word, circles, ticks and the final underline. Drawings are simple, friendly, slightly imperfect marker sketches (no photo, no 3D, no shading), same style for all icons. The whiteboard fills the whole frame. NO book, NO cover, NO product, NO person photo, NO CTA button, NO arrow button anywhere. All text is handwritten-style marker lettering (bold block capitals for the headline, neat handwriting for labels), large and legible on a phone. In the centre a clean line drawing of a woman's face from the front, with simple muscle lines lightly sketched; 6 hand-drawn arrows point from the face to 6 labels (3 on the left, 3 on the right): forehead, around the eyes, cheeks, around the mouth, chin, neck.",
+   "text": "1) Headline, black bold marker capitals, two lines: \"ЛИЦЕТО ИМА\" and, much bigger, in the accent colour with a hand-drawn frame: \"57 МУСКУЛА\"\n2) Subheadline, black marker: \"Ето 6 зони, които можеш да тренираш\"\n3) Labels at the arrows: \"Чело\", \"Около очите\", \"Бузи\", \"Около устата\", \"Брадичка\", \"Шия\"\n4) Bottom line, accent colour, underlined twice: \"Метод от книгата „Тайните на Фейс Йога“\"",
+   "format_note": "Whiteboard marker infographic like IMAGE 2. NO CTA button and no arrow button anywhere (ignore any CTA rule below). Text colours: black marker and the accent colour only (ignore the white/yellow text rule below).",
+   "allowed_text": "only the labels listed in the text section"
+  },
+  {
+   "angle": "FY-03B-brachka-uprajnenie",
+   "format": "EDU",
+   "ref": "source/FACEYOGA/ref_FACEYOGA_testograph_8priznaka.jpg",
+   "book": "none",
+   "layout": "0-14% only whiteboard. 15-25% the headline. 26-31% the subheadline. 32-79% the drawings with their labels. 80-86% the bottom line. 87-100% only whiteboard.",
+   "scene": "Hand-drawn infographic on a real WHITE WHITEBOARD photographed straight on with a phone (slight light reflection, faint marker ghosting), like IMAGE 2: everything is drawn by hand with whiteboard markers - BLACK marker for text and simple line drawings, plus ONE accent colour teal #138A8A for the key word, circles, ticks and the final underline. Drawings are simple, friendly, slightly imperfect marker sketches (no photo, no 3D, no shading), same style for all icons. The whiteboard fills the whole frame. NO book, NO cover, NO product, NO person photo, NO CTA button, NO arrow button anywhere. All text is handwritten-style marker lettering (bold block capitals for the headline, neat handwriting for labels), large and legible on a phone. Under the headline a hand-drawn table with 6 rows: on the left a tiny face drawing with the problem zone circled and its label, in the middle a hand-drawn arrow →, on the right the zone to train written in the accent colour.",
+   "text": "1) Headline, black bold marker capitals: \"БРЪЧКА → УПРАЖНЕНИЕ\"\n2) Subheadline, black marker: \"Всяка зона си има упражнение\"\n3) Table rows, left label → right label, in this order: \"Бръчки на челото → Чело\", \"Бръчка между веждите → Между веждите\", \"Торбички под очите → Около очите\", \"Назолабиални гънки → Около устата\", \"Отпуснати бузи → Бузи\", \"Увиснала брадичка → Шия и брадичка\"\n4) Bottom line, accent colour, underlined twice: \"Метод от книгата „Тайните на Фейс Йога“\"",
+   "format_note": "Whiteboard marker infographic like IMAGE 2. NO CTA button and no arrow button anywhere (ignore any CTA rule below). Text colours: black marker and the accent colour only (ignore the white/yellow text rule below).",
+   "allowed_text": "only the labels listed in the text section"
+  }
+ ]
+}
