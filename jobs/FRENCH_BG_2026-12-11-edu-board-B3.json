@@ -1,0 +1,23 @@
+{
+ "book": "FRENCH",
+ "market": "BG",
+ "date": "2026-12-11-edu-board-B3",
+ "source_campaign": "Видео EDU BOARD B: кадър K2 от K1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/FRENCH/EDU-B_K1-paris-beaucoup-vous.png",
+   "format": "EDU-B",
+   "angle": "K2-pari-boku-vu",
+   "prompt": "Edit this photo: keep EVERYTHING pixel-identical, including the existing handwriting 'Paris', 'beaucoup', 'vous' with their black letters and pale grey last letters, same size and position, and the whole room. Only add, in BLUE whiteboard marker, same neat teacher handwriting and similar size, to the RIGHT of each word on the same line, in the right half of the whiteboard: next to 'Paris' write '[пари]', next to 'beaucoup' write '[боку]', next to 'vous' write '[ву]' (Bulgarian Cyrillic letters inside square brackets). Write exactly these characters; do not add any other text, letters, arrows or drawings anywhere."
+  }
+ ]
+}
