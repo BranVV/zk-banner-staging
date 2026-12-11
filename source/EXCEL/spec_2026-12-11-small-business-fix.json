@@ -1,0 +1,22 @@
+{
+ "book": "EXCEL",
+ "market": "BG",
+ "date": "2026-12-11",
+ "suffix": "small-business-fix",
+ "book_title": "MS Excel Експерт",
+ "cover": "covers/EXCEL_BG_cover.png",
+ "source_campaign": "CBO | EXCEL | INT | SMALL BUSINESS BANNERS (Собственикът на малък бизнес)",
+ "setting": "Bulgarian small business owners 40-50 years old, Eastern European/Slavic appearance, ordinary natural look (not models), everyday clothes. Real ordinary Bulgarian small businesses: a small neighbourhood shop (бакалия / магазинче) with shelves of goods, a counter, a cash register; lived-in, slightly untidy, not luxury, not staged.",
+ "banners": [
+  {
+   "angle": "SB-05b-quiz-otmetni",
+   "format": "QUIZ",
+   "ref": "source/EXCEL/ref_ENGLISH_ugly.jpg",
+   "book": "none",
+   "format_note": "Experimental format QUIZ (self-check list): a clean checklist on a light background that the viewer mentally ticks. Big headline question, then 5 rows, each row = an empty square checkbox drawn by hand + a short pain line. Two of the boxes already have a bold hand-drawn red tick, as if someone started filling it in. Readable, airy, large text; no photo, no book cover.",
+   "layout": "0-15% only background. 17-28% the headline (2 lines). 30-74% the 5 checkbox rows, evenly spaced, large. 76-80% empty. 82-88% the CTA button. 89-100% only background.",
+   "scene": "A sheet of slightly textured off-white paper (like a printed form) filling the frame, soft shadow at the edges. Hand-drawn square checkboxes in dark blue marker on the left of each row. Boxes 1 and 3 have a bold red marker tick. Clean, minimal, very readable.",
+   "text": "1) Headline (near-black, heavy, BIG): \"Малък бизнес? Отметни, ако ти се случва:\"\n   CASE CHECK: the word „бизнес“ is written with a LOWERCASE б (малко б), NOT „Бизнес“. Only „Малък“ and „Отметни“ start with a capital letter.\n2) Row 1 (with ticked box): \"Наличностите са в тефтер\"\n3) Row 2: \"Стоката свършва неочаквано\"\n4) Row 3 (with ticked box): \"Вечер смяташ оборота на калкулатор\"\n5) Row 4: \"Не знаеш кое се продава най-добре\"\n6) Row 5: \"Счетоводителката пак иска справка\"\n7) CTA button: \"ВИЖ КАК →\""
+  }
+ ]
+}
