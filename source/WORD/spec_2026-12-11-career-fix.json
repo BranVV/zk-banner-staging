@@ -1,0 +1,21 @@
+{
+ "book": "WORD",
+ "market": "BG",
+ "date": "2026-12-11",
+ "suffix": "career-fix",
+ "book_title": "Word и PowerPoint за начинаещи!",
+ "cover": "covers/WORD_BG_cover.png",
+ "source_campaign": "CBO | WORD POWERPOINT | INT | CAREER BANNERS (Кариера - CV, мотивационно писмо, презентация на интервю)",
+ "setting": "Bulgarian women 45-52 years old, Eastern European/Slavic appearance, ordinary natural look (not models), everyday office or home clothes. Ordinary Bulgarian homes and offices: lived-in, slightly untidy, not luxury, not staged.",
+ "banners": [
+  {
+   "angle": "CR-05b-pain-cv",
+   "format": "PAIN",
+   "ref": "source/EXCEL/ref_SALEWORDS_pain.jpg",
+   "book": "lying",
+   "layout": "0-15% only background. 17-34% the headline (2-3 lines). 35-42% the subheadline (2 lines). 44-80% the over-the-shoulder scene. 82-88% the CTA button. 89-100% only background.",
+   "scene": "Over-the-shoulder shot from behind a woman about 45, Slavic, chestnut shoulder-length hair, at a home desk in daylight. We see her shoulder, her hand on the touchpad and the laptop screen that faces her. The screen shows a CV document in Word that is OBVIOUSLY BROKEN and chaotic, readable as a mess even on a small phone: the portrait photo has jumped over the text and covers half of a paragraph, one heading is huge and red while the next is tiny, the text block is pushed far to the right and runs off the page edge, a line of text is cut in half by a big empty gap, bullet points are misaligned at different indents, a second page shows only one lonely line. Her free hand is raised to her forehead in frustration. Her phone lies on the desk face down. To the right of the laptop the book lies FLAT on the desk in the desk's perspective, small (real paperback size next to the laptop), same light and focus, partly covered by a sheet of paper - not standing, not tilted toward the camera.",
+   "text": "1) Headline (white, heavy, subtle dark shadow, BIG): \"Пращаш CV-то. А то се отваря цялото разместено.\"\n2) Subheadline (warm yellow #F5C518, bold): \"Знаеш ли, че Word може да го пази подредено?\"\n3) CTA button: \"ВИЖ КАК →\""
+  }
+ ]
+}
