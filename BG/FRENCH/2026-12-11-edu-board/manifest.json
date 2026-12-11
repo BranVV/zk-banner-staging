@@ -1,0 +1,17 @@
+{
+  "book": "FRENCH",
+  "market": "BG",
+  "date": "2026-12-11-edu-board",
+  "source_campaign": "Видео EDU BOARD „Croissant“ по скаутнатата идея AS-20261208-01 (урок на дъската)",
+  "generated_at": "2026-12-11T10:40:39+00:00",
+  "banners": [
+    {
+      "name": "FRENCH_BG_EDU-A_S04-chin",
+      "path": "BG/FRENCH/2026-12-11-edu-board/FRENCH_BG_EDU-A_S04-chin.png",
+      "source": "source/WORD/blank_1080x1920.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/FRENCH/2026-12-11-edu-board/FRENCH_BG_EDU-A_S04-chin.png"
+    }
+  ]
+}
