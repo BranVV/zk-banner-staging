@@ -3,15 +3,15 @@
   "market": "BG",
   "date": "2026-12-11",
   "source_campaign": "CBO | WORD POWERPOINT | INT | CAREER BANNERS (Кариера - CV, мотивационно писмо, презентация на интервю)",
-  "generated_at": "2026-12-11T11:27:53+00:00",
+  "generated_at": "2026-12-11T11:41:12+00:00",
   "banners": [
     {
-      "name": "WORD_BG_banner_CR-05b-pain-cv",
-      "path": "BG/WORD/2026-12-11/WORD_BG_banner_CR-05b-pain-cv.png",
+      "name": "WORD_BG_banner_CR-05c-pain-cv",
+      "path": "BG/WORD/2026-12-11/WORD_BG_banner_CR-05c-pain-cv.png",
       "source": "source/WORD/blank_1080x1350.png",
       "mode": "model",
       "status": "ok",
-      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/WORD/2026-12-11/WORD_BG_banner_CR-05b-pain-cv.png"
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/WORD/2026-12-11/WORD_BG_banner_CR-05c-pain-cv.png"
     }
   ]
 }
