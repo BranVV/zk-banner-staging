@@ -1,0 +1,31 @@
+{
+ "book": "EXCEL",
+ "market": "BG",
+ "date": "2026-12-11",
+ "suffix": "small-business-fix2",
+ "book_title": "MS Excel Експерт",
+ "cover": "covers/EXCEL_BG_cover.png",
+ "source_campaign": "CBO | EXCEL | INT | SMALL BUSINESS BANNERS (Собственикът на малък бизнес)",
+ "setting": "Bulgarian small business owners 40-50 years old, Eastern European/Slavic appearance, ordinary natural look (not models), everyday clothes. Real ordinary Bulgarian small businesses: a small neighbourhood shop (бакалия / магазинче) with shelves of goods, a counter, a cash register; lived-in, slightly untidy, not luxury, not staged.",
+ "banners": [
+  {
+   "angle": "SB-02b-pain-stokata-svarshi",
+   "format": "PAIN",
+   "ref": "source/EXCEL/ref_SALEWORDS_pain.jpg",
+   "book": "lying",
+   "layout": "0-15% only background. 17-34% the headline (3-4 lines). 35-42% the subheadline (2 lines). 44-80% the shop scene. 82-88% the CTA button. 89-100% only background.",
+   "scene": "Inside an ordinary small Bulgarian neighbourhood shop. The owner, a man about 48, Slavic appearance, short greying hair, light stubble, a dark fleece vest over a shirt, stands behind the counter with one hand on his forehead, embarrassed and annoyed. Behind him a shelf with goods has one clearly EMPTY gap where a product is missing. In the foreground, slightly out of focus, a female customer is turning away to leave, empty-handed. On the counter next to the cash register, among everyday shop clutter, there is a worn paper notebook with a pen and, partly under the notebook, the book. Natural daylight from the shop window. BOOK (critical, Bran: the book looked fake/pasted on): the book is SMALL in the frame (real paperback size, about the size of the notebook next to it), lying flat on the counter at a casual diagonal angle, seen in the same perspective as the counter and the notebook, NOT tilted up towards the camera, NOT standing. It is in the same light, colour temperature and focus as the notebook and the counter surface, with a soft natural shadow under it; the notebook and pen overlap one corner of it. The cover is recognisable but not dominant; the man and the empty shelf are the main subject.",
+   "text": "1) Headline (white, heavy, subtle dark shadow, BIG): \"Стоката свърши. А ти разбра, когато клиентът я поиска.\"\n2) Subheadline (warm yellow #F5C518, bold): \"Знаеш ли, че Excel може да следи наличностите вместо теб?\"\n3) CTA button: \"ВИЖ КАК →\""
+  },
+  {
+   "angle": "SB-05c-quiz-otmetni",
+   "format": "QUIZ",
+   "ref": "source/EXCEL/ref_ENGLISH_ugly.jpg",
+   "book": "none",
+   "format_note": "Experimental format QUIZ (self-check list): a clean checklist on a light background that the viewer mentally ticks. Big headline question, then 5 rows, each row = an empty square checkbox drawn by hand + a short pain line. Two of the boxes already have a bold hand-drawn red tick, as if someone started filling it in. Readable, airy, large text; no photo, no book cover.",
+   "layout": "0-15% only background. 17-28% the headline (2 lines). 30-74% the 5 checkbox rows, evenly spaced, large. 76-80% empty. 82-88% the CTA button. 89-100% only background.",
+   "scene": "A sheet of slightly textured off-white paper (like a printed form) filling the frame, soft shadow at the edges. Hand-drawn square checkboxes in dark blue marker on the left of each row. Boxes 1 and 3 have a bold red marker tick. Clean, minimal, very readable.",
+   "text": "1) Headline (near-black, heavy, BIG): \"Малък бизнес? Отметни, ако ти се случва:\"\n   CASE CHECK: the word „бизнес“ is written with a LOWERCASE б (малко б), NOT „Бизнес“. Only „Малък“ and „Отметни“ start with a capital letter.\n2) Row 1 (with ticked box): \"Наличностите са в тефтер\"\n3) Row 2: \"Стоката свършва неочаквано\"\n4) Row 3 (with ticked box): \"Вечер смяташ оборота на калкулатор\"\n5) Row 4: \"Не знаеш кое се продава най-добре\"\n6) Row 5: \"Счетоводителката пак иска справка\"\n7) CTA button (wider pill, one line, all text fully inside the button): \"ВИЖ КАК ДА ГО ИЗБЕГНЕШ →\""
+  }
+ ]
+}
