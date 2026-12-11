@@ -1,0 +1,23 @@
+{
+ "book": "FRENCH",
+ "market": "BG",
+ "date": "2026-12-11-edu-board-3",
+ "source_campaign": "Видео EDU BOARD „Croissant“: кадър K3 от K2",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/FRENCH/EDU-A_K2-kroisant.png",
+   "format": "EDU-A",
+   "angle": "K3-kruasan",
+   "prompt": "Edit this photo: keep EVERYTHING pixel-identical, including the existing chalk writing 'croissant' and the crossed-out '[кроисант]' with its red line, the same handwriting, size and position. Make only these changes with real chalk texture: 1) In the word 'croissant' the two letters 'oi' are re-written over in RED chalk (same letters, same place), and a short RED chalk underline is drawn under exactly these two letters 'oi'. 2) Below the crossed-out line, centered, write in YELLOW chalk, same handwriting, slightly bigger: '[круасан]' (Bulgarian Cyrillic letters inside square brackets). Write exactly these characters; do not add any other text, letters, numbers or drawings anywhere."
+  }
+ ]
+}
