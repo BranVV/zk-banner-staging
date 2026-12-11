@@ -1,0 +1,17 @@
+{
+  "book": "FRENCH",
+  "market": "BG",
+  "date": "2026-12-11-edu-board-2",
+  "source_campaign": "Видео EDU BOARD „Croissant“: кадри с текст по дъската (вариант 2, кадър до кадър)",
+  "generated_at": "2026-12-11T10:45:27+00:00",
+  "banners": [
+    {
+      "name": "FRENCH_BG_EDU-A_K4-moi-toi-bonsoir",
+      "path": "BG/FRENCH/2026-12-11-edu-board-2/FRENCH_BG_EDU-A_K4-moi-toi-bonsoir.png",
+      "source": "source/FRENCH/EDU-A_S01-daska.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/FRENCH/2026-12-11-edu-board-2/FRENCH_BG_EDU-A_K4-moi-toi-bonsoir.png"
+    }
+  ]
+}
