@@ -1,0 +1,17 @@
+{
+  "book": "EXCEL",
+  "market": "BG",
+  "date": "2026-12-11",
+  "source_campaign": "CBO | EXCEL | INT | SMALL BUSINESS BANNERS (Собственикът на малък бизнес)",
+  "generated_at": "2026-12-11T10:35:14+00:00",
+  "banners": [
+    {
+      "name": "EXCEL_BG_banner_SB-05-quiz-otmetni",
+      "path": "BG/EXCEL/2026-12-11/EXCEL_BG_banner_SB-05-quiz-otmetni.png",
+      "source": "source/EXCEL/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/EXCEL/2026-12-11/EXCEL_BG_banner_SB-05-quiz-otmetni.png"
+    }
+  ]
+}
