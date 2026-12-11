@@ -1,0 +1,29 @@
+{
+ "book": "FRENCH",
+ "market": "BG",
+ "date": "2026-12-11-edu-board-2",
+ "source_campaign": "Видео EDU BOARD „Croissant“: кадри с текст по дъската (вариант 2, кадър до кадър)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/FRENCH/EDU-A_S01-daska.png",
+   "format": "EDU-A",
+   "angle": "K2-kroisant",
+   "prompt": "Edit this photo: keep EVERYTHING pixel-identical (the classroom, the chalkboard frame, the light, the desk, the chalk ledge, camera angle). Only ADD hand-written chalk writing on the empty green chalkboard, as if written by a teacher with real chalk: slightly rough chalk texture, natural handwriting (neat, legible, slightly slanted), large enough to read on a phone. Centered in the upper half of the board, in WHITE chalk, big: 'croissant'. Directly under it, centered, in WHITE chalk, medium size: '[кроисант]'. Then ONE bold RED chalk line struck horizontally through the whole '[кроисант]' (crossing it out). Write EXACTLY these characters and nothing else on the board, letters exactly as given (Latin letters for the French word, Bulgarian Cyrillic letters inside the square brackets). Do not add any other text, letters, numbers or drawings anywhere. The square brackets are part of the text."
+  },
+  {
+   "source": "source/FRENCH/EDU-A_S01-daska.png",
+   "format": "EDU-A",
+   "angle": "K4-moi-toi-bonsoir",
+   "prompt": "Edit this photo: keep EVERYTHING pixel-identical (the classroom, the chalkboard frame, the light, the desk, the chalk ledge, camera angle). Only ADD hand-written chalk writing on the empty green chalkboard, as if written by a teacher with real chalk: slightly rough chalk texture, natural handwriting (neat, legible, slightly slanted), large enough to read on a phone. Three lines written one under the other, left-aligned, filling the board, each line: the French word in WHITE chalk followed by its pronunciation in square brackets in YELLOW chalk. In each French word the two letters 'oi' are written in RED chalk instead of white. Line 1: 'moi' then '[муа]'. Line 2: 'toi' then '[туа]'. Line 3: 'bonsoir' then '[бонсуар]'. The board looks freshly wiped with a few faint sponge streaks. Write EXACTLY these characters and nothing else on the board, letters exactly as given (Latin letters for the French word, Bulgarian Cyrillic letters inside the square brackets). Do not add any other text, letters, numbers or drawings anywhere. The square brackets are part of the text."
+  }
+ ]
+}
