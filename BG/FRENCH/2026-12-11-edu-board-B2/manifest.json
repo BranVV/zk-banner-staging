@@ -1,0 +1,17 @@
+{
+  "book": "FRENCH",
+  "market": "BG",
+  "date": "2026-12-11-edu-board-B2",
+  "source_campaign": "Видео EDU BOARD B: кадри K1 и K3 от S01",
+  "generated_at": "2026-12-11T11:06:47+00:00",
+  "banners": [
+    {
+      "name": "FRENCH_BG_EDU-B_K3-careful",
+      "path": "BG/FRENCH/2026-12-11-edu-board-B2/FRENCH_BG_EDU-B_K3-careful.png",
+      "source": "source/FRENCH/EDU-B_S01-byala-daska.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/FRENCH/2026-12-11-edu-board-B2/FRENCH_BG_EDU-B_K3-careful.png"
+    }
+  ]
+}
