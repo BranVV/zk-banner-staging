@@ -1,0 +1,29 @@
+{
+ "book": "FRENCH",
+ "market": "BG",
+ "date": "2026-12-11-edu-board-B2",
+ "source_campaign": "Видео EDU BOARD B: кадри K1 и K3 от S01",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/FRENCH/EDU-B_S01-byala-daska.png",
+   "format": "EDU-B",
+   "angle": "K1-paris-beaucoup-vous",
+   "prompt": "Edit this photo: keep EVERYTHING pixel-identical (the room, the whiteboard, its frame, the markers on the tray, the light, the camera angle). Only add handwriting on the white whiteboard, written with real whiteboard markers in neat, clear, slightly rounded teacher handwriting, large and easy to read on a phone. In the LEFT half of the whiteboard, three French words one under the other, evenly spaced, left-aligned: 'Paris' (top), 'beaucoup' (middle), 'vous' (bottom). Each word is written in BLACK marker, EXCEPT its last letter, which is written in LIGHT GREY marker (faded, clearly paler): the final 's' of 'Paris', the final 'p' of 'beaucoup' and the final 's' of 'vous'. The right half of the whiteboard stays completely empty. Write exactly these characters, spelled exactly as given; do not add any other text, letters, numbers, arrows or drawings anywhere."
+  },
+  {
+   "source": "source/FRENCH/EDU-B_S01-byala-daska.png",
+   "format": "EDU-B",
+   "angle": "K3-careful",
+   "prompt": "Edit this photo: keep EVERYTHING pixel-identical (the room, the whiteboard, its frame, the markers on the tray, the light, the camera angle). Only add handwriting on the white whiteboard, written with real whiteboard markers in neat, clear, slightly rounded teacher handwriting, large and easy to read on a phone. 1) At the top centre, one big word: 'CaReFuL' - the capital letters C, R, F, L in RED marker and the small letters a, e, u in BLACK marker. 2) Below it, two rows of two French words each, centered: first row 'avec   bonjour', second row 'neuf   journal'. These four words are in BLACK marker, except their LAST letter, which is in RED marker: the 'c' of 'avec', the 'r' of 'bonjour', the 'f' of 'neuf', the 'l' of 'journal'. Write exactly these characters, spelled exactly as given; do not add any other text, letters, numbers, arrows or drawings anywhere."
+  }
+ ]
+}
