@@ -1,0 +1,178 @@
+{
+ "book": "RSCHAT",
+ "market": "RS",
+ "date": "2026-12-14",
+ "source_campaign": "CBO | CHATGPT | BROAD | SCOUT-DOC - 19112026 (BG, ZK1, 120249532750180027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/RSCHAT_RS_cover.png",
+  "keep_as_is": [
+   "ChatGPT"
+  ]
+ },
+ "banners": [
+  {
+   "source": "source/CHATGPT/CHATGPT_BG_SCOUT-DOC_1A.png",
+   "format": "banner",
+   "angle": "01-dokument",
+   "translations": [
+    {
+     "source": "ChatGPT ти отговаря толкова добре, колкото добре го питаш.",
+     "target": "ChatGPT ti odgovara onoliko dobro, koliko ga dobro pitaš."
+    },
+    {
+     "source": "Имейл до клиент",
+     "target": "Mejl klijentu"
+    },
+    {
+     "source": "Обобщение на дълъг текст",
+     "target": "Sažetak dugog teksta"
+    },
+    {
+     "source": "План за седмицата",
+     "target": "Nedeljni plan"
+    },
+    {
+     "source": "Таблица от бележки",
+     "target": "Tabela od beleški"
+    },
+    {
+     "source": "Идеи за публикация",
+     "target": "Ideje za objave"
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "SAZNAJ KAKO →"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, hands, highlighter marks, check marks, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian book in the banner with the attached Serbian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'ChatGPT i AI' / 'OD NULE'; spine 'CHATGPT I AI OD NULE'; subtitle 'KAKO DA BUDES MAJSTOR AI, A DA NE GUBIS MESECE U POKUSAJIMA I GRESKAMA, CAK I AKO NEMAS VELIKO ISKUSTVO SA TEHNOLOGIJAMA'. No Cyrillic may remain on the book."
+   ]
+  },
+  {
+   "source": "source/CHATGPT/CHATGPT_BG_SCOUT-DOC_1B.png",
+   "format": "banner",
+   "angle": "02-list-biuro",
+   "translations": [
+    {
+     "source": "ChatGPT ти отговаря толкова добре, колкото добре го питаш.",
+     "target": "ChatGPT ti odgovara onoliko dobro, koliko ga dobro pitaš."
+    },
+    {
+     "source": "Имейл до клиент",
+     "target": "Mejl klijentu"
+    },
+    {
+     "source": "Обобщение на дълъг текст",
+     "target": "Sažetak dugog teksta"
+    },
+    {
+     "source": "План за седмицата",
+     "target": "Nedeljni plan"
+    },
+    {
+     "source": "Таблица от бележки",
+     "target": "Tabela od beleški"
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "SAZNAJ KAKO →"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, hands, highlighter marks, check marks, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian book in the banner with the attached Serbian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'ChatGPT i AI' / 'OD NULE'; spine 'CHATGPT I AI OD NULE'; subtitle 'KAKO DA BUDES MAJSTOR AI, A DA NE GUBIS MESECE U POKUSAJIMA I GRESKAMA, CAK I AKO NEMAS VELIKO ISKUSTVO SA TEHNOLOGIJAMA'. No Cyrillic may remain on the book."
+   ]
+  },
+  {
+   "source": "source/CHATGPT/CHATGPT_BG_SCOUT-DOC_1D.png",
+   "format": "banner",
+   "angle": "03-dokument-bez-korica",
+   "translations": [
+    {
+     "source": "ChatGPT ти отговаря толкова добре, колкото добре го питаш.",
+     "target": "ChatGPT ti odgovara onoliko dobro, koliko ga dobro pitaš."
+    },
+    {
+     "source": "Имейл до клиент",
+     "target": "Mejl klijentu"
+    },
+    {
+     "source": "Обобщение на дълъг текст",
+     "target": "Sažetak dugog teksta"
+    },
+    {
+     "source": "План за седмицата",
+     "target": "Nedeljni plan"
+    },
+    {
+     "source": "Таблица от бележки",
+     "target": "Tabela od beleški"
+    },
+    {
+     "source": "Идеи за публикация",
+     "target": "Ideje za objave"
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "SAZNAJ KAKO →"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, hands, highlighter marks, check marks, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "There is no printed book in this banner; do not add one."
+   ],
+   "cover": null
+  },
+  {
+   "source": "source/CHATGPT/CHATGPT_BG_SCOUT-DOC_1E.png",
+   "format": "banner",
+   "angle": "04-list-bez-korica",
+   "translations": [
+    {
+     "source": "ChatGPT ти отговаря толкова добре, колкото добре го питаш.",
+     "target": "ChatGPT ti odgovara onoliko dobro, koliko ga dobro pitaš."
+    },
+    {
+     "source": "Имейл до клиент",
+     "target": "Mejl klijentu"
+    },
+    {
+     "source": "Обобщение на дълъг текст",
+     "target": "Sažetak dugog teksta"
+    },
+    {
+     "source": "План за седмицата",
+     "target": "Nedeljni plan"
+    },
+    {
+     "source": "Таблица от бележки",
+     "target": "Tabela od beleški"
+    },
+    {
+     "source": "ВИЖ КАК →",
+     "target": "SAZNAJ KAKO →"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, hands, highlighter marks, check marks, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "There is no printed book in this banner; do not add one."
+   ],
+   "cover": null
+  }
+ ]
+}
