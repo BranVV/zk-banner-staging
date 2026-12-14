@@ -1,0 +1,17 @@
+{
+  "book": "BHITALIAN",
+  "market": "BA",
+  "date": "2026-12-14",
+  "source_campaign": "CBO | ITALIAN | INT | SCOUT-ETYMOLOGY - 01122026 (BG, ZK1, 120249729079700027); RS klon CBO | RSITALIAN | INT | SCOUT-ETYMOLOGY - 14122026",
+  "generated_at": "2026-12-14T12:55:35+00:00",
+  "banners": [
+    {
+      "name": "BHITALIAN_BA_banner_06-ugly-10rijeci",
+      "path": "BA/BHITALIAN/2026-12-14/BHITALIAN_BA_banner_06-ugly-10rijeci.png",
+      "source": "source/ITALIAN/ITALIAN_BG_SCOUT-ETYMOLOGY_3B.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHITALIAN/2026-12-14/BHITALIAN_BA_banner_06-ugly-10rijeci.png"
+    }
+  ]
+}
