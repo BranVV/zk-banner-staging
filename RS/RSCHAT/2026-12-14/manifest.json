@@ -1,0 +1,17 @@
+{
+  "book": "RSCHAT",
+  "market": "RS",
+  "date": "2026-12-14",
+  "source_campaign": "CBO | CHATGPT | BROAD | SCOUT-DOC - 19112026 (BG, ZK1, 120249532750180027)",
+  "generated_at": "2026-12-14T14:09:35+00:00",
+  "banners": [
+    {
+      "name": "RSCHAT_RS_banner_04-list-bez-korica",
+      "path": "RS/RSCHAT/2026-12-14/RSCHAT_RS_banner_04-list-bez-korica.png",
+      "source": "source/CHATGPT/CHATGPT_BG_SCOUT-DOC_1E.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSCHAT/2026-12-14/RSCHAT_RS_banner_04-list-bez-korica.png"
+    }
+  ]
+}
