@@ -1,0 +1,189 @@
+{
+ "book": "RSPIANO",
+ "market": "RS",
+ "date": "2026-12-14",
+ "source_campaign": "CBO | PIANO | INT | SCOUT-NOTE - 01122026 (BG, ZK1, 120249729652660027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/RSPIANO_RS_cover.png",
+  "keep_as_is": [
+   "P.L.A.N.O.",
+   "47",
+   "3",
+   "30"
+  ]
+ },
+ "banners": [
+  {
+   "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_1A.png",
+   "format": "banner",
+   "angle": "01-note-korica",
+   "translations": [
+    {
+     "source": "Омръзна ми от реклами.",
+     "target": "Dosta mi je reklama."
+    },
+    {
+     "source": "Затова ти пиша лично.",
+     "target": "Zato ti pišem lično."
+    },
+    {
+     "source": "Мислиш, че за пиано вече е късно?",
+     "target": "Misliš da je za klavir već kasno?"
+    },
+    {
+     "source": "НАУЧИ СЕ ДА СВИРИШ!",
+     "target": "NAUČI DA SVIRAŠ!"
+    },
+    {
+     "source": "ПИАНО ЗА НАЧИНАЕЩИ (hand-drawn book sketch)",
+     "target": "KLAVIR ZA POČETNIKE"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, people, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian printed book in the banner with the attached Serbian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'KLAVIR' / 'ZA POČETNIKE'; subtitle 'Kako da savladate sviranje klavira za 30 dana uz revolucionarni P.L.A.N.O. sistem, bez časova i muzičkog talenta'; author 'MILICA ĐORĐEVIĆ'. No Cyrillic and no 'МАРИЯ ИВАНОВА' may remain.",
+    "The hand-drawn book sketch on the paper must read 'KLAVIR ZA POČETNIKE' in the same handwriting."
+   ]
+  },
+  {
+   "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_1B.png",
+   "format": "banner",
+   "angle": "02-note",
+   "translations": [
+    {
+     "source": "Омръзна ми от реклами.",
+     "target": "Dosta mi je reklama."
+    },
+    {
+     "source": "Затова ти пиша лично.",
+     "target": "Zato ti pišem lično."
+    },
+    {
+     "source": "Мислиш, че за пиано вече е късно?",
+     "target": "Misliš da je za klavir već kasno?"
+    },
+    {
+     "source": "НАУЧИ СЕ ДА СВИРИШ!",
+     "target": "NAUČI DA SVIRAŠ!"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, people, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "There is no printed book cover in this banner; do not add one."
+   ],
+   "cover": null
+  },
+  {
+   "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_2A.png",
+   "format": "banner",
+   "angle": "03-split-korica",
+   "translations": [
+    {
+     "source": "На 47 съм и още не мога да изсвиря една песен до края.",
+     "target": "Imam 47 godina i još nijednu pesmu ne znam da odsviram do kraja."
+    },
+    {
+     "source": "Това си го мислех преди 3 месеца.",
+     "target": "Tako sam mislila pre 3 meseca."
+    },
+    {
+     "source": "ВИЖ КАКВО ГО ПРОМЕНИ →",
+     "target": "POGLEDAJ ŠTA SE PROMENILO →"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, people, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian printed book in the banner with the attached Serbian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'KLAVIR' / 'ZA POČETNIKE'; subtitle 'Kako da savladate sviranje klavira za 30 dana uz revolucionarni P.L.A.N.O. sistem, bez časova i muzičkog talenta'; author 'MILICA ĐORĐEVIĆ'. No Cyrillic and no 'МАРИЯ ИВАНОВА' may remain."
+   ]
+  },
+  {
+   "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_2B.png",
+   "format": "banner",
+   "angle": "04-split",
+   "translations": [
+    {
+     "source": "На 47 съм и още не мога да изсвиря една песен до края.",
+     "target": "Imam 47 godina i još nijednu pesmu ne znam da odsviram do kraja."
+    },
+    {
+     "source": "Това си го мислех преди 3 месеца.",
+     "target": "Tako sam mislila pre 3 meseca."
+    },
+    {
+     "source": "ВИЖ КАКВО ГО ПРОМЕНИ →",
+     "target": "POGLEDAJ ŠTA SE PROMENILO →"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, people, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "There is no printed book cover in this banner; do not add one."
+   ],
+   "cover": null
+  },
+  {
+   "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_3A.png",
+   "format": "banner",
+   "angle": "05-promise-korica",
+   "translations": [
+    {
+     "source": "ПЪРВАТА ТИ МЕЛОДИЯ. ЗА 30 ДНИ.",
+     "target": "TVOJA PRVA MELODIJA. ZA 30 DANA."
+    },
+    {
+     "source": "Без ноти. Без учител.",
+     "target": "Bez nota. Bez učitelja."
+    },
+    {
+     "source": "НАУЧИ СЕ ДА СВИРИШ →",
+     "target": "NAUČI DA SVIRAŠ →"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, people, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian printed book in the banner with the attached Serbian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'KLAVIR' / 'ZA POČETNIKE'; subtitle 'Kako da savladate sviranje klavira za 30 dana uz revolucionarni P.L.A.N.O. sistem, bez časova i muzičkog talenta'; author 'MILICA ĐORĐEVIĆ'. No Cyrillic and no 'МАРИЯ ИВАНОВА' may remain."
+   ]
+  },
+  {
+   "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_3B.png",
+   "format": "banner",
+   "angle": "06-promise",
+   "translations": [
+    {
+     "source": "ПЪРВАТА ТИ МЕЛОДИЯ. ЗА 30 ДНИ.",
+     "target": "TVOJA PRVA MELODIJA. ZA 30 DANA."
+    },
+    {
+     "source": "Без ноти. Без учител.",
+     "target": "Bez nota. Bez učitelja."
+    },
+    {
+     "source": "НАУЧИ СЕ ДА СВИРИШ →",
+     "target": "NAUČI DA SVIRAŠ →"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, people, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "There is no printed book cover in this banner; do not add one."
+   ],
+   "cover": null
+  }
+ ]
+}
