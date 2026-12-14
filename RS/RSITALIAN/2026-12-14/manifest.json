@@ -1,0 +1,17 @@
+{
+  "book": "RSITALIAN",
+  "market": "RS",
+  "date": "2026-12-14",
+  "source_campaign": "CBO | ITALIAN | INT | SCOUT-ETYMOLOGY - 01122026 (BG, ZK1, 120249729079700027)",
+  "generated_at": "2026-12-14T12:42:01+00:00",
+  "banners": [
+    {
+      "name": "RSITALIAN_RS_banner_06-ugly-10reci",
+      "path": "RS/RSITALIAN/2026-12-14/RSITALIAN_RS_banner_06-ugly-10reci.png",
+      "source": "source/ITALIAN/ITALIAN_BG_SCOUT-ETYMOLOGY_3B.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSITALIAN/2026-12-14/RSITALIAN_RS_banner_06-ugly-10reci.png"
+    }
+  ]
+}
