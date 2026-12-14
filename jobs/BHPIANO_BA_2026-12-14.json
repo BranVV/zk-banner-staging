@@ -1,0 +1,75 @@
+{
+ "book": "BHPIANO",
+ "market": "BA",
+ "date": "2026-12-14",
+ "source_campaign": "CBO | PIANO | INT | SCOUT-NOTE - 01122026 (BG, ZK1, 120249729652660027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/BHPIANO_BA_cover.png",
+  "keep_as_is": [
+   "P.L.A.N.O.",
+   "47",
+   "3",
+   "30"
+  ]
+ },
+ "banners": [
+  {
+   "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_2A.png",
+   "format": "banner",
+   "angle": "03-split-korica",
+   "translations": [
+    {
+     "source": "На 47 съм и още не мога да изсвиря една песен до края.",
+     "target": "Imam 47 godina i još nijednu pjesmu ne znam da odsviram do kraja."
+    },
+    {
+     "source": "Това си го мислех преди 3 месеца.",
+     "target": "Tako sam mislila prije 3 mjeseca."
+    },
+    {
+     "source": "ВИЖ КАКВО ГО ПРОМЕНИ →",
+     "target": "POGLEDAJ ŠTA SE PROMIJENILO →"
+    }
+   ],
+   "extra_rules": [
+    "Bosnian (ijekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, people, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian printed book in the banner with the attached cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'KLAVIR' / 'ZA POČETNIKE'; subtitle 'Kako da savladate sviranje klavira za 30 dana uz revolucionarni P.L.A.N.O. sistem, bez časova i muzičkog talenta'; author 'MILICA ĐORĐEVIĆ'. No Cyrillic and no 'МАРИЯ ИВАНОВА' may remain."
+   ]
+  },
+  {
+   "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_2B.png",
+   "format": "banner",
+   "angle": "04-split",
+   "translations": [
+    {
+     "source": "На 47 съм и още не мога да изсвиря една песен до края.",
+     "target": "Imam 47 godina i još nijednu pjesmu ne znam da odsviram do kraja."
+    },
+    {
+     "source": "Това си го мислех преди 3 месеца.",
+     "target": "Tako sam mislila prije 3 mjeseca."
+    },
+    {
+     "source": "ВИЖ КАКВО ГО ПРОМЕНИ →",
+     "target": "POGLEDAJ ŠTA SE PROMIJENILO →"
+    }
+   ],
+   "extra_rules": [
+    "Bosnian (ijekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, people, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "There is no printed book cover in this banner; do not add one."
+   ],
+   "cover": null
+  }
+ ],
+ "note": "Samo 03-04 (ijekavski). 01,02,05,06 = RS baneri bez izmjene (nema ekavskih rijeci, ista korica)."
+}
