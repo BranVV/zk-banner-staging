@@ -1,0 +1,119 @@
+{
+ "book": "RSMEBELI",
+ "market": "RS",
+ "date": "2026-12-14",
+ "source_campaign": "CBO | MEBELI | INT | SCOUT-NEPONOSIM - 03122026 (BG, ZK1, 120249762350780027)",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/RSMEBELI_RS_cover.png"
+ },
+ "banners": [
+  {
+   "source": "source/MEBELI/MEBELI_BG_SCOUT-NEPONOSIM_01.png",
+   "format": "banner",
+   "angle": "01-mreza",
+   "translations": [
+    {
+     "source": "НЕПОНОСИМ!!",
+     "target": "NEPODNOŠLJIV!!"
+    },
+    {
+     "source": "За пръв и последен път го казваме публично.",
+     "target": "Prvi i poslednji put ovo kažemo javno."
+    },
+    {
+     "source": "Поръча „Направи си сам: Дървени мебели“ през октомври. От две седмици ни праща снимки на всяка мебел, която е сковал. Вече имаме 14.",
+     "target": "Poručio je „Uradi sam: Drveni nameštaj“ u oktobru. Već dve nedelje nam šalje slike svakog komada nameštaja koji je skucao. Imamo ih već 14."
+    },
+    {
+     "source": "От над 40 000 клиенти той е първият, който ни засипа така.",
+     "target": "Od preko 40.000 kupaca, on je prvi koji nas je ovako zatrpao."
+    },
+    {
+     "source": "*Персонажът е генериран с изкуствен интелект. Не го приемай навътре!",
+     "target": "*Lik je generisan veštačkom inteligencijom. Ne uzimaj k srcu!"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten marker text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, the man's face, furniture, pins, paper strips, fonts, stamp style and text sizes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian book in the banner with the attached Serbian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'Uradi sam:' / 'Drveni nameštaj'; subtitle '101 projekat, koje možeš da završiš preko vikenda kod kuće i u dvorištu, čak i bez prethodnog iskustva ili skupih alata'; author 'Goran Stanković'. No Cyrillic may remain on the book.",
+    "In the body line the book title 'Uradi sam: Drveni nameštaj' is bold; in the last line 'preko 40.000 kupaca' is bold. The disclaimer stays the smallest grey text at the bottom."
+   ]
+  },
+  {
+   "source": "source/MEBELI/MEBELI_BG_SCOUT-NEPONOSIM_02.png",
+   "format": "banner",
+   "angle": "02-tablo",
+   "translations": [
+    {
+     "source": "НЕПОНОСИМ!!",
+     "target": "NEPODNOŠLJIV!!"
+    },
+    {
+     "source": "За пръв и последен път го казваме публично.",
+     "target": "Prvi i poslednji put ovo kažemo javno."
+    },
+    {
+     "source": "ПАК ТОЙ!! (14)",
+     "target": "OPET ON!! (14)"
+    },
+    {
+     "source": "Поръча „Направи си сам: Дървени мебели“ през октомври. От две седмици ни праща снимки на всяка мебел, която е сковал. Вече имаме 14.",
+     "target": "Poručio je „Uradi sam: Drveni nameštaj“ u oktobru. Već dve nedelje nam šalje slike svakog komada nameštaja koji je skucao. Imamo ih već 14."
+    },
+    {
+     "source": "От над 40 000 клиенти той е първият, който ни засипа така.",
+     "target": "Od preko 40.000 kupaca, on je prvi koji nas je ovako zatrpao."
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten marker text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, the man's face, furniture, pins, paper strips, fonts, stamp style and text sizes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian book in the banner with the attached Serbian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'Uradi sam:' / 'Drveni nameštaj'; subtitle '101 projekat, koje možeš da završiš preko vikenda kod kuće i u dvorištu, čak i bez prethodnog iskustva ili skupih alata'; author 'Goran Stanković'. No Cyrillic may remain on the book.",
+    "All texts stay handwritten in marker like the original (red headline, black strips, yellow sticky note). 'preko 40.000 kupaca' is underlined in red like the original."
+   ]
+  },
+  {
+   "source": "source/MEBELI/MEBELI_BG_SCOUT-NEPONOSIM_03.png",
+   "format": "banner",
+   "angle": "03-14-komada",
+   "translations": [
+    {
+     "source": "НЕПОНОСИМ!!",
+     "target": "NEPODNOŠLJIV!!"
+    },
+    {
+     "source": "Вече имаме 14 снимки. Складът го моли да спре.",
+     "target": "Imamo već 14 slika. Magacin ga moli da prestane."
+    },
+    {
+     "source": "Поръча „Направи си сам: Дървени мебели“ през октомври. От две седмици ни праща снимки на всяка мебел, която е сковал. Вече имаме 14.",
+     "target": "Poručio je „Uradi sam: Drveni nameštaj“ u oktobru. Već dve nedelje nam šalje slike svakog komada nameštaja koji je skucao. Imamo ih već 14."
+    },
+    {
+     "source": "От над 40 000 клиенти той е първият, който ни засипа така.",
+     "target": "Od preko 40.000 kupaca, on je prvi koji nas je ovako zatrpao."
+    },
+    {
+     "source": "*Персонажът е генериран с изкуствен интелект. Не го приемай навътре!",
+     "target": "*Lik je generisan veštačkom inteligencijom. Ne uzimaj k srcu!"
+    }
+   ],
+   "extra_rules": [
+    "Serbian (ekavian) in LATIN script only. Render č ć š ž đ exactly, also in handwritten marker text. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, photos, the man's face, furniture, pins, paper strips, fonts, stamp style and text sizes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian book in the banner with the attached Serbian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'Uradi sam:' / 'Drveni nameštaj'; subtitle '101 projekat, koje možeš da završiš preko vikenda kod kuće i u dvorištu, čak i bez prethodnog iskustva ili skupih alata'; author 'Goran Stanković'. No Cyrillic may remain on the book.",
+    "'preko 40.000 kupaca' is yellow like the original. The headline stays a red rubber stamp. The disclaimer stays the smallest light-grey text at the bottom."
+   ]
+  }
+ ]
+}
