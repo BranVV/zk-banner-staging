@@ -1,0 +1,17 @@
+{
+  "book": "RSPIANO",
+  "market": "RS",
+  "date": "2026-12-14",
+  "source_campaign": "CBO | PIANO | INT | SCOUT-NOTE - 01122026 (BG, ZK1, 120249729652660027)",
+  "generated_at": "2026-12-14T13:24:34+00:00",
+  "banners": [
+    {
+      "name": "RSPIANO_RS_banner_06-promise",
+      "path": "RS/RSPIANO/2026-12-14/RSPIANO_RS_banner_06-promise.png",
+      "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_3B.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSPIANO/2026-12-14/RSPIANO_RS_banner_06-promise.png"
+    }
+  ]
+}
