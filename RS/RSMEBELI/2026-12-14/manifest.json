@@ -1,0 +1,17 @@
+{
+  "book": "RSMEBELI",
+  "market": "RS",
+  "date": "2026-12-14",
+  "source_campaign": "CBO | MEBELI | INT | SCOUT-NEPONOSIM - 03122026 (BG, ZK1, 120249762350780027)",
+  "generated_at": "2026-12-14T14:33:04+00:00",
+  "banners": [
+    {
+      "name": "RSMEBELI_RS_banner_03-14-komada",
+      "path": "RS/RSMEBELI/2026-12-14/RSMEBELI_RS_banner_03-14-komada.png",
+      "source": "source/MEBELI/MEBELI_BG_SCOUT-NEPONOSIM_03.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSMEBELI/2026-12-14/RSMEBELI_RS_banner_03-14-komada.png"
+    }
+  ]
+}
