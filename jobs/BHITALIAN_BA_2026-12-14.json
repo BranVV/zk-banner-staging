@@ -1,0 +1,225 @@
+{
+ "book": "BHITALIAN",
+ "market": "BA",
+ "date": "2026-12-14",
+ "source_campaign": "CBO | ITALIAN | INT | SCOUT-ETYMOLOGY - 01122026 (BG, ZK1, 120249729079700027); RS klon CBO | RSITALIAN | INT | SCOUT-ETYMOLOGY - 14122026",
+ "source_account": "Zlaten Kluch 1",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "cover": "covers/BHITALIAN_BA_cover.png",
+  "keep_as_is": [
+   "CIAO",
+   "s-ciào vostro",
+   "banco",
+   "A.L.I.",
+   "90"
+  ]
+ },
+ "banners": [
+  {
+   "source": "source/ITALIAN/ITALIAN_BG_SCOUT-ETYMOLOGY_1A.png",
+   "format": "banner",
+   "angle": "01-edu-chao-korica",
+   "translations": [
+    {
+     "source": "„Чао“ буквално значи",
+     "target": "„Ćao“ bukvalno znači"
+    },
+    {
+     "source": "„ваш слуга съм“.",
+     "target": "„vaš sluga sam“."
+    },
+    {
+     "source": "венециански диалект",
+     "target": "venecijanski dijalekt"
+    },
+    {
+     "source": "Научи италиански за 90 дни.",
+     "target": "Nauči italijanski za 90 dana."
+    },
+    {
+     "source": "ЗАПОЧНИ ДА ГО УЧИШ →",
+     "target": "POČNI UČITI →"
+    }
+   ],
+   "extra_rules": [
+    "Bosnian (ijekavian) in LATIN script only: 'riječi' not 'reči', 'vrijeme' not 'vreme'. Render č ć š ž đ exactly. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, illustrations, photos, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian book in the banner with the attached Bosnian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'ITALIJANSKI' / 'ZA POČETNIKE'; subtitle 'NAUČITE DA GOVORITE, RAZUMIJETE I OSJETITE ITALIJANSKI JEZIK ZA 90 DANA'; label 'po metodi A.L.I.'; bottom 'IZDAVAČKA KUĆA ZLATNI KLJUČ'. Keep the small gold round badge on the book corner, with the text '90' and 'DANA'. No Cyrillic may remain on the book."
+   ]
+  },
+  {
+   "source": "source/ITALIAN/ITALIAN_BG_SCOUT-ETYMOLOGY_1B.png",
+   "format": "banner",
+   "angle": "02-edu-chao",
+   "translations": [
+    {
+     "source": "„Чао“ буквално значи",
+     "target": "„Ćao“ bukvalno znači"
+    },
+    {
+     "source": "„ваш слуга съм“.",
+     "target": "„vaš sluga sam“."
+    },
+    {
+     "source": "венециански диалект",
+     "target": "venecijanski dijalekt"
+    },
+    {
+     "source": "Научи италиански за 90 дни.",
+     "target": "Nauči italijanski za 90 dana."
+    },
+    {
+     "source": "ЗАПОЧНИ ДА ГО УЧИШ →",
+     "target": "POČNI UČITI →"
+    }
+   ],
+   "extra_rules": [
+    "Bosnian (ijekavian) in LATIN script only: 'riječi' not 'reči', 'vrijeme' not 'vreme'. Render č ć š ž đ exactly. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, illustrations, photos, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "There is no book in this banner; do not add one."
+   ],
+   "cover": null
+  },
+  {
+   "source": "source/ITALIAN/ITALIAN_BG_SCOUT-ETYMOLOGY_2A.png",
+   "format": "banner",
+   "angle": "03-dream-kapucino-korica",
+   "translations": [
+    {
+     "source": "КАПУЧИНО Е КРЪСТЕНО НА МОНАСИ.",
+     "target": "KAPUĆINO JE NAZVAN PO MONASIMA."
+    },
+    {
+     "source": "А карантина идва от чумата във Венеция.",
+     "target": "A karantena potiče od kuge u Veneciji."
+    },
+    {
+     "source": "Знаеш повече италиански, отколкото мислиш",
+     "target": "Znaš više italijanskog nego što misliš"
+    },
+    {
+     "source": "ВРЕМЕ Е ДА ГО НАУЧИШ →",
+     "target": "VRIJEME JE DA GA NAUČIŠ →"
+    }
+   ],
+   "extra_rules": [
+    "Bosnian (ijekavian) in LATIN script only: 'riječi' not 'reči', 'vrijeme' not 'vreme'. Render č ć š ž đ exactly. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, illustrations, photos, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian book in the banner with the attached Bosnian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'ITALIJANSKI' / 'ZA POČETNIKE'; subtitle 'NAUČITE DA GOVORITE, RAZUMIJETE I OSJETITE ITALIJANSKI JEZIK ZA 90 DANA'; label 'po metodi A.L.I.'; bottom 'IZDAVAČKA KUĆA ZLATNI KLJUČ'. Keep the small gold round badge on the book corner, with the text '90' and 'DANA'. No Cyrillic may remain on the book."
+   ]
+  },
+  {
+   "source": "source/ITALIAN/ITALIAN_BG_SCOUT-ETYMOLOGY_2B.png",
+   "format": "banner",
+   "angle": "04-dream-kapucino",
+   "translations": [
+    {
+     "source": "КАПУЧИНО Е КРЪСТЕНО НА МОНАСИ.",
+     "target": "KAPUĆINO JE NAZVAN PO MONASIMA."
+    },
+    {
+     "source": "А карантина идва от чумата във Венеция.",
+     "target": "A karantena potiče od kuge u Veneciji."
+    },
+    {
+     "source": "Знаеш повече италиански, отколкото мислиш",
+     "target": "Znaš više italijanskog nego što misliš"
+    },
+    {
+     "source": "ВРЕМЕ Е ДА ГО НАУЧИШ →",
+     "target": "VRIJEME JE DA GA NAUČIŠ →"
+    }
+   ],
+   "extra_rules": [
+    "Bosnian (ijekavian) in LATIN script only: 'riječi' not 'reči', 'vrijeme' not 'vreme'. Render č ć š ž đ exactly. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, illustrations, photos, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "There is no book in this banner; do not add one."
+   ],
+   "cover": null
+  },
+  {
+   "source": "source/ITALIAN/ITALIAN_BG_SCOUT-ETYMOLOGY_3A.png",
+   "format": "banner",
+   "angle": "05-ugly-10rijeci-korica",
+   "translations": [
+    {
+     "source": "Вече знаеш поне 10 италиански думи.",
+     "target": "Već znaš barem 10 italijanskih riječi."
+    },
+    {
+     "source": "Просто не знаеш, че са италиански.",
+     "target": "Samo ne znaš da su italijanske."
+    },
+    {
+     "source": "чао - „ваш слуга“",
+     "target": "ćao - „vaš sluga“"
+    },
+    {
+     "source": "банка - от banco, „пейка“",
+     "target": "banka - od banco, „klupa“"
+    },
+    {
+     "source": "капучино - от монасите капуцини",
+     "target": "kapućino - od monaha kapucina"
+    },
+    {
+     "source": "ЗАПОЧНИ ДА ГО УЧИШ →",
+     "target": "POČNI UČITI →"
+    }
+   ],
+   "extra_rules": [
+    "Bosnian (ijekavian) in LATIN script only: 'riječi' not 'reči', 'vrijeme' not 'vreme'. Render č ć š ž đ exactly. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, illustrations, photos, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "CRITICAL: replace the Bulgarian book in the banner with the attached Bosnian cover, in exactly the same place, size and angle; copy the cover text letter for letter from the attached cover: title 'ITALIJANSKI' / 'ZA POČETNIKE'; subtitle 'NAUČITE DA GOVORITE, RAZUMIJETE I OSJETITE ITALIJANSKI JEZIK ZA 90 DANA'; label 'po metodi A.L.I.'; bottom 'IZDAVAČKA KUĆA ZLATNI KLJUČ'. Keep the small gold round badge on the book corner, with the text '90' and 'DANA'. No Cyrillic may remain on the book."
+   ]
+  },
+  {
+   "source": "source/ITALIAN/ITALIAN_BG_SCOUT-ETYMOLOGY_3B.png",
+   "format": "banner",
+   "angle": "06-ugly-10rijeci",
+   "translations": [
+    {
+     "source": "Вече знаеш поне 10 италиански думи.",
+     "target": "Već znaš barem 10 italijanskih riječi."
+    },
+    {
+     "source": "Просто не знаеш, че са италиански.",
+     "target": "Samo ne znaš da su italijanske."
+    },
+    {
+     "source": "чао - „ваш слуга“",
+     "target": "ćao - „vaš sluga“"
+    },
+    {
+     "source": "банка - от banco, „пейка“",
+     "target": "banka - od banco, „klupa“"
+    },
+    {
+     "source": "капучино - от монасите капуцини",
+     "target": "kapućino - od monaha kapucina"
+    },
+    {
+     "source": "ЗАПОЧНИ ДА ГО УЧИШ →",
+     "target": "POČNI UČITI →"
+    }
+   ],
+   "extra_rules": [
+    "Bosnian (ijekavian) in LATIN script only: 'riječi' not 'reči', 'vrijeme' not 'vreme'. Render č ć š ž đ exactly. No Cyrillic letters may remain anywhere in the image.",
+    "Keep the layout, colours, illustrations, photos, handwriting style, fonts and button shapes identical; change only the text.",
+    "Do not duplicate words. Do not add any new text, names or logos. Use a short hyphen, never a long dash.",
+    "There is no book in this banner; do not add one."
+   ],
+   "cover": null
+  }
+ ]
+}
