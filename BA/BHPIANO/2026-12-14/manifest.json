@@ -1,0 +1,17 @@
+{
+  "book": "BHPIANO",
+  "market": "BA",
+  "date": "2026-12-14",
+  "source_campaign": "CBO | PIANO | INT | SCOUT-NOTE - 01122026 (BG, ZK1, 120249729652660027)",
+  "generated_at": "2026-12-14T13:50:22+00:00",
+  "banners": [
+    {
+      "name": "BHPIANO_BA_banner_04-split",
+      "path": "BA/BHPIANO/2026-12-14/BHPIANO_BA_banner_04-split.png",
+      "source": "source/PIANO/PIANO_BG_SCOUT-NOTE_2B.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BA/BHPIANO/2026-12-14/BHPIANO_BA_banner_04-split.png"
+    }
+  ]
+}
