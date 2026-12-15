@@ -1,0 +1,17 @@
+{
+  "book": "JOINTS",
+  "market": "BG",
+  "date": "2026-12-15",
+  "source_campaign": "T017 Стави и колене след 50 - тестови банери (PAIN, HERO, PROMISE)",
+  "generated_at": "2026-12-15T10:34:18+00:00",
+  "banners": [
+    {
+      "name": "JOINTS_BG_banner_t017-03-promise-vnuci",
+      "path": "BG/JOINTS/2026-12-15/JOINTS_BG_banner_t017-03-promise-vnuci.png",
+      "source": "source/JOINTS/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/JOINTS/2026-12-15/JOINTS_BG_banner_t017-03-promise-vnuci.png"
+    }
+  ]
+}
