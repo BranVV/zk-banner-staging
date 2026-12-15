@@ -6,6 +6,15 @@ import sys, subprocess, os
 import fitz, numpy as np
 from PIL import Image
 from weasyprint import HTML
+
+def cmyk_gcr(rgb):
+    """RGB -> CMYK през ICC профил FOGRA39 (ISO Coated v2, офсет на гланц), перцептивно."""
+    from PIL import ImageCms
+    im = rgb if isinstance(rgb, Image.Image) else Image.fromarray(np.asarray(rgb, 'uint8'))
+    t = ImageCms.buildTransform('/usr/share/texlive/texmf-dist/tex/generic/colorprofiles/sRGB.icc',
+                                '/usr/share/texlive/texmf-dist/tex/generic/colorprofiles/FOGRA39L_coated.icc',
+                                'RGB', 'CMYK', renderingIntent=ImageCms.Intent.PERCEPTUAL)
+    return np.asarray(ImageCms.applyTransform(im.convert('RGB'), t))
 B = sys.argv[1]
 os.makedirs('out', exist_ok=True)
 MM = 72 / 25.4; DPI = 300; PX = lambda mm: round(mm / 25.4 * DPI)
@@ -53,7 +62,7 @@ if B == 'pc':
 <div class="a bk bi">Тази книга е за всеки, който сяда пред компютъра с притеснение. Обяснява всичко с прости думи и ясни картинки, урок по урок, така че да се справяш сам.</div>
 <div class="a bk lbox"><div class="lt">СИСТЕМАТА E.A.S.Y.</div>{sys_rows}</div>
 <div class="a bk rh">КАКВО ЩЕ НАУЧИШ</div><div class="a rl">{res}</div>
-<div class="a logo"><div style="height:14mm"></div>ИЗДАТЕЛСТВО<br>ЗЛАТЕН КЛЮЧ</div>"""
+"""
 else:
     ART, BACK, SPINE, TX, ACC = 'tc_art.png', (249, 240, 226), (15, 94, 90), 'rgb(15,94,90)', OR
     LOGO = (205, 64, 89, 140)
@@ -99,7 +108,7 @@ else:
 <div class="a bk bi">Не е нужно да си спортувал, за да започнеш. Тази книга ти дава кратка рутина и ясен план ден по ден - седнал на стол, в твоето темпо.</div>
 <div class="a bk lbox"><div class="lt">СИСТЕМАТА S.E.A.T.</div>{sys_rows}</div>
 <div class="a bk rh">КАКВО ПОЛУЧАВАШ</div><div class="a rl">{res}</div>
-<div class="a logo"><div style="height:14mm"></div>ИЗДАТЕЛСТВО<br>ЗЛАТЕН КЛЮЧ</div>"""
+"""
 
 # ---------- фон: задна + гръб плътен цвят, лице = артът (2x Lanczos, cover) ----------
 W, H = PX(315), PX(220)
@@ -111,7 +120,7 @@ s = fw / art.width; art = art.resize((fw, round(art.height * s)), Image.LANCZOS)
 dy = art.height - fh
 top = dy if CROP == 'top' else dy // 2
 bg.paste(art.crop((0, top, fw, top + fh)), (PX(162), 0))
-bg.convert('CMYK').save('out/bg_cmyk.jpg', quality=95, dpi=(DPI, DPI))
+Image.fromarray(cmyk_gcr(bg), 'CMYK').save('out/bg_cmyk.jpg', quality=95, dpi=(DPI, DPI))
 
 css0 = f"{F}@page{{size:315mm 220mm;margin:0}}body{{margin:0;font-family:OSC}} .a{{position:absolute}}"
 html = f'<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>{css0}{css}</style></head><body>{body}</body></html>'
@@ -120,12 +129,12 @@ HTML(f'out/cover_{B}.html', base_url='.').write_pdf(f'out/cover_{B}_text.pdf')
 d = fitz.open(); p = d.new_page(width=315 * MM, height=220 * MM)
 p.insert_image(p.rect, filename='out/bg_cmyk.jpg')
 p.show_pdf_page(p.rect, fitz.open(f'out/cover_{B}_text.pdf'), 0)
-# лого: CMYK + маска
-la = np.array(Image.open('logo.png')); m = ((la[..., 3] > 128) & (la[..., :3].mean(-1) < 128)).astype('uint8') * 255
-ys, xs = np.where(m); m = m[ys.min():ys.max() + 1, xs.min():xs.max() + 1]; h, w = m.shape
-cm = np.zeros((h, w, 5), 'uint8'); cm[..., 0], cm[..., 1], cm[..., 2], cm[..., 3] = LOGO; cm[..., 4] = m
-pm = fitz.Pixmap(fitz.csCMYK, w, h, cm.tobytes(), True)
-LW = 11 * MM; LH = LW * h / w; X = 61.5 * MM - LW / 2; Y = 186 * MM
+# лого: истинското лого (злато, от Bran 15.12.2026), RGBA -> CMYK + алфа
+lim = Image.open('zk_logo_real.png'); lim = lim.resize((lim.width * 2, lim.height * 2), Image.LANCZOS)
+al = np.array(lim.getchannel('A')); cm = cmyk_gcr(lim.convert('RGB'))
+h, w = al.shape; buf = np.dstack([cm, al]).astype('uint8')
+pm = fitz.Pixmap(fitz.csCMYK, w, h, buf.tobytes(), True)
+LW = 46 * MM; LH = LW * h / w; X = 55 * MM - LW / 2; Y = 180 * MM
 p.insert_image(fitz.Rect(X, Y, X + LW, Y + LH), pixmap=pm)
 # баркод (вектор, само K) на задната корица
 bc = fitz.open(f'/home/claude/isbn/{BC}'); r = bc[0].rect

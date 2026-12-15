@@ -60,7 +60,7 @@ html = f"""<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>{cs
 <div class="a bk bi">Кучето не е „инат“. То просто не знае какво искаш от него. Тази книга ти дава ясна система - пет лесни стъпки, които работят и при малко кученце, и при възрастно куче с лоши навици.</div>
 <div class="a bk lbox"><div class="lt">СИСТЕМАТА L.E.A.S.H.</div>{lh}</div>
 <div class="a bk rh">КАКВО ЩЕ ПОСТИГНЕШ</div><div class="a rl">{rs}</div>
-<div class="a logo"><div style="height:14mm"></div>ИЗДАТЕЛСТВО<br>ЗЛАТЕН КЛЮЧ</div>
+
 </body></html>"""
 open('out/cover.html', 'w').write(html)
 HTML('out/cover.html', base_url='.').write_pdf('out/cover_text.pdf')
@@ -70,13 +70,15 @@ t = fitz.open('out/cover_text.pdf'); p.show_pdf_page(p.rect, t, 0)
 # лого: CMYK (цветът на гърба) + маска, без RGB
 import numpy as np
 from PIL import Image
-la = np.array(Image.open('logo.png')); m = ((la[..., 3] > 128) & (la[..., :3].mean(-1) < 128)).astype('uint8') * 255
-ys, xs = np.where(m); m = m[ys.min():ys.max() + 1, xs.min():xs.max() + 1]; h, w = m.shape
-cm = np.zeros((h, w, 5), 'uint8'); cm[..., 0] = 205; cm[..., 1] = 64; cm[..., 2] = 89; cm[..., 3] = 140; cm[..., 4] = m
-pm = fitz.Pixmap(fitz.csCMYK, w, h, cm.tobytes(), True)
-LW = 11 * MM; LH = LW * h / w; X = 79 * MM - LW / 2; Y = 186 * MM
+from PIL import ImageCms
+lim = Image.open('/home/claude/covers/zk_logo_real.png'); lim = lim.resize((lim.width * 2, lim.height * 2), Image.LANCZOS)
+t_ = ImageCms.buildTransform('/usr/share/texlive/texmf-dist/tex/generic/colorprofiles/sRGB.icc', '/usr/share/texlive/texmf-dist/tex/generic/colorprofiles/FOGRA39L_coated.icc', 'RGB', 'CMYK', renderingIntent=ImageCms.Intent.PERCEPTUAL)
+al = np.array(lim.getchannel('A')); cm = np.asarray(ImageCms.applyTransform(lim.convert('RGB'), t_))
+h, w = al.shape; pm = fitz.Pixmap(fitz.csCMYK, w, h, np.dstack([cm, al]).astype('uint8').tobytes(), True)
+LW = 46 * MM; LH = LW * h / w; X = 55 * MM - LW / 2; Y = 183 * MM
 p.insert_image(fitz.Rect(X, Y, X + LW, Y + LH), pixmap=pm)
-p.set_trimbox(fitz.Rect(5 * MM, 5 * MM, 310 * MM, 215 * MM)); p.set_bleedbox(p.rect)
+bc = fitz.open('/home/claude/isbn/bc_DOGS.pdf'); r = bc[0].rect
+p.show_pdf_page(fitz.Rect(102 * MM, 180 * MM, 102 * MM + r.width, 180 * MM + r.height), bc, 0)
 d.save('out/cover_raw.pdf', deflate=True)
 subprocess.run(['python3', '/home/claude/zk-banner-staging/prepress/tools/localize/to_cmyk.py', 'out/cover_raw.pdf', 'out/Cover_DOGS_BG_print_5mm_bleed.pdf'], check=True)
 print('ok')
