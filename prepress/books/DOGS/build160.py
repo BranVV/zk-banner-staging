@@ -1,6 +1,6 @@
 """Стр. 160 - бонуси (Щастливо куче, щастлив стопанин): илюстрацията (_raw) + каре с трите бонуса + векторен QR към бонус папката + бутон.
 python3 build160.py ART BONUS_URL -> p160.pdf (158×220 мм с наддаване)"""
-import sys, qrcode
+import os, sys, qrcode
 import numpy as np, cv2
 from PIL import Image
 from weasyprint import HTML
@@ -13,7 +13,7 @@ PW = 158; PH = PW * H / W; OFF = -4                      # режем от дъ�
 mm = lambda px: px / W * PW
 CX, CY = mm(sq[0] + sq[2] / 2), mm(sq[1] + sq[3] / 2) + OFF; SIDE = mm(min(sq[2], sq[3]))
 q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=0); q.add_data(URL); q.make(fit=True); N = q.modules_count
-QR = min(SIDE * .70, 30.0)
+QR = min(SIDE * float(os.environ.get('QRK', '.70')), 30.0)
 r = ''.join(f'<rect x="{x}" y="{y}" width="1.02" height="1.02"/>' for y, row in enumerate(q.modules) for x, v in enumerate(row) if v)
 svg = f'<svg viewBox="0 0 {N} {N}" style="width:{QR:.2f}mm;height:{QR:.2f}mm;display:block" shape-rendering="crispEdges"><g fill="#000">{r}</g></svg>'
 css = f"""

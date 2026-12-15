@@ -6,7 +6,7 @@
 python3 conv.py src/ms.docx                      # docx -> out/blocks.json + out/img (сиви); списъците от numbering.xml
 # out/newimg/image1.png - фиг. 1, прерисувана в стила на книгата (BG/DOGS/2026-12-05-fig1, + надписи „Душене“/„Наблюдение“)
 IMGW=108 python3 fit.py 9.5 1.3 8                # набор + запълване на празнините пред картинките -> out/figfit.json, out/vfit.pdf (162 стр.)
-python3 build160.py BG/DOGS/2026-12-05-bonus160/_raw/DOGS_BG_BONUS160_illustration.png https://drive.google.com/drive/folders/1lTLD-WyG64PnEnINpKVXFg1nDkJYVfj6
+QRK=.78 python3 build160.py BG/DOGS/2026-12-05-bonus160/_raw/DOGS_BG_BONUS160_illustration.png https://drive.google.com/drive/folders/1N3pw8GjuBuEJHSa0WgYUgVdHdHaSr88v
 python3 build161.py BG/DOGS/2026-12-05-ad161/_raw/DOGS_BG_AD161_illustration.png "https://dogs.zlatenkluch.eu/course-sales-page?utm_source=book&utm_medium=qr&utm_campaign=DOGS_BG"
 python3 assemble.py fit vNN                       # 160/161 -> CMYK -> preflight
 cd cov && python3 cover.py                        # корица 315x220 (гръб 9 мм), фон = BG/DOGS/2026-12-05-coverart (2x Lanczos), текст вектор, лого CMYK
@@ -33,8 +33,3 @@ CHBRK=page IMGW=105 PHW=80 SUF=fit python3 build.py 9.3 1.285   # figfit.json н
 python3 assemble.py fit v03
 ```
 - chl: Глава 2 1.33, 8 1.25, 9 1.24, 10 1.33, 12 1.29, 13 1.21, 14 1.27 - за да няма 1-4 самотни реда в края на глава и общо точно 162.
-
-## 15.12.2026 - v07 (ISBN 978-619-7808-51-3)
-- Сглобена наново от кода: `SUF=fit CHBRK=page IMGW=105 PHW=80 ISBN='ISBN 978-619-7808-51-3' python3 build.py 9.3 1.285`, после assemble.py fit v07 (23/23).
-- out/newimg = newimg/ от репото + image1 (фиг. 1 с надписите „Душене“/„Наблюдение“ - извадена от v03 PDF, нямаше я в репото). Всички 63 картинки сверени с v03.
-- Корица: Cover_DOGS_BG_v02 от Drive + векторен баркод (CMYK, само K) на задната корица, x 104 мм, y 180 мм (/home/claude/isbn/put_bc.py).

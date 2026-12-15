@@ -7,7 +7,7 @@
 python3 conv.py src/ms.docx                          # docx -> out/blocks.json + out/img (сиви)
 python3 cropraw.py <zk-banner-staging>/BG/TAICHI/2026-12-04-schem*/_raw/*.png   # новите схеми -> out/newimg/imageN.png
 python3 build.py 11.5 1.33                           # 162 стр. (подразбиране: DAYH=23 H2=38 H3=34 DTF=.88 TOCF=8.5 TOCL=1.15)
-python3 build160.py BG/TAICHI/2026-12-04-bonus160/_raw/TAICHI_BG_BONUS160_illustration.png https://drive.google.com/drive/folders/1zTNyMUKEZ8lJf0K6yz983N5SpGZyyf8u
+python3 build160.py BG/TAICHI/2026-12-04-bonus160/_raw/TAICHI_BG_BONUS160_illustration.png https://drive.google.com/drive/folders/1PrukNdbWOc2zZ8EcEaVDnyEZNJz6o7lj
 python3 build161.py BG/TAICHI/2026-12-04-ad161/_raw/TAICHI_BG_AD161_illustration.png "https://taichi.zlatenkluch.eu/course-sales-page?utm_source=book&utm_medium=qr&utm_campaign=TAICHI_BG"
 python3 assemble.py "" vNN                           # 160/161 -> CMYK -> preflight (PREFLIGHT_ISBN='' до ISBN)
 python3 fill.py out/TAICHI_BG_162_PROBEN_NABOR_vNN.pdf ; ./sheets.sh <pdf>   # запълване по страници + контактни листове
@@ -50,7 +50,3 @@ python3 fill.py out/TAICHI_BG_162_PROBEN_NABOR_vNN.pdf ; ./sheets.sh <pdf>   # �
 - Надписите в инфографиките на Ани са изтрити и написани наново (recap.py + fixcaps.py, шрифт Roboto condensed): упр. 2 (длани нагоре, кутия 3 без застъпване), 3, 7, 10, 11 („не над рамото“), 18 (махната е чертата под „зи“), 20, табло Част 5 (т. 2 „назад, после напред“, т. 5 „пред тялото“).
 - Правило: грешен надпис в картинка не се праща на Ани, а се оправя тук.
 - Страниците не са се преместили; preflight 20/20.
-
-## 15.12.2026 - v06 (ISBN 978-619-7808-52-0)
-- Ред за пресъздаване: conv.py → cropraw.py (schem, schem2, после schem3) → fixposes.py → fixcaps.py → `ISBN='ISBN 978-619-7808-52-0' python3 build.py 11.5 1.33` → assemble.py "" v06. Картинките от fixcaps съвпадат 1:1 с newimg/ в репото.
-- Preflight 21/23: новите правила „Празно“ (от 07.12) не минават - почти празни стр. 6, 39, 84, 92 (+ страниците на частите 7, 16, 150 - фалшиви) и таблиците „Моята цел“ с празни клетки за писане. Чака решение на Bran.

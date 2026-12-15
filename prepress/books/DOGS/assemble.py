@@ -16,7 +16,7 @@ w.add_metadata({'/Title': 'Щастливо куче, щастлив стопа�
 name = f'DOGS_BG_{N}_PROBEN_NABOR_{V}.pdf'
 w.write(f'out/_asm_{name}')
 subprocess.run(['python3', f'{T}/to_cmyk.py', f'out/_asm_{name}', f'out/{name}'], check=True)
-env = dict(os.environ, PREFLIGHT_TITLE='Щастливо куче, щастлив стопанин', PREFLIGHT_ISBN='978-619-7808-51-3', PREFLIGHT_BONUS='1lTLD-WyG64PnEnINpKVXFg1nDkJYVfj6',
+env = dict(os.environ, PREFLIGHT_TITLE='Щастливо куче, щастлив стопанин', PREFLIGHT_ISBN='978-619-7808-51-3', PREFLIGHT_BONUS='1N3pw8GjuBuEJHSa0WgYUgVdHdHaSr88v',
            PREFLIGHT_AD='dogs.zlatenkluch.eu/course-sales-page,utm_source=book,utm_campaign=DOGS_BG')
 r = subprocess.run(['python3', f'{T}/preflight.py', f'out/{name}', 'bg', f'out/v{SUF}.html'], capture_output=True, text=True, env=env, cwd='.')
 open(f'out/{name[:-4]}.preflight.md', 'w').write(r.stdout + r.stderr); print(r.stdout[-6000:], r.stderr[-2000:])
