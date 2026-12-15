@@ -1,0 +1,42 @@
+{
+ "book": "GCSUGAR",
+ "market": "BG",
+ "date": "2026-12-15",
+ "source_campaign": "T016 Кръвна захар: подаръци за лендинга",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "crop",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/GOLDENCARE/style_tablet.jpg",
+   "format": "offer",
+   "angle": "gift1-100-hrani",
+   "cover": "source/GOLDENCARE/t016_cover.jpg",
+   "prompt": "Use the FIRST image only as a style reference: a premium product mockup of a tablet standing upright on a kitchen table, the tablet screen shows the cover of a digital guide, soft natural light, shallow depth of field, warm realistic photo. Create a NEW image in this same style with the content below. Do not copy any text from the reference.\nThe second image is the main book cover: match its colour palette and mood.\nSCREEN DESIGN: deep navy blue top half with the title in white and the second line in a green ribbon like on the book cover; lower half a bright photo of everyday Bulgarian foods laid out neatly: a slice of bread, a bowl of beans, boiled potatoes, an apple, a portion of moussaka, with no labels.\nTEXT ON THE SCREEN (exactly these lines, nothing else):\n1) Small label at the top: \"ПОДАРЪК №1\"\n2) Title line 1, very big: \"100 ХРАНИ\"\n3) Title line 2, very big: \"ПОД ЛУПА\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic. Render every line EXACTLY as given, character by character. Do not translate, correct, shorten or add words.\n- Heavy clean sans-serif with full Cyrillic, large and clearly legible on a phone.\n- No other text anywhere: no small print, no tables with words, no prices, no logos except where listed, no watermarks, no website addresses.\nSquare image, tablet centred and large (about 75% of the image height), nothing cut off at the edges.\n",
+   "fit": "crop",
+   "api_size": "1024x1024"
+  },
+  {
+   "source": "source/GOLDENCARE/style_tablet.jpg",
+   "format": "offer",
+   "angle": "gift2-na-pat",
+   "cover": "source/GOLDENCARE/t016_cover.jpg",
+   "prompt": "Use the FIRST image only as a style reference: a premium product mockup of a tablet standing upright on a kitchen table, the tablet screen shows the cover of a digital guide, soft natural light, shallow depth of field, warm realistic photo. Create a NEW image in this same style with the content below. Do not copy any text from the reference.\nThe second image is the main book cover: match its colour palette and mood.\nSCREEN DESIGN: deep navy blue top half with the title in white and the second line in a green ribbon like on the book cover; lower half a photo of a healthy on-the-go meal on a car passenger seat: a wholegrain sandwich, plain yogurt cup, a banana, a handful of nuts and a bottle of water.\nTEXT ON THE SCREEN (exactly these lines, nothing else):\n1) Small label at the top: \"ПОДАРЪК №2\"\n2) Title line 1, very big: \"НА ПЪТ\"\n3) Title line 2, very big: \"И НА КРАК\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic. Render every line EXACTLY as given, character by character. Do not translate, correct, shorten or add words.\n- Heavy clean sans-serif with full Cyrillic, large and clearly legible on a phone.\n- No other text anywhere: no small print, no tables with words, no prices, no logos except where listed, no watermarks, no website addresses.\nSquare image, tablet centred and large (about 75% of the image height), nothing cut off at the edges.\n",
+   "fit": "crop",
+   "api_size": "1024x1024"
+  },
+  {
+   "source": "source/GOLDENCARE/style_tablet.jpg",
+   "format": "offer",
+   "angle": "gift3-30-hranenia",
+   "cover": "source/GOLDENCARE/t016_cover.jpg",
+   "prompt": "Use the FIRST image only as a style reference: a premium product mockup of a tablet standing upright on a kitchen table, the tablet screen shows the cover of a digital guide, soft natural light, shallow depth of field, warm realistic photo. Create a NEW image in this same style with the content below. Do not copy any text from the reference.\nThe second image is the main book cover: match its colour palette and mood.\nSCREEN DESIGN: deep navy blue top half with the title in white and the second line in a green ribbon like on the book cover; lower half a photo of a quick no-cook plate: two boiled eggs, white cheese, cucumber and tomato salad, a slice of rye bread, with a small kitchen timer next to it.\nTEXT ON THE SCREEN (exactly these lines, nothing else):\n1) Small label at the top: \"ПОДАРЪК №3\"\n2) Title line 1, very big: \"30 СПАСИТЕЛНИ\"\n3) Title line 2, very big: \"ХРАНЕНИЯ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic. Render every line EXACTLY as given, character by character. Do not translate, correct, shorten or add words.\n- Heavy clean sans-serif with full Cyrillic, large and clearly legible on a phone.\n- No other text anywhere: no small print, no tables with words, no prices, no logos except where listed, no watermarks, no website addresses.\nSquare image, tablet centred and large (about 75% of the image height), nothing cut off at the edges.\n",
+   "fit": "crop",
+   "api_size": "1024x1024"
+  }
+ ]
+}

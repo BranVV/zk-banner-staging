@@ -1,0 +1,42 @@
+{
+ "book": "GCJOINTS",
+ "market": "BG",
+ "date": "2026-12-15",
+ "source_campaign": "T017 Стави и колене: подаръци за лендинга",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "crop",
+  "model": "gpt-image-2.5-sunburst"
+ },
+ "banners": [
+  {
+   "source": "source/GOLDENCARE/style_tablet.jpg",
+   "format": "offer",
+   "angle": "gift1-7-minuti",
+   "cover": "source/GOLDENCARE/t017_cover.jpg",
+   "prompt": "Use the FIRST image only as a style reference: a premium product mockup of a tablet standing upright on a kitchen table, the tablet screen shows the cover of a digital guide, soft natural light, shallow depth of field, warm realistic photo. Create a NEW image in this same style with the content below. Do not copy any text from the reference.\nThe second image is the main book cover: match its colour palette and mood.\nSCREEN DESIGN: cream background with a small gold leaf and the words Golden Care at the very top, title in deep green; lower half a bright photo of a smiling woman about 62 years old doing a gentle seated stretch on a chair in a sunny living room, natural anatomy, BOTH hands visible, only TWO hands.\nTEXT ON THE SCREEN (exactly these lines, nothing else):\n1) Small text at the very top: \"Golden Care\"\n2) Title line 1, very big: \"7 МИНУТИ\"\n3) Title line 2, big: \"СУТРЕШНО РАЗДВИЖВАНЕ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic. Render every line EXACTLY as given, character by character. Do not translate, correct, shorten or add words.\n- Heavy clean sans-serif with full Cyrillic, large and clearly legible on a phone.\n- No other text anywhere: no small print, no tables with words, no prices, no logos except where listed, no watermarks, no website addresses.\nSquare image, tablet centred and large (about 75% of the image height), nothing cut off at the edges.\n",
+   "fit": "crop",
+   "api_size": "1024x1024"
+  },
+  {
+   "source": "source/GOLDENCARE/style_tablet.jpg",
+   "format": "offer",
+   "angle": "gift2-hranene",
+   "cover": "source/GOLDENCARE/t017_cover.jpg",
+   "prompt": "Use the FIRST image only as a style reference: a premium product mockup of a tablet standing upright on a kitchen table, the tablet screen shows the cover of a digital guide, soft natural light, shallow depth of field, warm realistic photo. Create a NEW image in this same style with the content below. Do not copy any text from the reference.\nThe second image is the main book cover: match its colour palette and mood.\nSCREEN DESIGN: cream background with a small gold leaf and the words Golden Care at the very top, title in deep green; lower half a bright photo of a balanced plate: baked salmon, green salad, walnuts, a bowl of yogurt with berries, olive oil.\nTEXT ON THE SCREEN (exactly these lines, nothing else):\n1) Small text at the very top: \"Golden Care\"\n2) Title line 1, very big: \"ХРАНЕНЕ\"\n3) Title line 2, big: \"ЗА ЗДРАВИ СТАВИ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic. Render every line EXACTLY as given, character by character. Do not translate, correct, shorten or add words.\n- Heavy clean sans-serif with full Cyrillic, large and clearly legible on a phone.\n- No other text anywhere: no small print, no tables with words, no prices, no logos except where listed, no watermarks, no website addresses.\nSquare image, tablet centred and large (about 75% of the image height), nothing cut off at the edges.\n",
+   "fit": "crop",
+   "api_size": "1024x1024"
+  },
+  {
+   "source": "source/GOLDENCARE/style_tablet.jpg",
+   "format": "offer",
+   "angle": "gift3-10-greshki",
+   "cover": "source/GOLDENCARE/t017_cover.jpg",
+   "prompt": "Use the FIRST image only as a style reference: a premium product mockup of a tablet standing upright on a kitchen table, the tablet screen shows the cover of a digital guide, soft natural light, shallow depth of field, warm realistic photo. Create a NEW image in this same style with the content below. Do not copy any text from the reference.\nThe second image is the main book cover: match its colour palette and mood.\nSCREEN DESIGN: cream background with a small gold leaf and the words Golden Care at the very top, title in deep green; lower half a photo of a man about 60 years old carrying heavy shopping bags up the stairs of a block of flats, everyday scene, natural anatomy, BOTH hands visible, only TWO hands.\nTEXT ON THE SCREEN (exactly these lines, nothing else):\n1) Small text at the very top: \"Golden Care\"\n2) Title line 1, very big: \"10 ГРЕШКИ\"\n3) Title line 2, big: \"ЗА СТАВИТЕ\"\nTYPOGRAPHY RULES (critical):\n- All text is Bulgarian Cyrillic. Render every line EXACTLY as given, character by character. Do not translate, correct, shorten or add words.\n- Heavy clean sans-serif with full Cyrillic, large and clearly legible on a phone.\n- No other text anywhere: no small print, no tables with words, no prices, no logos except where listed, no watermarks, no website addresses.\nSquare image, tablet centred and large (about 75% of the image height), nothing cut off at the edges.\n",
+   "fit": "crop",
+   "api_size": "1024x1024"
+  }
+ ]
+}
