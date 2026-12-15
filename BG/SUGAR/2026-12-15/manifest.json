@@ -1,0 +1,17 @@
+{
+  "book": "SUGAR",
+  "market": "BG",
+  "date": "2026-12-15",
+  "source_campaign": "T016 Кръвната захар под контрол след 40 - тестови банери (PAIN, HERO, INUSE)",
+  "generated_at": "2026-12-15T10:08:21+00:00",
+  "banners": [
+    {
+      "name": "SUGAR_BG_banner_t016-03-inuse-etiket",
+      "path": "BG/SUGAR/2026-12-15/SUGAR_BG_banner_t016-03-inuse-etiket.png",
+      "source": "source/SUGAR/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/SUGAR/2026-12-15/SUGAR_BG_banner_t016-03-inuse-etiket.png"
+    }
+  ]
+}
