@@ -1,0 +1,17 @@
+{
+  "book": "BIOMA",
+  "market": "BG",
+  "date": "2026-12-15",
+  "source_campaign": "T020 BIOMA Wash - тестови банери (PAIN, HERO, INUSE)",
+  "generated_at": "2026-12-15T13:02:11+00:00",
+  "banners": [
+    {
+      "name": "BIOMA_BG_banner_t020-03-inuse-peralnya",
+      "path": "BG/BIOMA/2026-12-15/BIOMA_BG_banner_t020-03-inuse-peralnya.png",
+      "source": "source/BIOMA/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/BIOMA/2026-12-15/BIOMA_BG_banner_t020-03-inuse-peralnya.png"
+    }
+  ]
+}
