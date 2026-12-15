@@ -1,0 +1,17 @@
+{
+  "book": "TAICHI",
+  "market": "BG",
+  "date": "2026-12-15-coverart",
+  "source_campaign": "Предпечат - Тай чи на стол, корица (арт без текст)",
+  "generated_at": "2026-12-15T09:35:00+00:00",
+  "banners": [
+    {
+      "name": "TAICHI_BG_COVERART_flat",
+      "path": "BG/TAICHI/2026-12-15-coverart/TAICHI_BG_COVERART_flat.png",
+      "source": "BG/TAICHI/2026-11-20/_raw/TAICHI_BG_cover_idea3-two-chairs.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/TAICHI/2026-12-15-coverart/TAICHI_BG_COVERART_flat.png"
+    }
+  ]
+}

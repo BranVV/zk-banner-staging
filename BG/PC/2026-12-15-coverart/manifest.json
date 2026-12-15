@@ -1,0 +1,17 @@
+{
+  "book": "PC",
+  "market": "BG",
+  "date": "2026-12-15-coverart",
+  "source_campaign": "Предпечат - Компютърът без страх, корица (арт без текст)",
+  "generated_at": "2026-12-15T09:34:29+00:00",
+  "banners": [
+    {
+      "name": "PC_BG_COVERART_flat",
+      "path": "BG/PC/2026-12-15-coverart/PC_BG_COVERART_flat.png",
+      "source": "BG/COMPUTER/2026-11-19/_raw/COMPUTER_BG_offer_cover-fix1.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/PC/2026-12-15-coverart/PC_BG_COVERART_flat.png"
+    }
+  ]
+}
