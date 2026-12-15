@@ -130,11 +130,11 @@ d = fitz.open(); p = d.new_page(width=315 * MM, height=220 * MM)
 p.insert_image(p.rect, filename='out/bg_cmyk.jpg')
 p.show_pdf_page(p.rect, fitz.open(f'out/cover_{B}_text.pdf'), 0)
 # лого: истинското лого (злато, от Bran 15.12.2026), RGBA -> CMYK + алфа
-lim = Image.open('zk_logo_real.png'); lim = lim.resize((lim.width * 2, lim.height * 2), Image.LANCZOS)
+lim = Image.open('/home/claude/covers/zk_logo_v2.png'); lim = lim.resize((lim.width * 2, lim.height * 2), Image.LANCZOS)
 al = np.array(lim.getchannel('A')); cm = cmyk_gcr(lim.convert('RGB'))
 h, w = al.shape; buf = np.dstack([cm, al]).astype('uint8')
 pm = fitz.Pixmap(fitz.csCMYK, w, h, buf.tobytes(), True)
-LW = 46 * MM; LH = LW * h / w; X = 55 * MM - LW / 2; Y = 180 * MM
+LW = 38 * MM; LH = LW * h / w; X = 55 * MM - LW / 2; Y = 179 * MM
 p.insert_image(fitz.Rect(X, Y, X + LW, Y + LH), pixmap=pm)
 # баркод (вектор, само K) на задната корица
 bc = fitz.open(f'/home/claude/isbn/{BC}'); r = bc[0].rect
