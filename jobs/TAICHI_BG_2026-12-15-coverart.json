@@ -1,0 +1,23 @@
+{
+ "book": "TAICHI",
+ "market": "BG",
+ "date": "2026-12-15-coverart",
+ "source_campaign": "Предпечат - Тай чи на стол, корица (арт без текст)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "BG/TAICHI/2026-11-20/_raw/TAICHI_BG_cover_idea3-two-chairs.png",
+   "format": "COVERART",
+   "angle": "flat",
+   "prompt": "The input image is a 3D mockup of a printed book cover. Recreate ONLY the flat front-cover ARTWORK (no book mockup, no 3D, no page edges, no shadow, no white background around it) as a full-bleed flat portrait image filling the whole canvas edge to edge.\n\nKeep exactly the same two people and the same bright, warm living-room look: the smiling grey-haired man in a sage-green sweater and light trousers and the smiling grey-haired woman in a cream cardigan and sage-green trousers, each sitting upright on a simple wooden chair, both doing the same gentle seated tai chi arm movement, white socks, plants and soft window light behind them, warm cream and sage palette.\n\nCOMPOSITION (critical): the two people sit a bit lower and smaller than in the input: their heads start at about 30% of the image height from the top and their feet end at about 66% of the height. The top 27% is a plain, soft, very light warm-cream background (a blurred bright wall), calm and empty - a title will go there. The bottom 33% is a plain, light warm floor / cream background, calm and empty (text will be added there later). Keep both people centred with margin on both sides.\nNO text, no letters, no numbers, no badge, no logos, no watermark anywhere. Natural hands with five fingers, natural anatomy."
+  }
+ ]
+}
