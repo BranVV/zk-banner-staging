@@ -1,0 +1,17 @@
+{
+  "book": "GCJOINTS",
+  "market": "BG",
+  "date": "2026-12-15",
+  "source_campaign": "T017 Стави и колене: подаръци за лендинга",
+  "generated_at": "2026-12-15T10:12:05+00:00",
+  "banners": [
+    {
+      "name": "GCJOINTS_BG_offer_gift3-10-greshki",
+      "path": "BG/GCJOINTS/2026-12-15/GCJOINTS_BG_offer_gift3-10-greshki.png",
+      "source": "source/GOLDENCARE/style_tablet.jpg",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GCJOINTS/2026-12-15/GCJOINTS_BG_offer_gift3-10-greshki.png"
+    }
+  ]
+}

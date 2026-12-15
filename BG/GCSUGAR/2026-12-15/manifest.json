@@ -1,0 +1,17 @@
+{
+  "book": "GCSUGAR",
+  "market": "BG",
+  "date": "2026-12-15",
+  "source_campaign": "T016 Кръвна захар: подаръци за лендинга",
+  "generated_at": "2026-12-15T10:14:01+00:00",
+  "banners": [
+    {
+      "name": "GCSUGAR_BG_offer_gift3-30-hranenia",
+      "path": "BG/GCSUGAR/2026-12-15/GCSUGAR_BG_offer_gift3-30-hranenia.png",
+      "source": "source/GOLDENCARE/style_tablet.jpg",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GCSUGAR/2026-12-15/GCSUGAR_BG_offer_gift3-30-hranenia.png"
+    }
+  ]
+}
