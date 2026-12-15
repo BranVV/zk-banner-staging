@@ -1,0 +1,17 @@
+{
+  "book": "PROSTATE",
+  "market": "BG",
+  "date": "2026-12-15",
+  "source_campaign": "T019 Простатата под контрол - тестови банери (PAIN, HERO, PROMISE)",
+  "generated_at": "2026-12-15T12:24:06+00:00",
+  "banners": [
+    {
+      "name": "PROSTATE_BG_banner_t019-03-promise-cyala-nosht",
+      "path": "BG/PROSTATE/2026-12-15/PROSTATE_BG_banner_t019-03-promise-cyala-nosht.png",
+      "source": "source/PROSTATE/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/PROSTATE/2026-12-15/PROSTATE_BG_banner_t019-03-promise-cyala-nosht.png"
+    }
+  ]
+}
