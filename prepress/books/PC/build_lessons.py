@@ -177,7 +177,7 @@ for s in merged:
     out.append(render_sec(s2, NAMES.get(s['name'], s['name'].capitalize())).replace('<section class="sec">', '<section class="sec ref">', 1))
 body = '\n'.join(out)
 
-def li(a, k, l): return f'<li class="t{k}"><a href="#{a}">{html.escape(l)}</a></li>'
+def li(a, k, l): return f'<li class="t{k}{" brk" if l.startswith("Част 4") else ""}"><a href="#{a}">{html.escape(l)}</a></li>'
 toc_html = ''.join(li(*x) for x in toc)
 lessons = [x for x in toc if x[1] == 'l']
 
@@ -220,7 +220,7 @@ html {{ font-family: Lora; font-size: {FONT}pt; line-height: {LEAD}; color: #000
 .title .pub {{ position: absolute; bottom: 0; width: 100%; font: 400 10pt Inter; }}
 .imprint {{ font-size: 8pt; line-height: 1.4; padding-top: 68mm; }} .imprint .p {{ text-align: left; }}
 .toc {{ page: nonum; }} .toc .sk {{ font-size: 20pt; margin-top: 0; }}
-.toc ul {{ list-style: none; padding: 0; margin: 0; font-size: 9.6pt; line-height: 1.27; }}
+.toc ul {{ list-style: none; padding: 0; margin: 0; font-size: 9.6pt; line-height: {os.environ.get('TOCLH','1.27')}; }} .toc li.brk {{ break-before: page; margin-top: 0; }}
 .toc li.tpart {{ font: 800 9pt Inter; letter-spacing: .06em; text-transform: uppercase; margin-top: .75em; }} .toc li.ts {{ font-weight: 600; margin-top: .3em; }}
 .toc li.tl {{ margin-left: 3mm; }} .toc a {{ color: #000; text-decoration: none; }}
 .toc a::after {{ content: leader('.') target-counter(attr(href), page); }}

@@ -32,3 +32,9 @@ preflight.py (tools/localize) вече поддържа и книги с уро�
 - Авторът е махнат отвсякъде (решение на Bran 07.12): build_lessons.py вече няма „Автор:“ на стр. 2 и името на стр. 162.
 - `ISBN='ISBN 978-619-7808-49-0' SUF=f python3 build_lessons.py 11.8 1.33 0`; preflight с PREFLIGHT_ISBN=978-619-7808-49-0.
 - Ръкописът: Kompyutarat_bez_strah_Word.docx (Downloads на Bran, 04.12.2026).
+
+## 15.12.2026 - v08 (поправки на Bran)
+- Съдържанието: междуредие 1.32 (`TOCLH=1.32`), Част 4 започва на втората страница на съдържанието (li.brk).
+- Бързи решения: +6 нови (add_quickfix.py, пуска се след restyle.py), стр. 155 е пълна до долу.
+- Bran прегледа стр. 38, 126, 151 и таблицата „Провери какво умееш“ - остават така (preflight 21/23 по негово решение).
+- Ред: conv_lessons → fix_images → kbd_fix → restyle → add_quickfix → `TOCLH=1.32 ISBN='ISBN 978-619-7808-49-0' SUF=f build_lessons.py 11.8 1.33 0` → build160/161 → assemble_pc.py f v08.
