@@ -1,0 +1,17 @@
+{
+  "book": "GUT",
+  "market": "BG",
+  "date": "2026-12-15",
+  "source_campaign": "T018 Спокойни черва след 40 - тестови банери (PAIN, HERO, PROMISE)",
+  "generated_at": "2026-12-15T10:55:38+00:00",
+  "banners": [
+    {
+      "name": "GUT_BG_banner_t018-03-promise-udovolstvie",
+      "path": "BG/GUT/2026-12-15/GUT_BG_banner_t018-03-promise-udovolstvie.png",
+      "source": "source/GUT/blank_1080x1350.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/GUT/2026-12-15/GUT_BG_banner_t018-03-promise-udovolstvie.png"
+    }
+  ]
+}
