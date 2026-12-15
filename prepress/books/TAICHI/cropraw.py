@@ -8,5 +8,5 @@ for f in sys.argv[1:]:
     ys, xs = np.where(a < 235)
     m = int(0.03 * max(g.size))
     box = (max(0, xs.min() - m), max(0, ys.min() - m), min(g.width, xs.max() + m), min(g.height, ys.max() + m))
-    g.crop(box).save(f'/home/claude/taichi/out/newimg/image{n}.png', optimize=True)
+    g.crop(box).save(f'out/newimg/image{n}.png', optimize=True)
     print(n, box, g.crop(box).size)

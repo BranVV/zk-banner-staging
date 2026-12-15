@@ -234,7 +234,7 @@ TM = ('Търговските марки, уебсайтовете, наимен
       'използвано в тази книга, принадлежи на съответните компании и е защитена от международното авторско право. Изображенията са използвани с цел даване '
       'на конкретни примери от практиката и не следва да се тълкуват като препоръка или одобрение към книгата от страна на съответната компания.')
 front = f"""<section class="front title"><div class="t">{TITLE.replace(" без ", "<br>без ")}</div><div class="s">{SUB.replace(" чрез ", "<br>чрез ")}</div><div class="pub">Издателство Златен Ключ<br>София, 2026</div></section>
-<section class="front imprint"><div class="p">{TM}</div><div class="p"><b>{TITLE.upper()}</b><br>{SUB}</div><div class="p">Автор: {AUTHOR}</div><div class="p">Първо издание</div>
+<section class="front imprint"><div class="p">{TM}</div><div class="p"><b>{TITLE.upper()}</b><br>{SUB}</div><div class="p">Първо издание</div>
 <div class="p">{ISBN}<br>София, 2026</div><div class="p">Всички права запазени © Издателство Златен Ключ, 2026<br>Моля, не възпроизвеждай, не копирай и не разпространявай
 съдържанието на тази книга по какъвто и да е начин без изричното съгласие на издателството!</div></section>
 <section class="toc"><div class="sk">Съдържание</div><ul>{toc_html}</ul></section>"""
@@ -252,7 +252,7 @@ if TRACK2:
 else:
     tracker = _trk(lessons)
 back = tracker + '<section class="slot" id="slot160"></section><section class="slot" id="slot161"></section>' + \
-    f"""<section class="last"><div>{AUTHOR}</div><div class="t">{TITLE}</div><div>{SUB.replace(" чрез ", "<br>чрез ")}</div><br><div>Първо издание</div><div>{ISBN}</div><div>София, 2026</div><br><div>Всички права запазени © Издателство Златен Ключ, 2026</div></section>"""
+    f"""<section class="last"><div class="t">{TITLE}</div><div>{SUB.replace(" чрез ", "<br>чрез ")}</div><br><div>Първо издание</div><div>{ISBN}</div><div>София, 2026</div><br><div>Всички права запазени © Издателство Златен Ключ, 2026</div></section>"""
 SUF = os.environ.get('SUF', '')
 open(f'out/v{SUF}.html', 'w', encoding='utf-8').write(f'<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>{css}</style></head><body>{front}<main>{body}</main>{back}</body></html>')
 doc = HTML(f'out/v{SUF}.html', base_url='out/').render(); doc.metadata.title = TITLE

@@ -16,7 +16,7 @@ w.add_metadata({'/Title': 'Тай чи на стол'})
 name = f'TAICHI_BG_{N}_PROBEN_NABOR_{V}.pdf'
 w.write(f'out/_asm_{name}')
 subprocess.run(['python3', f'{T}/to_cmyk.py', f'out/_asm_{name}', f'out/{name}'], check=True)
-env = dict(os.environ, PREFLIGHT_TITLE='Тай чи на стол', PREFLIGHT_ISBN='', PREFLIGHT_BONUS='1zTNyMUKEZ8lJf0K6yz983N5SpGZyyf8u',
+env = dict(os.environ, PREFLIGHT_TITLE='Тай чи на стол', PREFLIGHT_ISBN='978-619-7808-52-0', PREFLIGHT_BONUS='1zTNyMUKEZ8lJf0K6yz983N5SpGZyyf8u',
            PREFLIGHT_AD='taichi.zlatenkluch.eu/course-sales-page,utm_source=book,utm_campaign=TAICHI_BG')
 r = subprocess.run(['python3', f'{T}/preflight.py', f'out/{name}', 'bg', f'out/v{SUF}.html'], capture_output=True, text=True, env=env, cwd='.')
 open(f'out/{name[:-4]}.preflight.md', 'w').write(r.stdout + r.stderr); print(r.stdout[-6000:], r.stderr[-2000:])

@@ -27,3 +27,8 @@ preflight.py (tools/localize) вече поддържа и книги с уро�
 - kbd_fix.py: фонетичната клавиатура в i022 = ЯВЕРТЪ (Phonetic Traditional), решение на Bran 04.12.
 - build_lessons.py: последните 2 блока на урок заедно (без самотно каре); дневник на 1 стр. с 8 pt редове.
 - Оставени по решение на Bran: стр. 16 („Вие“ в картинката) и „клик“ (стр. 132, мишка, тъчпад).
+
+## 15.12.2026 - v07 (ISBN, без автор)
+- Авторът е махнат отвсякъде (решение на Bran 07.12): build_lessons.py вече няма „Автор:“ на стр. 2 и името на стр. 162.
+- `ISBN='ISBN 978-619-7808-49-0' SUF=f python3 build_lessons.py 11.8 1.33 0`; preflight с PREFLIGHT_ISBN=978-619-7808-49-0.
+- Ръкописът: Kompyutarat_bez_strah_Word.docx (Downloads на Bran, 04.12.2026).
