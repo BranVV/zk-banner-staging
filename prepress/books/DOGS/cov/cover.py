@@ -30,7 +30,7 @@ css = f"""{F}@page{{size:315mm 220mm;margin:0}}body{{margin:0;font-family:OSC}} 
 .ft{{left:162mm;width:148mm;top:33mm;font:800 35pt/1.02 OSC;color:{TE};text-transform:uppercase;letter-spacing:-.005em}} .ft .o{{color:{OR}}}
 .lea{{left:162mm;width:148mm;top:163mm;font:800 44pt/1 OSC;color:{TE};letter-spacing:.02em}}
 .paws{{left:176mm;width:120mm;top:187mm;display:flex;justify-content:space-between}} .paws svg{{width:5.6mm;height:5.6mm}}
-.fs{{left:168mm;width:136mm;top:200.5mm;height:14.5mm;display:flex;align-items:center;justify-content:center;font:700 10pt/1.3 OSC;color:#fff}}
+.fs{{left:167mm;width:138mm;top:200.5mm;height:14.5mm;display:flex;align-items:center;justify-content:center;font:700 11.5pt/1.18 OSC;color:#fff}}
 .spbg{{left:153mm;width:9mm;top:0;height:220mm;background:{TE}}} .band{{left:157mm;width:158mm;top:200.5mm;height:19.5mm;background:{TE}}}
 .icons{{left:170mm;width:132mm;top:202.5mm;display:flex;justify-content:space-between}} .icons svg{{width:11mm;height:11mm}}
 /* гръб: x 153-162 */
