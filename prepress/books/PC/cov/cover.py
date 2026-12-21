@@ -141,5 +141,5 @@ bc = fitz.open(f'/home/claude/isbn/{BC}'); r = bc[0].rect
 p.show_pdf_page(fitz.Rect(102 * MM, 180 * MM, 102 * MM + r.width, 180 * MM + r.height), bc, 0)
 p.set_trimbox(fitz.Rect(5 * MM, 5 * MM, 310 * MM, 215 * MM)); p.set_bleedbox(p.rect)
 d.save(f'out/cover_{B}_raw.pdf', deflate=True)
-subprocess.run(['python3', '/home/claude/zk-banner-staging/prepress/tools/localize/to_cmyk.py', f'out/cover_{B}_raw.pdf', f'out/{NAME}'], check=True)
+subprocess.run(['python3', '/home/claude/zk-banner-staging/prepress/tools/localize/to_cmyk.py', f'out/cover_{B}_raw.pdf', f'out/{NAME}', '--icc'], check=True)
 print('ok', NAME)

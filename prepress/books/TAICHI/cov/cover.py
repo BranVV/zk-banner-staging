@@ -98,7 +98,7 @@ else:
 .rl{{top:125mm;left:24mm;width:118mm}} .ri{{display:flex;align-items:center;gap:2.2mm;font:700 11.6pt/1.25 OSC;color:{TE};margin-bottom:1.4mm}} .ri svg{{width:5mm;height:5mm;flex:none}}
 .logo{{left:44mm;top:186mm;width:35mm;text-align:center;font:700 8.5pt/1.2 OSC;color:{TE};letter-spacing:.08em}}
 """
-    body = f"""<div class="a badge">ЛЕСНО<br>СПОКОЙНО<br>У ДОМА</div>
+    body = f"""<div class="a badge">ЛЕСНО<br>И СПОКОЙНО<br>У ДОМА</div>
 <div class="a ft">Тай чи<br><span class="o">на стол</span></div>
 <div class="a seat">S.E.A.T.</div>
 <div class="a fs">28 дни по 10 минути - за повече движение,<br>гъвкавост и спокойствие у дома</div>
@@ -141,5 +141,5 @@ bc = fitz.open(f'/home/claude/isbn/{BC}'); r = bc[0].rect
 p.show_pdf_page(fitz.Rect(102 * MM, 180 * MM, 102 * MM + r.width, 180 * MM + r.height), bc, 0)
 p.set_trimbox(fitz.Rect(5 * MM, 5 * MM, 310 * MM, 215 * MM)); p.set_bleedbox(p.rect)
 d.save(f'out/cover_{B}_raw.pdf', deflate=True)
-subprocess.run(['python3', '/home/claude/zk-banner-staging/prepress/tools/localize/to_cmyk.py', f'out/cover_{B}_raw.pdf', f'out/{NAME}'], check=True)
+subprocess.run(['python3', '/home/claude/zk-banner-staging/prepress/tools/localize/to_cmyk.py', f'out/cover_{B}_raw.pdf', f'out/{NAME}', '--icc'], check=True)
 print('ok', NAME)
