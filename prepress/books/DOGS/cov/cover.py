@@ -29,8 +29,8 @@ css = f"""{F}@page{{size:315mm 220mm;margin:0}}body{{margin:0;font-family:OSC}} 
   text-align:center;font:800 10.2pt/1.16 OSC;transform:rotate(-12deg)}}
 .ft{{left:162mm;width:148mm;top:33mm;font:800 35pt/1.02 OSC;color:{TE};text-transform:uppercase;letter-spacing:-.005em}} .ft .o{{color:{OR}}}
 .lea{{left:162mm;width:148mm;top:163mm;font:800 44pt/1 OSC;color:{TE};letter-spacing:.02em}}
-.paws{{left:176mm;width:120mm;top:181mm;display:flex;justify-content:space-between}} .paws svg{{width:5.6mm;height:5.6mm}}
-.fs{{left:172mm;width:128mm;top:188.2mm;font:700 9.6pt/1.28 OSC;color:{TE}}}
+.paws{{left:176mm;width:120mm;top:187mm;display:flex;justify-content:space-between}} .paws svg{{width:5.6mm;height:5.6mm}}
+.fs{{left:168mm;width:136mm;top:200.5mm;height:14.5mm;display:flex;align-items:center;justify-content:center;font:700 10pt/1.3 OSC;color:#fff}}
 .spbg{{left:153mm;width:9mm;top:0;height:220mm;background:{TE}}} .band{{left:157mm;width:158mm;top:200.5mm;height:19.5mm;background:{TE}}}
 .icons{{left:170mm;width:132mm;top:202.5mm;display:flex;justify-content:space-between}} .icons svg{{width:11mm;height:11mm}}
 /* гръб: x 153-162 */
@@ -53,8 +53,8 @@ html = f"""<!doctype html><html lang="bg"><head><meta charset="utf-8"><style>{cs
 <div class="a badge">ПРАКТИЧНО<br>ЛЕСНО<br>ПОЛЕЗНО</div>
 <div class="a c ft"><span class="o">Щастливо</span> куче,<br><span class="o">щастлив</span> стопанин</div>
 <div class="a c lea">L.E.A.S.H.</div><div class="a paws">{PAW * 5}</div>
-<div class="a c fs">Научи как с лесната система L.E.A.S.H. за кученца и възрастни кучета, да спреш дърпането на каишката, лаенето, изгризаните обувки и „изненадите“ вкъщи.</div>
-<div class="a spbg"></div><div class="a band"></div><div class="a icons">{''.join(ICONS)}</div>
+<div class="a spbg"></div><div class="a band"></div><div class="a c fs"><div>Научи как с лесната система L.E.A.S.H. за кученца и възрастни кучета, да спреш дърпането на каишката, лаенето, изгризаните обувки и „изненадите“ вкъщи.</div></div>
+
 <div class="a sp"><span class="s3">ЗЛАТЕН КЛЮЧ</span><span class="s2"><span class="o">Щастливо</span> куче, <span class="o">щастлив</span> стопанин</span><span class="s3">L.E.A.S.H.</span></div>
 <div class="a bk bh">Как да имаш <span class="o">послушно, спокойно и щастливо</span> куче - без викане, без наказания</div>
 <div class="a bk bi">Кучето не е „инат“. То просто не знае какво искаш от него. Тази книга ти дава ясна система - пет лесни стъпки, които работят и при малко кученце, и при възрастно куче с лоши навици.</div>
@@ -71,13 +71,13 @@ t = fitz.open('out/cover_text.pdf'); p.show_pdf_page(p.rect, t, 0)
 import numpy as np
 from PIL import Image
 from PIL import ImageCms
-lim = Image.open('/home/claude/covers/zk_logo_v2.png'); lim = lim.resize((lim.width * 2, lim.height * 2), Image.LANCZOS)
+lim = Image.open('/home/claude/zk-banner-staging/prepress/brand/ZK_logo_vertical_gold_transparent.png'); lim = lim.resize((lim.width * 2, lim.height * 2), Image.LANCZOS)
 t_ = ImageCms.buildTransform('/usr/share/texlive/texmf-dist/tex/generic/colorprofiles/sRGB.icc', '/usr/share/texlive/texmf-dist/tex/generic/colorprofiles/FOGRA39L_coated.icc', 'RGB', 'CMYK', renderingIntent=ImageCms.Intent.PERCEPTUAL)
 al = np.array(lim.getchannel('A')); cm = np.asarray(ImageCms.applyTransform(lim.convert('RGB'), t_))
 h, w = al.shape; pm = fitz.Pixmap(fitz.csCMYK, w, h, np.dstack([cm, al]).astype('uint8').tobytes(), True)
 LW = 35 * MM; LH = LW * h / w; X = 55 * MM - LW / 2; Y = 184 * MM
 p.insert_image(fitz.Rect(X, Y, X + LW, Y + LH), pixmap=pm)
-bc = fitz.open('/home/claude/isbn/bc_DOGS.pdf'); r = bc[0].rect
+bc = fitz.open('bc_DOGS.pdf'); r = bc[0].rect
 p.show_pdf_page(fitz.Rect(102 * MM, 180 * MM, 102 * MM + r.width, 180 * MM + r.height), bc, 0)
 d.save('out/cover_raw.pdf', deflate=True)
 subprocess.run(['python3', '/home/claude/zk-banner-staging/prepress/tools/localize/to_cmyk.py', 'out/cover_raw.pdf', 'out/Cover_DOGS_BG_print_5mm_bleed.pdf'], check=True)
