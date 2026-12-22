@@ -1,0 +1,48 @@
+{
+ "book": "CROCHET",
+ "market": "BG",
+ "date": "2026-12-23-prepress",
+ "source_campaign": "Предпечат - Плетене на една кука за начинаещи (стр. 160, 161, корица, фиг. 75)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "BG/PC/2026-12-01-bonus160/_raw/PC_BG_BONUS160_illustration.png",
+   "format": "BONUS160",
+   "angle": "illustration",
+   "references": [
+    "BG/CROCHET/2026-11-23/_raw/CROCHET_BG_author_author-example.png"
+   ],
+   "prompt": "The FIRST input image is a LAYOUT AND STYLE REFERENCE only: a soft semi-realistic animated illustration in black-and-white grayscale used as a full-page bonus page inside a printed book (calm empty area top-left for a text card, white QR square bottom-right, gray band bottom-left). The SECOND input image is the CHARACTER AND TOPIC REFERENCE: a friendly mature woman who crochets.\n\nCreate a NEW illustration in exactly the drawing style, soft lighting and grayscale tonality of the FIRST image. SCENE: a cosy bright living room; the woman sits in an armchair with a basket of yarn balls beside her and holds up a tablet towards the viewer, smiling. Around her, three printed sheets float gently in the air with light motion lines: one shows small drawings of crocheted gifts (a hat, a scarf, a small toy), one shows a simple grid of crochet stitch drawings, one shows a phone photographing a crocheted bag with a blank price tag. Generic drawings only, no readable text, NO brand logos.\n\nCOMPOSITION (critical): portrait. Top-left 45% width x 30% height: calm, light, uncluttered wall background with nothing in it (a white text card will be placed there later); her head is right of the centre and below the top 25%. Bottom-right area: an empty, clean, pure WHITE square about 24% of the image width with thin dark corner brackets around it; keep the square completely empty (a QR code will be placed there). Bottom-left: a soft darker gray rounded band (a button will be added later).\nCROCHET ACCURACY (critical): she crochets with exactly ONE single crochet hook (short, one small hooked tip), never two needles, never knitting needles. The yarn runs from the ball over the index finger of the other hand to the hook; one loop on the hook. Natural hands, five fingers each.\nFULL GRAYSCALE, no colour at all, good contrast for offset print. No text, no letters, no numbers, no watermark anywhere."
+  },
+  {
+   "source": "BG/PC/2026-12-01-ad161/_raw/PC_BG_AD161_illustration.png",
+   "format": "AD161",
+   "angle": "illustration",
+   "references": [
+    "BG/CROCHET/2026-11-23/_raw/CROCHET_BG_author_author-example.png"
+   ],
+   "prompt": "The FIRST input image is a LAYOUT AND STYLE REFERENCE only: a soft semi-realistic animated illustration in black-and-white grayscale used as a full-page ad inside a printed book (empty top band, white QR square bottom-right, gray wave bottom-left). The SECOND input image is the CHARACTER AND TOPIC REFERENCE: a friendly mature woman who crochets.\n\nCreate a NEW illustration in exactly the drawing style, soft lighting and grayscale tonality of the FIRST image. SCENE: a cosy, bright living room. The woman sits comfortably at a table, smiling, crocheting a small square with one crochet hook, and looks at a laptop on the table; the laptop screen, visible to us, shows a generic video lesson: a simple video player frame with a play-progress bar and a close-up of two hands crocheting with one hook. A ball of yarn and a finished crocheted baby blanket lie on the table. Generic only, NO brand logos.\n\nCOMPOSITION (critical): portrait. Top 28% of the image: completely EMPTY, calm, very light plain wall background with nothing in it (a large headline will be added there later). Bottom-right area: an empty, clean, pure WHITE square about 20% of the image width with thin dark corner brackets around it and a small curved arrow pointing to it from the left; keep the square completely empty (a QR code will be placed there). Bottom-left: a soft darker gray wave shape (a button will be added later).\nCROCHET ACCURACY (critical): she crochets with exactly ONE single crochet hook (short, one small hooked tip), never two needles, never knitting needles. The yarn runs from the ball over the index finger of the other hand to the hook; one loop on the hook. Natural hands, five fingers each.\nFULL GRAYSCALE, no colour at all, good contrast for offset print. No text, no letters, no numbers, no watermark anywhere."
+  },
+  {
+   "source": "BG/CROCHET/2026-11-23/_raw/CROCHET_BG_cover_t009-v1-hands-hook.png",
+   "format": "COVERART",
+   "angle": "flat",
+   "prompt": "The input image is a 3D mockup of a printed book cover. Recreate ONLY the flat front-cover ARTWORK (no book mockup, no 3D, no page edges, no shadow, no white background around it) as a full-bleed flat portrait image filling the whole canvas edge to edge.\n\nKeep exactly the same photo: the two hands in cream ribbed knitted sweater sleeves crocheting a dusty-rose square with one wooden crochet hook, the wicker basket with rose, lilac, mustard and cream yarn balls on the right, the mug with lavender and eucalyptus on the left, the granny-square blanket at the bottom right, the same warm cream light.\n\nCOMPOSITION (critical): the hands and all objects are in the area between 44% and 86% of the image height; the basket top starts at about 42%. The top 41% is a plain, soft, very light warm-cream background, calm and empty - a big title and subtitle will go there. The bottom 13% is calm: soft cream sleeves and light cream table only, no important details.\nCROCHET ACCURACY (critical): she crochets with exactly ONE single crochet hook (short, one small hooked tip), never two needles, never knitting needles. The yarn runs from the ball over the index finger of the other hand to the hook; one loop on the hook. Natural hands, five fingers each.\nNO text, no letters, no numbers, no author name, no key icon, no logos, no watermark anywhere. Photorealistic."
+  },
+  {
+   "source": "source/CROCHET/prepress/fig75_orig.png",
+   "format": "FIG75",
+   "angle": "square",
+   "api_size": "1536x1024",
+   "prompt": "Edit this book illustration of a crocheted square coaster. Keep the same black-and-white line drawing style, the same plain white background and the same dense rows of single crochet stitches. CHANGE: remove the decorative scalloped shell border completely - the coaster is a plain flat square with straight clean edges, NO border, NO edging, about 20 stitches wide and 22 rows high, square proportions 1:1. Remove ALL text, all numbers, all arrows and dimension lines. The square is centred and fills about 85% of the image height. Pure white background, no shadow, full grayscale."
+  }
+ ]
+}
