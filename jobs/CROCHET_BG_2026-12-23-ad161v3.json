@@ -1,0 +1,29 @@
+{
+ "book": "CROCHET",
+ "market": "BG",
+ "date": "2026-12-23-ad161v3",
+ "source_campaign": "Предпечат - Плетене на една кука (стр. 161, поправен лаптоп)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "BG/CROCHET/2026-12-23-ad161v2/_raw/CROCHET_BG_AD161_v2-laptop.png",
+   "format": "AD161",
+   "angle": "v3-a",
+   "prompt": "Edit this grayscale book-page illustration. Keep EVERYTHING the same: the woman, her face, hands, crochet square with one hook, yarn, blanket, room, empty light wall on top, gray waves, white QR square with corner brackets, arrow and dashes, style and lighting.\nONE CHANGE: the laptop is too close to the right edge of the picture. Make the laptop about 15% smaller and move it to the left, so that there is a clear free gap of at least 10% of the image width between the laptop's rightmost point and the right edge of the picture (sofa and table visible there). The laptop does not touch or cover the woman's hands. Keep its correct geometry: keyboard and touchpad in front, screen with the crochet video rising behind the keyboard, hinge between them; the back of the lid is not visible.\nThe QR square stays pure white and completely empty. FULL GRAYSCALE. No readable text, no letters, no logos."
+  },
+  {
+   "source": "BG/CROCHET/2026-12-23-ad161v2/_raw/CROCHET_BG_AD161_v2-laptop.png",
+   "format": "AD161",
+   "angle": "v3-b",
+   "prompt": "Edit this grayscale book-page illustration. Keep EVERYTHING the same: the woman, her face, hands, crochet square with one hook, yarn, blanket, room, empty light wall on top, gray waves, white QR square with corner brackets, arrow and dashes, style and lighting.\nONE CHANGE: the laptop is too close to the right edge of the picture. Make the laptop about 15% smaller and move it to the left, so that there is a clear free gap of at least 10% of the image width between the laptop's rightmost point and the right edge of the picture (sofa and table visible there). The laptop does not touch or cover the woman's hands. Keep its correct geometry: keyboard and touchpad in front, screen with the crochet video rising behind the keyboard, hinge between them; the back of the lid is not visible.\nThe QR square stays pure white and completely empty. FULL GRAYSCALE. No readable text, no letters, no logos."
+  }
+ ]
+}
