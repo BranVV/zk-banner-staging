@@ -1,0 +1,35 @@
+{
+ "book": "CROCHET",
+ "market": "BG",
+ "date": "2026-12-23-ad161v2",
+ "source_campaign": "Предпечат - Плетене на една кука (стр. 161, поправен лаптоп)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1536",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "BG/CROCHET/2026-12-23-prepress/_raw/CROCHET_BG_AD161_illustration.png",
+   "format": "AD161",
+   "angle": "v2-laptop",
+   "prompt": "The FIRST input image is the page to redraw: keep exactly the same soft semi-realistic grayscale illustration style, the same woman (same face, hair, cardigan, floral top), the same cosy living room, the same EMPTY calm light wall in the top 28%, the same white empty QR square with corner brackets and curved arrow bottom-right, the same gray waves bottom-left, the ball of yarn and the granny-square blanket on the table.\n\nFIX THE MAIN MISTAKE: in the first image the video plays on the BACK of the laptop lid, which is impossible. Physically correct geometry: the woman sits at the LEFT side of the table, her body and head turned in three-quarter profile to the RIGHT, looking at the laptop. The laptop stands at the right on the table and is seen from its FRONT-LEFT side: we see the inner side of the open laptop - the KEYBOARD and touchpad lie flat in front of the screen, closer to the viewer and to the woman, and the SCREEN rises behind the keyboard, hinge at the far edge of the keyboard. The video (a simple player with a progress bar and a close-up of two hands crocheting with one hook) is on that inner screen, directly above the keyboard. The back of the lid is NOT visible. The woman and the viewer both look at the same inner side of the laptop.\n\nCROCHET ACCURACY (critical): she crochets with exactly ONE single crochet hook (short, one small hooked tip), never two needles. The yarn runs from the ball over the index finger of the other hand to the hook; one loop on the hook. Natural hands, five fingers each. The device must be fully inside the picture, not cut by the right edge.\nThe QR square bottom-right stays pure white, completely empty and unobstructed, about 20% of the image width; nothing overlaps it. FULL GRAYSCALE, no colour. No readable text, no letters, no numbers, no logos, no watermark."
+  },
+  {
+   "source": "BG/CROCHET/2026-12-23-prepress/_raw/CROCHET_BG_AD161_illustration.png",
+   "format": "AD161",
+   "angle": "v2-tablet",
+   "prompt": "The FIRST input image is the page to redraw: keep exactly the same soft semi-realistic grayscale illustration style, the same woman (same face, hair, cardigan, floral top), the same cosy living room, the same EMPTY calm light wall in the top 28%, the same white empty QR square with corner brackets and curved arrow bottom-right, the same gray waves bottom-left, the ball of yarn and the granny-square blanket on the table.\n\nFIX THE MAIN MISTAKE: in the first image the video plays on the BACK of the laptop lid, which is impossible. Physically correct geometry: replace the laptop with a TABLET standing on a small table stand, no keyboard. The woman sits at the LEFT side of the table, her body and head turned in three-quarter profile to the RIGHT, looking at the tablet's glass front. The tablet stands at the right, its front glass side turned towards the woman and also visible to us at an angle. The video (a simple player with a progress bar and a close-up of two hands crocheting with one hook) is on the front glass. The back of the tablet and the stand's support are hidden behind it.\n\nCROCHET ACCURACY (critical): she crochets with exactly ONE single crochet hook (short, one small hooked tip), never two needles. The yarn runs from the ball over the index finger of the other hand to the hook; one loop on the hook. Natural hands, five fingers each. The device must be fully inside the picture, not cut by the right edge.\nThe QR square bottom-right stays pure white, completely empty and unobstructed, about 20% of the image width; nothing overlaps it. FULL GRAYSCALE, no colour. No readable text, no letters, no numbers, no logos, no watermark."
+  },
+  {
+   "source": "BG/CROCHET/2026-12-23-prepress/_raw/CROCHET_BG_AD161_illustration.png",
+   "format": "AD161",
+   "angle": "v2-shoulder",
+   "prompt": "The FIRST input image is the page to redraw: keep exactly the same soft semi-realistic grayscale illustration style, the same woman (same face, hair, cardigan, floral top), the same cosy living room, the same EMPTY calm light wall in the top 28%, the same white empty QR square with corner brackets and curved arrow bottom-right, the same gray waves bottom-left, the ball of yarn and the granny-square blanket on the table.\n\nFIX THE MAIN MISTAKE: in the first image the video plays on the BACK of the laptop lid, which is impossible. Physically correct geometry: change the camera to a view slightly from behind and to the side of the woman: we see her from her left-back three-quarter side, her smiling face in profile, crocheting in her lap/at the table edge. In front of her on the table stands an open laptop facing HER and us: the KEYBOARD is nearest to her and to the viewer, the SCREEN rises behind the keyboard. The video (a simple player with a progress bar and a close-up of two hands crocheting with one hook) is on the inner screen above the keyboard. The back of the lid is NOT visible.\n\nCROCHET ACCURACY (critical): she crochets with exactly ONE single crochet hook (short, one small hooked tip), never two needles. The yarn runs from the ball over the index finger of the other hand to the hook; one loop on the hook. Natural hands, five fingers each. The device must be fully inside the picture, not cut by the right edge.\nThe QR square bottom-right stays pure white, completely empty and unobstructed, about 20% of the image width; nothing overlaps it. FULL GRAYSCALE, no colour. No readable text, no letters, no numbers, no logos, no watermark."
+  }
+ ]
+}
