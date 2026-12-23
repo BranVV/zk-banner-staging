@@ -6,7 +6,7 @@ from weasyprint import HTML
 from caps import CAP
 TITLE='Плетене на една кука за начинаещи'
 SUB='Овладей 12 основни техники на плетене и изплети първите си 20 проекта със системата С.Т.Е.П.И.'
-ISBN=os.environ.get('ISBN','ISBN: [чака Националната библиотека]')
+ISBN=('ISBN '+os.environ['ISBN']) if os.environ.get('ISBN') else 'ISBN: [чака Националната библиотека]'
 CFG=json.load(open('cfg.json')) if os.path.exists('cfg.json') else {}
 PT=CFG.get('pt',9.6); LD=CFG.get('ld',1.32); SC=CFG.get('sc',1.0)
 MO,MI,MT,MB=11,16,12,14; TW=148-MO-MI
