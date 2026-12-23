@@ -119,3 +119,19 @@ def T(x,y,t,s=28): d.multiline_text((int((x-ox)*k),int((y-oy)*k)),t,font=_F.true
 def B(x,y,X,Y): d.rounded_rectangle([int((x-ox)*k),int((y-oy)*k),int((X-ox)*k),int((Y-oy)*k)],radius=int(8*k),fill=255,outline=0,width=int(1.6*k))
 R(60,160,160,190); T(114,176,'≈ 18 см'); R(245,346,330,378); T(282,362,'≈ 9 см')
 R(404,0,605,75); R(404,145,605,222); B(403,9,603,66); T(503,35,'Отвор отгоре',28); B(403,144,603,218); T(503,177,'Мека плоска\nформа',28); c.save(P(89))
+# --- 10, кадър 1: куката беше вкарана наобратно; 27, кадър 3: 4 бримки вместо 5; 39: следи от отрязан надпис
+def white(p):
+    a=np.array(_I.open(p).convert('L')).astype(float); return _I.fromarray(np.clip((a-20)*255/(238-20),0,255).astype('uint8'))
+im=_I.open(P(10)).convert('L'); d=_D.Draw(im); n=white('gen/fig10_p1.png'); k=n.size[0]/950
+n=n.crop((0,int(118*k),n.size[0],int(604*k))); n=n.resize((690,int(690*n.size[1]/n.size[0])),_I.LANCZOS)
+d.rectangle([13,153,700,452],fill=255); d.rectangle([24,440,690,473],fill=255); d.rectangle([462,72,700,200],fill=255)
+Y=474-n.size[1]; base=im.crop((13,Y,13+690,474)); im.paste(_I.fromarray(np.minimum(np.array(base),np.array(n))),(13,Y))
+y=Y+int((345-118)*690/950)+20; x0,x1=318,548
+d.line([x0,y,x1,y],fill=0,width=3)
+for x,s in((x0,1),(x1,-1)): d.line([x,y-16,x,y+16],fill=0,width=3); d.polygon([(x,y),(x+s*17,y-7),(x+s*17,y+7)],fill=0)
+d.text(((x0+x1)//2,y+34),'най-малко 15 см',font=_F.truetype('IF.ttf',29),fill=0,anchor='mm')
+im.save(P(10))
+im=_I.open(P(27)).convert('L'); d=_D.Draw(im); n=white('gen/fig27_p3.png'); k=n.size[0]/950; bx=(1392,182,2028,510)
+n=n.crop((0,int(108*k),n.size[0],int((108+950*(bx[3]-bx[1])/(bx[2]-bx[0]))*k))).resize((bx[2]-bx[0],bx[3]-bx[1]),_I.LANCZOS)
+d.rectangle([bx[0],bx[1],bx[2],bx[3]],fill=255); d.rectangle([bx[0],130,1435,bx[1]],fill=255); im.paste(n,bx[:2]); im.save(P(27))
+im=_I.open(P(39)).convert('L'); W,H=im.size; _D.Draw(im).rectangle([45,H-23,405,H-14],fill=255); im.save(P(39))
