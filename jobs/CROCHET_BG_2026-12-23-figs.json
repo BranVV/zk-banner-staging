@@ -1,0 +1,41 @@
+{
+ "book": "CROCHET",
+ "market": "BG",
+ "date": "2026-12-23-figs",
+ "source_campaign": "Предпечат - Плетене на една кука (фиг. 10 и 27, поправка)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1536x1024",
+  "input_fidelity": "high"
+ },
+ "banners": [
+  {
+   "source": "source/CROCHET/prepress/fig10_p1.png",
+   "format": "FIG10",
+   "angle": "p1-a",
+   "prompt": "The input is panel 1 of a crochet instruction figure (black-and-white line drawing). Redraw ONLY the drawing, on a pure white background, in exactly the same clean line style, line thickness and stitch texture. Do NOT include the panel frame, the number badge, or any text, numbers or dimension lines.\n\nWHAT TO DRAW: a crocheted fabric (rows of single crochet) occupies the lower LEFT part of the picture; its right edge is visible. At the top right corner stitch there is ONE working loop. A crochet hook is inside that loop. The hook comes in FROM THE RIGHT: its long shaft and handle extend to the UPPER RIGHT, and its small HOOKED TIP, clearly visible, points to the LEFT, just left of the loop. (In the input the hook is drawn the wrong way round, with the handle on the left and no hooked tip - fix this.)\nThere is only ONE yarn tail in the whole picture: the working yarn, which leaves the last stitch at the top right corner of the fabric, runs to the right BELOW the hook shaft in a gentle, almost horizontal wave, and ends at an open pair of small SCISSORS at the far right that is cutting it (two or three short cut marks). Remove the second loose strand that comes out of the lower edge of the fabric.\nLeave empty white space under the yarn tail, right of the fabric (a dimension line is added later). Wide 3:2 picture, everything fully inside the picture. No colour, no text."
+  },
+  {
+   "source": "source/CROCHET/prepress/fig10_p1.png",
+   "format": "FIG10",
+   "angle": "p1-b",
+   "prompt": "The input is panel 1 of a crochet instruction figure (black-and-white line drawing). Redraw ONLY the drawing, on a pure white background, in exactly the same clean line style, line thickness and stitch texture. Do NOT include the panel frame, the number badge, or any text, numbers or dimension lines.\n\nWHAT TO DRAW: a crocheted fabric (rows of single crochet) occupies the lower LEFT part of the picture; its right edge is visible. At the top right corner stitch there is ONE working loop. A crochet hook is inside that loop. The hook comes in FROM THE RIGHT: its long shaft and handle extend to the UPPER RIGHT, and its small HOOKED TIP, clearly visible, points to the LEFT, just left of the loop. (In the input the hook is drawn the wrong way round, with the handle on the left and no hooked tip - fix this.)\nThere is only ONE yarn tail in the whole picture: the working yarn, which leaves the last stitch at the top right corner of the fabric, runs to the right BELOW the hook shaft in a gentle, almost horizontal wave, and ends at an open pair of small SCISSORS at the far right that is cutting it (two or three short cut marks). Remove the second loose strand that comes out of the lower edge of the fabric.\nLeave empty white space under the yarn tail, right of the fabric (a dimension line is added later). Wide 3:2 picture, everything fully inside the picture. No colour, no text."
+  },
+  {
+   "source": "source/CROCHET/prepress/fig27_p3.png",
+   "format": "FIG27",
+   "angle": "p3-a",
+   "prompt": "The input is one panel of a crochet instruction figure. Redraw ONLY the drawing on a pure white background, in exactly the same realistic grayscale style: twisted light yarn, metal crochet hook, foundation chain. Do NOT include the panel frame, the number badge, or any text.\n\nFIX THE COUNT (critical): there must be EXACTLY FOUR loops of yarn over the hook shaft - count them: 1, 2, 3, 4 - well separated and easy to count. In the input there are five, which is wrong. From right to left: loop 1 (the working loop, rising from the right end of the chain), loop 2 and loop 3 (two yarn-overs wrapped around the shaft, NOT connected to the chain), loop 4 (the loop just pulled up out of a chain stitch, both of its legs go down into that chain stitch). The hook lies almost horizontally, its hooked tip points to the LEFT, left of loop 4; the shaft leaves the picture at the right edge. The working yarn comes from the upper left to the hook. The foundation chain runs horizontally below. Wide picture. Full grayscale, no text, no numbers."
+  },
+  {
+   "source": "source/CROCHET/prepress/fig27_p3.png",
+   "format": "FIG27",
+   "angle": "p3-b",
+   "prompt": "The input is one panel of a crochet instruction figure. Redraw ONLY the drawing on a pure white background, in exactly the same realistic grayscale style: twisted light yarn, metal crochet hook, foundation chain. Do NOT include the panel frame, the number badge, or any text.\n\nFIX THE COUNT (critical): there must be EXACTLY FOUR loops of yarn over the hook shaft - count them: 1, 2, 3, 4 - well separated and easy to count. In the input there are five, which is wrong. From right to left: loop 1 (the working loop, rising from the right end of the chain), loop 2 and loop 3 (two yarn-overs wrapped around the shaft, NOT connected to the chain), loop 4 (the loop just pulled up out of a chain stitch, both of its legs go down into that chain stitch). The hook lies almost horizontally, its hooked tip points to the LEFT, left of loop 4; the shaft leaves the picture at the right edge. The working yarn comes from the upper left to the hook. The foundation chain runs horizontally below. Wide picture. Full grayscale, no text, no numbers."
+  }
+ ]
+}
