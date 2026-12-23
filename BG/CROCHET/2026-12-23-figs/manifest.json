@@ -1,0 +1,17 @@
+{
+  "book": "CROCHET",
+  "market": "BG",
+  "date": "2026-12-23-figs",
+  "source_campaign": "Предпечат - Плетене на една кука (фиг. 10 и 27, поправка)",
+  "generated_at": "2026-12-23T00:07:32+00:00",
+  "banners": [
+    {
+      "name": "CROCHET_BG_FIG27_p3-b",
+      "path": "BG/CROCHET/2026-12-23-figs/CROCHET_BG_FIG27_p3-b.png",
+      "source": "source/CROCHET/prepress/fig27_p3.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/CROCHET/2026-12-23-figs/CROCHET_BG_FIG27_p3-b.png"
+    }
+  ]
+}
