@@ -1,0 +1,28 @@
+{
+ "book": "RSCHESS",
+ "market": "RS",
+ "date": "2026-12-29-cover",
+ "source_campaign": "Korica RS sah - autor dole umesto izdavaca (zahtev Bran 29.12.2026)",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1024"
+ },
+ "banners": [
+  {
+   "source": "source/RSCHESS/BHCHESS_BA_cover_src.png",
+   "format": "cover",
+   "angle": "autor",
+   "prompt": "Recreate this exact 3D hardcover book mockup at high quality. Keep EVERYTHING identical: the same book angle and perspective, the same white page edges on the right, the same pure white background and soft shadow, the same black cover with faint chessboard squares at the top, the same golden serif title style, the same thin gold divider lines, the same golden king and dark chess pieces on the board, the same colours and lighting. Change ONLY the text on the cover, in Serbian Latin script, spelled exactly as given, letter for letter with all diacritics:\n1) Title, golden serif, in three lines exactly like the original layout: line 1 'Kako da' line 2 'pobeđuješ u' line 3 big 'ŠAHU'. Replace 'Kako pobjeđivati u'.\n2) Subtitle between the two gold lines, light grey sans-serif, two lines: 'Priručnik za početnike i napredne' / 'po sistemu S.T.E.P.S.'\n3) At the bottom of the cover, where it now says 'Izdavaštvo Zlatni ključ', write the author's name instead: 'Vuk Stefanović' - same golden-cream serif style and size as the original bottom line, centered. Do NOT write any publisher name anywhere.\nNo other text anywhere on the cover or spine. Every letter must be sharp and correct: đ, š, ć must have their diacritics."
+  },
+  {
+   "source": "source/RSCHESS/BHCHESS_BA_cover_src.png",
+   "format": "cover",
+   "angle": "autor2",
+   "prompt": "Recreate this exact 3D hardcover book mockup at high quality. Keep EVERYTHING identical: the same book angle and perspective, the same white page edges on the right, the same pure white background and soft shadow, the same black cover with faint chessboard squares at the top, the same golden serif title style, the same thin gold divider lines, the same golden king and dark chess pieces on the board, the same colours and lighting. Change ONLY the text on the cover, in Serbian Latin script, spelled exactly as given, letter for letter with all diacritics:\n1) Title, golden serif, in three lines exactly like the original layout: line 1 'Kako da' line 2 'pobeđuješ u' line 3 big 'ŠAHU'. Replace 'Kako pobjeđivati u'.\n2) Subtitle between the two gold lines, light grey sans-serif, two lines: 'Priručnik za početnike i napredne' / 'po sistemu S.T.E.P.S.'\n3) At the bottom of the cover, where it now says 'Izdavaštvo Zlatni ključ', write the author's name instead: 'Vuk Stefanović' - same golden-cream serif style and size as the original bottom line, centered. Do NOT write any publisher name anywhere.\nNo other text anywhere on the cover or spine. Every letter must be sharp and correct: đ, š, ć must have their diacritics."
+  }
+ ]
+}
