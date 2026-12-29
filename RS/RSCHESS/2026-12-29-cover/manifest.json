@@ -1,0 +1,25 @@
+{
+  "book": "RSCHESS",
+  "market": "RS",
+  "date": "2026-12-29-cover",
+  "source_campaign": "Korica RS sah - autor dole umesto izdavaca (zahtev Bran 29.12.2026)",
+  "generated_at": "2026-12-29T12:43:44+00:00",
+  "banners": [
+    {
+      "name": "RSCHESS_RS_cover_autor",
+      "path": "RS/RSCHESS/2026-12-29-cover/RSCHESS_RS_cover_autor.png",
+      "source": "source/RSCHESS/BHCHESS_BA_cover_src.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSCHESS/2026-12-29-cover/RSCHESS_RS_cover_autor.png"
+    },
+    {
+      "name": "RSCHESS_RS_cover_autor2",
+      "path": "RS/RSCHESS/2026-12-29-cover/RSCHESS_RS_cover_autor2.png",
+      "source": "source/RSCHESS/BHCHESS_BA_cover_src.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/RS/RSCHESS/2026-12-29-cover/RSCHESS_RS_cover_autor2.png"
+    }
+  ]
+}
