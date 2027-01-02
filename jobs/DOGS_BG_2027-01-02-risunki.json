@@ -1,0 +1,160 @@
+{
+ "book": "DOGS",
+ "market": "BG",
+ "date": "2027-01-02-risunki",
+ "source_campaign": "Предпечат - Щастливо куче, нова редакция: рисунки за вътре",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1024"
+ },
+ "banners": [
+  {
+   "source": "source/DOGS/prepress/st_out.png",
+   "format": "RIS",
+   "angle": "ela2",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: A wide meadow. the same young woman (dark ponytail, dark zip fleece jacket, treat pouch on the belt, cargo trousers, hiking shoes) stands on the LEFT, seen from the side facing RIGHT, and calls with one open arm. the same golden retriever, wearing a dark Y-shaped front harness (throat free, one strap down the middle of the chest, girth strap well behind the elbows), exactly the same harness as in the reference, runs from the right side of the picture TOWARDS the woman: its head is on the LEFT end of its body, its nose points to the woman, its tail points to the right, away from her. A very long thin line lies loose in curves in the grass from the dog's back to the woman's other hand. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_in.png",
+   "format": "RIS",
+   "angle": "dom3",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: A narrow apartment corridor, front view. the same young woman indoors (dark hair in a bun, light knitted sweater, jeans, white sneakers) stands and lowers her LEFT hand with a small treat exactly to the seam of her trousers at her left leg; the same golden retriever sits close beside that leg and takes the treat. Her RIGHT hand holds the handle of a leash; the leash hangs in one slack U-shaped curve in front of her legs and its metal clip is attached to the ring on the CHEST strap of the dog's Y-shaped harness. The leash clearly connects the hand and the dog, nothing is attached to the woman's clothes. No bowl. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_out.png",
+   "format": "RIS",
+   "angle": "zadg",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Veterinary first-aid illustration of abdominal thrusts for a choking large dog, side view facing right, plain white background. the same golden retriever stands upright on its hind legs, its back leaning on the front of the same young woman (dark ponytail, dark zip fleece jacket, treat pouch on the belt, cargo trousers, hiking shoes), who stands behind it and bends over it. Her arms pass around the dog's WAIST, far BELOW the front legs: her two hands, one fist covered by the other palm, press in the soft belly in the middle between the front legs and the hind legs, just below the last rib and right above the thighs. The whole rib cage and both front legs are clearly visible ABOVE her hands. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_out.png",
+   "format": "RIS",
+   "angle": "zadm2",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Veterinary first-aid illustration, plain white background. the same young woman (dark ponytail, dark zip fleece jacket, treat pouch on the belt, cargo trousers, hiking shoes) sits on a chair and holds a small terrier upright, the dog's BACK against her chest, its head up, hind legs hanging down. One arm supports the dog's chest; two fingers of the other hand press in its soft belly just below the ribs, clearly below the front legs. Side view. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_out.png",
+   "format": "RIS",
+   "angle": "kpr",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Veterinary first-aid illustration, plain light background. the same golden retriever lies motionless flat on its right side on the floor, legs to the viewer. the same young woman (dark ponytail, dark zip fleece jacket, treat pouch on the belt, cargo trousers, hiking shoes) kneels at its back with straight arms, both palms one over the other on the WIDEST part of the dog's rib cage, pressing down. Side view. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_toa.png",
+   "format": "RIS",
+   "angle": "toa3",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: In a garden the same small white-and-brown puppy with floppy ears wearing a small dark Y-shaped puppy harness squats to pee on the grass. Beside it stands the same young woman indoors (dark hair in a bun, light knitted sweater, jeans, white sneakers), seen in full, who HOLDS the handle of a slack leash in her hand; the leash goes in one clear curve from her hand to the ring on the BACK of the puppy's harness. Nothing lies on the ground. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_toa.png",
+   "format": "RIS",
+   "angle": "toa4",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: In a garden the same young woman indoors (dark hair in a bun, light knitted sweater, jeans, white sneakers) crouches and gives a treat to the same small white-and-brown puppy with floppy ears, wearing a small dark Y-shaped puppy harness; the slack leash goes from her other hand to the ring on the back of the harness. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_toa.png",
+   "format": "RIS",
+   "angle": "pos3",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: The same small white-and-brown puppy with floppy ears at home on a living-room rug: it has just stopped playing and sniffs the rug, a rubber ball and a rope toy lie beside it. Sofa in the background, no plants, no leash. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_toa.png",
+   "format": "RIS",
+   "angle": "chadar",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: A long living room seen from the side. At the far RIGHT end a SMALL open umbrella lies on the floor. At the far LEFT end, four metres away, the same small white-and-brown puppy with floppy ears stands and looks at it with curiosity. the same young woman indoors (dark hair in a bun, light knitted sweater, jeans, white sneakers) sits on the floor BEHIND the puppy at the left edge, hands in her lap. The floor between the puppy and the umbrella is completely empty. No plants. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_out.png",
+   "format": "RIS",
+   "angle": "kopae",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: A large back yard with a lawn. In the MIDDLE of the lawn, far away from every fence, there is a low wooden frame filled with sand. the same golden retriever digs in it with its front paws and finds a solid rubber cone-shaped chew toy. The fence is small and far in the background behind a wide empty lawn. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_in.png",
+   "format": "RIS",
+   "angle": "leg1",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: the same golden retriever SITS on a flat mat, its rear stays on the mat; the same young woman indoors (dark hair in a bun, light knitted sweater, jeans, white sneakers) kneels in front of it and holds a small treat on the mat exactly between the dog's front paws; the dog lowers only its head and its nose follows the hand. Side view facing right. No plants. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_in.png",
+   "format": "RIS",
+   "angle": "ost3",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: the same young woman indoors (dark hair in a bun, light knitted sweater, jeans, white sneakers) STANDS upright, one foot placed right next to a single small treat that lies on the floor, ready to cover it with her shoe, and with the other hand gives a different treat to the same golden retriever, who sits in front of her and looks up at her, not at the floor. Side view. No plants. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_toa.png",
+   "format": "RIS",
+   "angle": "che1",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Indoors on a living-room rug. A human hand holds a simple wooden one-sided dog brush by its HANDLE, bristles down, still in the air; the same small white-and-brown puppy with floppy ears sits and sniffs the brush. Plain light wall. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_toa.png",
+   "format": "RIS",
+   "angle": "che2",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Indoors on a living-room rug. A human hand holds a simple wooden one-sided dog brush by its HANDLE; the bristles touch the shoulder of the same small white-and-brown puppy with floppy ears, which sits calmly; the smooth wooden back of the brush is visible. Plain light wall. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_out.png",
+   "format": "RIS",
+   "angle": "chak",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: the same young woman indoors (dark hair in a bun, light knitted sweater, jeans, white sneakers) stands at an interior door with ONE HAND ON THE DOOR HANDLE; the door is open only a narrow gap of ten centimetres. the same golden retriever, wearing a dark Y-shaped front harness (throat free, one strap down the middle of the chest, girth strap well behind the elbows), exactly the same harness as in the reference, stands calmly one step behind her and looks at her. No plants. Side view, both in full. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_out.png",
+   "format": "RIS",
+   "angle": "ltight",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Park path. the same young woman (dark ponytail, dark zip fleece jacket, treat pouch on the belt, cargo trousers, hiking shoes) walks to the right; the same golden retriever, wearing a dark Y-shaped front harness (throat free, one strap down the middle of the chest, girth strap well behind the elbows), exactly the same harness as in the reference, pulls hard forward to the right: the leash is stretched tight like a string from her hand to the metal ring on the dog's CHEST at the FRONT of the harness, passing along the dog's side. Side view, both in full. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_out.png",
+   "format": "RIS",
+   "angle": "ltight2",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Park path. the same young woman (dark ponytail, dark zip fleece jacket, treat pouch on the belt, cargo trousers, hiking shoes) has STOPPED and stands still with both feet together; the same golden retriever, wearing a dark Y-shaped front harness (throat free, one strap down the middle of the chest, girth strap well behind the elbows), exactly the same harness as in the reference, still pulls forward to the right: the leash is stretched tight from her hand to the metal ring on the dog's CHEST at the FRONT of the harness. Side view, both in full. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_out.png",
+   "format": "RIS",
+   "angle": "lturn",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Park path. the same young woman (dark ponytail, dark zip fleece jacket, treat pouch on the belt, cargo trousers, hiking shoes) stands still; the same golden retriever, wearing a dark Y-shaped front harness (throat free, one strap down the middle of the chest, girth strap well behind the elbows), exactly the same harness as in the reference, has turned its head back to her and made one step back; the leash, clipped to the ring on the CHEST at the front of the harness, hangs in a slack curve. Side view, both in full. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_in.png",
+   "format": "RIS",
+   "angle": "p107a",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: the same golden retriever sniffs the edge of a soft cushion on a rug; a small treat sticks out only HALF from UNDER the edge of the cushion, the other half is hidden. Close view. No plants. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_in.png",
+   "format": "RIS",
+   "angle": "dist1h",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Living room. the same golden retriever lies on the sofa, stiff, lips lifted, showing its teeth in a warning growl. A man leans forward over the dog and reaches his hand towards its head. Clearly wrong situation. No plants. Side view. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_in.png",
+   "format": "RIS",
+   "angle": "dist2h",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Living room. the same golden retriever lies on the sofa on the left and watches calmly. The same man stands three metres away on the right, turned SIDEWAYS, arms hanging down, looking away from the dog. Large empty floor between them. No plants. Side view. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_in.png",
+   "format": "RIS",
+   "angle": "darvo",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: Living room. A seven-year-old child stands completely still 'like a tree': feet together, both arms crossed on the chest with hands tucked in, eyes looking down to the floor. the same golden retriever stands one step away and sniffs the child's knee, all four paws on the floor. No plants. Side view. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_toa.png",
+   "format": "RIS",
+   "angle": "kletka",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: The same small white-and-brown puppy with floppy ears walks by itself into a wire dog crate whose door stands WIDE OPEN; on the soft mat inside the crate lies one small treat. Living-room floor, plain wall. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  },
+  {
+   "source": "source/DOGS/prepress/st_toa.png",
+   "format": "RIS",
+   "angle": "igrruka",
+   "prompt": "Use the reference picture ONLY for the drawing style, the woman, the dog and their equipment; draw a NEW scene: the same young woman indoors (dark hair in a bun, light knitted sweater, jeans, white sneakers) sits on a living-room rug and moves a LONG rope toy along the floor; the same small white-and-brown puppy with floppy ears bites the far end of the toy, a full arm's length away from her hand. No plants. Same fine graphite-pencil black-and-white illustration style, same level of detail and soft grey shading as the reference picture. Pure greyscale. Absolutely no text, letters, numbers, arrows, icons, check marks, symbols, speech bubbles or frame borders. Anatomically correct: the dog has exactly four legs and one tail; each person has exactly two arms and two hands with five natural fingers. Whole subjects inside the picture, nothing important cropped."
+  }
+ ]
+}

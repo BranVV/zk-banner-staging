@@ -1,0 +1,28 @@
+{
+ "book": "TAICHI",
+ "market": "BG",
+ "date": "2027-01-02-poses3",
+ "source_campaign": "Предпечат - Тай чи на стол, нова редакция: пози по една на картинка",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1024"
+ },
+ "banners": [
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f17q",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. The whole upper body - chest, both shoulders and head - is rotated TOGETHER as one rigid block about 25 degrees towards HER LEFT (towards the right side of the picture). Her right shoulder (left side of the picture) comes clearly FORWARD to the camera, her left shoulder goes clearly BACK, the row of jacket buttons moves to the right and is seen at an angle. The head is NOT turned more than the chest: her nose is exactly above the row of buttons, in a three-quarter view, both eyes visible. Palms rest on the thighs. Pelvis, knees and shoes stay facing straight to the camera. Exactly two arms and two hands. No text, no arrows."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f17r",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. The whole upper body - chest, both shoulders and head - is rotated TOGETHER as one rigid block about 35 degrees towards HER LEFT (towards the right side of the picture). Her right shoulder (left side of the picture) comes clearly FORWARD to the camera, her left shoulder goes clearly BACK, the row of jacket buttons moves to the right and is seen at an angle. The head is NOT turned more than the chest: her nose is exactly above the row of buttons, in a three-quarter view, both eyes visible. Palms rest on the thighs. Pelvis, knees and shoes stay facing straight to the camera. Exactly two arms and two hands. No text, no arrows."
+  }
+ ]
+}
