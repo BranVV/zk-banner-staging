@@ -1,0 +1,17 @@
+{
+  "book": "TAICHI",
+  "market": "BG",
+  "date": "2027-01-02-poses3",
+  "source_campaign": "Предпечат - Тай чи на стол, нова редакция: пози по една на картинка",
+  "generated_at": "2027-01-02T03:06:08+00:00",
+  "banners": [
+    {
+      "name": "TAICHI_BG_POSE_f17r",
+      "path": "BG/TAICHI/2027-01-02-poses3/TAICHI_BG_POSE_f17r.png",
+      "source": "source/TAICHI/prepress/b3_front.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/TAICHI/2027-01-02-poses3/TAICHI_BG_POSE_f17r.png"
+    }
+  ]
+}

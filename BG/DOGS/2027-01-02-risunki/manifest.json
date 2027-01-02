@@ -1,0 +1,17 @@
+{
+  "book": "DOGS",
+  "market": "BG",
+  "date": "2027-01-02-risunki",
+  "source_campaign": "Предпечат - Щастливо куче, нова редакция: рисунки за вътре",
+  "generated_at": "2027-01-02T03:05:10+00:00",
+  "banners": [
+    {
+      "name": "DOGS_BG_RIS_igrruka",
+      "path": "BG/DOGS/2027-01-02-risunki/DOGS_BG_RIS_igrruka.png",
+      "source": "source/DOGS/prepress/st_toa.png",
+      "mode": "model",
+      "status": "ok",
+      "raw_url": "https://raw.githubusercontent.com/BranVV/zk-banner-staging/main/BG/DOGS/2027-01-02-risunki/DOGS_BG_RIS_igrruka.png"
+    }
+  ]
+}
