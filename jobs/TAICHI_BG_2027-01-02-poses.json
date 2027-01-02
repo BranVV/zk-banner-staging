@@ -1,0 +1,232 @@
+{
+ "book": "TAICHI",
+ "market": "BG",
+ "date": "2027-01-02-poses",
+ "source_campaign": "Предпечат - Тай чи на стол, нова редакция: пози по една на картинка",
+ "defaults": {
+  "mode": "model",
+  "output_format": "png",
+  "quality": "high",
+  "fit": "pad",
+  "model": "gpt-image-2.5-sunburst",
+  "api_size": "1024x1024"
+ },
+ "banners": [
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f2a",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both elbows bent and close to the ribs, forearms pointing forward at belly height, the two palms FACE EACH OTHER with thumbs on top, about 20 centimetres apart, as if gently holding a small box between the hands. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f2b",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both elbows stay bent and close to the ribs, forearms opened outward like two doors, hands at belly height a little wider than the shoulders, palms still turned toward each other (facing inward), thumbs on top. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f7a",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: she holds an invisible beach ball of 25 centimetres in front of her belly: the hand that is on the LEFT side of the image is ABOVE the ball at chest height, palm facing DOWN; the hand that is on the RIGHT side of the image is BELOW the ball at navel height, palm facing UP. The hands are vertically above one another in the middle of the body. Elbows low. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f8r",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: she holds an invisible beach ball of 25 centimetres, and both hands together are shifted to the LEFT side of the image, in front of the hip on the left side of the image: the hand from the left side of the image is ABOVE, palm down, at chest height; the hand from the right side of the image reaches across the belly and is BELOW, palm up. Torso still faces the camera. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f8l",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: she holds an invisible beach ball of 25 centimetres, and both hands together are shifted to the RIGHT side of the image, in front of the hip on the right side of the image: the hand that comes from the left side of the image reaches across the chest and is ABOVE, palm down; the hand from the right side of the image is BELOW, palm up, at waist height. Torso still faces the camera. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f9c",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both forearms horizontal in front of the body, palms facing her own body: the hand from the LEFT side of the image is at chest height, the hand from the RIGHT side of the image is at navel height, 20 centimetres lower. Fingers relaxed, elbows low. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f9s",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both hands have floated to the LEFT side of the image: the hand on the left is in front of the shoulder on the left side of the image, slightly BELOW shoulder height, palm facing her, fingers up and relaxed; the other hand has crossed the belly to the left side of the image at navel height, palm facing her body. Elbows low. Torso faces the camera. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f10",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: one forearm goes diagonally forward and outward: the hand on the RIGHT side of the image is at chest height, clearly LOWER than the shoulder, outside the body line, palm turned up toward her face, elbow bent and low; the hand on the LEFT side of the image is lowered next to the hip, palm facing DOWN a few centimetres above the thigh. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f11",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: the hand on the LEFT side of the image is raised in front of the shoulder with the fingertips pointing up, fingertips at shoulder height and NOT higher, palm turned to the side, elbow bent and low; the hand on the RIGHT side of the image is lowered next to the thigh, palm facing DOWN a few centimetres above the thigh. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f12a",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: the hand on the LEFT side of the image is bent near the chest on its own side, palm facing forward to the camera, fingers up, below shoulder height; the hand from the RIGHT side of the image has crossed over and floats palm DOWN above the thigh on the left side of the image. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f12b",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: the hand on the LEFT side of the image gently pushes forward to the camera at chest height, palm facing the camera, fingers up, elbow bent; the hand on the RIGHT side of the image floats palm DOWN just outside the knee on the right side of the image. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f16",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both elbows bent near the ribs, forearms forward at waist height, both hands relaxed with palms facing DOWN in front of the belly, 25 centimetres apart, wrists free and soft. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f20",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both forearms low in front of the belly, palms facing DOWN at navel height, fingertips pointing softly toward each other, hands sinking toward the thighs. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "s3a",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both hands float 5 centimetres above the thighs, palms facing DOWN, elbows bent near the ribs. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "s3b",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both forearms raised forward to chest height, clearly below the shoulders, palms facing DOWN, hands a shoulder width apart, elbows softly bent and lower than the wrists. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "s6a",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both arms reach forward at chest height, clearly below the shoulders, palms turned toward each other and slightly toward her, elbows softly bent. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "s6b",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both hands drawn close to the belly, palms facing her own belly, elbows beside the ribs and NOT behind the back. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "s13a",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: the arm nearer to the camera is drawn back: elbow bent, hand beside the hip, palm UP. The farther arm pushes gently forward (to the right of the image) at chest height, palm facing forward, fingers up, elbow softly bent. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "s13b",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: the arm nearer to the camera pushes gently forward (to the right of the image) at chest height, palm facing forward, fingers up, elbow softly bent. The farther arm is drawn back: elbow bent, its hand close to the belly, palm UP. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "s14a",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both wrists lead the lift: forearms raised to belly height, the wrists are the highest point and the hands hang down loosely from the wrists, fingers pointing down. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "s14c",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Pelvis, legs and feet do not move, both feet flat on the floor. Change ONLY the arms and hands: both forearms sink: wrists are the lowest point at belly height, the hands bend up softly with fingers pointing forward and slightly up, palms facing forward and down. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_sideN.png",
+   "format": "POSE",
+   "angle": "s15",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Both hands rest on the thighs. Change ONLY the shoulders: both shoulders are gently raised toward the ears by about 3 centimetres, neck long, face calm. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f17",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Hands rest on the thighs. The whole upper body, chest, shoulders and head together, is gently turned about 25 degrees toward the RIGHT side of the image; the nose stays in line with the breastbone and the jacket buttons. The pelvis, knees and both feet still face the camera and do not move. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_front.png",
+   "format": "POSE",
+   "angle": "f19",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. Both hands hold the sides of the seat. The foot on the LEFT side of the image is lifted 6 centimetres off the floor with the shoe horizontal, the knee a little higher; the other foot is flat on the floor. Torso upright. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_sideN.png",
+   "format": "POSE",
+   "angle": "slouch",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. She sits with a WRONG posture: rounded back, hunched shoulders, head pushed forward and chin out, looking down; hands on the thighs. Feet flat. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_sideN.png",
+   "format": "POSE",
+   "angle": "u1",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. She sits on the FRONT edge of the seat, away from the backrest; both feet are pulled back so the heels are slightly behind the knees, feet flat and hip width apart; hands on the thighs; torso upright. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_sideN.png",
+   "format": "POSE",
+   "angle": "u2",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. She is still seated on the front edge of the seat with both feet pulled back under the knees, and leans her straight torso forward from the hips so that her nose is above her toes; both hands press on the thighs just above the knees; she looks forward. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_sideN.png",
+   "format": "POSE",
+   "angle": "u3",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. She is halfway through standing up: hips lifted about 25 centimetres above the seat, knees bent, straight torso leaning forward, both hands pressing on the thighs, both feet flat, the chair right behind her. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_sideN.png",
+   "format": "POSE",
+   "angle": "u4",
+   "prompt": "Edit the reference photograph. Keep exactly the same elderly woman, face, hair bun, light tai chi jacket and trousers, white sneakers, dark wooden chair, camera angle, soft lighting and plain pure white background. Black-and-white photograph. Whole body, both shoes and the whole chair fully visible, generous empty white space on all sides, nothing cropped. Back upright, shoulders relaxed and low, calm face. She now stands upright in front of the chair, the backs of her knees close to the seat, arms relaxed at the sides, both feet flat and hip width apart, calm face. Exactly two arms and two hands with five natural fingers each, correct anatomy. No text, no arrows, no circles, no ball, no extra objects. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "l18n",
+   "prompt": "Black-and-white studio photograph on a plain pure white background. Close-up of the lower legs of the same woman from the knees down, strict side view, light loose tai chi trousers, white sneakers, sitting on the same dark wooden chair whose front legs are partly visible. Both shoes are completely flat on the floor. Correct anatomy, two legs, two shoes. No text, no arrows. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "l18a",
+   "prompt": "Black-and-white studio photograph on a plain pure white background. Close-up of the lower legs of the same woman from the knees down, strict side view, light loose tai chi trousers, white sneakers, sitting on the same dark wooden chair whose front legs are partly visible. Both HEELS are lifted 5 centimetres off the floor while the toes and the balls of both feet stay on the floor. Correct anatomy, two legs, two shoes. No text, no arrows. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_side.png",
+   "format": "POSE",
+   "angle": "l18b",
+   "prompt": "Black-and-white studio photograph on a plain pure white background. Close-up of the lower legs of the same woman from the knees down, strict side view, light loose tai chi trousers, white sneakers, sitting on the same dark wooden chair whose front legs are partly visible. Both heels stay on the floor while the TOES and the front of both shoes are lifted 5 centimetres. Correct anatomy, two legs, two shoes. No text, no arrows. The toe of the farther shoe is cut off in the reference: complete it so both shoes are whole."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_blank.png",
+   "format": "POSE",
+   "angle": "c1",
+   "prompt": "Black-and-white studio photograph on a plain pure white background, soft shadow, whole object visible, three-quarter view: a sturdy four-legged wooden kitchen chair with a firm flat seat and an upright backrest, no armrests. No people, no text."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_blank.png",
+   "format": "POSE",
+   "angle": "c2",
+   "prompt": "Black-and-white studio photograph on a plain pure white background, soft shadow, whole object visible, three-quarter view: an office swivel chair with five small wheels. No people, no text."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_blank.png",
+   "format": "POSE",
+   "angle": "c3",
+   "prompt": "Black-and-white studio photograph on a plain pure white background, soft shadow, whole object visible, three-quarter view: a very low soft armchair with a deep seat. No people, no text."
+  },
+  {
+   "source": "source/TAICHI/prepress/b3_blank.png",
+   "format": "POSE",
+   "angle": "c4",
+   "prompt": "Black-and-white studio photograph on a plain pure white background, soft shadow, whole object visible, three-quarter view: a tall bar stool with a small round seat and no backrest. No people, no text."
+  }
+ ]
+}
